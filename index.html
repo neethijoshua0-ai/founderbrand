@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Founder’s Pen: LinkedIn for tech founders">
-<meta property="og:description" content="You talk for 30 minutes a week. We turn it into a LinkedIn presence that brings buyer, investor and hiring conversations.">
+<meta property="og:description" content="You talk for 1 hour a week. We turn it into a LinkedIn presence that brings buyer, investor and hiring conversations.">
 <meta property="og:url" content="https://neethijoshua0-ai.github.io/founderbrand/">
 <meta property="og:image" content="https://neethijoshua0-ai.github.io/founderbrand/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -39,13 +39,13 @@ window.SITE = {
     var a=e.target.closest&&e.target.closest('a'); if(!a) return;
     var h=a.getAttribute('href')||'';
     if(h.indexOf('cal.com')>-1) window.track('book_call_click',{label:(a.textContent||'').trim().slice(0,60)});
-    else if(h==='#sample') window.track('free_posts_click',{label:(a.textContent||'').trim().slice(0,60)});
+    else if(h==='#sample') window.track('free_audit_click',{label:(a.textContent||'').trim().slice(0,60)});
   },true);
 })(window.SITE);
 </script>
 
 <title>Founder’s Pen: LinkedIn for tech founders</title>
-<meta name="description" content="LinkedIn ghostwriting and growth for AI and tech founders. You talk for 30 minutes a week, we turn it into buyer, investor and hiring conversations.">
+<meta name="description" content="LinkedIn ghostwriting and growth for AI and tech founders. You talk for 1 hour a week, we turn it into buyer, investor and hiring conversations.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap">
@@ -83,8 +83,8 @@ html{scroll-behavior:smooth}
 .marquee{display:flex;gap:72px;width:max-content;animation:marq 28s linear infinite}
 @keyframes marq{to{transform:translateX(-50%)}}
 .marqwrap{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-.bar{width:4px;border-radius:2px;background:#C8F560;animation:eq 1.1s ease-in-out infinite}
-@keyframes eq{0%,100%{height:8px}50%{height:34px}}
+.bar{width:4px;height:34px;border-radius:2px;background:#C8F560;transform:scaleY(.24);animation:eq 1.1s ease-in-out infinite}
+@keyframes eq{0%,100%{transform:scaleY(.24)}50%{transform:scaleY(1)}}
 .draw{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 4s ease forwards infinite}
 @keyframes draw{0%{stroke-dashoffset:900}60%,100%{stroke-dashoffset:0}}
 .tab{transition:background .25s ease,color .25s ease,border-color .25s ease}
@@ -95,7 +95,7 @@ html{scroll-behavior:smooth}
 .reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 22%}
 .grow{animation:growx linear both;animation-timeline:view();animation-range:entry 20% cover 60%;transform-origin:left}
 }
-@keyframes rise{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(48px);filter:blur(10px)}to{opacity:1;transform:none;filter:none}}
 @keyframes growx{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 input[type=range]{accent-color:#C8F560}
 .floor{position:absolute;left:-50%;right:-50%;bottom:-40%;height:90%;background-image:linear-gradient(var(--line2) 1px,transparent 1px),linear-gradient(90deg,var(--line2) 1px,transparent 1px);background-size:80px 80px;transform:perspective(700px) rotateX(64deg);transform-origin:center top;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 40%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 40%,transparent 100%);animation:floormove 6s linear infinite;pointer-events:none}
@@ -111,8 +111,8 @@ input[type=range]{accent-color:#C8F560}
 .stackrow{transition:background .25s ease}
 .stackrow:hover{background:var(--card2)}
 .shine{position:relative;overflow:hidden}
-.shine::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:shine 4s ease-in-out infinite}
-@keyframes shine{0%,60%{left:-60%}100%{left:130%}}
+.shine::after{content:"";position:absolute;top:0;left:0;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);transform:translateX(-160%) skewX(-20deg);animation:shine 4s ease-in-out infinite}
+@keyframes shine{0%,60%{transform:translateX(-160%) skewX(-20deg)}100%{transform:translateX(330%) skewX(-20deg)}}
 .mobilebar{display:none}
 @media (max-width: 760px){.mobilebar{display:flex}header nav{display:none !important}header .hdr-wrap{flex-wrap:nowrap !important;padding:12px 18px !important}header a{white-space:nowrap}header .hdr-wrap>a:first-child{font-size:18px !important}#top>div:last-child{padding-top:48px !important;padding-bottom:56px !important}footer{padding-bottom:80px}section{padding-left:20px !important;padding-right:20px !important}}
 .blurlines{filter:blur(6px);user-select:none}
@@ -130,12 +130,276 @@ input[type=range]{accent-color:#C8F560}
 @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}.count{--n:var(--to)}.rotator span:first-child{opacity:1}.msg{opacity:1}}
 </style>
 
+<style id="fx-css">
+/* ===== Founder's Pen FX layer: motion, depth and interaction on top of the original styles ===== */
+:root{--lime:#C8F560;--lime-2:#E2FF9E;--blue:#5B7CFF;--ease-out:cubic-bezier(.16,1,.3,1);--ease-spring:cubic-bezier(.34,1.4,.64,1)}
+html,body{overflow-x:clip}
+::selection{background:rgba(200,245,96,.35);color:inherit}
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px;border-radius:8px}
+body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opacity:.05;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* scroll progress + header */
+.fx-progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:80;transform-origin:0 50%;transform:scaleX(var(--sp,0));background:linear-gradient(90deg,var(--blue),var(--lime));box-shadow:0 0 12px rgba(200,245,96,.6);pointer-events:none}
+header{transition:background .3s ease,box-shadow .3s ease}
+header .hdr-wrap{transition:padding .35s var(--ease-out)}
+header.fx-scrolled{box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+header.fx-scrolled .hdr-wrap{padding-top:9px !important;padding-bottom:9px !important}
+header nav[aria-label="Main"]{position:relative}
+header nav[aria-label="Main"] a{position:relative;transition:color .25s ease}
+header nav[aria-label="Main"] a:hover,header nav[aria-label="Main"] a.fx-active{color:var(--fg) !important}
+header nav[aria-label="Main"] a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:var(--lime);transform:scaleX(0);transition:transform .4s var(--ease-out);box-shadow:0 0 10px rgba(200,245,96,.7)}
+header nav[aria-label="Main"] a.fx-active::after,header nav[aria-label="Main"] a:hover::after{transform:scaleX(1)}
+
+/* magnetic buttons */
+.btn{--tx:0px;--ty:0px;transform:translate(var(--tx),var(--ty));will-change:transform}
+.btn:hover{transform:translate(var(--tx),calc(var(--ty) - 2px))}
+.btn:active{transform:translate(var(--tx),var(--ty)) scale(.97)}
+.btn,.btn-ghost{white-space:nowrap}
+
+/* spotlight surfaces: a lime light that follows the pointer */
+.card,.spot,.flip .front,.stack-card,.sample-card,.hs-card{--mx:50%;--my:50%}
+.card::before,.spot::before,.stack-card::before,.sample-card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .4s ease;background:radial-gradient(520px circle at var(--mx) var(--my),rgba(200,245,96,.10),transparent 42%);z-index:0}
+.card::after,.spot::after,.stack-card::after,.sample-card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .4s ease;padding:1px;background:radial-gradient(360px circle at var(--mx) var(--my),rgba(200,245,96,.75),transparent 45%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);z-index:1}
+.card:hover::before,.spot:hover::before,.stack-card:hover::before,.sample-card:hover::before,.card:hover::after,.spot:hover::after,.stack-card:hover::after,.sample-card:hover::after{opacity:1}
+.card,.spot,.stack-card,.sample-card{position:relative;isolation:isolate}
+:where(.card,.spot,.sample-card)>*:not([style*="absolute"]):not(.score-ring){position:relative;z-index:2}
+.flip .front::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(380px circle at var(--mx) var(--my),rgba(200,245,96,.14),transparent 45%)}
+
+/* hero */
+.hero-title{animation:heroTitle 1.2s var(--ease-out) both,sheen 7s ease-in-out 1.2s infinite}
+@keyframes heroTitle{from{opacity:0;filter:blur(18px);transform:translateY(28px);clip-path:inset(0 0 100% 0)}to{opacity:1;filter:none;transform:none;clip-path:inset(-10% -5% -20% -5%)}}
+#top .fadein>*:not(.hero-title){animation:fadein .8s var(--ease-out) both}
+.hs-draft [data-fx="approve"],.hs-draft [data-fx="approve"]+span,[data-fx="status"]{white-space:nowrap}
+#top .fadein>*:nth-child(1){animation-delay:.05s}#top .fadein>*:nth-child(3){animation-delay:.45s}#top .fadein>*:nth-child(4){animation-delay:.6s}#top .fadein>*:nth-child(5){animation-delay:.75s}
+.fx-glow{position:absolute;width:640px;height:640px;left:0;top:0;margin:-320px 0 0 -320px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(200,245,96,.13),transparent 60%);transform:translate(var(--gx,60vw),var(--gy,30vh));transition:transform .5s var(--ease-out);z-index:0}
+.hero-stage{perspective:1400px;transform-style:preserve-3d}
+.hero-stage>.hs-card{transition:transform .6s var(--ease-out),border-color .4s ease,box-shadow .4s ease}
+.hero-stage.fx-tilt{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .6s var(--ease-out)}
+.hero-stage.fx-tilt .hs-rec{translate:0 0 40px}
+.hero-stage.fx-tilt .hs-draft{translate:0 0 90px}
+.hero-stage.fx-tilt .hs-inbox{translate:0 0 20px}
+.hs-card{position:relative}
+.hs-card.fx-hot{border-color:rgba(200,245,96,.55) !important;box-shadow:0 0 0 1px rgba(200,245,96,.25),0 30px 80px -30px rgba(200,245,96,.45) !important}
+.hs-beam{position:absolute;left:-28px;top:40px;bottom:40px;width:40px;height:calc(100% - 80px);overflow:visible;pointer-events:none}
+.hs-beam path{fill:none;stroke-width:2;vector-effect:non-scaling-stroke}
+.hs-beam-track{stroke:var(--line2)}
+.hs-beam-pulse{stroke:var(--lime);stroke-dasharray:60 1000;stroke-dashoffset:60;filter:drop-shadow(0 0 6px rgba(200,245,96,.9));animation:beam 3.2s var(--ease-out) infinite}
+@keyframes beam{to{stroke-dashoffset:-1000}}
+.hs-live{display:inline-block;width:7px;height:7px;border-radius:50%;background:#FF5D5D;margin-right:7px;vertical-align:1px;animation:livepulse 1.4s ease-in-out infinite}
+@keyframes livepulse{50%{opacity:.25}}
+.hs-badge{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:var(--lime);color:#0A0A0A;font-size:11px;font-weight:700;transition:transform .4s var(--ease-spring)}
+.hs-badge.fx-bump{transform:scale(1.35)}
+[data-fx="approve"]{display:inline-block;transition:transform .2s ease,background .3s ease,box-shadow .3s ease}
+[data-fx="approve"].fx-press{transform:scale(.9);background:var(--lime) !important;box-shadow:0 0 0 6px rgba(200,245,96,.25)}
+[data-fx="status"]{transition:background .3s ease,color .3s ease}
+[data-fx="status"].fx-posted{background:#F2F2F0 !important}
+.hero-stage.fx-live .msg{animation:none;opacity:.14;transform:translateX(18px);transition:opacity .5s var(--ease-out),transform .6s var(--ease-spring)}
+.hero-stage.fx-live .msg.fx-in{opacity:1;transform:none}
+.fx-cursor-hidden .caret{opacity:0}
+
+/* marquee */
+.marqwrap:hover .marquee,.marqwrap:focus-within .marquee,.marqwrap:focus .marquee{animation-play-state:paused}
+.marquee span{transition:color .3s ease,text-shadow .3s ease}
+.marquee span:hover{color:var(--fg);text-shadow:0 0 30px rgba(200,245,96,.5)}
+
+/* why-now moments */
+.moments>span{transition:background .35s ease,color .35s ease,border-color .35s ease,transform .35s var(--ease-spring),box-shadow .35s ease;cursor:default}
+.moments>span.fx-on,.moments>span:hover{background:var(--lime);color:#0A0A0A !important;border-color:var(--lime) !important;transform:translateY(-2px);box-shadow:0 10px 30px -10px rgba(200,245,96,.7)}
+
+/* "talk." */
+.talk-word{position:relative;display:inline-block}
+.talk-word::after{content:"";position:absolute;left:0;right:0;bottom:-.08em;height:.12em;border-radius:1em;background:linear-gradient(90deg,var(--blue),var(--lime));transform-origin:0 50%;transform:scaleX(0);transition:transform 1s var(--ease-out) .2s}
+.talk-word.fx-in::after{transform:scaleX(1)}
+
+/* system tabs: auto-advance progress */
+.sys-tabs [role=tab]{position:relative;overflow:hidden}
+.sys-tabs [role=tab]::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--lime);transform-origin:0 50%;transform:scaleX(0)}
+.sys-tabs.fx-auto [role=tab][aria-selected=true]::after{animation:tabfill var(--tab-ms,6500ms) linear forwards}
+.sys-tabs.fx-paused [role=tab][aria-selected=true]::after{animation-play-state:paused}
+@keyframes tabfill{to{transform:scaleX(1)}}
+.sys-panel .fadein{animation:panelIn .7s var(--ease-out) both}
+.sys-panel .fadein+.fadein{animation-delay:.08s}
+@keyframes panelIn{from{opacity:0;transform:translateY(18px) scale(.98);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+
+/* roadmap */
+.roadmap li>span:first-child{transition:transform .5s var(--ease-spring),box-shadow .5s ease,background .5s ease}
+.roadmap li.fx-lit>span:first-child{transform:scale(1.25);box-shadow:0 0 0 6px rgba(200,245,96,.12),0 0 22px rgba(200,245,96,.6);background:var(--lime) !important}
+.roadmap li{transition:transform .4s var(--ease-out)}
+.roadmap li:hover{transform:translateY(-4px)}
+
+/* comparison */
+.cmp tbody tr{transition:background .25s ease}
+.cmp tbody tr:hover{background:var(--card2)}
+.cmp thead th:last-child,.cmp td:last-child{position:relative}
+.cmp tbody td:last-child{font-weight:600;color:var(--fg)}
+.cmp tbody td:last-child::before{content:"";display:inline-block;width:16px;height:16px;margin:0 8px -3px 0;border-radius:50%;background:var(--lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230A0A0A' stroke-width='3.4' stroke-linecap='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/10px no-repeat;transform:scale(0);transition:transform .5s var(--ease-spring)}
+.cmp.fx-in tbody tr:nth-child(1) td:last-child::before{transition-delay:.1s}.cmp.fx-in tbody tr:nth-child(2) td:last-child::before{transition-delay:.2s}.cmp.fx-in tbody tr:nth-child(3) td:last-child::before{transition-delay:.3s}.cmp.fx-in tbody tr:nth-child(4) td:last-child::before{transition-delay:.4s}.cmp.fx-in tbody tr:nth-child(5) td:last-child::before{transition-delay:.5s}
+.cmp.fx-in tbody td:last-child::before{transform:scale(1)}
+
+/* proof */
+[data-count]{font-variant-numeric:tabular-nums}
+#proof .grow{transform-origin:bottom}
+
+/* score ring */
+.score-ring{position:relative;width:200px;height:200px;margin:14px auto 0;display:grid;place-items:center}
+.score-ring svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.score-ring circle{fill:none;stroke-width:7}
+.sr-track{stroke:var(--line)}
+.sr-fill{stroke-linecap:round;stroke-dasharray:339.3;transition:stroke-dashoffset .9s var(--ease-out),stroke .5s ease;filter:drop-shadow(0 0 8px currentColor)}
+.score-ring p{margin:0 !important;font-size:64px !important}
+#proof button[aria-pressed]{transition:transform .25s var(--ease-spring),border-color .25s ease,background .25s ease !important}
+#proof button[aria-pressed]:hover{transform:translateX(4px)}
+#proof button[aria-pressed]:active{transform:scale(.98)}
+
+/* offer stack */
+.stack-card .stackrow{opacity:0;transform:translateY(14px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out),background .25s ease}
+.stack-card.fx-in .stackrow{opacity:1;transform:none}
+.strike-anim{position:relative;display:inline-block}
+.strike-anim::after{content:"";position:absolute;left:-4%;right:-4%;top:52%;height:3px;border-radius:3px;background:#FF8A8A;transform-origin:0 50%;transform:scaleX(0) rotate(-4deg);transition:transform .8s var(--ease-out) .6s}
+.stack-card.fx-in .strike-anim::after{transform:scaleX(1) rotate(-4deg)}
+
+/* pricing */
+.fx-range{-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer}
+.fx-range::-webkit-slider-runnable-track{height:8px;border-radius:999px;background:linear-gradient(90deg,var(--blue),var(--lime)) 0/var(--p,20%) 100% no-repeat,var(--line)}
+.fx-range::-moz-range-track{height:8px;border-radius:999px;background:var(--line)}
+.fx-range::-moz-range-progress{height:8px;border-radius:999px;background:linear-gradient(90deg,var(--blue),var(--lime))}
+.fx-range::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-10px;border-radius:50%;background:#F2F2F0;border:4px solid var(--lime);box-shadow:0 0 0 6px rgba(200,245,96,.18),0 6px 20px rgba(0,0,0,.5);transition:transform .2s var(--ease-spring)}
+.fx-range::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#F2F2F0;border:4px solid var(--lime);box-shadow:0 0 0 6px rgba(200,245,96,.18)}
+.fx-range:active::-webkit-slider-thumb{transform:scale(1.15)}
+.roi-num.fx-pop{animation:pop .4s var(--ease-spring)}
+@keyframes pop{40%{transform:scale(1.18)}}
+.plan-card{transition:transform .6s var(--ease-out)}
+.plan-card::before{content:"";position:absolute;inset:-3px;border-radius:33px;padding:3px;pointer-events:none;background:conic-gradient(from var(--ang,0deg),var(--lime),var(--blue) 25%,transparent 45%,transparent 70%,var(--lime));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:spinang 6s linear infinite}
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes spinang{to{--ang:360deg}}
+
+/* faq */
+.faq-fx button[aria-expanded]{transition:color .25s ease,padding-left .35s var(--ease-out)}
+.faq-fx button[aria-expanded]:hover{color:var(--lime-2) !important}
+.faq-fx button[aria-expanded=true]{color:var(--lime) !important}
+.faq-fx p.fadein{animation:faqIn .45s var(--ease-out) both}
+@keyframes faqIn{from{opacity:0;transform:translateY(-6px);clip-path:inset(0 0 100% 0)}to{opacity:1;transform:none;clip-path:inset(0)}}
+
+/* booking card */
+.sample-card{overflow:visible}
+.sample-card::before{opacity:1;background:conic-gradient(from var(--ang,0deg),transparent 0 70%,rgba(200,245,96,.8) 85%,transparent);inset:-1px;padding:1px;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:spinang 5s linear infinite}
+.sample-card input{transition:border-color .25s ease,box-shadow .25s ease}
+.sample-card input:focus{border-color:var(--lime) !important;box-shadow:0 0 0 4px rgba(200,245,96,.15);outline:none}
+
+/* footer wordmark spotlight */
+.foot-brand{background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),var(--lime),var(--card2) 55%);-webkit-background-clip:text;background-clip:text;color:transparent !important;transition:--mx .2s}
+
+
+/* funnel pieces */
+.hero-proof{display:inline-flex;align-items:center;gap:14px;margin-top:26px;padding:10px 18px 10px 10px;border:1px solid var(--line2);border-radius:999px;background:var(--glass);color:var(--fg2) !important;text-decoration:none;font-size:14px;line-height:1.35;max-width:520px;transition:border-color .3s ease,transform .3s var(--ease-out)}
+.hero-proof:hover{border-color:rgba(200,245,96,.6);transform:translateY(-2px);color:var(--fg) !important}
+.hero-proof__num{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;height:36px;padding:0 12px;border-radius:999px;background:var(--lime);color:#0A0A0A;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px}
+.audit-list li{display:flex;gap:14px;align-items:center}
+.audit-list li span{flex-shrink:0;width:34px;height:34px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;background:var(--tint);color:var(--lime);font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600}
+.cal-card{position:relative}
+#cal-inline:empty{display:grid;place-items:center;background:var(--bg)}
+#cal-inline:empty::before{content:"Loading available times";color:var(--muted2);font-size:15px}
+#cal-inline iframe{border-radius:18px}
+/* sections that clip their glow must not become scroll containers, or scroll-linked reveals freeze mid-way */
+section[style*="overflow: hidden"],footer[style*="overflow: hidden"]{overflow:clip !important}
+
+/* interview contrast */
+.iv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:48px;align-items:start}
+.iv-compare{display:flex;flex-direction:column;gap:16px}
+.iv-nope{padding:28px 30px;border:1px dashed var(--line2);border-radius:22px}
+.iv-t{margin:0 0 14px;font-size:13px;color:var(--muted2)}
+.iv-x{margin:0 0 8px;font-family:'Space Grotesk',sans-serif;font-size:24px;color:var(--muted3)}
+.iv-x span{position:relative;display:inline-block}
+.iv-x span::after{content:"";position:absolute;left:-2%;right:-2%;top:54%;height:2px;background:#FF8A8A;transform-origin:0 50%;transform:scaleX(0);transition:transform .7s var(--ease-out)}
+.iv.fx-in .iv-x span::after{transform:scaleX(1)}
+.iv.fx-in .iv-x:nth-child(3) span::after{transition-delay:.25s}
+.iv-yes{padding:28px 30px;background:var(--card);border:1px solid var(--line2);border-radius:22px;box-shadow:0 30px 80px -40px rgba(200,245,96,.35)}
+.iv-yes .iv-t{color:var(--acc-text)}
+.iv-q{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 18px;margin-top:10px;border-radius:14px;background:var(--bg);border:1px solid var(--line);opacity:0;transform:translateX(16px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out),border-color .3s ease,background .3s ease}
+.iv.fx-in .iv-q{opacity:1;transform:none}
+.iv.fx-in .iv-q:nth-of-type(2){transition-delay:.45s}.iv.fx-in .iv-q:nth-of-type(3){transition-delay:.6s}.iv.fx-in .iv-q:nth-of-type(4){transition-delay:.75s}
+.iv-q:hover{border-color:rgba(200,245,96,.6);background:var(--card2)}
+.iv-q p{margin:0;font-size:17px;line-height:1.45;color:var(--fg)}
+.iv-q span{flex-shrink:0;font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px;background:var(--tint);color:var(--acc-text)}
+.iv-steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.iv-steps li{display:flex;gap:20px;padding:22px 0;border-top:1px solid var(--line);transition:transform .35s var(--ease-out)}
+.iv-steps li:first-child{border-top:0;padding-top:4px}
+.iv-steps li:hover{transform:translateX(6px)}
+.iv-k{flex-shrink:0;width:44px;height:44px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line2);font-family:'Space Grotesk',sans-serif;font-size:14px;color:var(--acc-text);transition:background .3s ease,color .3s ease}
+.iv-steps li:hover .iv-k{background:var(--lime);color:#0A0A0A;border-color:var(--lime)}
+.iv-steps h3{margin:0 0 6px;font-size:19px;font-weight:600}
+.iv-steps p{margin:0;font-size:15px;line-height:1.55;color:var(--muted)}
+.iv-eq{margin:56px 0 0;font-family:'Space Grotesk',sans-serif;font-size:clamp(22px,2.4vw,30px);line-height:1.3;color:var(--fg)}
+.iv-eq span{color:var(--acc-text);padding:0 6px}
+
+/* week calendar */
+.wk-legend{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.wk-legend button{font:inherit;font-size:14px;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;min-height:40px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--fg2);cursor:pointer;transition:border-color .25s ease,background .25s ease,color .25s ease}
+.wk-legend button:hover,.wk-legend button.is-on{border-color:var(--fg2);background:var(--card);color:var(--fg)}
+.wk-legend i,.wk-ev::before{display:inline-block;width:10px;height:10px;border-radius:3px;flex-shrink:0}
+.e1{--c:#C8F560}.e2{--c:#F2F2F0}.e3{--c:#9EC5FF}.e4{--c:#FFB86B}.e5{--c:#6A6A66}
+.wk-legend i{background:var(--c)}
+.wk-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}
+.wk-day{position:relative;padding:16px 12px 18px;border-radius:18px;background:var(--card);border:1px solid var(--line);min-height:250px;transition:border-color .4s ease,transform .4s var(--ease-out),box-shadow .4s ease}
+.wk-day.is-now{border-color:rgba(200,245,96,.6);transform:translateY(-4px);box-shadow:0 20px 50px -24px rgba(200,245,96,.45)}
+.wk-dn{margin:0 0 12px;font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:600;color:var(--muted2);transition:color .3s ease}
+.wk-day.is-now .wk-dn{color:var(--lime)}
+.wk-ev{display:flex;align-items:center;gap:8px;margin:0 0 8px;padding:8px 10px;border-radius:10px;font-size:13px;line-height:1.3;color:var(--fg2);background:var(--bg);border:1px solid var(--line);opacity:0;transform:translateY(8px);transition:opacity .5s var(--ease-out),transform .5s var(--ease-out),filter .3s ease,border-color .3s ease}
+.wk-ev::before{content:"";background:var(--c)}
+.wk-ev.hi{color:var(--fg);font-weight:500}
+.wk-grid.fx-in .wk-ev{opacity:1;transform:none}
+.wk-grid.is-filter .wk-ev{opacity:.18}
+.wk-grid.is-filter .wk-ev.is-match{opacity:1;border-color:var(--c)}
+.pl-wrap{margin-top:96px}
+.pl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:40px;align-items:center}
+.pl-funnel{display:flex;flex-direction:column;gap:10px}
+.pl-bar{width:var(--w);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;border-radius:14px;background:var(--card);border:1px solid var(--line);transform-origin:0 50%;transform:scaleX(0);transition:transform .9s var(--ease-out),border-color .3s ease}
+.pl-funnel.fx-in .pl-bar{transform:scaleX(1)}
+.pl-funnel.fx-in .pl-bar:nth-child(2){transition-delay:.1s}.pl-funnel.fx-in .pl-bar:nth-child(3){transition-delay:.2s}.pl-funnel.fx-in .pl-bar:nth-child(4){transition-delay:.3s}.pl-funnel.fx-in .pl-bar:nth-child(5){transition-delay:.4s}
+.pl-bar:hover{border-color:var(--line2)}
+.pl-bar p{margin:0;font-size:16px;font-weight:600;white-space:nowrap}
+.pl-bar span{font-size:13px;color:var(--muted2);text-align:right}
+.pl-last{background:var(--lime);border-color:var(--lime)}
+.pl-last p,.pl-last span{color:#0A0A0A}
+.pl-sheet{padding:26px 28px;background:var(--card);border:1px solid var(--line2);border-radius:22px}
+.pl-sheet-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.pl-sheet-h p{margin:0;font-weight:600;font-size:16px}
+.pl-sheet-h span{font-size:12px;color:var(--muted2)}
+.pl-sheet table{width:100%;border-collapse:collapse;font-size:14px}
+.pl-sheet th{text-align:left;font-weight:500;color:var(--muted2);padding:10px 8px 10px 0;border-bottom:1px solid var(--line)}
+.pl-sheet td{padding:12px 8px 12px 0;border-bottom:1px solid var(--line)}
+.pl-sheet tbody tr{transition:background .25s ease}
+.pl-sheet tbody tr:hover{background:var(--card2)}
+.pl-s{color:var(--muted)}
+.pl-a{color:var(--acc-text);font-weight:600;white-space:nowrap}
+
+@media (max-width:520px){.replaces{grid-template-columns:minmax(0,1fr) !important}}
+/* rotating hero proof */
+.hero-proof{position:relative;display:inline-grid !important}
+.hp-slide{grid-area:1/1;display:inline-flex;align-items:center;gap:14px;opacity:0;transform:translateY(8px);transition:opacity .5s var(--ease-out),transform .5s var(--ease-out)}
+.hp-slide.is-on{opacity:1;transform:none}
+
+@media (max-width:900px){.wk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.wk-day{min-height:0}.wk-day:last-child{grid-column:1/-1}}
+@media (max-width:760px){.pl-bar{width:100%;max-width:var(--w)}.pl-bar span{display:none}.pl-sheet{padding:20px}.pl-sheet td,.pl-sheet th{font-size:13px}}
+@media (prefers-reduced-motion: reduce){.iv-q,.wk-ev,.pl-bar{opacity:1 !important;transform:none !important}.iv-x span::after{transform:scaleX(1)}}
+/* entrance for things the scroll timeline does not cover */
+.fx-up{opacity:0;transform:translateY(30px);filter:blur(8px);transition:opacity .8s var(--ease-out),transform .8s var(--ease-out),filter .8s var(--ease-out)}
+.fx-up.fx-in{opacity:1;transform:none;filter:none}
+
+@media (max-width:760px){section>div[style*="max-width: 1200px"]{padding-left:0 !important;padding-right:0 !important}#roi p[style*="font-size: 44px"]{font-size:34px !important}.hs-beam{display:none}.hero-stage.fx-tilt{transform:none}.fx-glow{display:none}.score-ring{width:170px;height:170px}.score-ring p{font-size:52px !important}}
+@media (prefers-reduced-motion: reduce){
+  .hero-title{animation:none}.fx-progress{display:none}.stack-card .stackrow,.fx-up{opacity:1;transform:none;filter:none}
+  .hero-stage.fx-live .msg{opacity:1;transform:none}.cmp tbody td:last-child::before{transform:scale(1)}.strike-anim::after{transform:scaleX(1) rotate(-4deg)}
+  .plan-card::before,.sample-card::before{animation:none}.btn{transform:none !important}
+}
+</style>
+
 <style>[v-cloak]{display:none}</style>
 </head>
 <body>
 <div id="app" v-cloak></div>
 <script type="text/x-template" id="tpl">
-<div :class="themeClass" @mouseleave="onLeave" :style="`--acc-text: ${accText}; font-family: Inter, system-ui, sans-serif; background: var(--bg); color: var(--fg); overflow-x: hidden; transition: background .4s ease, color .4s ease`">
+<div :class="themeClass" @mouseleave="onLeave" :style="`--acc-text: ${accText}; font-family: Inter, system-ui, sans-serif; background: var(--bg); color: var(--fg); overflow-x: clip; transition: background .4s ease, color .4s ease`">
 
 <header style="position: sticky; top: 0; z-index: 20; background: var(--glass); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid var(--line)">
 <div class="hdr-wrap" style="max-width: 1200px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
@@ -143,7 +407,7 @@ input[type=range]{accent-color:#C8F560}
 <nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px">
 <a href="#system" style="color: var(--muted); text-decoration: none">How it works</a>
 <a href="#proof" style="color: var(--muted); text-decoration: none">Proof</a>
-<a href="#roi" style="color: var(--muted); text-decoration: none">Pricing</a>
+<a href="#roi" style="color: var(--muted); text-decoration: none">The plan</a>
 <a href="#faq" style="color: var(--muted); text-decoration: none">FAQ</a>
 </nav>
 <div style="display: flex; gap: 10px; align-items: center"><button type="button" @click="toggleTheme" :aria-label="themeLabel" style="font: inherit; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line2); background: var(--card); color: var(--fg); cursor: pointer; display: inline-flex; align-items: center; justify-content: center">
@@ -161,33 +425,35 @@ input[type=range]{accent-color:#C8F560}
 <div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 104px 32px 88px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 56px; align-items: center">
 <div class="fadein">
 <p style="margin: 0 0 24px; display: inline-flex; align-items: center; gap: 10px; font-size: 14px; color: var(--fg2); border: 1px solid var(--line2); background: var(--glass); border-radius: 999px; padding: 8px 16px"><span class="pulse" :style="`width: 8px; height: 8px; border-radius: 50%; background: ${accent}`"></span>{{spotsLeft}} of {{spots}} founding spots left this quarter</p>
-<h1 class="grad" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(44px, 6vw, 82px); line-height: 1.02; letter-spacing: -2.4px">Your company is growing. Your LinkedIn should show it.</h1>
-<p style="margin: 28px 0 0; font-size: 20px; line-height: 1.55; color: var(--muted); max-width: 560px">Buyers, investors and future hires check your LinkedIn before they ever talk to you. Give us 30 minutes a week and we turn your profile and feed into the reason they reach out.</p>
+<h1 class="grad hero-title" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(36px, 4.6vw, 66px); line-height: 1.04; letter-spacing: -2px; overflow-wrap: break-word">Turn 1 hour a week into buyer and investor conversations.</h1>
+<p style="margin: 28px 0 0; font-size: 20px; line-height: 1.55; color: var(--muted); max-width: 560px">Buyers, investors and future hires check your LinkedIn before they ever talk to you. Give us one hour a week and we turn it into posts, clips and daily engagement that make them reach out first.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 40px">
-<a class="btn" :href="bookingUrl" :style="`background: ${accent}; color: #0A0A0A; text-decoration: none; font-weight: 600; font-size: 17px; padding: 18px 28px; border-radius: 999px; display: inline-flex; gap: 10px; align-items: center`"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>Book a 15 minute call</a>
-<a class="btn-ghost" href="#sample" style="color: var(--fg); text-decoration: none; font-weight: 500; font-size: 17px; padding: 17px 27px; border-radius: 999px; border: 1px solid var(--line2)">Get 2 free posts first</a>
+<a class="btn" :href="bookingUrl" :style="`background: ${accent}; color: #0A0A0A; text-decoration: none; font-weight: 600; font-size: 17px; padding: 18px 28px; border-radius: 999px; display: inline-flex; gap: 10px; align-items: center`"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>Book a free 15 minute teardown</a>
+<a class="btn-ghost" href="#sample" style="color: var(--fg); text-decoration: none; font-weight: 500; font-size: 17px; padding: 17px 27px; border-radius: 999px; border: 1px solid var(--line2)">Get a free LinkedIn audit</a>
 </div>
 <div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 22px; font-size: 14px; color: var(--muted2)">
 <span style="display: inline-flex; gap: 8px; align-items: center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C8F560" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>Built from your own words</span>
 <span style="display: inline-flex; gap: 8px; align-items: center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C8F560" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>You approve everything</span>
 <span style="display: inline-flex; gap: 8px; align-items: center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C8F560" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>Voice guarantee</span>
 </div>
+<a class="hero-proof" href="#proof"><span class="hp-slide is-on"><span class="hero-proof__num">57K+</span><span>company page followers for an enterprise AI client, with its co founder past 33K</span></span><span class="hp-slide" aria-hidden="true"><span class="hero-proof__num">13x</span><span>LinkedIn engagement in 5 months for an agentic AI client, through its Series A push</span></span></a>
 </div>
 
-<div aria-label="Illustration of the weekly workflow" style="position: relative; display: flex; flex-direction: column; gap: 18px">
-<div class="float1" style="background: var(--glass); border: 1px solid var(--line2); border-radius: 18px; padding: 18px 22px; display: flex; gap: 16px; align-items: center; box-shadow: 0 30px 60px -30px #000">
+<div class="hero-stage" aria-label="Illustration of the weekly workflow" style="position: relative; display: flex; flex-direction: column; gap: 18px">
+<svg class="hs-beam" aria-hidden="true" viewBox="0 0 40 400" preserveAspectRatio="none"><path class="hs-beam-track" d="M20 0 C 4 120, 36 200, 20 400"></path><path class="hs-beam-pulse" d="M20 0 C 4 120, 36 200, 20 400"></path></svg>
+<div class="float1 hs-card hs-rec" style="background: var(--glass); border: 1px solid var(--line2); border-radius: 18px; padding: 18px 22px; display: flex; gap: 16px; align-items: center; box-shadow: 0 30px 60px -30px #000">
 <div style="width: 48px; height: 48px; border-radius: 12px; background: var(--tint); display: flex; gap: 3px; align-items: center; justify-content: center">
 <span class="bar" style="animation-delay: 0s"></span><span class="bar" style="animation-delay: -.3s"></span><span class="bar" style="animation-delay: -.6s"></span><span class="bar" style="animation-delay: -.9s"></span>
 </div>
-<div><p style="margin: 0; font-size: 13px; color: var(--muted2)">Recording · Weekly interview · 32:14</p><p style="margin: 4px 0 0; font-size: 16px; font-weight: 500">"Why we turned down our biggest customer"</p></div>
+<div><p style="margin: 0; font-size: 13px; color: var(--muted2)"><span class="hs-live" aria-hidden="true"></span>Recording · Weekly interview · <span data-fx="rec-time">32:14</span></p><p style="margin: 4px 0 0; font-size: 16px; font-weight: 500">"Why we turned down our biggest customer"</p></div>
 </div>
-<div class="float2" style="background: var(--glass); border: 1px solid var(--line2); border-radius: 20px; padding: 22px; margin-left: 36px; box-shadow: 0 40px 80px -30px #000">
-<div style="display: flex; gap: 12px; align-items: center"><div style="width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg,#C8F560,#5B7CFF)"></div><div><p style="margin: 0; font-size: 15px; font-weight: 600">You</p><p style="margin: 2px 0 0; font-size: 12px; color: var(--muted2)">Founder &amp; CEO · Draft 3 of 4</p></div><span :style="`margin-left: auto; font-size: 12px; color: #0A0A0A; background: ${accent}; padding: 5px 10px; border-radius: 999px`">Ready to approve</span></div>
-<p style="margin: 16px 0 0; font-size: 15px; line-height: 1.6; color: var(--fg2)">We said no to a contract worth 30% of our revenue last month.<br><br>Here is the math that made it an easy call<span class="caret"></span></p>
-<div style="display: flex; gap: 10px; margin-top: 18px"><span style="font-size: 13px; padding: 8px 14px; border-radius: 999px; background: #F2F2F0; color: #0A0A0A">Approve</span><span style="font-size: 13px; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line2); color: var(--fg2)">Suggest edit</span></div>
+<div class="float2 hs-card hs-draft" style="background: var(--glass); border: 1px solid var(--line2); border-radius: 20px; padding: 22px; margin-left: 36px; box-shadow: 0 40px 80px -30px #000">
+<div style="display: flex; gap: 12px; align-items: center"><div style="width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg,#C8F560,#5B7CFF)"></div><div><p style="margin: 0; font-size: 15px; font-weight: 600">You</p><p style="margin: 2px 0 0; font-size: 12px; color: var(--muted2)">Founder &amp; CEO · Draft 3 of 4</p></div><span :style="`margin-left: auto; font-size: 12px; color: #0A0A0A; background: ${accent}; padding: 5px 10px; border-radius: 999px`" data-fx="status">Ready to approve</span></div>
+<p style="margin: 16px 0 0; font-size: 15px; line-height: 1.6; color: var(--fg2); min-height: 4.8em"><span data-fx="type">We said no to a contract worth 30% of our revenue last month.<br><br>Here is the math that made it an easy call</span><span class="caret"></span></p>
+<div style="display: flex; gap: 10px; margin-top: 18px"><span data-fx="approve" style="font-size: 13px; padding: 8px 14px; border-radius: 999px; background: #F2F2F0; color: #0A0A0A">Approve</span><span style="font-size: 13px; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line2); color: var(--fg2)">Suggest edit</span></div>
 </div>
-<div class="float3" style="background: var(--glass); border: 1px solid var(--line2); border-radius: 18px; padding: 18px 22px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 30px 60px -30px #000">
-<p style="margin: 0; font-size: 13px; color: var(--muted2)">Inbox · new this week</p>
+<div class="float3 hs-card hs-inbox" style="background: var(--glass); border: 1px solid var(--line2); border-radius: 18px; padding: 18px 22px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 30px 60px -30px #000">
+<p style="margin: 0; font-size: 13px; color: var(--muted2); display: flex; align-items: center; gap: 8px">Inbox · new this week<span class="hs-badge" data-fx="inbox-count" aria-hidden="true">3</span></p>
 <div class="msg" style="display: flex; justify-content: space-between; gap: 12px; font-size: 14px"><span>"Saw your post on pricing, open to a call?"</span><span style="color: #C8F560; white-space: nowrap">Buyer</span></div>
 <div class="msg d2" style="display: flex; justify-content: space-between; gap: 12px; font-size: 14px"><span>"Keen to hear about your next round"</span><span style="color: #9EC5FF; white-space: nowrap">Investor</span></div>
 <div class="msg d3" style="display: flex; justify-content: space-between; gap: 12px; font-size: 14px"><span>"Is the founding engineer role still open?"</span><span style="color: #FFB86B; white-space: nowrap">Hire</span></div>
@@ -197,33 +463,32 @@ input[type=range]{accent-color:#C8F560}
 </section>
 
 <section aria-label="Track record" style="border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 30px 0; display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; text-align: center; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted3)">Growth work behind teams like</p>
-<div class="marqwrap">
+<p style="margin: 0; text-align: center; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted3)">Results from our growth work for AI and tech teams</p>
+<div class="marqwrap" tabindex="0" aria-label="Teams we have done growth work for">
 <div class="marquee" style="font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600; color: var(--muted3)">
-<span>Lyzr AI</span><span>{{mmName}}</span><span>Airlearn</span><span>Unacademy</span><span>Women Who Build</span><span>AWS Gen AI Competency 2025</span>
-<span>Lyzr AI</span><span>{{mmName}}</span><span>Airlearn</span><span>Unacademy</span><span>Women Who Build</span><span>AWS Gen AI Competency 2025</span>
+<span>13x engagement in 5 months</span><span>57K+ page followers</span><span>$250M valuation since</span><span>2.2M impressions in a month</span><span>800% growth in a month</span><span>70+ accounts run at once</span>
+<span>13x engagement in 5 months</span><span>57K+ page followers</span><span>$250M valuation since</span><span>2.2M impressions in a month</span><span>800% growth in a month</span><span>70+ accounts run at once</span>
 </div>
 </div>
 </section>
 
-<section class="reveal" style="max-width: 1200px; margin: 0 auto; padding: 120px 32px">
+
+<section style="position: relative; overflow: hidden; background: radial-gradient(ellipse at 50% 0%, var(--tint) 0%, var(--bg) 60%); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line)">
+<div class="floor"></div>
+<div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 120px 32px 140px">
+<div class="reveal" style="margin: 0 0 120px">
 <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--acc-text)">Why now</p>
 <h2 style="margin: 0 0 20px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.06; letter-spacing: -1.2px; max-width: 820px">Every big moment in your company sends people to your profile.</h2>
 <p style="margin: 0 0 28px; font-size: 19px; line-height: 1.6; color: var(--muted); max-width: 680px">A raise, a launch, a key hire, a conference talk, prepping your next round. Each one sends people to your name. What they find decides what happens next.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 48px"><span style="font-size: 14px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line2); color: var(--fg2)">Just raised</span><span style="font-size: 14px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line2); color: var(--fg2)">Launching a product</span><span style="font-size: 14px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line2); color: var(--fg2)">Hiring push</span><span style="font-size: 14px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line2); color: var(--fg2)">Raising next round</span><span style="font-size: 14px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line2); color: var(--fg2)">Entering enterprise sales</span></div>
+<div class="moments" style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 48px"><span style="font-size: 14px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line2); color: var(--fg2)">Just raised</span><span style="font-size: 14px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line2); color: var(--fg2)">Launching a product</span><span style="font-size: 14px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line2); color: var(--fg2)">Hiring push</span><span style="font-size: 14px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line2); color: var(--fg2)">Raising next round</span><span style="font-size: 14px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line2); color: var(--fg2)">Entering enterprise sales</span></div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 20px">
 <div class="card" style="position: relative; overflow: hidden; background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 32px"><div style="position: absolute; top: -60px; right: -60px; width: 160px; height: 160px; border-radius: 50%; background: #C8F560; filter: blur(70px); opacity: .18"></div><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C8F560" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v13H3zM8 7V4h8v3"></path></svg><h3 style="margin: 18px 0 10px; font-size: 22px; font-weight: 600">Buyers check you before the demo.</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--muted)">A founder with clear opinions on the problem wins the deal before the sales call starts.</p></div>
 <div class="card" style="position: relative; overflow: hidden; background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 32px"><div style="position: absolute; top: -60px; right: -60px; width: 160px; height: 160px; border-radius: 50%; background: #5B7CFF; filter: blur(70px); opacity: .22"></div><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#9EC5FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"></path></svg><h3 style="margin: 18px 0 10px; font-size: 22px; font-weight: 600">Your next round starts now.</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--muted)">Funds that watch you build in public for 12 months show up warm when you raise again.</p></div>
 <div class="card" style="position: relative; overflow: hidden; background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 32px"><div style="position: absolute; top: -60px; right: -60px; width: 160px; height: 160px; border-radius: 50%; background: #FF9A3C; filter: blur(70px); opacity: .18"></div><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFB86B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"></circle><path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 11l2 2 4-4"></path></svg><h3 style="margin: 18px 0 10px; font-size: 22px; font-weight: 600">Great people join missions they can see.</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--muted)">Candidates read your posts to decide if you are worth leaving a safe job for.</p></div>
 </div>
-</section>
-
-<section style="position: relative; overflow: hidden; background: radial-gradient(ellipse at 50% 0%, var(--tint) 0%, var(--bg) 60%); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line)">
-<div class="floor"></div>
-<div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 120px 32px 140px">
+</div>
 <div class="reveal" style="text-align: center; max-width: 760px; margin: 0 auto 64px">
-<p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--acc-text)">Sound familiar?</p>
-<h2 style="margin: 0 0 18px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.06; letter-spacing: -1.2px">Every founder we talk to says one of these.</h2>
+<h3 style="margin: 0 0 18px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.08; letter-spacing: -1px">Every founder we talk to says one of these.</h3>
 <p style="margin: 0; font-size: 18px; color: var(--muted)">Hover or tap a card to see how we fix it.</p>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 24px">
@@ -246,25 +511,56 @@ input[type=range]{accent-color:#C8F560}
 </div></div>
 </template>
 </div>
-<p class="reveal" style="margin: 72px auto 0; text-align: center; max-width: 720px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(26px, 3vw, 36px); line-height: 1.25">So we built a system where the only thing you do is <span style="color: var(--acc-text)">talk.</span></p>
+<p class="reveal" style="margin: 72px auto 0; text-align: center; max-width: 720px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(26px, 3vw, 36px); line-height: 1.25">So we built a system where the only thing you do is <span class="talk-word" style="color: var(--acc-text)">talk.</span></p>
 </div>
 </section>
+
+<section id="interview" class="iv" style="max-width: 1200px; margin: 0 auto; padding: 120px 32px">
+<div class="reveal">
+<p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--acc-text)">The weekly interview</p>
+<h2 style="margin: 0 0 20px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.06; letter-spacing: -1.2px; max-width: 860px">We come into every call with the questions ready.</h2>
+<p style="margin: 0 0 56px; font-size: 19px; line-height: 1.6; color: var(--muted); max-width: 680px">Most writers ask how your week went and leave you to find the story. We research all week, so your hour turns into content your buyers already want.</p>
+</div>
+<div class="iv-grid">
+<div class="iv-compare reveal">
+<div class="iv-nope">
+<p class="iv-t">What most do</p>
+<p class="iv-x"><span>“How was your week?”</span></p>
+<p class="iv-x"><span>“What did you work on?”</span></p>
+</div>
+<div class="iv-yes spot">
+<p class="iv-t">What we bring</p>
+<div class="iv-q"><p>What does your buyer lose every week they wait?</p><span>Pain</span></div>
+<div class="iv-q"><p>What would you never let a vendor automate?</p><span>Trust</span></div>
+<div class="iv-q"><p>What did your last company teach you about selling to enterprise?</p><span>Credibility</span></div>
+</div>
+</div>
+<ol class="iv-steps reveal">
+<li><span class="iv-k">01</span><div><h3>We research all week</h3><p>What is working, what is not, your industry’s news and what your buyers want to hear.</p></div></li>
+<li><span class="iv-k">02</span><div><h3>We prepare the questions</h3><p>Topics people already care about, so every answer is built to perform.</p></div></li>
+<li><span class="iv-k">03</span><div><h3>You get them a day ahead</h3><p>Time to shape your thinking. No pressure to decide what the call is about.</p></div></li>
+<li><span class="iv-k">04</span><div><h3>You just give your opinions</h3><p>For an hour, on video. Every post and clip comes from what you said.</p></div></li>
+</ol>
+</div>
+<p class="iv-eq reveal">Researched topics <span>+</span> your opinions <span>=</span> content built to perform, in your voice.</p>
+</section>
+
 
 <section id="system" style="max-width: 1200px; margin: 0 auto; padding: 120px 32px">
 <div class="reveal">
 <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--acc-text)">The system</p>
 <h2 style="margin: 0 0 40px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.06; letter-spacing: -1.2px; max-width: 820px">One conversation a week. Four engines running off it.</h2>
 </div>
-<div role="tablist" aria-label="Parts of the system" style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px">
+<div class="sys-tabs" role="tablist" aria-label="Parts of the system" style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px">
 <template v-for="(p, $index) in pillars" :key="$index">
 <button class="tab" role="tab" :aria-selected="p.selected" @click="p.pick" :style="p.tabStyle"><span style="opacity: .55; margin-right: 8px">{{p.num}}</span>{{p.label}}</button>
 </template>
 </div>
 
-<div style="background: var(--card); border: 1px solid var(--line); border-radius: 28px; padding: 44px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); gap: 48px; align-items: center; min-height: 420px">
+<div class="sys-panel spot" style="background: var(--card); border: 1px solid var(--line); border-radius: 28px; padding: 44px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); gap: 48px; align-items: center; min-height: 420px">
 
 <template v-if="show0">
-<div class="fadein"><h3 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 600">The weekly interview</h3><p style="margin: 0 0 24px; font-size: 18px; line-height: 1.6; color: var(--muted)">Your ideas, your stories, your voice. We prep the questions, you just talk for 30 minutes. It is the reason nothing we write sounds like AI.</p><div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 48px; color: var(--acc-text)">30 min</span><span style="color: var(--muted2)">your total time each week</span></div></div>
+<div class="fadein"><h3 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 600">The weekly podcast interview</h3><p style="margin: 0 0 24px; font-size: 18px; line-height: 1.6; color: var(--muted)">Your ideas, your stories, your voice. We research your buyers and build a 300 account target list, then send you researched questions a day ahead. You just give your opinions for an hour on video. It is the reason nothing we write sounds like AI.</p><div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 48px; color: var(--acc-text)">1 hour</span><span style="color: var(--muted2)">your total time each week</span></div></div>
 <div class="fadein" style="background: var(--bg); border: 1px solid var(--line); border-radius: 20px; padding: 24px">
 <div style="display: flex; justify-content: space-between; align-items: center"><span style="display: inline-flex; gap: 8px; align-items: center; font-size: 13px; color: #FF6B6B"><span style="width: 8px; height: 8px; border-radius: 50%; background: #FF6B6B" class="pulse"></span>Recording</span><span style="font-size: 13px; color: var(--muted2)">18:42</span></div>
 <div aria-hidden="true" style="display: flex; gap: 4px; align-items: center; height: 60px; margin: 18px 0">
@@ -280,7 +576,7 @@ input[type=range]{accent-color:#C8F560}
 </template>
 
 <template v-if="show1">
-<div class="fadein"><h3 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 600">Posts and video clips</h3><p style="margin: 0 0 24px; font-size: 18px; line-height: 1.6; color: var(--muted)">Every interview becomes a week of content: 4 written posts and 3 short clips. Approve in Notion or Google Docs and we publish for you.</p><div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 48px; color: var(--acc-text)">28</span><span style="color: var(--muted2)">pieces of content a month</span></div></div>
+<div class="fadein"><h3 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 600">Posts and video clips</h3><p style="margin: 0 0 24px; font-size: 18px; line-height: 1.6; color: var(--muted)">Every interview becomes a week of content: 7 posts, 4 for you and 3 for your company page, plus 8 to 12 professionally edited clips for LinkedIn, Instagram and YouTube. You approve, we publish.</p><div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 48px; color: var(--acc-text)">28</span><span style="color: var(--muted2)">pieces of content a month</span></div></div>
 <div class="fadein" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
 <div style="grid-column: span 3; background: var(--bg); border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; justify-content: space-between; font-size: 13px"><span style="color: var(--muted2)">This week</span><span style="color: var(--acc-text)">4 of 4 approved</span></div>
@@ -295,7 +591,7 @@ input[type=range]{accent-color:#C8F560}
 </template>
 
 <template v-if="show2">
-<div class="fadein"><h3 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 600">Profile rewrite</h3><p style="margin: 0 0 24px; font-size: 18px; line-height: 1.6; color: var(--muted)">Your profile becomes a landing page for your company. Headline, banner, About and Featured, rewritten for buyers, investors and hires in week 1.</p><div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 48px; color: var(--acc-text)">Week 1</span><span style="color: var(--muted2)">live before your first post</span></div></div>
+<div class="fadein"><h3 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 600">Profile and company page</h3><p style="margin: 0 0 24px; font-size: 18px; line-height: 1.6; color: var(--muted)">Your profile and your company page are rebuilt in week 1 to sell to your buyer: banner, headline, About, Featured and a clear way to book a demo. Then we write your company page posts too.</p><div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 48px; color: var(--acc-text)">Week 1</span><span style="color: var(--muted2)">live before your first post</span></div></div>
 <div class="fadein" style="display: flex; flex-direction: column; gap: 14px">
 <div style="background: var(--bg); border: 1px solid var(--line); border-radius: 16px; padding: 20px; opacity: .55"><p style="margin: 0 0 8px; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted2)">Before</p><p style="margin: 0; font-size: 16px">Founder &amp; CEO at Acme AI | Ex Google | Passionate about tech</p></div>
 <div style="border-radius: 18px; overflow: hidden; border: 1px solid var(--line2)">
@@ -306,9 +602,9 @@ input[type=range]{accent-color:#C8F560}
 </template>
 
 <template v-if="show3">
-<div class="fadein"><h3 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 600">Engagement and reporting</h3><p style="margin: 0 0 24px; font-size: 18px; line-height: 1.6; color: var(--muted)">A daily list of 20 to 25 target accounts with comment drafts puts you in front of the right people. Every week you see what it brought in: views, followers and real conversations.</p><div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 48px; color: var(--acc-text)">Weekly</span><span style="color: var(--muted2)">conversations tracked, not just likes</span></div></div>
+<div class="fadein"><h3 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 600">Engagement and leads</h3><p style="margin: 0 0 24px; font-size: 18px; line-height: 1.6; color: var(--muted)">Every day we leave 25 comments in your voice on your buyers’ posts, line up 10 to 15 comments in the first hour of every post, and send 100 connection requests a week to your target list. Every Friday you get a lead sheet: who engaged, the warm DMs we drafted for you, and the next step.</p><div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 48px; color: var(--acc-text)">Weekly</span><span style="color: var(--muted2)">conversations tracked, not just likes</span></div></div>
 <div class="fadein" style="background: var(--bg); border: 1px solid var(--line); border-radius: 20px; padding: 24px">
-<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px"><p style="margin: 0; font-size: 14px; font-weight: 600">Sample weekly report</p><span style="font-size: 12px; color: var(--muted2)">Illustrative</span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px"><p style="margin: 0; font-size: 14px; font-weight: 600">Sample weekly report and lead sheet</p><span style="font-size: 12px; color: var(--muted2)">Illustrative</span></div>
 <svg role="img" aria-label="Line chart trending up over 12 weeks" viewBox="0 0 400 150" style="width: 100%; height: auto; display: block; margin: 10px 0 16px">
 <defs><linearGradient id="fillg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#C8F560" stop-opacity=".35"></stop><stop offset="1" stop-color="#C8F560" stop-opacity="0"></stop></linearGradient></defs>
 <path d="M0 135 L35 128 L70 130 L105 118 L140 112 L175 104 L210 95 L245 80 L280 70 L315 52 L350 40 L400 18 L400 150 L0 150 Z" fill="url(#fillg)"></path>
@@ -323,25 +619,74 @@ input[type=range]{accent-color:#C8F560}
 </template>
 
 </div>
-<div style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center"><a class="btn" :href="bookingUrl" :style="`background: ${accent}; color: #0A0A0A; text-decoration: none; font-weight: 600; font-size: 16px; padding: 16px 26px; border-radius: 999px`">Book a call to see it on your profile</a><a href="#sample" style="color: var(--fg2); font-size: 15px">Or get 2 free posts first</a></div>
-</section>
-
-<section style="background: var(--bg2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line)">
-<div style="max-width: 1200px; margin: 0 auto; padding: 120px 32px">
-<div class="reveal">
-<p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--acc-text)">What to expect</p>
-<h2 style="margin: 0 0 64px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(34px, 4.4vw, 56px); letter-spacing: -1.2px">Your first 90 days, mapped out.</h2>
-</div>
+<div class="reveal" style="margin-top: 88px">
+<h3 style="margin: 0 0 56px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(28px, 3vw, 40px); letter-spacing: -.8px">Your first 90 days, mapped out.</h3>
 <div style="position: relative">
 <div style="position: absolute; left: 0; right: 0; top: 0; height: 2px; background: #262624"></div>
 <div class="grow" style="position: absolute; left: 0; right: 0; top: 0; height: 2px; background: linear-gradient(90deg,#5B7CFF,#C8F560)"></div>
-<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 16px">
-<li class="reveal" style="padding-top: 26px; position: relative"><span style="position: absolute; top: -6px; left: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--bg2); border: 2px solid #5B7CFF"></span><p style="margin: 0; font-size: 13px; color: var(--muted2)">Day 0</p><h3 style="margin: 8px 0; font-size: 19px; font-weight: 600">You are here</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--muted)">Great company, quiet profile.</p></li>
-<li class="reveal" style="padding-top: 26px; position: relative"><span style="position: absolute; top: -6px; left: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--bg2); border: 2px solid #7A98E8"></span><p style="margin: 0; font-size: 13px; color: var(--muted2)">Day 1</p><h3 style="margin: 8px 0; font-size: 19px; font-weight: 600">First interview</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--muted)">We map your voice, goals and target accounts.</p></li>
-<li class="reveal" style="padding-top: 26px; position: relative"><span style="position: absolute; top: -6px; left: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--bg2); border: 2px solid #98B8C0"></span><p style="margin: 0; font-size: 13px; color: var(--muted2)">Days 3 to 5</p><h3 style="margin: 8px 0; font-size: 19px; font-weight: 600">First posts ready</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--muted)">Profile rewrite and first week of posts for approval.</p></li>
-<li class="reveal" style="padding-top: 26px; position: relative"><span style="position: absolute; top: -6px; left: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--bg2); border: 2px solid #B4D890"></span><p style="margin: 0; font-size: 13px; color: var(--muted2)">Weeks 2 to 4</p><h3 style="margin: 8px 0; font-size: 19px; font-weight: 600">Rhythm locks in</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--muted)">Posting, clips and daily engagement every week.</p></li>
+<ol class="roadmap" style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 16px">
+<li class="reveal" style="padding-top: 26px; position: relative"><span style="position: absolute; top: -6px; left: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 2px solid #5B7CFF"></span><p style="margin: 0; font-size: 13px; color: var(--muted2)">Day 0</p><h3 style="margin: 8px 0; font-size: 19px; font-weight: 600">You are here</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--muted)">Great company, quiet profile.</p></li>
+<li class="reveal" style="padding-top: 26px; position: relative"><span style="position: absolute; top: -6px; left: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 2px solid #7A98E8"></span><p style="margin: 0; font-size: 13px; color: var(--muted2)">Day 1</p><h3 style="margin: 8px 0; font-size: 19px; font-weight: 600">Kickoff interview</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--muted)">Your first podcast interview. We map your voice, buyers and target accounts.</p></li>
+<li class="reveal" style="padding-top: 26px; position: relative"><span style="position: absolute; top: -6px; left: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 2px solid #98B8C0"></span><p style="margin: 0; font-size: 13px; color: var(--muted2)">Day 3</p><h3 style="margin: 8px 0; font-size: 19px; font-weight: 600">The rebuild</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--muted)">Profile, company page and 300 account target list, plus first drafts to approve.</p></li>
+<li class="reveal" style="padding-top: 26px; position: relative"><span style="position: absolute; top: -6px; left: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 2px solid #B4D890"></span><p style="margin: 0; font-size: 13px; color: var(--muted2)">Day 7</p><h3 style="margin: 8px 0; font-size: 19px; font-weight: 600">You are live</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--muted)">First posts and clips out, daily engagement running.</p></li>
 <li class="reveal" style="padding-top: 26px; position: relative"><span class="pulse" style="position: absolute; top: -7px; left: 0; width: 16px; height: 16px; border-radius: 50%; background: #C8F560"></span><p style="margin: 0; font-size: 13px; color: var(--acc-text)">Days 60 to 90</p><h3 style="margin: 8px 0; font-size: 19px; font-weight: 600">Conversations start</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--muted)">Buyers, investors and candidates reach out first.</p></li>
 </ol>
+</div>
+</div>
+<div style="margin-top: 64px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center"><a class="btn" :href="bookingUrl" :style="`background: ${accent}; color: #0A0A0A; text-decoration: none; font-weight: 600; font-size: 16px; padding: 16px 26px; border-radius: 999px`">Book a teardown to see it on your profile</a><a href="#sample" style="color: var(--fg2); font-size: 15px">Or get a free LinkedIn audit first</a></div>
+</section>
+
+
+<section id="week" style="background: var(--bg2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 120px 32px">
+<div class="reveal">
+<p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--acc-text)">A week with us</p>
+<h2 style="margin: 0 0 20px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.06; letter-spacing: -1.2px; max-width: 860px">One week with Founder’s Pen. Never quiet.</h2>
+<p style="margin: 0 0 48px; font-size: 19px; line-height: 1.6; color: var(--muted); max-width: 680px">Your hour on Monday turns into something going out every day, on every channel. Hover or tap a type to see where it lands.</p>
+</div>
+<div class="wk-legend reveal" role="group" aria-label="Highlight one kind of work">
+<button type="button" data-ev="e1"><i class="e1"></i>Your hour and your leads</button>
+<button type="button" data-ev="e2"><i class="e2"></i>Founder posts</button>
+<button type="button" data-ev="e3"><i class="e3"></i>Clips on 3 platforms</button>
+<button type="button" data-ev="e4"><i class="e4"></i>Company page posts</button>
+<button type="button" data-ev="e5"><i class="e5"></i>Buyer engagement</button>
+</div>
+<div class="wk-grid reveal" role="list">
+<div class="wk-day" role="listitem"><p class="wk-dn">Mon</p><p class="wk-ev e1 hi">Your 1 hour interview</p><p class="wk-ev e5">25 buyer comments</p></div>
+<div class="wk-day" role="listitem"><p class="wk-dn">Tue</p><p class="wk-ev e2 hi">Founder post</p><p class="wk-ev e3">Clip</p><p class="wk-ev e5">25 buyer comments</p></div>
+<div class="wk-day" role="listitem"><p class="wk-dn">Wed</p><p class="wk-ev e2 hi">Founder post</p><p class="wk-ev e4">Company page post</p><p class="wk-ev e3">2 clips</p><p class="wk-ev e5">25 buyer comments</p></div>
+<div class="wk-day" role="listitem"><p class="wk-dn">Thu</p><p class="wk-ev e2 hi">Founder post</p><p class="wk-ev e3">2 clips</p><p class="wk-ev e5">25 buyer comments</p></div>
+<div class="wk-day" role="listitem"><p class="wk-dn">Fri</p><p class="wk-ev e2 hi">Founder post</p><p class="wk-ev e4">Company page post</p><p class="wk-ev e3">2 clips</p><p class="wk-ev e1 hi">Friday lead sheet</p></div>
+<div class="wk-day" role="listitem"><p class="wk-dn">Sat</p><p class="wk-ev e3">Clip</p><p class="wk-ev e5">25 buyer comments</p></div>
+<div class="wk-day" role="listitem"><p class="wk-dn">Sun</p><p class="wk-ev e3">Clip</p><p class="wk-ev e4">Company page post</p><p class="wk-ev e5">25 buyer comments</p></div>
+</div>
+
+<div class="pl-wrap">
+<div class="reveal">
+<h3 style="margin: 0 0 14px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(28px, 3vw, 40px); line-height: 1.1; letter-spacing: -.8px">Attention turns into demos. You see every lead.</h3>
+<p style="margin: 0 0 40px; font-size: 18px; line-height: 1.6; color: var(--muted); max-width: 640px">We watch who engages every day, draft value first DMs for you to send, and hand you the warm ones every Friday.</p>
+</div>
+<div class="pl-grid">
+<div class="pl-funnel reveal" aria-label="From impressions to your sales team">
+<div class="pl-bar" style="--w: 100%"><p>Impressions</p><span>Posts and clips</span></div>
+<div class="pl-bar" style="--w: 88%"><p>Buyers engage</p><span>View, comment, follow</span></div>
+<div class="pl-bar" style="--w: 76%"><p>Warm DM</p><span>We draft, you send</span></div>
+<div class="pl-bar" style="--w: 64%"><p>Call booked</p><span>From your profile</span></div>
+<div class="pl-bar pl-last" style="--w: 52%"><p>Pipeline</p><span>To you or your sales team</span></div>
+</div>
+<div class="pl-sheet spot reveal">
+<div class="pl-sheet-h"><p>Friday lead sheet</p><span>Sample rows</span></div>
+<table>
+<thead><tr><th scope="col">Who</th><th scope="col">Signal</th><th scope="col">Next step</th></tr></thead>
+<tbody>
+<tr><td>Head of Ops, Series B SaaS</td><td class="pl-s">Commented twice</td><td class="pl-a">Send a sample</td></tr>
+<tr><td>VP Sales, fintech</td><td class="pl-s">Viewed your profile</td><td class="pl-a">Warm DM</td></tr>
+<tr><td>Partner, seed fund</td><td class="pl-s">Saved your post</td><td class="pl-a">Book a call</td></tr>
+<tr><td>Senior engineer</td><td class="pl-s">Followed you</td><td class="pl-a">Connect</td></tr>
+</tbody>
+</table>
+</div>
+</div>
 </div>
 </div>
 </section>
@@ -349,15 +694,15 @@ input[type=range]{accent-color:#C8F560}
 <section class="reveal" style="max-width: 1200px; margin: 0 auto; padding: 120px 32px">
 <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--acc-text)">Your options</p>
 <h2 style="margin: 0 0 48px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(34px, 4.4vw, 56px); letter-spacing: -1.2px">Why founders pick us over the alternatives.</h2>
-<div style="overflow-x: auto; border: 1px solid var(--line); border-radius: 22px">
+<div class="cmp spot" style="overflow-x: auto; border: 1px solid var(--line); border-radius: 22px">
 <table style="width: 100%; min-width: 680px; border-collapse: collapse; font-size: 16px">
 <thead><tr style="text-align: left"><th scope="col" style="padding: 22px 24px"></th><th scope="col" style="padding: 22px 24px; color: var(--muted2); font-weight: 500">Doing it yourself</th><th scope="col" style="padding: 22px 24px; color: var(--muted2); font-weight: 500">Freelance writer</th><th scope="col" style="padding: 22px 24px; color: var(--muted2); font-weight: 500">AI tools</th><th scope="col" :style="`padding: 22px 24px; color: #0A0A0A; background: ${accent}; font-weight: 600`">{{brand}}</th></tr></thead>
 <tbody>
 <tr style="border-top: 1px solid var(--line)"><th scope="row" style="padding: 20px 24px; text-align: left; font-weight: 500">Sounds like you</th><td style="padding: 20px 24px; color: var(--muted)">Yes</td><td style="padding: 20px 24px; color: var(--muted)">Rarely</td><td style="padding: 20px 24px; color: var(--muted)">No</td><td style="padding: 20px 24px; background: var(--tint)">Yes, built from your interview</td></tr>
-<tr style="border-top: 1px solid var(--line)"><th scope="row" style="padding: 20px 24px; text-align: left; font-weight: 500">Your time each week</th><td style="padding: 20px 24px; color: var(--muted)">5+ hours</td><td style="padding: 20px 24px; color: var(--muted)">2 to 3 hours of briefs and edits</td><td style="padding: 20px 24px; color: var(--muted)">Hours of prompting</td><td style="padding: 20px 24px; background: var(--tint)">30 minutes</td></tr>
-<tr style="border-top: 1px solid var(--line)"><th scope="row" style="padding: 20px 24px; text-align: left; font-weight: 500">Video clips</th><td style="padding: 20px 24px; color: var(--muted)">If you edit them</td><td style="padding: 20px 24px; color: var(--muted)">No</td><td style="padding: 20px 24px; color: var(--muted)">No</td><td style="padding: 20px 24px; background: var(--tint)">12 a month, included</td></tr>
+<tr style="border-top: 1px solid var(--line)"><th scope="row" style="padding: 20px 24px; text-align: left; font-weight: 500">Your time each week</th><td style="padding: 20px 24px; color: var(--muted)">5+ hours</td><td style="padding: 20px 24px; color: var(--muted)">2 to 3 hours of briefs and edits</td><td style="padding: 20px 24px; color: var(--muted)">Hours of prompting</td><td style="padding: 20px 24px; background: var(--tint)">1 hour</td></tr>
+<tr style="border-top: 1px solid var(--line)"><th scope="row" style="padding: 20px 24px; text-align: left; font-weight: 500">Video clips</th><td style="padding: 20px 24px; color: var(--muted)">If you edit them</td><td style="padding: 20px 24px; color: var(--muted)">No</td><td style="padding: 20px 24px; color: var(--muted)">No</td><td style="padding: 20px 24px; background: var(--tint)">8 to 12 a week, for 3 platforms</td></tr>
 <tr style="border-top: 1px solid var(--line)"><th scope="row" style="padding: 20px 24px; text-align: left; font-weight: 500">Profile and engagement</th><td style="padding: 20px 24px; color: var(--muted)">Usually skipped</td><td style="padding: 20px 24px; color: var(--muted)">Not included</td><td style="padding: 20px 24px; color: var(--muted)">Not included</td><td style="padding: 20px 24px; background: var(--tint)">Done for you daily</td></tr>
-<tr style="border-top: 1px solid var(--line)"><th scope="row" style="padding: 20px 24px; text-align: left; font-weight: 500">Tracks conversations</th><td style="padding: 20px 24px; color: var(--muted)">No</td><td style="padding: 20px 24px; color: var(--muted)">No</td><td style="padding: 20px 24px; color: var(--muted)">No</td><td style="padding: 20px 24px; background: var(--tint)">Weekly report</td></tr>
+<tr style="border-top: 1px solid var(--line)"><th scope="row" style="padding: 20px 24px; text-align: left; font-weight: 500">Tracks conversations</th><td style="padding: 20px 24px; color: var(--muted)">No</td><td style="padding: 20px 24px; color: var(--muted)">No</td><td style="padding: 20px 24px; color: var(--muted)">No</td><td style="padding: 20px 24px; background: var(--tint)">Friday lead sheet</td></tr>
 </tbody>
 </table>
 </div>
@@ -376,9 +721,9 @@ input[type=range]{accent-color:#C8F560}
 <div>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 22px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 700">{{mmName}}</span><span style="font-size: 12px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line2); color: var(--acc-text)">Featured case study</span></div>
 <p style="margin: 0 0 6px; font-size: 15px; color: var(--muted2)">{{mmDesc}}</p>
-<p class="grad" style="margin: 18px 0 6px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(80px, 10vw, 132px); font-weight: 700; line-height: .95; letter-spacing: -4px">13x</p>
+<p class="grad" style="margin: 18px 0 6px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(80px, 10vw, 132px); font-weight: 700; line-height: .95; letter-spacing: -4px" data-count="13x">13x</p>
 <p style="margin: 0 0 24px; font-size: 20px">LinkedIn engagement in 5 months, through their Series A push.</p>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--muted)">Multimodal.dev sells agentic AI to financial institutions, where buyers average 53 years old and tune out product claims. We scrapped the feature posts and rebuilt the entire page around the people those buyers trust: leadership and a heavyweight advisory board. In 5 months, Multimodal.dev went from background noise to the most engaged account in its category, beating every competitor by 3x, right as investors were looking at their Series A.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--muted)">They sell agentic AI to financial institutions, where buyers average 53 years old and tune out product claims. We scrapped the feature posts and rebuilt the entire page around the people those buyers trust: leadership and a heavyweight advisory board. In 5 months, they went from background noise to the most engaged account in its category, beating every competitor by 3x, right as investors were looking at their Series A.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 14px">
 <div style="background: var(--bg); border: 1px solid var(--line); border-radius: 20px; padding: 24px">
@@ -393,9 +738,9 @@ input[type=range]{accent-color:#C8F560}
 <div style="display: flex; justify-content: space-between; font-size: 12px; color: var(--muted3); margin-top: 10px"><span>Month 1</span><span>Month 5</span></div>
 </div>
 <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
-<div style="background: var(--bg); border: 1px solid var(--line); border-radius: 16px; padding: 16px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; color: var(--acc-text)">+276%</p><p style="margin: 4px 0 0; font-size: 12px; color: var(--muted2)">reactions in 30 days</p></div>
+<div style="background: var(--bg); border: 1px solid var(--line); border-radius: 16px; padding: 16px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; color: var(--acc-text)" data-count="+276%">+276%</p><p style="margin: 4px 0 0; font-size: 12px; color: var(--muted2)">reactions in 30 days</p></div>
 <div style="background: var(--bg); border: 1px solid var(--line); border-radius: 16px; padding: 16px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px">#1</p><p style="margin: 4px 0 0; font-size: 12px; color: var(--muted2)">in their space on engagement, 3x the next closest account</p></div>
-<div style="background: var(--bg); border: 1px solid var(--line); border-radius: 16px; padding: 16px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px">50K</p><p style="margin: 4px 0 0; font-size: 12px; color: var(--muted2)">monthly impressions on X</p></div>
+<div style="background: var(--bg); border: 1px solid var(--line); border-radius: 16px; padding: 16px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px" data-count="50K">50K</p><p style="margin: 4px 0 0; font-size: 12px; color: var(--muted2)">monthly impressions on X</p></div>
 </div>
 </div>
 </div>
@@ -404,26 +749,26 @@ input[type=range]{accent-color:#C8F560}
 
 <div class="card reveal" style="position: relative; overflow: hidden; background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 36px">
 <div style="position: absolute; top: -70px; right: -70px; width: 180px; height: 180px; border-radius: 50%; background: #5B7CFF; filter: blur(80px); opacity: .25"></div>
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700">Lyzr AI</span><span style="font-size: 12px; color: var(--muted2)">Agentic AI · Series A</span></div>
-<p style="margin: 26px 0 4px; font-family: 'Space Grotesk', sans-serif; font-size: 64px; font-weight: 700; letter-spacing: -2px; color: #9EC5FF">70+</p>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700">Enterprise AI agents</span><span style="font-size: 12px; color: var(--muted2)">Agentic AI · Series A</span></div>
+<p style="margin: 26px 0 4px; font-family: 'Space Grotesk', sans-serif; font-size: 64px; font-weight: 700; letter-spacing: -2px; color: #9EC5FF" data-count="70+">70+</p>
 <p style="margin: 0 0 20px; font-size: 17px">LinkedIn accounts run at once across the team</p>
-<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.5; color: var(--muted)"><li>Built their presence in the run up to the round. Lyzr went on to raise an $8M Series A, and a $100M Series B since</li><li>Personal brands for the CEO, co founder and Head of Partnerships</li><li>Monthly webinars averaging 700+ registrations</li><li>AWS and NVIDIA partnerships, and the AWS Gen AI Competency 2025</li></ul>
+<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.5; color: var(--muted)"><li>Built their presence in the run up to the round. They went on to raise at a $250M valuation</li><li>Personal brands for the CEO, co founder and Head of Partnerships, taking the co founder past 33K followers and the company page past 57K</li><li>Monthly webinars averaging 700+ registrations</li><li>Partnerships with two of the biggest names in cloud and AI chips, plus a Gen AI competency award</li></ul>
 </div>
 
 <div class="card reveal" style="position: relative; overflow: hidden; background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 36px">
 <div style="position: absolute; top: -70px; right: -70px; width: 180px; height: 180px; border-radius: 50%; background: #FF9A3C; filter: blur(80px); opacity: .22"></div>
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700">Airlearn</span><span style="font-size: 12px; color: var(--muted2)">by Unacademy · Edtech</span></div>
-<p style="margin: 26px 0 4px; font-family: 'Space Grotesk', sans-serif; font-size: 64px; font-weight: 700; letter-spacing: -2px; color: #FFB86B">2.2M</p>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700">Consumer edtech app</span><span style="font-size: 12px; color: var(--muted2)">Edtech</span></div>
+<p style="margin: 26px 0 4px; font-family: 'Space Grotesk', sans-serif; font-size: 64px; font-weight: 700; letter-spacing: -2px; color: #FFB86B" data-count="2.2M">2.2M</p>
 <p style="margin: 0 0 20px; font-size: 17px">impressions on X in a single month</p>
-<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.5; color: var(--muted)"><li>750% growth in Unacademy social presence in month one</li><li>Twitter creator partnerships sourced and closed</li><li>Contracts and payments for UGC creators handled end to end</li></ul>
+<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.5; color: var(--muted)"><li>750% growth in the parent brand’s social presence in month one</li><li>Twitter creator partnerships sourced and closed</li><li>Contracts and payments for UGC creators handled end to end</li></ul>
 </div>
 
 <div class="card reveal" style="position: relative; overflow: hidden; background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 36px">
 <div style="position: absolute; top: -70px; right: -70px; width: 180px; height: 180px; border-radius: 50%; background: #E46BFF; filter: blur(80px); opacity: .2"></div>
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700">Women Who Build</span><span style="font-size: 12px; color: var(--muted2)">Founder media · New York</span></div>
-<p style="margin: 26px 0 4px; font-family: 'Space Grotesk', sans-serif; font-size: 64px; font-weight: 700; letter-spacing: -2px; color: #F0A8FF">800%</p>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700">Founder media brand</span><span style="font-size: 12px; color: var(--muted2)">Founder media · New York</span></div>
+<p style="margin: 26px 0 4px; font-family: 'Space Grotesk', sans-serif; font-size: 64px; font-weight: 700; letter-spacing: -2px; color: #F0A8FF" data-count="800%">800%</p>
 <p style="margin: 0 0 20px; font-size: 17px">growth in LinkedIn and daily newsletter impressions in one month</p>
-<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.5; color: var(--muted)"><li>Lead copywriting across LinkedIn and the daily newsletter</li><li>Interviewed operators like Kim Caldbeck, former CMO of Coursera</li><li>And Lindsay Costigan, Managing Director at BNP Paribas</li></ul>
+<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.5; color: var(--muted)"><li>Lead copywriting across LinkedIn and the daily newsletter</li><li>Interviewed operators like a former CMO of a public edtech company</li><li>And a managing director at a global bank</li></ul>
 </div>
 
 </div>
@@ -439,14 +784,16 @@ input[type=range]{accent-color:#C8F560}
 </template>
 </div>
 </div>
-<div style="background: var(--bg); border: 1px solid var(--line); border-radius: 24px; padding: 36px; text-align: center">
+<div class="score-card spot" style="background: var(--bg); border: 1px solid var(--line); border-radius: 24px; padding: 36px; text-align: center">
 <p style="margin: 0; font-size: 14px; color: var(--muted2)">Your score</p>
+<div class="score-ring"><svg aria-hidden="true" viewBox="0 0 120 120"><circle class="sr-track" cx="60" cy="60" r="54"></circle><circle class="sr-fill" cx="60" cy="60" r="54" :style="'stroke-dashoffset:' + (339.3 - 339.3 * Math.max(Number(score), 2) / 100).toFixed(1) + ';stroke:' + scoreColor"></circle></svg>
 <p :style="`margin: 6px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 96px; font-weight: 700; letter-spacing: -3px; line-height: 1; color: ${scoreColor}`">{{score}}<span style="font-size: 28px; color: var(--muted3)">/100</span></p>
+</div>
 <div role="meter" aria-label="LinkedIn score" aria-valuemin="0" aria-valuemax="100" :aria-valuenow="score" style="height: 14px; border-radius: 999px; background: var(--line); margin: 26px 0 10px; overflow: hidden"><div :style="barStyle"></div></div>
 <div style="display: flex; justify-content: space-between; font-size: 12px; color: var(--muted3)"><span>Invisible</span><span>Noticed</span><span>Inbound engine</span></div>
 <h4 style="margin: 28px 0 8px; font-size: 22px; font-weight: 600">{{verdict}}</h4>
 <p style="margin: 0 0 26px; font-size: 15px; line-height: 1.6; color: var(--muted)">{{verdictText}}</p>
-<a class="btn" :href="bookingUrl" :style="`display: inline-block; background: ${accent}; color: #0A0A0A; text-decoration: none; font-weight: 600; font-size: 16px; padding: 16px 26px; border-radius: 999px`">Book a call to close the gap</a><p style="margin: 14px 0 0; font-size: 14px"><a href="#sample" style="color: var(--muted)">Or start with 2 free posts</a></p>
+<a class="btn" :href="bookingUrl" :style="`display: inline-block; background: ${accent}; color: #0A0A0A; text-decoration: none; font-weight: 600; font-size: 16px; padding: 16px 26px; border-radius: 999px`">Book a teardown to close the gap</a><p style="margin: 14px 0 0; font-size: 14px"><a href="#sample" style="color: var(--muted)">Or get your full LinkedIn audit free</a></p>
 </div>
 </div>
 </div>
@@ -454,90 +801,57 @@ input[type=range]{accent-color:#C8F560}
 
 
 
-<section id="offer" style="max-width: 1200px; margin: 0 auto; padding: 120px 32px">
-<div class="reveal" style="text-align: center; max-width: 780px; margin: 0 auto 56px">
-<p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--acc-text)">The founding offer</p>
-<h2 style="margin: 0 0 18px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.06; letter-spacing: -1.2px">A full LinkedIn team for less than one hire.</h2>
-<p style="margin: 0; font-size: 19px; line-height: 1.6; color: var(--muted)">Here is what it costs to hire each piece separately, and what you pay with us.</p>
-</div>
-<div class="reveal" style="background: var(--card); border: 1px solid var(--line); border-radius: 28px; overflow: hidden; box-shadow: 0 50px 120px -50px #000">
-<template v-for="(s, $index) in stack" :key="$index">
-<div class="stackrow" style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; padding: 22px 32px; border-bottom: 1px solid var(--line)">
-<div style="display: flex; gap: 16px; align-items: center; flex: 1 1 380px"><span style="width: 36px; height: 36px; flex-shrink: 0; border-radius: 10px; background: var(--tint); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C8F560" stroke-width="2.6" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg></span><div><p style="margin: 0; font-size: 17px; font-weight: 500">{{s.item}}</p><p style="margin: 3px 0 0; font-size: 14px; color: var(--muted2)">{{s.note}}</p></div></div>
-<span style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; color: var(--muted)">{{s.value}}</span>
-</div>
-</template>
-<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; padding: 22px 32px; background: var(--card2); border-bottom: 1px solid var(--line)">
-<p style="margin: 0; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #FFB86B">Founding client bonuses</p>
-</div>
-<template v-for="(b, $index) in bonuses" :key="$index">
-<div class="stackrow" style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; padding: 22px 32px; border-bottom: 1px solid var(--line); background: var(--card2)">
-<div style="display: flex; gap: 16px; align-items: center; flex: 1 1 380px"><span style="width: 36px; height: 36px; flex-shrink: 0; border-radius: 10px; background: #2E2312; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFB86B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18v10H3zM12 11v10M2 7h20v4H2zM12 7c-2-4-6-4-6-1s6 1 6 1 6 2 6-1-4-3-6 1"></path></svg></span><div><p style="margin: 0; font-size: 17px; font-weight: 500">{{b.item}}</p><p style="margin: 3px 0 0; font-size: 14px; color: var(--muted2)">{{b.note}}</p></div></div>
-<span style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; color: #FFB86B">{{b.value}}</span>
-</div>
-</template>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px; align-items: center; padding: 36px 32px; background: linear-gradient(120deg,var(--tint),var(--card))">
-<div><p style="margin: 0; font-size: 15px; color: var(--muted2)">Total value</p><p style="margin: 6px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; color: var(--muted2); text-decoration: line-through; text-decoration-color: #FF8A8A">{{totalValue}}</p></div>
-<div><p style="margin: 0; font-size: 15px; color: var(--acc-text)">Your founding price</p><p style="margin: 6px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; font-weight: 700; letter-spacing: -1.5px">{{price}}<span style="font-size: 18px; font-weight: 500; color: var(--muted2)">/month</span></p></div>
-<div><span class="shine" :style="`display: inline-block; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600; color: #0A0A0A; background: ${accent}; padding: 14px 22px; border-radius: 16px`">You save {{savePct}}</span></div>
-</div>
-</div>
-
-<div class="reveal" style="margin-top: 72px">
-<h3 style="margin: 0 0 12px; text-align: center; font-family: 'Space Grotesk', sans-serif; font-size: clamp(28px, 3vw, 40px); letter-spacing: -.8px">You carry zero risk at every step.</h3>
-<p style="margin: 0 auto 40px; text-align: center; font-size: 18px; color: var(--muted); max-width: 620px">Every step is either free or guaranteed. The only way to lose is to keep your profile quiet.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px">
-<div class="card" style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 28px"><p style="margin: 0; font-size: 13px; color: var(--muted2)">Step 1</p><h4 style="margin: 10px 0 8px; font-size: 19px; font-weight: 600">2 free posts</h4><p style="margin: 0 0 18px; font-size: 15px; line-height: 1.55; color: var(--muted)">Written from your latest news. Keep them either way.</p><span style="font-size: 13px; padding: 6px 12px; border-radius: 999px; background: var(--tint); color: var(--acc-text)">Risk: $0</span></div>
-<div class="card" style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 28px"><p style="margin: 0; font-size: 13px; color: var(--muted2)">Step 2</p><h4 style="margin: 10px 0 8px; font-size: 19px; font-weight: 600">15 minute call</h4><p style="margin: 0 0 18px; font-size: 15px; line-height: 1.55; color: var(--muted)">We show you the system on your own profile. No pitch deck.</p><span style="font-size: 13px; padding: 6px 12px; border-radius: 999px; background: var(--tint); color: var(--acc-text)">Risk: $0</span></div>
-<div class="card" style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 28px"><p style="margin: 0; font-size: 13px; color: var(--muted2)">Step 3</p><h4 style="margin: 10px 0 8px; font-size: 19px; font-weight: 600">Month one</h4><p style="margin: 0 0 18px; font-size: 15px; line-height: 1.55; color: var(--muted)">Posts do not sound like you after one edit round? Walk away, pay nothing.</p><span style="font-size: 13px; padding: 6px 12px; border-radius: 999px; background: var(--tint); color: var(--acc-text)">Voice guarantee</span></div>
-<div class="card" :style="`background: var(--card); border: 1px solid ${accent}; border-radius: 22px; padding: 28px; box-shadow: 0 20px 60px -30px rgba(200,245,96,.5)`"><p style="margin: 0; font-size: 13px; color: var(--muted2)">Step 4</p><h4 style="margin: 10px 0 8px; font-size: 19px; font-weight: 600">Day 90</h4><p style="margin: 0 0 18px; font-size: 15px; line-height: 1.55; color: var(--muted)">No inbound buyer, investor or hire conversation by day 90? We keep working free until you get one.</p><span :style="`font-size: 13px; padding: 6px 12px; border-radius: 999px; background: ${accent}; color: #0A0A0A`">Results guarantee</span></div>
-</div>
-</div>
-</section>
 
 <section id="roi"style="background: var(--bg2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); position: relative; overflow: hidden">
 <div class="orb orb1" style="top: auto; bottom: -260px; right: -200px"></div>
 <div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 120px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 56px; align-items: start">
 <div class="reveal">
-<p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--acc-text)">Pricing</p>
-<h2 style="margin: 0 0 20px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.06; letter-spacing: -1.2px">One plan. It pays for itself fast.</h2>
-<p style="margin: 0 0 32px; font-size: 19px; line-height: 1.6; color: var(--muted)">Move the slider to your average deal size and see how many LinkedIn deals cover a full year.</p>
-<div style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 30px">
-<label for="deal" style="display: flex; justify-content: space-between; font-size: 15px; color: var(--fg2)"><span>Your average deal size</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: var(--fg)">{{dealLabel}}</span></label>
-<input id="deal" type="range" min="2000" max="100000" step="1000" :value="deal" @input="onDeal" style="width: 100%; margin: 20px 0 26px; height: 28px">
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
-<div style="background: var(--bg); border-radius: 16px; padding: 20px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 44px; color: var(--acc-text)">{{dealsNeeded}}</p><p style="margin: 4px 0 0; font-size: 14px; color: var(--muted2)">{{dealsWord}} to cover a year</p></div>
-<div style="background: var(--bg); border-radius: 16px; padding: 20px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 44px">{{yearCost}}</p><p style="margin: 4px 0 0; font-size: 14px; color: var(--muted2)">yearly investment</p></div>
-</div>
-</div>
+<p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--acc-text)">The plan</p>
+<h2 style="margin: 0 0 20px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.06; letter-spacing: -1.2px">One plan. Everything included.</h2>
+<p style="margin: 0 0 32px; font-size: 19px; line-height: 1.6; color: var(--muted)">One team runs the whole system for you. We walk you through pricing on your free teardown call, after we have looked at your profile together.</p>
+<div class="spot" style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 30px"><p style="margin: 0 0 18px; font-size: 15px; color: var(--fg2)">What one plan replaces</p><ul class="replaces" style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px"><li style="display: flex; gap: 10px; align-items: center; padding: 14px 16px; border-radius: 14px; background: var(--bg); font-size: 15px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C8F560" stroke-width="2.6" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>A ghostwriter</li><li style="display: flex; gap: 10px; align-items: center; padding: 14px 16px; border-radius: 14px; background: var(--bg); font-size: 15px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C8F560" stroke-width="2.6" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>A video editor</li><li style="display: flex; gap: 10px; align-items: center; padding: 14px 16px; border-radius: 14px; background: var(--bg); font-size: 15px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C8F560" stroke-width="2.6" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>A content strategist</li><li style="display: flex; gap: 10px; align-items: center; padding: 14px 16px; border-radius: 14px; background: var(--bg); font-size: 15px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C8F560" stroke-width="2.6" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>An engagement team</li><li style="display: flex; gap: 10px; align-items: center; padding: 14px 16px; border-radius: 14px; background: var(--bg); font-size: 15px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C8F560" stroke-width="2.6" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>A researcher</li><li style="display: flex; gap: 10px; align-items: center; padding: 14px 16px; border-radius: 14px; background: var(--bg); font-size: 15px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C8F560" stroke-width="2.6" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>An SDR for warm leads</li></ul></div>
 <div style="display: flex; gap: 16px; align-items: flex-start; margin-top: 20px; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px">
 <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C8F560" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
-<div><h3 style="margin: 0 0 6px; font-size: 18px; font-weight: 600">Double guarantee</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted)">Voice: if month one does not sound like you, pay nothing. Results: no inbound conversation by day 90, we work free until you get one.</p></div>
+<div><h3 style="margin: 0 0 6px; font-size: 18px; font-weight: 600">Double guarantee</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted)">Time: if it ever takes more than an hour of your week, that month is on us. Voice: if month one does not sound like you, pay nothing.</p></div>
 </div>
 </div>
-<div class="reveal" style="position: relative; background: #F2F2F0; color: #0A0A0A; border-radius: 30px; padding: 44px; box-shadow: 0 40px 120px -40px rgba(200,245,96,.45)">
+<div class="reveal plan-card" style="position: relative; background: #F2F2F0; color: #0A0A0A; border-radius: 30px; padding: 44px; box-shadow: 0 40px 120px -40px rgba(200,245,96,.45)">
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap"><p style="margin: 0; font-size: 15px; font-weight: 600">Founding client plan</p><span style="font-size: 13px; background: var(--bg); color: var(--acc-text); padding: 6px 12px; border-radius: 999px">{{spotsLeft}} of {{spots}} spots left</span></div>
-<p style="margin: 22px 0 0; font-size: 15px; color: var(--muted3)"><span style="text-decoration: line-through">{{totalValue}}/month value</span></p>
-<p style="margin: 2px 0 4px; font-family: 'Space Grotesk', sans-serif; font-size: 76px; font-weight: 700; letter-spacing: -2px">{{price}}<span style="font-size: 20px; font-weight: 500; letter-spacing: 0; color: #4A4A47">/month</span></p>
-<p style="margin: 0 0 28px; color: #4A4A47; font-size: 15px">Founding rate locked for your first 3 months.</p>
+<p style="margin: 18px 0 6px; font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; line-height: 1.05; letter-spacing: -1.4px">Everything, done for you.</p>
+<p style="margin: 0 0 28px; color: #4A4A47; font-size: 15px">Pricing is shared on your free teardown call.</p>
 <ul style="margin: 0 0 32px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; font-size: 16px">
-<li style="display: flex; gap: 12px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>Weekly 30 minute interview</li>
-<li style="display: flex; gap: 12px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>16 posts and 12 video clips a month</li>
-<li style="display: flex; gap: 12px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>Full profile rewrite in week 1</li>
-<li style="display: flex; gap: 12px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>Daily engagement list with comment drafts</li>
-<li style="display: flex; gap: 12px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>Weekly results report</li>
-<li style="display: flex; gap: 12px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>Founder profile and company page</li>
+<li style="display: flex; gap: 12px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>Buyer research and a 300 account target list</li>
+<li style="display: flex; gap: 12px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>Weekly 1 hour researched podcast interview</li>
+<li style="display: flex; gap: 12px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>16 founder posts and 12 company page posts a month</li>
+<li style="display: flex; gap: 12px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>8 to 12 edited clips a week for LinkedIn, Instagram and YouTube</li>
+<li style="display: flex; gap: 12px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>Profile and company page rebuilt in week 1</li>
+<li style="display: flex; gap: 12px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>25 buyer comments a day, plus 100 connection requests a week</li>
+<li style="display: flex; gap: 12px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>Warm DM drafts and a Friday lead sheet</li>
+<li style="display: flex; gap: 12px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>Founding bonus: 3 posts that relaunch your biggest recent win</li>
 </ul>
-<a class="btn" :href="bookingUrl" style="display: block; text-align: center; background: #0A0A0A; color: #F2F2F0; text-decoration: none; font-weight: 600; font-size: 17px; padding: 18px; border-radius: 999px">Book your 15 minute call</a><a href="#sample" style="display: block; text-align: center; margin-top: 12px; color: #0A0A0A; font-size: 15px">Or start with 2 free posts</a>
+<a class="btn" :href="bookingUrl" style="display: block; text-align: center; background: #0A0A0A; color: #F2F2F0; text-decoration: none; font-weight: 600; font-size: 17px; padding: 18px; border-radius: 999px">Book your free teardown</a><a href="#sample" style="display: block; text-align: center; margin-top: 12px; color: #0A0A0A; font-size: 15px">Or get a free LinkedIn audit</a>
 <p style="margin: 16px 0 0; font-size: 14px; color: #4A4A47; text-align: center">3 month minimum, because results show in 60 to 90 days.</p>
 <p style="margin: 18px 0 0; padding-top: 18px; border-top: 1px solid #D4D4CF; font-size: 14px; color: #4A4A47">Want your leadership team posting too? Ask about Team Voice on the call.</p>
 </div>
 </div>
 </section>
 
-<section id="faq" class="reveal" style="max-width: 860px; margin: 0 auto; padding: 120px 32px">
+<section id="offer" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px 120px">
+<div class="reveal" style="margin-top: 0">
+<h3 style="margin: 0 0 12px; text-align: center; font-family: 'Space Grotesk', sans-serif; font-size: clamp(28px, 3vw, 40px); letter-spacing: -.8px">You carry zero risk at every step.</h3>
+<p style="margin: 0 auto 40px; text-align: center; font-size: 18px; color: var(--muted); max-width: 620px">Every step is either free or guaranteed. The only way to lose is to keep your profile quiet.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px">
+<div class="card" style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 28px"><p style="margin: 0; font-size: 13px; color: var(--muted2)">Step 1</p><h4 style="margin: 10px 0 8px; font-size: 19px; font-weight: 600">Free LinkedIn audit</h4><p style="margin: 0 0 18px; font-size: 15px; line-height: 1.55; color: var(--muted)">Your score, a 5 minute video teardown and 3 post angles. Yours to keep.</p><span style="font-size: 13px; padding: 6px 12px; border-radius: 999px; background: var(--tint); color: var(--acc-text)">Risk: $0</span></div>
+<div class="card" style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 28px"><p style="margin: 0; font-size: 13px; color: var(--muted2)">Step 2</p><h4 style="margin: 10px 0 8px; font-size: 19px; font-weight: 600">15 minute teardown</h4><p style="margin: 0 0 18px; font-size: 15px; line-height: 1.55; color: var(--muted)">We show you the system on your own profile. No pitch deck.</p><span style="font-size: 13px; padding: 6px 12px; border-radius: 999px; background: var(--tint); color: var(--acc-text)">Risk: $0</span></div>
+<div class="card" style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 28px"><p style="margin: 0; font-size: 13px; color: var(--muted2)">Step 3</p><h4 style="margin: 10px 0 8px; font-size: 19px; font-weight: 600">Month one</h4><p style="margin: 0 0 18px; font-size: 15px; line-height: 1.55; color: var(--muted)">Posts do not sound like you after one edit round? Walk away, pay nothing.</p><span style="font-size: 13px; padding: 6px 12px; border-radius: 999px; background: var(--tint); color: var(--acc-text)">Voice guarantee</span></div>
+<div class="card" :style="`background: var(--card); border: 1px solid ${accent}; border-radius: 22px; padding: 28px; box-shadow: 0 20px 60px -30px rgba(200,245,96,.5)`"><p style="margin: 0; font-size: 13px; color: var(--muted2)">Every week</p><h4 style="margin: 10px 0 8px; font-size: 19px; font-weight: 600">One hour, max</h4><p style="margin: 0 0 18px; font-size: 15px; line-height: 1.55; color: var(--muted)">If it ever takes more than an hour of your week, that month is on us.</p><span :style="`font-size: 13px; padding: 6px 12px; border-radius: 999px; background: ${accent}; color: #0A0A0A`">Time guarantee</span></div>
+</div>
+</div>
+</section>
+
+<section id="faq" class="reveal faq-fx" style="max-width: 860px; margin: 0 auto; padding: 120px 32px">
 <h2 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(34px, 4.4vw, 56px); letter-spacing: -1.2px">Questions founders ask</h2>
-<p style="margin: 0 0 44px; font-size: 18px; color: var(--muted)">Not here? Message us. A real person answers.</p>
+<p style="margin: 0 0 44px; font-size: 18px; color: var(--muted)">Not here? Ask us on your teardown call.</p>
 <template v-for="(f, $index) in faqs" :key="$index">
 <div style="border-top: 1px solid var(--line)">
 <button :aria-expanded="f.open" @click="f.toggle" style="font: inherit; width: 100%; background: none; border: 0; color: var(--fg); padding: 26px 0; display: flex; justify-content: space-between; align-items: center; gap: 20px; text-align: left; cursor: pointer; font-size: 20px; font-weight: 500; min-height: 44px">{{f.q}}<span aria-hidden="true" :style="f.iconStyle">+</span></button>
@@ -552,37 +866,47 @@ input[type=range]{accent-color:#C8F560}
 <div class="orb orb2" style="bottom: auto; top: -200px; left: -100px"></div>
 <div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 130px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 64px; align-items: center">
 <div class="reveal">
-<h2 class="grad" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(40px, 5.4vw, 72px); line-height: 1.04; letter-spacing: -2px">Book your 15 minute call.</h2>
+<h2 class="grad" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(40px, 5.4vw, 72px); line-height: 1.04; letter-spacing: -2px">Book your free 15 minute teardown.</h2>
 <p style="margin: 24px 0 28px; font-size: 19px; line-height: 1.6; color: var(--muted); max-width: 520px">No pitch deck. We look at your profile together and you leave with:</p>
 <ul style="margin: 0 0 36px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; font-size: 17px">
 <li style="display: flex; gap: 12px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C8F560" stroke-width="2.6" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>A live audit of your profile and feed</li>
 <li style="display: flex; gap: 12px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C8F560" stroke-width="2.6" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>Your first 30 days of content angles</li>
 <li style="display: flex; gap: 12px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C8F560" stroke-width="2.6" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg>The 20 accounts your buyers and investors follow</li>
 </ul>
-<a class="btn" :href="bookingUrl" :style="`background: ${accent}; color: #0A0A0A; text-decoration: none; font-weight: 600; font-size: 18px; padding: 20px 32px; border-radius: 999px; display: inline-flex; gap: 10px; align-items: center`"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>Book a 15 minute call</a>
+<a class="btn" :href="bookingUrl" :style="`background: ${accent}; color: #0A0A0A; text-decoration: none; font-weight: 600; font-size: 18px; padding: 20px 32px; border-radius: 999px; display: inline-flex; gap: 10px; align-items: center`"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>Pick a time on the calendar</a>
 <p style="margin: 16px 0 0; font-size: 14px; color: var(--muted2)">Only {{spots}} founding spots this quarter.</p>
 </div>
-<div id="sample" class="reveal" style="background: var(--glass); border: 1px solid var(--line2); border-radius: 26px; padding: 36px; box-shadow: 0 40px 100px -40px #000">
-<p style="margin: 0 0 4px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #FFB86B">Not ready for a call?</p>
-<p style="margin: 0 0 24px; font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600">Get 2 free posts in your voice first.</p>
+<div class="cal-card spot" id="calendar" style="background: var(--card); border: 1px solid var(--line2); border-radius: 26px; padding: 12px; box-shadow: 0 40px 100px -40px #000; min-height: 560px">
+<div id="cal-inline" style="width: 100%; min-height: 540px; border-radius: 18px; overflow: hidden"></div>
+<p class="cal-fallback" style="margin: 12px 8px 4px; font-size: 14px; color: var(--muted2); text-align: center">Calendar not loading? <a :href="bookingUrl">Open the booking page</a>.</p>
+</div>
+</div>
+<div style="position: relative; padding: 0 32px 130px">
+<div id="sample" class="reveal sample-card audit-card" style="max-width: 1136px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); gap: 44px; align-items: start; background: var(--glass); border: 1px solid var(--line2); border-radius: 26px; padding: 36px; box-shadow: 0 40px 100px -40px #000">
+<div><p style="margin: 0 0 6px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #FFB86B">Not ready to talk yet?</p>
+<h3 style="margin: 0 0 14px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(28px, 3vw, 38px); line-height: 1.08; letter-spacing: -.8px">Get a free LinkedIn audit.</h3>
+<p style="margin: 0 0 22px; font-size: 17px; line-height: 1.6; color: var(--muted)">Your profile as a buyer sees it today, next to how it should look, and what to fix first. In your inbox within 24 hours.</p>
+<ul class="audit-list" style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 16px"><li><span>01</span>Your LinkedIn score, out of 100</li><li><span>02</span>A 5 minute video: what a buyer sees when they click your name, and how it should look</li><li><span>03</span>3 post angles pulled from your own news</li></ul></div>
+<div>
 <template v-if="notSent">
-<form aria-label="Request your free posts" @submit="onSubmit" style="display: flex; flex-direction: column; gap: 18px">
+<form aria-label="Request your free LinkedIn audit" @submit="onSubmit" style="display: flex; flex-direction: column; gap: 18px">
 <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: var(--fg2)">Your name<input type="text" name="name" required="required" style="font: inherit; font-size: 16px; color: var(--fg); background: var(--bg); border: 1px solid var(--line2); border-radius: 12px; padding: 14px 16px; min-height: 48px; box-sizing: border-box"></label>
 <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: var(--fg2)">Work email<input type="email" name="email" required="required" style="font: inherit; font-size: 16px; color: var(--fg); background: var(--bg); border: 1px solid var(--line2); border-radius: 12px; padding: 14px 16px; min-height: 48px; box-sizing: border-box"></label>
 <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: var(--fg2)">Your LinkedIn profile URL<input type="url" name="linkedin" style="font: inherit; font-size: 16px; color: var(--fg); background: var(--bg); border: 1px solid var(--line2); border-radius: 12px; padding: 14px 16px; min-height: 48px; box-sizing: border-box"></label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: var(--fg2)">Link to your latest news, launch or website<input type="url" name="announcement" style="font: inherit; font-size: 16px; color: var(--fg); background: var(--bg); border: 1px solid var(--line2); border-radius: 12px; padding: 14px 16px; min-height: 48px; box-sizing: border-box"></label>
-<button class="btn" type="submit" :style="`font: inherit; margin-top: 6px; background: ${accent}; color: #0A0A0A; border: 0; font-weight: 600; font-size: 17px; padding: 18px; border-radius: 999px; cursor: pointer; min-height: 52px`">Write my 2 free posts</button>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: var(--fg2)">Your company website or latest news<input type="url" name="announcement" style="font: inherit; font-size: 16px; color: var(--fg); background: var(--bg); border: 1px solid var(--line2); border-radius: 12px; padding: 14px 16px; min-height: 48px; box-sizing: border-box"></label>
+<button class="btn" type="submit" :style="`font: inherit; margin-top: 6px; background: ${accent}; color: #0A0A0A; border: 0; font-weight: 600; font-size: 17px; padding: 18px; border-radius: 999px; cursor: pointer; min-height: 52px`">Send me my free audit</button>
 <p v-if="formErr" role="alert" style="margin: 0; font-size: 14px; color: #FF8A7A; text-align: center">Something went wrong sending that. Please try again, or book a call instead.</p>
-<p style="margin: 0; font-size: 13px; color: var(--muted2); text-align: center">No call needed to get them. No spam.</p>
+<p style="margin: 0; font-size: 13px; color: var(--muted2); text-align: center">No call needed. No spam.</p>
 </form>
 </template>
 <template v-if="sent">
 <div class="fadein" style="text-align: center; padding: 40px 10px">
 <div :style="`width: 72px; height: 72px; margin: 0 auto 24px; border-radius: 50%; background: ${accent}; display: flex; align-items: center; justify-content: center`"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.6" stroke-linecap="round"><path d="M5 12l5 5 9-10"></path></svg></div>
 <h3 style="margin: 0 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 30px">You are in.</h3>
-<p style="margin: 0; color: var(--muted); font-size: 17px; line-height: 1.6">Your 2 posts land in your inbox within 24 hours.</p>
+<p style="margin: 0; color: var(--muted); font-size: 17px; line-height: 1.6">Your audit lands in your inbox within 24 hours.</p>
 </div>
 </template>
+</div>
 </div>
 </div>
 </section>
@@ -590,27 +914,27 @@ input[type=range]{accent-color:#C8F560}
 <footer style="border-top: 1px solid var(--line); position: relative; overflow: hidden">
 <div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px 0">
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 32px 36px; margin-bottom: 64px">
-<div><p style="margin: 0 0 6px; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600">Still thinking about it?</p><p style="margin: 0; font-size: 16px; color: var(--muted)">15 minutes on your profile. You leave with a plan either way.</p></div>
-<div style="display: flex; flex-wrap: wrap; gap: 12px"><a class="btn" :href="bookingUrl" :style="`background: ${accent}; color: #0A0A0A; text-decoration: none; font-weight: 600; font-size: 16px; padding: 16px 26px; border-radius: 999px`">Book a call</a><a class="btn-ghost" href="#sample" style="color: var(--fg); text-decoration: none; font-size: 16px; padding: 15px 25px; border-radius: 999px; border: 1px solid var(--line2)">Get 2 free posts</a></div>
+<div><p style="margin: 0 0 6px; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600">Still thinking about it?</p><p style="margin: 0; font-size: 16px; color: var(--muted)">A free 15 minute teardown of your profile. You leave with a plan either way.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a class="btn" :href="bookingUrl" :style="`background: ${accent}; color: #0A0A0A; text-decoration: none; font-weight: 600; font-size: 16px; padding: 16px 26px; border-radius: 999px`">Book a teardown</a><a class="btn-ghost" href="#sample" style="color: var(--fg); text-decoration: none; font-size: 16px; padding: 15px 25px; border-radius: 999px; border: 1px solid var(--line2)">Get a free audit</a></div>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr)); gap: 40px; font-size: 15px">
 <div style="grid-column: 1 / -1; min-width: 0">
 <a href="#top" style="display: inline-flex; gap: 10px; align-items: center; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; color: var(--fg); text-decoration: none"><span :style="`width: 34px; height: 34px; border-radius: 10px; background: ${accent}; display: inline-flex; align-items: center; justify-content: center`"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7l-4.5 4v-4H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"></path><path d="M7.5 13l3-3 2 2 4-4"></path><path d="M14 8h2.5v2.5"></path></svg></span>{{brand}}</a>
-<p style="margin: 16px 0 22px; color: var(--muted2); line-height: 1.6; max-width: 320px">LinkedIn ghostwriting and growth for AI and tech founders. You talk for 30 minutes a week, we turn it into buyer, investor and hiring conversations.</p>
+<p style="margin: 16px 0 22px; color: var(--muted2); line-height: 1.6; max-width: 320px">LinkedIn ghostwriting and growth for AI and tech founders. You talk for 1 hour a week, we turn it into buyer, investor and hiring conversations.</p>
 </div>
-<nav aria-label="Service" style="display: flex; flex-direction: column; gap: 6px"><p style="margin: 0 0 6px; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--fg)">Service</p><a href="#system" style="color: var(--muted2); text-decoration: none; padding: 4px 0">How it works</a><a href="#offer" style="color: var(--muted2); text-decoration: none; padding: 4px 0">What you get</a><a href="#roi" style="color: var(--muted2); text-decoration: none; padding: 4px 0">Pricing</a><a href="#sample" style="color: var(--muted2); text-decoration: none; padding: 4px 0">Free 2 post sample</a></nav>
-<nav aria-label="Results" style="display: flex; flex-direction: column; gap: 6px"><p style="margin: 0 0 6px; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--fg)">Results</p><a href="#proof" style="color: var(--muted2); text-decoration: none; padding: 4px 0">Multimodal.dev</a><a href="#proof" style="color: var(--muted2); text-decoration: none; padding: 4px 0">Lyzr AI</a><a href="#proof" style="color: var(--muted2); text-decoration: none; padding: 4px 0">Airlearn</a><a href="#proof" style="color: var(--muted2); text-decoration: none; padding: 4px 0">Women Who Build</a></nav>
+<nav aria-label="Service" style="display: flex; flex-direction: column; gap: 6px"><p style="margin: 0 0 6px; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--fg)">Service</p><a href="#system" style="color: var(--muted2); text-decoration: none; padding: 4px 0">How it works</a><a href="#offer" style="color: var(--muted2); text-decoration: none; padding: 4px 0">What you get</a><a href="#roi" style="color: var(--muted2); text-decoration: none; padding: 4px 0">The plan</a><a href="#sample" style="color: var(--muted2); text-decoration: none; padding: 4px 0">Free LinkedIn audit</a></nav>
+<nav aria-label="Results" style="display: flex; flex-direction: column; gap: 6px"><p style="margin: 0 0 6px; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--fg)">Results</p><a href="#proof" style="color: var(--muted2); text-decoration: none; padding: 4px 0">Agentic AI</a><a href="#proof" style="color: var(--muted2); text-decoration: none; padding: 4px 0">Enterprise AI</a><a href="#proof" style="color: var(--muted2); text-decoration: none; padding: 4px 0">Edtech</a><a href="#proof" style="color: var(--muted2); text-decoration: none; padding: 4px 0">Founder media</a></nav>
 <nav aria-label="Company" style="display: flex; flex-direction: column; gap: 6px"><p style="margin: 0 0 6px; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--fg)">Company</p><a href="#faq" style="color: var(--muted2); text-decoration: none; padding: 4px 0">FAQ</a><a href="privacy.html" style="color: var(--muted2); text-decoration: none; padding: 4px 0">Privacy policy</a><a href="terms.html" style="color: var(--muted2); text-decoration: none; padding: 4px 0">Terms</a></nav>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; margin-top: 56px; padding: 24px 0; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted3)"><span>© 2026 {{brand}}. All rights reserved.</span><span>Serving founders in every country</span></div>
 </div>
-<p aria-hidden="true" style="margin: 0; text-align: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(64px, 14vw, 200px); letter-spacing: -6px; line-height: .9; color: var(--card2); padding-bottom: 12px; overflow: hidden; white-space: nowrap">{{brand}}</p>
+<p class="foot-brand" aria-hidden="true" style="margin: 0; text-align: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(64px, 14vw, 200px); letter-spacing: -6px; line-height: .9; color: var(--card2); padding-bottom: 12px; overflow: hidden; white-space: nowrap">{{brand}}</p>
 </footer>
 
 
 <div class="mobilebar" style="position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 40; gap: 8px; padding: 8px; border-radius: 999px; background: var(--glass); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid var(--line2); box-shadow: 0 20px 50px -10px #000">
 <a :href="bookingUrl" :style="`flex: 1; text-align: center; background: ${accent}; color: #0A0A0A; text-decoration: none; font-weight: 600; font-size: 15px; padding: 14px; border-radius: 999px`">Book a call</a>
-<a href="#sample" style="flex: 1; text-align: center; color: var(--fg); text-decoration: none; font-size: 15px; padding: 14px; border-radius: 999px; border: 1px solid var(--line2)">2 free posts</a>
+<a href="#sample" style="flex: 1; text-align: center; color: var(--fg); text-decoration: none; font-size: 15px; padding: 14px; border-radius: 999px; border: 1px solid var(--line2)">Free audit</a>
 </div>
 <template v-if="exitOpen">
 <div role="dialog" aria-modal="true" aria-label="Before you go" style="position: fixed; inset: 0; z-index: 60; background: rgba(0,0,0,.7); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); display: flex; align-items: center; justify-content: center; padding: 20px">
@@ -618,16 +942,16 @@ input[type=range]{accent-color:#C8F560}
 <button type="button" aria-label="Close" @click="closeExit" style="position: absolute; top: 16px; right: 16px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line2); background: transparent; color: var(--fg2); font-size: 22px; cursor: pointer">×</button>
 <template v-if="exitNotSent">
 <p style="margin: 0 0 10px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #FFB86B">Before you go</p>
-<h3 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 30px; line-height: 1.1">Take 2 free posts with you.</h3>
-<p style="margin: 0 0 24px; font-size: 16px; line-height: 1.6; color: var(--muted)">Drop your email and LinkedIn. We write 2 posts in your voice and send them within 24 hours. No call, no catch.</p>
+<h3 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 30px; line-height: 1.1">Take a free LinkedIn audit with you.</h3>
+<p style="margin: 0 0 24px; font-size: 16px; line-height: 1.6; color: var(--muted)">Drop your email and LinkedIn. You get your score, a 5 minute video teardown and 3 post angles within 24 hours. No call, no catch.</p>
 <form @submit="onExitSubmit" style="display: flex; flex-direction: column; gap: 12px">
 <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: var(--fg2)">Work email<input type="email" name="email" required="required" style="font: inherit; font-size: 16px; color: var(--fg); background: var(--bg); border: 1px solid var(--line2); border-radius: 12px; padding: 14px 16px; min-height: 48px; box-sizing: border-box; width: 100%"></label>
 <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: var(--fg2)">LinkedIn profile URL<input type="url" name="linkedin" style="font: inherit; font-size: 16px; color: var(--fg); background: var(--bg); border: 1px solid var(--line2); border-radius: 12px; padding: 14px 16px; min-height: 48px; box-sizing: border-box; width: 100%"></label>
 <p v-if="exitErr" role="alert" style="margin: 0; font-size: 14px; color: #FF8A7A">Something went wrong sending that. Please try again.</p>
-<button class="btn" type="submit" :style="`font: inherit; margin-top: 6px; background: ${accent}; color: #0A0A0A; border: 0; font-weight: 600; font-size: 16px; padding: 16px; border-radius: 999px; cursor: pointer; min-height: 50px`">Send me my 2 posts</button>
+<button class="btn" type="submit" :style="`font: inherit; margin-top: 6px; background: ${accent}; color: #0A0A0A; border: 0; font-weight: 600; font-size: 16px; padding: 16px; border-radius: 999px; cursor: pointer; min-height: 50px`">Send me my free audit</button>
 </form>
 </template>
-<template v-if="exitSent"><div style="text-align: center; padding: 20px 0"><h3 style="margin: 0 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 28px">Done. Check your inbox in 24 hours.</h3><p style="margin: 0; color: var(--muted)">Want to move faster? <a :href="bookingUrl">Book a 15 minute call</a>.</p></div></template>
+<template v-if="exitSent"><div style="text-align: center; padding: 20px 0"><h3 style="margin: 0 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 28px">Done. Your audit lands within 24 hours.</h3><p style="margin: 0; color: var(--muted)">Want to move faster? <a :href="bookingUrl">Book a 15 minute call</a>.</p></div></template>
 </div>
 </div>
 </template>
@@ -684,13 +1008,13 @@ if (this.alive) this.setState({ lvLoading: false, lvOut: out });
 renderVals() {
 const accent = this.props.accent ?? '#C8F560';
 const theme = this.state.theme || this.props.theme || 'dark';
-const priceStr = this.props.price ?? '$2,500';
-const monthly = Number(String(priceStr).replace(/[^0-9.]/g, '')) || 2500;
+const priceStr = this.props.price ?? '';
+const monthly = Number(String(priceStr).replace(/[^0-9.]/g, '')) || 0;
 const year = monthly * 12;
 const deal = this.state.deal;
 const needed = Math.max(1, Math.ceil(year / deal));
 const fmt = (n) => '$' + Math.round(n).toLocaleString('en-US');
-const labels = ['The interview', 'Posts and clips', 'Profile rewrite', 'Engagement and reports'];
+const labels = ['Research and interview', 'Posts and clips', 'Profile and page', 'Engagement and leads'];
 const pillars = labels.map((label, i) => {
 const on = this.state.tab === i;
 return {
@@ -700,13 +1024,17 @@ tabStyle: 'font: inherit; font-size: 15px; font-weight: 500; padding: 12px 20px;
 };
 });
 const qa = [
-['I have no time. Will this still work?', 'It was built for that. You give us one 30 minute call a week. Approving posts takes a few minutes on your phone.'],
+['I have no time. Will this still work?', 'It was built for that. You give us one call a week, about an hour. Approving posts takes a few minutes on your phone.'],
 ['Will it sound like AI?', 'No. Every post starts from something you actually said in the interview. That is why it sounds like you, and why we can offer the voice guarantee.'],
 ['My product is technical. Can you write about it?', 'Yes. We work with AI, fintech and dev tool founders. The interview gives us your depth, we make it readable for buyers and investors.'],
 ['LinkedIn does not work in our market.', 'If you sell to businesses, your buyers, investors and candidates are on LinkedIn. The first 90 days are about building proof they can find.'],
 ['Do you post for me?', 'Yes, after you approve. Nothing goes live without your OK.'],
+['Is it only LinkedIn?', 'LinkedIn is the core: your posts, your company page and daily engagement with your buyers. Your clips also go out on Instagram and YouTube, all from the same hour.'],
 ['Why a 3 month minimum?', 'Real results take 60 to 90 days. We would rather you stay long enough to see them than judge us on week two.'],
-['What is in the free sample?', 'Send your latest announcement, a launch, or just your website. We write 2 posts in your voice and send them over. Keep them either way.']
+['What happens on the teardown call?', 'We look at your profile and feed together, live. You leave with an audit, your first 30 days of content angles and the 20 accounts your buyers and investors follow. No pitch deck.'],
+['What if I hate the first posts?', 'You get an edit round on everything. If month one still does not sound like you after that, walk away and pay nothing. That is the voice guarantee.'],
+['How is this different from a ghostwriter?', 'A writer gives you posts from a brief. We run the whole system from one weekly interview: buyer research, 7 posts a week for you and your company page, 8 to 12 edited clips a week on 3 platforms, daily engagement with your buyers, and a Friday lead sheet.'],
+['What is in the free audit?', 'Your LinkedIn score out of 100, a 5 minute video teardown of your profile and feed, and 3 post angles pulled from your own news. It lands within 24 hours. No call needed.']
 ];
 const faqs = qa.map(([q, a], i) => {
 const open = this.state.faq === i;
@@ -741,7 +1069,7 @@ const barStyle = 'height: 100%; border-radius: 999px; transition: width .7s cubi
 const verdict = score >= 92 ? 'You are an inbound engine' : score >= 67 ? 'You are getting noticed, not chosen' : score >= 33 ? 'You are leaving deals on the table' : 'Your profile is invisible right now';
 const verdictText = score >= 92 ? 'Under 1% of founders get here. Now the job is keeping it running without it eating your week.' : score >= 67 ? 'People see you, but the gaps above are where buyers and investors drop off before they ever message you.' : score >= 33 ? 'You show up sometimes. Founders who show up every week, with a system behind them, are taking the conversations you should be having.' : 'Buyers, investors and candidates are checking you right now and leaving with nothing. This is exactly the gap we close in the first 30 days.';
 const painData = [
-['I know I should post. I have a company to run.', 'You talk, we do the rest', 'One 30 minute call a week. We write, edit, post and engage for you.'],
+['I know I should post. I have a company to run.', 'You talk, we do the rest', 'One call a week, about an hour. We write, edit, post and engage for you.'],
 ['I tried a writer. It sounded nothing like me.', 'Built from your own words', 'Every post starts from your interview, so it carries your stories and opinions.'],
 ['I tried AI. It sounded like everyone else.', 'Human, with your proof', 'Your real numbers, scars and takes. Nothing a prompt could invent.'],
 ['I do not want to be an influencer.', 'Visibility with a purpose', 'We aim at buyers, investors and hires, not likes from strangers.']
@@ -799,8 +1127,8 @@ closeExit: () => this.setState({ exitOpen: false }),
 onExitSubmit: (e) => { e.preventDefault(); this.setState({ exitErr: false }); window.fbSend(e.target, 'Exit popup').then((ok) => this.setState(ok ? { exitSent: true } : { exitErr: true })); },
 exitErr: !!this.state.exitErr,
 pains, stack, bonuses, checks, score: String(score), scoreColor, barStyle, verdict, verdictText,
-mmName: 'Multimodal.dev',
-mmDesc: 'Agentic AI for financial institutions',
+mmName: 'Agentic AI company',
+mmDesc: 'Selling to financial institutions',
 totalValue: fmt(total),
 savePct: Math.round((1 - monthly / total) * 100) + '%',
 brand: this.props.brand ?? "Founder's Pen",
@@ -818,15 +1146,15 @@ onDeal: (e) => this.setState({ deal: Number(e.target.value) }),
 faqs,
 sent: this.state.sent,
 notSent: !this.state.sent,
-onSubmit: (e) => { e.preventDefault(); this.setState({ formErr: false }); window.fbSend(e.target, 'Free posts form').then((ok) => this.setState(ok ? { sent: true } : { formErr: true })); },
+onSubmit: (e) => { e.preventDefault(); this.setState({ formErr: false }); window.fbSend(e.target, 'Free audit form').then((ok) => this.setState(ok ? { sent: true } : { formErr: true })); },
 formErr: !!this.state.formErr
 };
 }
 }
 
 (function(){
-  var comp = new Component({"brand": "Founder’s Pen", "accent": "#C8F560", "spots": "3", "spotsLeft": "2", "theme": "dark", "price": "$2,500", "bookingUrl": "https://cal.com/founderbrand/strategy-call"});
-  comp.props = {"brand": "Founder’s Pen", "accent": "#C8F560", "spots": "3", "spotsLeft": "2", "theme": "dark", "price": "$2,500", "bookingUrl": "https://cal.com/founderbrand/strategy-call"};
+  var comp = new Component({"brand": "Founder’s Pen", "accent": "#C8F560", "spots": "3", "spotsLeft": "2", "theme": "dark", "bookingUrl": "https://cal.com/founderbrand/strategy-call"});
+  comp.props = {"brand": "Founder’s Pen", "accent": "#C8F560", "spots": "3", "spotsLeft": "2", "theme": "dark", "bookingUrl": "https://cal.com/founderbrand/strategy-call"};
   if (!comp.state) comp.state = {};
   var ctx = Vue.reactive({});
   function refresh(){ Object.assign(ctx, comp.renderVals()); }
@@ -836,5 +1164,282 @@ formErr: !!this.state.formErr
   Vue.createApp({ template: '#tpl', setup: function(){ return ctx; }, mounted: function(){ if (comp.componentDidMount) comp.componentDidMount(); } }).mount('#app');
 })();
 </script>
+<script id="fx-js">
+/* Founder's Pen FX layer: runs after the app mounts. Everything degrades to the original page. */
+(function () {
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine = matchMedia('(pointer: fine)').matches;
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var onView = function (el, fn, opts) {
+    if (!el) return;
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { fn(e.isIntersecting, e); }); }, opts || { threshold: 0.25 });
+    io.observe(el); return io;
+  };
+  var once = function (el, fn, opts) {
+    if (!el) return;
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { fn(e.target); io.unobserve(e.target); } }); }, opts || { threshold: 0.3 });
+    io.observe(el);
+  };
+
+  function start() {
+    /* ---------- scroll progress, header state, active nav ---------- */
+    var bar = document.createElement('div'); bar.className = 'fx-progress'; bar.setAttribute('aria-hidden', 'true'); document.body.appendChild(bar);
+    var header = $('header');
+    var ticking = false;
+    function onScroll() {
+      if (ticking) return; ticking = true;
+      requestAnimationFrame(function () {
+        var h = document.documentElement; var max = h.scrollHeight - innerHeight;
+        bar.style.setProperty('--sp', max > 0 ? (scrollY / max).toFixed(4) : 0);
+        if (header) header.classList.toggle('fx-scrolled', scrollY > 24);
+        ticking = false;
+      });
+    }
+    addEventListener('scroll', onScroll, { passive: true }); onScroll();
+    var navLinks = $$('header nav[aria-label="Main"] a');
+    navLinks.forEach(function (a) {
+      var sec = $(a.getAttribute('href'));
+      onView(sec, function (vis) {
+        if (vis) { navLinks.forEach(function (x) { x.classList.remove('fx-active'); x.removeAttribute('aria-current'); }); a.classList.add('fx-active'); a.setAttribute('aria-current', 'true'); }
+      }, { rootMargin: '-45% 0px -50% 0px' });
+    });
+
+    /* ---------- pointer: spotlight surfaces, magnetic buttons, footer wordmark ---------- */
+    if (fine) {
+      document.addEventListener('pointermove', function (e) {
+        var t = e.target.closest && e.target.closest('.card,.spot,.stack-card,.sample-card,.flip');
+        if (t) {
+          var host = t.classList.contains('flip') ? t.querySelector('.front') : t;
+          var r = t.getBoundingClientRect();
+          if (host) { host.style.setProperty('--mx', (e.clientX - r.left) + 'px'); host.style.setProperty('--my', (e.clientY - r.top) + 'px'); }
+        }
+        var b = e.target.closest && e.target.closest('.btn');
+        if (b && !reduce) {
+          var br = b.getBoundingClientRect();
+          var dx = (e.clientX - (br.left + br.width / 2)) / br.width, dy = (e.clientY - (br.top + br.height / 2)) / br.height;
+          b.style.setProperty('--tx', (dx * 10).toFixed(1) + 'px'); b.style.setProperty('--ty', (dy * 8).toFixed(1) + 'px');
+        }
+      }, { passive: true });
+      document.addEventListener('pointerout', function (e) {
+        var b = e.target.closest && e.target.closest('.btn');
+        if (b && !b.contains(e.relatedTarget)) { b.style.setProperty('--tx', '0px'); b.style.setProperty('--ty', '0px'); }
+      });
+      var foot = $('footer'), brand = $('.foot-brand');
+      if (foot && brand) foot.addEventListener('pointermove', function (e) {
+        var r = brand.getBoundingClientRect();
+        brand.style.setProperty('--mx', (e.clientX - r.left) + 'px'); brand.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      }, { passive: true });
+    }
+
+    /* ---------- hero: cursor glow + 3D tilt ---------- */
+    var hero = $('#top'), stage = $('.hero-stage');
+    if (hero && fine && !reduce && innerWidth > 760) {
+      var glow = document.createElement('div'); glow.className = 'fx-glow'; glow.setAttribute('aria-hidden', 'true'); hero.insertBefore(glow, hero.firstChild);
+      stage && stage.classList.add('fx-tilt');
+      hero.addEventListener('pointermove', function (e) {
+        var r = hero.getBoundingClientRect();
+        glow.style.setProperty('--gx', (e.clientX - r.left) + 'px'); glow.style.setProperty('--gy', (e.clientY - r.top) + 'px');
+        if (stage) {
+          var sr = stage.getBoundingClientRect();
+          var nx = (e.clientX - (sr.left + sr.width / 2)) / r.width, ny = (e.clientY - (sr.top + sr.height / 2)) / r.height;
+          stage.style.setProperty('--ry', (nx * 14).toFixed(2) + 'deg'); stage.style.setProperty('--rx', (-ny * 10).toFixed(2) + 'deg');
+        }
+      }, { passive: true });
+      hero.addEventListener('pointerleave', function () { if (stage) { stage.style.setProperty('--ry', '0deg'); stage.style.setProperty('--rx', '0deg'); } });
+    }
+
+    /* ---------- hero: the live story (interview → draft → approve → inbox) ---------- */
+    if (stage && !reduce) {
+      var timeEl = $('[data-fx="rec-time"]', stage), typeEl = $('[data-fx="type"]', stage), status = $('[data-fx="status"]', stage),
+          approve = $('[data-fx="approve"]', stage), badge = $('[data-fx="inbox-count"]', stage), msgs = $$('.msg', stage),
+          rec = $('.hs-rec', stage), draft = $('.hs-draft', stage), inbox = $('.hs-inbox', stage);
+      var parts = typeEl ? typeEl.innerHTML.split(/<br\s*\/?>\s*<br\s*\/?>/i).map(function (p) { return p.replace(/<[^>]+>/g, '').trim(); }) : [];
+      var secs = 32 * 60 + 14, running = false, timers = [];
+      var later = function (fn, ms) { timers.push(setTimeout(fn, ms)); };
+      var clearAll = function () { timers.forEach(clearTimeout); timers = []; };
+      setInterval(function () { if (!running || document.hidden) return; secs++; if (timeEl) timeEl.textContent = Math.floor(secs / 60) + ':' + String(secs % 60).padStart(2, '0'); }, 1000);
+      var hot = function (el) { [rec, draft, inbox].forEach(function (c) { c && c.classList.toggle('fx-hot', c === el); }); };
+      function typeOut(done) {
+        var full = parts.join('\n\n'), i = 0;
+        (function step() {
+          if (!running) return;
+          i += 1 + (Math.random() < 0.3 ? 1 : 0);
+          var shown = full.slice(0, i).split('\n\n');
+          typeEl.innerHTML = shown.map(function (s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }).join('<br><br>');
+          if (i < full.length) later(step, full[i] === '\n' ? 260 : 22 + Math.random() * 30); else done();
+        })();
+      }
+      function cycle() {
+        if (!running) return;
+        clearAll();
+        stage.classList.add('fx-live');
+        msgs.forEach(function (m) { m.classList.remove('fx-in'); });
+        if (badge) badge.textContent = '0';
+        if (status) { status.textContent = 'Drafting'; status.classList.remove('fx-posted'); }
+        if (typeEl) typeEl.innerHTML = '';
+        hot(rec);
+        later(function () {
+          hot(draft);
+          typeOut(function () {
+            if (status) status.textContent = 'Ready to approve';
+            later(function () { approve && approve.classList.add('fx-press'); }, 900);
+            later(function () {
+              approve && approve.classList.remove('fx-press');
+              if (status) { status.textContent = 'Posted'; status.classList.add('fx-posted'); }
+              hot(inbox);
+              msgs.forEach(function (m, k) {
+                later(function () {
+                  m.classList.add('fx-in');
+                  if (badge) { badge.textContent = String(k + 1); badge.classList.add('fx-bump'); later(function () { badge.classList.remove('fx-bump'); }, 260); }
+                }, 500 + k * 750);
+              });
+              later(function () { hot(null); later(cycle, 2200); }, 500 + msgs.length * 750 + 2600);
+            }, 1350);
+          });
+        }, 1500);
+      }
+      onView(stage, function (vis) {
+        if (vis && !running) { running = true; cycle(); }
+        else if (!vis && running) { running = false; clearAll(); }
+      }, { threshold: 0.2 });
+    }
+
+    /* ---------- why-now moments cycle ---------- */
+    var moments = $$('.moments > span');
+    if (moments.length && !reduce) {
+      var mi = 0, mHold = false, mTimer;
+      var wrap = $('.moments');
+      wrap.addEventListener('pointerenter', function () { mHold = true; moments.forEach(function (m) { m.classList.remove('fx-on'); }); });
+      wrap.addEventListener('pointerleave', function () { mHold = false; });
+      onView(wrap, function (vis) {
+        clearInterval(mTimer);
+        if (vis) mTimer = setInterval(function () { if (mHold) return; moments.forEach(function (m, k) { m.classList.toggle('fx-on', k === mi); }); mi = (mi + 1) % moments.length; }, 1500);
+      });
+    }
+
+    /* ---------- one-shot reveals ---------- */
+    $$('.talk-word,.cmp,.stack-card').forEach(function (el) { once(el, function (t) { t.classList.add('fx-in'); }); });
+    $$('.stack-card .stackrow').forEach(function (r, k) { r.style.transitionDelay = (k * 70) + 'ms'; });
+    var road = $('.roadmap');
+    once(road, function () { $$('.roadmap > li').forEach(function (li, k) { setTimeout(function () { li.classList.add('fx-lit'); }, reduce ? 0 : 250 + k * 380); }); }, { threshold: 0.5 });
+
+    /* ---------- number counters ---------- */
+    $$('[data-count]').forEach(function (el) {
+      var raw = el.getAttribute('data-count'); var m = raw.match(/^([^0-9]*)([0-9.,]+)(.*)$/);
+      if (!m || reduce) return;
+      var pre = m[1], num = parseFloat(m[2].replace(/,/g, '')), suf = m[3], dec = (m[2].split('.')[1] || '').length;
+      el.textContent = pre + (0).toFixed(dec) + suf;
+      once(el, function () {
+        var t0 = performance.now(), dur = 1600;
+        (function tick(now) {
+          var p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(2, -10 * p);
+          el.textContent = pre + (num * (p === 1 ? 1 : e)).toFixed(dec) + suf;
+          if (p < 1) requestAnimationFrame(tick); else el.textContent = raw;
+        })(t0);
+      }, { threshold: 0.6 });
+    });
+
+    /* ---------- system tabs: auto-advance with progress, keyboard arrows ---------- */
+    var tablist = $('.sys-tabs');
+    if (tablist) {
+      var TAB_MS = 6500, auto = !reduce, tTimer = null, startedAt = 0, remaining = TAB_MS, paused = false, visible = false;
+      tablist.style.setProperty('--tab-ms', TAB_MS + 'ms');
+      var tabs = function () { return $$('[role=tab]', tablist); };
+      var current = function () { var t = tabs(); for (var i = 0; i < t.length; i++) if (t[i].getAttribute('aria-selected') === 'true') return i; return 0; };
+      function schedule(ms) {
+        clearTimeout(tTimer); if (!auto || !visible || paused) return;
+        startedAt = Date.now(); remaining = ms;
+        tTimer = setTimeout(function () { var t = tabs(); var n = (current() + 1) % t.length; t[n].click(); remaining = TAB_MS; schedule(TAB_MS); }, ms);
+      }
+      function stopAuto() { auto = false; clearTimeout(tTimer); tablist.classList.remove('fx-auto'); }
+      tablist.addEventListener('click', function (e) { if (e.isTrusted) stopAuto(); });
+      tablist.addEventListener('keydown', function (e) {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        var t = tabs(), n = (current() + (e.key === 'ArrowRight' ? 1 : -1) + t.length) % t.length;
+        stopAuto(); t[n].click(); t[n].focus(); e.preventDefault();
+      });
+      var sys = $('#system');
+      [tablist, $('.sys-panel')].forEach(function (zone) {
+        if (!zone) return;
+        zone.addEventListener('pointerenter', function () { if (!auto || paused) return; paused = true; tablist.classList.add('fx-paused'); clearTimeout(tTimer); remaining -= Date.now() - startedAt; });
+        zone.addEventListener('pointerleave', function (e) { if (!auto || !paused) return; if (e.relatedTarget && (tablist.contains(e.relatedTarget) || ($('.sys-panel') || tablist).contains(e.relatedTarget))) return; paused = false; tablist.classList.remove('fx-paused'); schedule(Math.max(400, remaining)); });
+      });
+      onView(sys, function (vis) {
+        visible = vis;
+        if (vis && auto) { tablist.classList.add('fx-auto'); schedule(TAB_MS); } else clearTimeout(tTimer);
+      }, { threshold: 0.35 });
+    }
+
+
+
+    /* ---------- interview contrast, week calendar, pipeline ---------- */
+    $$('.iv,.pl-funnel,.wk-grid').forEach(function (el) { once(el, function (t) {
+      t.classList.add('fx-in');
+      if (t.classList.contains('wk-grid')) $$('.wk-ev', t).forEach(function (e, k) { e.style.transitionDelay = reduce ? '0ms' : (k * 35) + 'ms'; setTimeout(function () { e.style.transitionDelay = ''; }, 2000); });
+    }, { threshold: 0.2 }); });
+    var wk = $('.wk-grid');
+    if (wk) {
+      var days = $$('.wk-day', wk), di = 0, wkHold = false, wkTimer;
+      wk.addEventListener('pointerenter', function () { wkHold = true; });
+      wk.addEventListener('pointerleave', function () { wkHold = false; });
+      if (!reduce) onView(wk, function (vis) {
+        clearInterval(wkTimer);
+        if (vis) wkTimer = setInterval(function () { if (wkHold) return; days.forEach(function (d, k) { d.classList.toggle('is-now', k === di); }); di = (di + 1) % days.length; }, 1300);
+      });
+      var legend = $$('.wk-legend button');
+      var setFilter = function (ev) {
+        legend.forEach(function (b) { var on = b.getAttribute('data-ev') === ev; b.classList.toggle('is-on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+        wk.classList.toggle('is-filter', !!ev);
+        $$('.wk-ev', wk).forEach(function (e) { e.classList.toggle('is-match', !!ev && e.classList.contains(ev)); });
+      };
+      var pinned = null;
+      legend.forEach(function (b) {
+        b.setAttribute('aria-pressed', 'false');
+        b.addEventListener('pointerenter', function () { if (!pinned) setFilter(b.getAttribute('data-ev')); });
+        b.addEventListener('pointerleave', function () { if (!pinned) setFilter(null); });
+        b.addEventListener('focus', function () { if (!pinned) setFilter(b.getAttribute('data-ev')); });
+        b.addEventListener('blur', function () { if (!pinned) setFilter(null); });
+        b.addEventListener('click', function () { var ev = b.getAttribute('data-ev'); pinned = pinned === ev ? null : ev; setFilter(pinned); });
+      });
+    }
+    var hp = $$('.hero-proof .hp-slide');
+    if (hp.length > 1 && !reduce) {
+      var hpi = 0, hpHold = false, hpBox = $('.hero-proof');
+      hpBox.addEventListener('pointerenter', function () { hpHold = true; }); hpBox.addEventListener('pointerleave', function () { hpHold = false; });
+      setInterval(function () {
+        if (hpHold || document.hidden) return;
+        hpi = (hpi + 1) % hp.length;
+        hp.forEach(function (x, k) { x.classList.toggle('is-on', k === hpi); if (k === hpi) x.removeAttribute('aria-hidden'); else x.setAttribute('aria-hidden', 'true'); });
+      }, 4500);
+    }
+    /* ---------- cal.com inline booking, loaded when the booking section nears view ---------- */
+    var calBox = $('#cal-inline');
+    if (calBox) {
+      once(calBox, function () {
+        (function (C, A, L) { var p = function (a, ar) { a.q.push(ar); }; var d = C.document; C.Cal = C.Cal || function () { var cal = C.Cal; var ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement('script')).src = A; cal.loaded = true; } if (ar[0] === L) { var api = function () { p(api, arguments); }; var namespace = ar[1]; api.q = api.q || []; if (typeof namespace === 'string') { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ['initNamespace', namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, 'https://app.cal.com/embed/embed.js', 'init');
+        var dark = !document.querySelector('.t-light');
+        Cal('init', 'teardown', { origin: 'https://cal.com' });
+        Cal.ns.teardown('inline', { elementOrSelector: '#cal-inline', calLink: 'founderbrand/strategy-call', config: { layout: 'month_view', theme: dark ? 'dark' : 'light' } });
+        Cal.ns.teardown('ui', { theme: dark ? 'dark' : 'light', cssVarsPerTheme: { dark: { 'cal-brand': '#C8F560' }, light: { 'cal-brand': '#0A0A0A' } }, hideEventTypeDetails: true, layout: 'month_view' });
+        Cal.ns.teardown('on', { action: 'bookingSuccessful', callback: function () { window.track && window.track('book_call_booked', { where: 'inline' }); } });
+      }, { rootMargin: '600px 0px', threshold: 0 });
+    }
+    /* ---------- pricing slider fill + number pop ---------- */
+    var range = $('.fx-range');
+    if (range) {
+      var fill = function () { var p = (range.value - range.min) / (range.max - range.min) * 100; range.style.setProperty('--p', p + '%'); };
+      fill();
+      range.addEventListener('input', function () {
+        fill();
+        var n = $('.roi-num'); if (n && !reduce) { n.classList.remove('fx-pop'); void n.offsetWidth; n.classList.add('fx-pop'); }
+      });
+    }
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+
 </body>
 </html>
