@@ -1,0 +1,699 @@
+{
+ "first": "Vardan",
+ "full": "Vardan Karapetyan",
+ "initials": "VK",
+ "pron": "he",
+ "obj": "him",
+ "date": "December 12, 2026",
+ "dateShort": "DEC 12 2026",
+ "bannerWord": "VOGIS",
+ "footBrands": "VOGIS Gin, Forbes, Beverage Testing Institute, Global Gin Masters, The Spirits Business, SIMEI, Instagram",
+ "particles": [
+  "1986",
+  "7",
+  "25K",
+  "5",
+  "6,387",
+  "VOGIS"
+ ],
+ "profile": {
+  "headline": "Co-Founder & CEO, VOGIS Gin | Armenia’s first premium gin, 7 international awards | Helping distributors grow with a gin their market hasn’t seen",
+  "sub": "Vogis Gin · Yerevan, Armenia",
+  "followers": 6387,
+  "connections": "500+ connections",
+  "buttons": [
+   "Follow",
+   "Message"
+  ],
+  "about": "Crafting, Distilling Heritage | Co-Founder & CEO of Armenia’s First Premium Gin. Welcome to my world of exquisite craftsmanship and timeless tradition…",
+  "featured": [
+   [
+    "Post",
+    "Forbes doesn’t write about you by accident… (21 reactions)"
+   ],
+   [
+    "Post",
+    "A New Language of Luxury, Z&A Stores photoshoot (41 reactions)"
+   ],
+   [
+    "Post",
+    "GOLD again at the Global Gin Masters 2025 (45 reactions)"
+   ]
+  ],
+  "services": [],
+  "activity": "Poll in Wine and Spirits group · Poll in Spirits & Liquors group · Poll in Wine and Spirits group…"
+ },
+ "hero": {
+  "lede": "You asked for an honest audit. We went through your profile, your last 15 posts and polls, your Featured section and your experience. Then we turned it into something you can click through instead of read.",
+  "stats": [
+   [
+    6387,
+    "followers"
+   ],
+   [
+    15,
+    "posts and polls in 3 weeks"
+   ],
+   [
+    5,
+    "median reactions a post"
+   ]
+  ]
+ },
+ "flags": [
+  {
+   "sec": "hl",
+   "step": "Reading your headline",
+   "html": "Your headline names your buyer. <b>That's rare.</b> We'd only sharpen it."
+  },
+  {
+   "sec": "ab",
+   "step": "Reading About",
+   "html": "About opens with <b>\"Welcome to my world\"</b>. None of your numbers are in it."
+  },
+  {
+   "sec": "ft",
+   "step": "Checking Featured",
+   "html": "<b>5 Featured posts</b>, and no way for an importer to ask for samples."
+  },
+  {
+   "sec": "ac",
+   "step": "Scanning activity",
+   "html": "<b>6 of your last 15</b> are group polls. Together they got 2 reactions."
+  }
+ ],
+ "marquee": [
+  "6,387 people follow you",
+  "your stories get 30 to 44 reactions",
+  "your group polls get 0"
+ ],
+ "ten": {
+  "intro": "An importer in Germany, a distributor you met at SIMEI, a bar group buyer. Press start and watch where their eyes actually go on your profile.",
+  "steps": [
+   [
+    0,
+    "hl",
+    0.3,
+    0.42,
+    "Lands on your headline. Gin, Armenia, distributors. Clear.",
+    true
+   ],
+   [
+    1.6,
+    "hl",
+    0.7,
+    0.5,
+    "Sees 7 international awards. Good sign.",
+    true
+   ],
+   [
+    3.2,
+    "ab",
+    0.4,
+    0.45,
+    "Opens About. \"Welcome to my world of exquisite craftsmanship.\"",
+    false
+   ],
+   [
+    4.8,
+    "ab",
+    0.6,
+    0.6,
+    "Looks for volumes and markets. Finds a single gold medal and a list.",
+    false
+   ],
+   [
+    6.4,
+    "ft",
+    0.2,
+    0.5,
+    "Featured: Forbes, a fashion shoot, a medal. Nice, but no next step.",
+    false
+   ],
+   [
+    8,
+    "ac",
+    0.4,
+    0.5,
+    "Activity is group polls with no reactions. Leaves without messaging.",
+    false
+   ]
+  ],
+  "lights": [
+   "g",
+   "r",
+   "r"
+  ]
+ },
+ "visitors": {
+  "intro": "Pick one. The parts of your profile they care about stay lit and everything else fades, so you can see exactly what each one gets from you.",
+  "list": {
+   "importer": {
+    "n": "Importer in a new market",
+    "lit": [
+     "h1",
+     "h2",
+     "stats",
+     "f0",
+     "f2"
+    ],
+    "m": 55,
+    "v": "\"Awards, Forbes, good. What do they sell and how do I order?\"",
+    "s": "Importers check proof first and volumes second. Your 25,000 bottles and 5 markets only live in a birthday post, and nothing on the profile says how to ask for samples or a price list."
+   },
+   "dist": {
+    "n": "Distributor you met at a show",
+    "lit": [
+     "h0",
+     "h2",
+     "sub",
+     "ac"
+    ],
+    "m": 48,
+    "v": "\"I remember him from Milan. Is this brand moving?\"",
+    "s": "They come back after a trade show to check you're serious. Your Milan and SIMEI posts answer that well. Then they hit 6 group polls with no reactions in a row, which reads like a quiet page."
+   },
+   "bar": {
+    "n": "Bar group buyer",
+    "lit": [
+     "h1",
+     "ab",
+     "f1"
+    ],
+    "m": 40,
+    "v": "\"Premium gin from Armenia. What serves does it do?\"",
+    "s": "Your own poll says bartenders sell a new gin, 77% of 40 votes. But the profile has no serves, no bar names and no reorder story, so the person who sells your gin has least to go on."
+   },
+   "press": {
+    "n": "Drinks journalist",
+    "lit": [
+     "h1",
+     "f0",
+     "f2",
+     "ab"
+    ],
+    "m": 62,
+    "v": "\"A 1986 family recipe and back to back golds. There's a story here.\"",
+    "s": "Your grandfather's recipe, the 2 golds and the Forbes piece are a ready story. It's spread across Featured and old posts instead of told once, plainly, in About."
+   }
+  }
+ },
+ "score": {
+  "total": 58,
+  "dials": [
+   [
+    "Clarity",
+    64,
+    "Your headline names the buyer. About drifts into luxury talk and branding services."
+   ],
+   [
+    "Proof",
+    60,
+    "7 medals, Forbes, 25,000 bottles, 5 markets. Strong, but only the medals are on the profile."
+   ],
+   [
+    "Next step",
+    34,
+    "No line telling an importer what to do. \"Always seeking collaboration\" isn't an ask."
+   ],
+   [
+    "Content fit",
+    54,
+    "Your stories land with buyers. 6 of 15 recent items are group polls that barely reach anyone."
+   ],
+   [
+    "Consistency",
+    78,
+    "15 posts and polls in 3 weeks, from a trade show floor. That's rare."
+   ]
+  ]
+ },
+ "xray": {
+  "hl": {
+   "t": "Headline",
+   "k": [
+    "Seen first",
+    "Shows in every comment"
+   ],
+   "r": "Co-Founder & CEO, VOGIS Gin | Armenia’s first premium gin, 7 international awards | Helping distributors grow with a gin their market hasn’t seen",
+   "c": "Already better than most founders: it says who you help. It says awards where medals is the word buyers trust, and it leaves out the 5 markets you're already in.",
+   "n": "Cofounder and CEO, VOGIS Gin | Armenia’s first premium gin, in 5 markets with 7 international medals | For importers and distributors who want a gin their market hasn’t seen yet"
+  },
+  "ab": {
+   "t": "About",
+   "k": [
+    "Read by importers",
+    "Read by press"
+   ],
+   "r": "Crafting, Distilling Heritage… Welcome to my world of exquisite craftsmanship and timeless tradition… Gold Medal Winner… Business Beyond Spirits, offering branding, strategic partnerships…",
+   "c": "The first 3 lines are all most people see, and yours are a welcome line. Your best facts (1986, 20 cases, 25,000 bottles, 5 markets) aren't in it at all, and \"branding services\" makes buyers wonder what you sell.",
+   "n": "My grandfather wrote a gin recipe in 1986. In December 2021 I sold the first 20 cases of it to a liquor store chain in Armenia, and the next morning I was walking from bar to bar with 3 bottles in my hands.\n\nThat gin is VOGIS, Armenia’s first premium gin, made with juniper from the Armenian Highlands. In 2022 we sold 2,000 bottles. This year we passed 25,000. You can find us in Armenia, Italy, Cyprus, the USA and Nigeria, and we have 7 international medals, including Gold at the Global Gin Masters 2025.\n\nBefore Vogis I spent 7 years as a senior food technologist, and I hold a PhD in Food Technology, so I care a lot about what’s actually in the glass.\n\nIf you import or distribute spirits and want a gin your market hasn’t seen yet, message me. I’ll send you our numbers and we can talk about samples."
+  },
+  "ft": {
+   "t": "Featured",
+   "k": [
+    "Your shop window"
+   ],
+   "r": "1. Forbes, BTI article (21 reactions)  2. Z&A Stores photoshoot (41)  3. Gold, Global Gin Masters 2025 (45)  4. BCB Berlin 2025 (36)  5. Night shifts to a gin brand (77)",
+   "c": "Good proof, all of it pointing back at you. Nothing pointing an importer forward. Your best post, the 5 year story with 44 reactions, isn't here.",
+   "n": "1. For importers: one page with markets, volumes, medals and how to order samples\n2. The 5 years post: 20 cases to 25,000 bottles\n3. Forbes and the Global Gin Masters gold\n4. The Milan bartender post"
+  },
+  "ac": {
+   "t": "Activity",
+   "k": [
+    "Checked after every meeting"
+   ],
+   "r": "Poll in Wine and Spirits · Poll in Spirits & Liquors · Poll in Wine and Spirits…",
+   "c": "Polls inside groups reach the group, not your followers, and they show on your page with no reactions. 6 of your last 15 items are these.",
+   "n": "Run 1 poll a month on your own profile, then post the results as a story. Your 109 people post shows how."
+  }
+ },
+ "ba": {
+  "beforeHead": "Co-Founder & CEO, VOGIS Gin | Armenia’s first premium gin, 7 international awards | Helping distributors grow with a gin their market hasn’t seen",
+  "beforeBody": "Crafting, Distilling Heritage | Co-Founder & CEO of Armenia’s First Premium Gin. Welcome to my world of exquisite craftsmanship and timeless tradition…",
+  "afterHead": "Cofounder and CEO, VOGIS Gin | Armenia’s first premium gin, in 5 markets with 7 international medals | For importers and distributors who want a gin their market hasn’t seen yet",
+  "afterBody": "My grandfather wrote a gin recipe in 1986. In December 2021 I sold the first 20 cases of it to a liquor store chain in Armenia, and the next morning I was walking from bar to bar with 3 bottles in my hands."
+ },
+ "posts": {
+  "types": {
+   "pe": [
+    "pe",
+    "Stories from the road"
+   ],
+   "pa": [
+    "pa",
+    "Data, topic and promo posts"
+   ],
+   "jo": [
+    "jo",
+    "Polls in groups"
+   ]
+  },
+  "median": [
+   5,
+   1
+  ],
+  "benchTitle": "Your stories average 37 reactions. Your group polls average less than 1, in the same 3 weeks.",
+  "list": [
+   [
+    "pa",
+    "\"Importers ask me for our presentation. Then they open our Instagram.\"",
+    16,
+    2,
+    "Smart idea. The ask sends buyers off LinkedIn, so LinkedIn shows it to fewer."
+   ],
+   [
+    "pe",
+    "Five years ago today: the first 20 cases",
+    44,
+    3,
+    "Your best post. Every number a buyer wants is in it. Pin it."
+   ],
+   [
+    "jo",
+    "Poll: EU bonded warehouse stock, 25 day delivery",
+    0,
+    0,
+    "A real question importers argue about. Ask it on your own profile."
+   ],
+   [
+    "pa",
+    "Armenian inventors behind everyday tools",
+    8,
+    0,
+    "Nice read, but nothing in it for an importer, and the bold letters read as AI."
+   ],
+   [
+    "jo",
+    "Poll: where spirits growth is happening",
+    0,
+    0,
+    "14 votes, 0 reactions. The group got it, your followers didn't."
+   ],
+   [
+    "jo",
+    "Poll: what's killing velocity for mid sized brands",
+    1,
+    5,
+    "Your best poll. The topic buyers care about most."
+   ],
+   [
+    "pe",
+    "A cigar evening in Yerevan, Vogis in the glass",
+    30,
+    3,
+    "A real room, real people. These land every time."
+   ],
+   [
+    "pa",
+    "33 importers on what makes them reply",
+    4,
+    0,
+    "Great finding, 4 lines. It needed a hook and a story."
+   ],
+   [
+    "pa",
+    "\"Only 2% said awards.\" 46 people on premium price",
+    5,
+    0,
+    "Your strongest data, told too fast. We rewrote it below."
+   ],
+   [
+    "pa",
+    "109 people on gin from a country not known for it",
+    8,
+    3,
+    "The answer every importer wants. The opening hid it."
+   ],
+   [
+    "jo",
+    "Poll: gift box or plain bottle in December",
+    0,
+    1,
+    "39 votes in a group. Nobody outside it saw them."
+   ],
+   [
+    "jo",
+    "Poll: hardest part of bringing in a new gin",
+    0,
+    0,
+    "45% said proving it will sell. That's a whole post."
+   ],
+   [
+    "pe",
+    "Milan: the hotel bartender already knew us",
+    43,
+    6,
+    "Your top post by comments. Proof told as a moment."
+   ],
+   [
+    "pe",
+    "Day one at SIMEI, meet me between the halls",
+    32,
+    0,
+    "Clear ask, real event. The only post people reposted."
+   ],
+   [
+    "jo",
+    "Poll: bartender or shelf, who sells a new gin",
+    1,
+    3,
+    "77% said bartenders. Your profile should show bars."
+   ]
+  ]
+ },
+ "hook": {
+  "intro": "Same post, same facts. One is how you opened it 2 weeks ago. The other is how we'd open it. Everything above the dashed line is all people see before \"see more\".",
+  "a": "I asked 109 people in the drinks trade if they'd list a gin from a country not known for gin. 66% said yes, that's the appeal.",
+  "b": "I make gin in Armenia, a country nobody thinks of for gin. So I asked 109 people in the drinks trade if they'd list one from a country like mine. I was ready for the answer to hurt, and it didn't:",
+  "why": "B is ours. A gives away the answer in the first line, so there's no reason to click. B starts with you and Armenia, names the fear every new brand has and stops right before the answer, so the click comes."
+ },
+ "rewrite": {
+  "title": "Your data posts can land <em>like your stories.</em>",
+  "intro": "Your \"Only 2% said awards\" post got 5 reactions. Here's the same finding, same numbers, written the way your Milan post sounds.",
+  "oldLabel": "Yours · 5 reactions · 0 comments",
+  "old": "Only 2% said awards.\n\nI asked 46 people in a spirits group what justifies a premium price for a gin. 76% said the liquid in the glass. 10% said the story and origin, and another 10% said the bottle and design.\n\nWe have 7 international medals, so I read that twice.\n\nI think medals can get a bottle noticed. Whether someone buys a second one is down to what's in the glass.",
+  "new": "We have 7 international medals for our gin. Then I asked 46 people in a spirits group what justifies a premium price, and only 2% said awards. I read it twice, because it changes how a brand like mine should pitch:\n\n76% said the liquid in the glass. 10% said the story and origin. Another 10% said the bottle and design.\n\nLook, medals still matter. They get a bottle picked up off the shelf, and they get an importer to open your email.\n\nBut nobody reorders a pallet because of a medal. They reorder because the bars keep asking for it.\n\nSo if I had one meeting with a new importer tomorrow, I’d pour the gin before I showed a single award.\n\nImporters and distributors, be honest: what made you reorder the last brand you took on?",
+  "why": "The hook puts your medals and the 2% side by side, the middle says what it means for buyers, and the close asks importers a question only they can answer."
+ },
+ "fixes": [
+  [
+   9,
+   "Put an importer page in Featured slot 1",
+   "30 minutes",
+   "Biggest jump in Next step",
+   [
+    "One page: markets, volumes, medals, how to order samples.",
+    "Pin it first, above Forbes.",
+    "Move the 5 years post into slot 2.",
+    "Say \"message me for samples\" at the end of About."
+   ]
+  ],
+  [
+   7,
+   "Rewrite About with your real numbers",
+   "20 minutes",
+   "Lifts Clarity and Proof",
+   [
+    "Open on 1986 and the first 20 cases.",
+    "Add 2,000 bottles, 25,000 bottles and the 5 markets.",
+    "Drop \"Business Beyond Spirits\" and the branding services line.",
+    "Use ours from the X ray, or write your own."
+   ]
+  ],
+  [
+   6,
+   "Move polls to your own profile",
+   "Every week",
+   "Lifts Content fit",
+   [
+    "1 poll a month on your profile, not in groups.",
+    "Post every result as a story, like your 109 people post.",
+    "Open on you, close on a question to importers.",
+    "Drop the bold unicode letters."
+   ]
+  ]
+ ],
+ "engine": {
+  "label": "The weekly interview",
+  "navLabel": "Weekly interview",
+  "title": "One conversation should become <em>a whole week.</em>",
+  "intro": "You already come back from every trade show with a phone full of notes. Give us 45 minutes a week talking through them and this is what comes out. Tap the interview.",
+  "core": "Your weekly interview",
+  "coreSub": "45 minutes",
+  "unit": "Interviews",
+  "assets": [
+   [
+    "Full interview",
+    "45 minutes"
+   ],
+   [
+    "Clip 1",
+    "LinkedIn video"
+   ],
+   [
+    "Clip 2",
+    "LinkedIn video"
+   ],
+   [
+    "Clip 3",
+    "LinkedIn video"
+   ],
+   [
+    "Post",
+    "A story from the road"
+   ],
+   [
+    "Post",
+    "What importers told you"
+   ],
+   [
+    "Post",
+    "A number that surprises"
+   ],
+   [
+    "Post",
+    "Vogis on a bar counter"
+   ],
+   [
+    "Report",
+    "Importers it brought in"
+   ]
+  ],
+  "perUnit": [
+   9,
+   3,
+   1
+  ],
+  "thirdLabel": "weekly reports on the importers and distributors it brought in",
+  "basis": "1 interview, 3 clips, 4 posts and 1 report per week."
+ },
+ "offer": {
+  "title": "You've got the fixes. Here's <em>how we can help.</em>",
+  "lede": "If you'd rather spend your week with importers than writing posts.",
+  "value": {
+   "diy": [
+    [
+     "Dream outcome: importers messaging you first",
+     50
+    ],
+    [
+     "Likelihood you keep it up every week",
+     40
+    ],
+    [
+     "Your time each week",
+     80
+    ],
+    [
+     "Effort and stress",
+     75
+    ]
+   ],
+   "fp": [
+    [
+     "Dream outcome: importers messaging you first",
+     88
+    ],
+    [
+     "Likelihood you keep it up every week",
+     90
+    ],
+    [
+     "Your time each week",
+     15
+    ],
+    [
+     "Effort and stress",
+     20
+    ]
+   ]
+  },
+  "plans": [
+   {
+    "rec": true,
+    "kind": "Done for you · monthly",
+    "name": "Founder Authority",
+    "pitch": "You talk to us for one hour a week. We turn it into a LinkedIn that brings importers and distributors to you.",
+    "items": [
+     "Profile rewrite, live in week 1",
+     "A weekly podcast style interview: 45 minutes, plus 15 of approvals",
+     "4 posts and 3 short clips a week, in your voice",
+     "Daily comment engine on 20 to 25 importers, distributors and bar groups",
+     "A weekly report on the conversations it started"
+    ],
+    "guarantees": [
+     [
+      "Voice guarantee",
+      "If the first batch doesn't sound like you after one round of edits, you walk away and owe nothing for month one."
+     ]
+    ],
+    "pick": "Done for you: one hour a week, we run the rest",
+    "cta": "I want it done for me"
+   }
+  ],
+  "priceNote": "Exact pricing on the call, once we've seen your numbers. It starts with one hour of your week.",
+  "receipt": {
+   "title": "Founder Authority, line by line",
+   "lines": [
+    [
+     "Podcast style interview with you",
+     "1 a week"
+    ],
+    [
+     "Posts written in your voice, approved by you",
+     "4 a week"
+    ],
+    [
+     "Short video clips from the interview",
+     "3 a week"
+    ],
+    [
+     "Comments drafted on importers' and distributors' posts",
+     "every day"
+    ],
+    [
+     "Report on the conversations it started",
+     "every Friday"
+    ]
+   ],
+   "bonuses": [
+    [
+     "Profile rewrite, live in week 1",
+     "<h3>Profile rewrite, live in week 1</h3><p>Headline, About and Featured from the X ray, written and put live after you approve them.</p>"
+    ],
+    [
+     "Daily comment engine",
+     "<h3>Daily comment engine</h3><p>Every day, a list of 20 to 25 importers, distributors and bar groups to comment on, with the comments already drafted.</p>"
+    ]
+   ],
+   "totals": [
+    [
+     "Your time",
+     "1 hour a week"
+    ],
+    [
+     "Approvals",
+     "nothing goes live without you"
+    ],
+    [
+     "Investment",
+     "one monthly fee"
+    ]
+   ]
+  }
+ },
+ "book": {
+  "cal": "creator-strategy-call",
+  "lede": "6 quick questions, then pick a time. We'll go through every fix with you and whether working together makes sense. If it doesn't, you keep everything on this page.",
+  "questions": [
+   [
+    "interest",
+    "Which sounds closest to what you want?",
+    "No wrong answer. It just helps us prep.",
+    [
+     "Done for you: one hour a week, we run the rest",
+     "I'd rather make the fixes myself first",
+     "Not sure yet, show me"
+    ],
+    "Interested in"
+   ],
+   [
+    "pipeline",
+    "How many importers or distributors are you talking to right now?",
+    "",
+    [
+     "None yet",
+     "1 to 3",
+     "4 to 10",
+     "More than 10"
+    ],
+    "Importers in conversation"
+   ],
+   [
+    "hours",
+    "How many hours a week go into LinkedIn right now?",
+    "",
+    [
+     "Under 2",
+     "2 to 5",
+     "5 to 10",
+     "10+"
+    ],
+    "Hours a week on LinkedIn"
+   ],
+   [
+    "win",
+    "If the next 90 days went perfectly, what would you be seeing?",
+    "A new market signed, importers asking for samples, time back. Anything.",
+    null,
+    "90 day win"
+   ],
+   [
+    "budget",
+    "What monthly budget have you set aside for growing on LinkedIn?",
+    "So we only show you what fits.",
+    [
+     "Under $1,000",
+     "$1,000 to $2,500",
+     "$2,500 to $5,000",
+     "$5,000+"
+    ],
+    "Budget"
+   ],
+   [
+    "start",
+    "If it makes sense, when would you want to start?",
+    "",
+    [
+     "Right away",
+     "Within 30 days",
+     "In 1 to 3 months",
+     "Just exploring for now"
+    ],
+    "Start"
+   ]
+  ]
+ },
+ "sources": []
+}

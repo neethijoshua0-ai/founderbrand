@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vardan, your LinkedIn audit · Founder Pen</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Your free interactive LinkedIn audit, from Founder Pen.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vardan, here's what a stranger sees in 10 seconds.">
+<meta property="og:description" content="Your free interactive LinkedIn audit, from Founder Pen.">
+<meta property="og:url" content="https://thefounderpen.com/audit/vardan/">
+<meta property="og:image" content="https://thefounderpen.com/audit/vardan/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F6F2EA;--card:#FFFDF8;--ink:#16130F;--soft:#5B554B;--mute:#8C8578;--line:#E3DBCB;--sun:#FF5B1F;--sun2:#FFB089;--li:#0A66C2;--good:#1E9A5A;--bad:#E0442B;--amb:#E39A12;--disp:'Newsreader',Georgia,serif;--body:'Geist',system-ui,-apple-system,sans-serif;--mono:'Geist Mono',ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.cur,body.cur a,body.cur button{cursor:none}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+#bg{position:fixed;inset:0;z-index:0;pointer-events:none}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+main,nav,footer{position:relative;z-index:2}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+h1,h2,h3{font-family:var(--disp);font-weight:400;letter-spacing:-.02em;line-height:1.02}
+h2{font-size:clamp(38px,5.4vw,72px)}
+h2 em,h1 em{font-style:italic;color:var(--sun)}
+.lede{font-size:20px;color:var(--soft);max-width:640px}
+section{padding:120px 0 40px;position:relative}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+.sec-head .lede{max-width:460px;font-size:18px}
+.tag{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-bottom:18px}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--sun);display:inline-block;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,91,31,.5)}50%{box-shadow:0 0 0 7px rgba(255,91,31,0)}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:34px;position:relative;overflow:hidden}
+.panel.spot::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(255,91,31,.07),transparent 60%);pointer-events:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--ink);color:var(--paper);font-weight:500;font-size:16px;text-decoration:none;transition:transform .25s,background .25s;will-change:transform}
+.btn.sun{background:var(--sun);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn:hover{background:var(--sun);color:#fff}
+.btn.sun:hover{background:var(--ink)}
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,box-shadow .3s}
+.nav.s{background:rgba(246,242,234,.86);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:17px}
+.logo span{font-weight:400;color:var(--mute)}
+.nib{width:15px;height:24px;fill:currentColor}
+.nav .right{display:flex;align-items:center;gap:26px}
+.nav .l{text-decoration:none;font-size:15px;color:var(--soft)}
+.nav .l:hover{color:var(--ink)}
+/* cursor */
+#cur{position:fixed;left:0;top:0;width:12px;height:12px;border-radius:50%;background:var(--sun);z-index:100;pointer-events:none;transform:translate(-50%,-50%);transition:width .25s,height .25s,background .25s;mix-blend-mode:multiply;display:none}
+#cur.big{width:64px;height:64px;background:rgba(255,91,31,.18)}
+#cur span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);opacity:0;transition:opacity .2s}
+#cur.big span{opacity:1}
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.split .w{display:inline-block;overflow:hidden;vertical-align:top}
+.split .w>span{display:inline-block;transform:translateY(105%);transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.split.in .w>span{transform:none}
+/* hero */
+.hero{padding:130px 0 60px;min-height:100vh}
+.hero-grid{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(46px,6.6vw,96px);margin:6px 0 24px}
+.hero .lede{margin-bottom:34px}
+.hero .meta{display:flex;gap:26px;margin-top:38px;flex-wrap:wrap}
+.hero .meta div{border-left:1px solid var(--line);padding-left:14px}
+.hero .meta b{display:block;font-family:var(--disp);font-size:34px;font-weight:400;line-height:1}
+.hero .meta small{color:var(--mute);font-size:13px}
+/* linkedin mock */
+.li{background:#fff;border:1px solid #DDD6C8;border-radius:18px;overflow:hidden;position:relative;font-family:-apple-system,system-ui,'Segoe UI',Roboto,sans-serif;color:#191919;box-shadow:0 30px 80px -40px rgba(30,20,10,.35)}
+.li .ban{height:92px;background:linear-gradient(120deg,#2B2622,#5a4a3e 60%,#a16a47);position:relative}
+.li .ban::after{content:var(--w,"");position:absolute;right:18px;bottom:8px;font-family:var(--disp);font-style:italic;color:rgba(255,255,255,.18);font-size:46px;letter-spacing:-.02em}
+.li .av{width:84px;height:84px;border-radius:50%;border:4px solid #fff;background:linear-gradient(135deg,#f0c7a8,#c98a64);position:absolute;left:20px;top:46px;display:flex;align-items:center;justify-content:center;font-family:var(--disp);font-size:30px;color:#fff}
+.li .bd{padding:46px 20px 16px}
+.li .nm{font-size:19px;font-weight:600}
+.li .hl{font-size:13.5px;line-height:1.4;color:#333;margin:4px 0 6px}
+.li .sub{font-size:12.5px;color:#666}
+.li .stats{font-size:12.5px;color:var(--li);font-weight:600;margin:6px 0 10px}
+.li .acts{display:flex;gap:8px;margin-bottom:6px}
+.li .acts span{font-size:12.5px;font-weight:600;border-radius:999px;padding:5px 12px;border:1px solid var(--li);color:var(--li)}
+.li .acts span:first-child{background:var(--li);color:#fff}
+.li .blk{border-top:1px solid #eee;padding:12px 20px}
+.li .blk h5{font-size:14px;font-weight:600;margin-bottom:6px}
+.li .blk p{font-size:12.5px;color:#444;line-height:1.45}
+.li .feat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.li .feat div{border:1px solid #e6e6e6;border-radius:8px;padding:8px;font-size:11px;line-height:1.35;color:#444;min-height:62px}
+.li .feat div b{display:block;font-size:9.5px;color:#888;font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-bottom:3px}
+.li .svc{display:flex;flex-wrap:wrap;gap:5px}
+.li .svc span{font-size:10.5px;background:#f3f3f3;border-radius:999px;padding:3px 8px;color:#555}
+.li [data-z]{position:relative;transition:filter .5s,opacity .5s,background .4s}
+.li.blur [data-z]{filter:blur(3px);opacity:.35}
+.li.blur [data-z].lit{filter:none;opacity:1;background:rgba(255,91,31,.08)}
+.flag{position:absolute;z-index:5;background:var(--ink);color:#fff;font-family:var(--body);font-size:12px;line-height:1.3;padding:7px 10px;border-radius:10px;max-width:210px;opacity:0;transform:scale(.8) translateY(6px);transition:all .45s cubic-bezier(.2,.9,.3,1.3);pointer-events:none;box-shadow:0 10px 30px -10px rgba(0,0,0,.4)}
+.flag.on{opacity:1;transform:none}
+.flag::before{content:"";position:absolute;left:12px;top:-5px;width:10px;height:10px;background:inherit;transform:rotate(45deg)}
+.flag b{color:var(--sun2);font-weight:600}
+.scanline{position:absolute;left:0;right:0;height:70px;top:-80px;background:linear-gradient(180deg,transparent,rgba(255,91,31,.22),transparent);border-bottom:2px solid var(--sun);z-index:4;pointer-events:none;opacity:0}
+.hero-mock{position:relative;scroll-margin-top:84px}
+.runbar{display:flex;align-items:center;gap:14px;margin-top:18px}
+.prog{flex:1;height:6px;border-radius:9px;background:var(--line);overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--sun);border-radius:9px}
+.runbar .mono{min-width:120px;text-align:right}
+/* 10 second test */
+.ten{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.ten .li{max-width:520px}
+.eye{position:absolute;width:26px;height:26px;border-radius:50%;border:2px solid var(--sun);background:rgba(255,91,31,.15);z-index:6;transform:translate(-50%,-50%);left:50%;top:20%;opacity:0;transition:left .7s cubic-bezier(.5,0,.3,1),top .7s cubic-bezier(.5,0,.3,1),opacity .3s}
+.trail{position:absolute;inset:0;z-index:5;pointer-events:none}
+.timer{font-family:var(--disp);font-size:120px;line-height:.9;letter-spacing:-.04em}
+.timer small{font-size:30px;color:var(--mute)}
+.log{margin:20px 0 26px;min-height:150px}
+.log div{display:flex;gap:10px;align-items:baseline;font-size:15.5px;padding:6px 0;border-bottom:1px dashed var(--line);opacity:0;transform:translateX(-10px);transition:all .4s}
+.log div.on{opacity:1;transform:none}
+.log .t{font-family:var(--mono);font-size:12px;color:var(--mute);min-width:40px}
+.log .ok{color:var(--good)}.log .no{color:var(--bad)}
+.lights{display:flex;gap:12px;flex-wrap:wrap}
+.light{flex:1;min-width:140px;border:1px solid var(--line);border-radius:18px;padding:14px 16px;background:var(--card);transition:all .5s}
+.light i{display:block;width:16px;height:16px;border-radius:50%;background:var(--line);margin-bottom:10px;transition:all .5s}
+.light b{display:block;font-weight:500;font-size:15px}
+.light small{color:var(--mute);font-size:13px}
+.light.r i{background:var(--bad);box-shadow:0 0 18px rgba(224,68,43,.7)}
+.light.a i{background:var(--amb);box-shadow:0 0 18px rgba(227,154,18,.7)}
+.light.g i{background:var(--good);box-shadow:0 0 18px rgba(30,154,90,.7)}
+/* buyer */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.chip{border:1px solid var(--ink);border-radius:999px;padding:10px 18px;font-size:15px;transition:all .25s}
+.chip.on,.chip:hover{background:var(--ink);color:var(--paper)}
+.buyer{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.verdict{font-family:var(--disp);font-size:30px;line-height:1.2;min-height:150px}
+.verdict small{display:block;font-family:var(--body);font-size:16px;color:var(--soft);margin-top:14px;line-height:1.55}
+.meter{margin-top:18px}
+.meter .bar{height:10px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:6px}
+.meter .bar i{display:block;height:100%;background:var(--sun);width:0;transition:width 1s cubic-bezier(.2,.7,.2,1)}
+/* score */
+.score{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+.ring{position:relative;width:min(360px,80vw);aspect-ratio:1;margin:0 auto}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:14}
+.ring .bgc{stroke:var(--line)}
+.ring .fg{stroke:var(--sun);stroke-linecap:round;transition:stroke-dashoffset 1.6s cubic-bezier(.2,.7,.2,1)}
+.ring .gh{stroke:var(--good);stroke-linecap:round;opacity:.35;transition:stroke-dashoffset 1s}
+.ring .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring .c b{font-family:var(--disp);font-size:110px;font-weight:400;line-height:.9;letter-spacing:-.04em}
+.ring .c small{color:var(--mute);font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.dials{display:grid;gap:14px}
+.dial{display:grid;grid-template-columns:150px 1fr 46px;gap:14px;align-items:center;cursor:default}
+.dial .lb{font-weight:500}
+.dial .bar{height:12px;border-radius:9px;background:var(--line);overflow:hidden;position:relative}
+.dial .bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:9px;background:var(--ink);transition:width 1.3s cubic-bezier(.2,.7,.2,1)}
+.dial .n{font-family:var(--mono);font-size:14px;text-align:right}
+.dial .why{grid-column:1/-1;font-size:14.5px;color:var(--soft);margin-top:-6px}
+/* xray */
+.xray{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.xray .li [data-x]{cursor:pointer;transition:background .25s,box-shadow .25s}
+.xray .li [data-x]:hover{background:rgba(255,91,31,.07)}
+.xray .li [data-x].sel{background:rgba(255,91,31,.1);box-shadow:inset 3px 0 0 var(--sun)}
+.xp{position:sticky;top:90px}
+.xp .k{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+.xp .k span{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:5px 10px;color:var(--soft)}
+.xp h3{font-size:34px;margin-bottom:16px}
+.xp .row{margin-bottom:16px}
+.xp .row .mono{display:block;margin-bottom:4px}
+.xp .row p{font-size:16px}
+.xp .new{background:#FFF4EC;border:1px solid #FFD7C0;border-radius:16px;padding:16px;font-size:15.5px;white-space:pre-line}
+.xp .new .mono{color:var(--sun);display:block;margin-bottom:6px}
+.hint{font-size:14px;color:var(--mute);margin-top:12px}
+/* before after */
+.ba{position:relative;display:grid;border-radius:22px;overflow:hidden;border:1px solid var(--line);user-select:none;-webkit-user-select:none;touch-action:pan-y;margin-top:30px;cursor:ew-resize}
+.ba .side{grid-area:1/1;padding:26px 30px;min-height:290px;min-width:0}
+.ba .bef{background:#fff}
+.ba .aft{position:relative;background:#FFF7F1;clip-path:inset(0 0 0 50%)}
+.ba .side .mono{margin-bottom:10px;display:block}
+.ba .side .hd{font-size:15px;font-weight:600;line-height:1.4;margin-bottom:12px;font-family:-apple-system,system-ui,sans-serif}
+.ba .side p{font-size:14px;color:#444;line-height:1.5;font-family:-apple-system,system-ui,sans-serif;white-space:pre-line}
+.ba .knob{position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:var(--sun);z-index:3;touch-action:none;outline:none}
+.ba .knob:focus-visible span{box-shadow:0 0 0 4px rgba(255,91,31,.3)}
+@media (max-width:640px){.ba .side{padding:22px 20px}}
+.ba .knob span{position:absolute;top:50%;left:50%;transform:translate(calc(-50% + var(--o,0px)),-50%);width:46px;height:46px;border-radius:50%;background:var(--sun);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 8px 24px -6px rgba(255,91,31,.6)}
+/* posts */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;transition:opacity .45s,transform .45s,filter .45s;cursor:pointer;position:relative}
+.pc:hover{transform:translateY(-4px)}
+.pc.off{opacity:.18;filter:grayscale(1);transform:scale(.97)}
+.pc .ty{display:inline-block;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px;margin-bottom:10px}
+.ty.pe{background:#FFE9DE;color:#B4400F}.ty.pa{background:#E6EEF8;color:#0A4F96}.ty.jo{background:#EEECE6;color:#5B554B}
+.pc p{font-size:14.5px;line-height:1.4;min-height:60px}
+.pc .dots{display:flex;flex-wrap:wrap;gap:3px;margin:12px 0 8px;min-height:22px}
+.pc .dots i{width:7px;height:7px;border-radius:50%;background:var(--li);opacity:.8}
+.pc .dots i.c{background:var(--sun);border-radius:2px}
+.pc .nums{font-family:var(--mono);font-size:12px;color:var(--soft)}
+.pc .note{font-size:13.5px;color:var(--soft);margin-top:10px;border-top:1px dashed var(--line);padding-top:10px;display:none}
+.pc.open .note{display:block}
+.avg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.avg .a{border:1px solid var(--line);border-radius:20px;padding:20px;background:var(--card)}
+.avg .a b{font-family:var(--disp);font-size:46px;font-weight:400;line-height:1}
+.avg .a .bar{height:8px;border-radius:9px;background:var(--line);margin:12px 0 6px;overflow:hidden}
+.avg .a .bar i{display:block;height:100%;width:0;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.legend{display:flex;gap:18px;font-size:13px;color:var(--soft);margin-top:14px;flex-wrap:wrap}
+.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--li);margin-right:6px}
+.legend i.c{background:var(--sun);border-radius:2px}
+/* bench */
+.bench{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}
+.bench .col{text-align:center}
+.bench .stack{height:220px;display:flex;align-items:flex-end;justify-content:center;gap:16px}
+.bench .stack div{width:64px;border-radius:12px 12px 4px 4px;position:relative;height:0;transition:height 1.4s cubic-bezier(.2,.7,.2,1)}
+.bench .stack div span{position:absolute;top:-28px;left:0;right:0;font-family:var(--mono);font-size:13px}
+/* hook test */
+.hooks{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.hook{border:1px solid var(--line);border-radius:22px;padding:24px;background:var(--card);text-align:left;transition:all .35s;font-size:16px;line-height:1.5;position:relative}
+.hook:hover{border-color:var(--ink)}
+.hook .mono{display:block;margin-bottom:10px}
+.hook .cut{border-top:2px dashed #ccc;margin-top:12px;padding-top:6px;font-family:var(--mono);font-size:11px;color:var(--mute)}
+.hook.win{border-color:var(--good);background:#F1FAF4}
+.hook.lose{opacity:.55}
+.reveal{margin-top:18px;font-size:16.5px;max-height:0;overflow:hidden;transition:max-height .7s}
+.reveal.on{max-height:420px}
+/* rewrite */
+.rw{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.rw .side{border-radius:22px;padding:24px;font-size:14.5px;line-height:1.5;white-space:pre-line;font-family:-apple-system,system-ui,sans-serif;min-height:440px}
+.rw .old{background:#fff;border:1px solid var(--line);color:#555;max-height:520px;overflow:auto}
+.rw .newp{background:#16130F;color:#F6F2EA}
+.rw .newp .caret{display:inline-block;width:2px;height:1em;background:var(--sun);vertical-align:-2px;animation:bl 1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+.rw .mono{display:block;margin-bottom:10px;white-space:normal}
+.rw .newp .mono{color:var(--sun2)}
+/* links */
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.lk{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;font-size:13px;transform:scale(.6);opacity:0;transition:all .45s cubic-bezier(.2,.9,.3,1.3)}
+.lk.on{transform:none;opacity:1}
+.lk b{font-weight:500}
+.lk small{font-family:var(--mono);color:var(--bad);font-size:11px}
+/* fixes */
+.fixes{display:grid;gap:16px}
+.fx{display:grid;grid-template-columns:60px 1fr auto;gap:22px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px;transition:all .4s}
+.fx.done{background:#F1FAF4;border-color:#BFE6CF}
+.fx .no{font-family:var(--disp);font-size:54px;line-height:.9;color:var(--sun)}
+.fx h3{font-size:30px;margin-bottom:8px}
+.fx .ie{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.fx .ie span{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:#F0EBE1;color:var(--soft)}
+.fx ol{padding-left:20px;font-size:15.5px;color:var(--soft)}
+.fx ol li{margin:5px 0}
+.fx .btns{display:flex;flex-direction:column;gap:10px}
+.fx .btns .btn{min-height:44px;font-size:14px;padding:0 18px}
+.live{position:sticky;top:84px;z-index:5;display:flex;align-items:center;gap:16px;background:var(--ink);color:var(--paper);border-radius:999px;padding:10px 12px 10px 22px;width:max-content;max-width:100%;margin:0 0 22px auto;box-shadow:0 12px 30px -14px rgba(0,0,0,.5)}
+.live b{font-family:var(--disp);font-size:30px;font-weight:400;line-height:1}
+.live .mono{color:#bbb}
+.live .pill{background:var(--sun);border-radius:999px;padding:6px 12px;font-size:13px}
+/* engine */
+.engine{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+.ep{position:relative;height:460px}
+.ep .core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:170px;height:170px;border-radius:50%;background:var(--ink);color:var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3;transition:transform .3s}
+.ep .core:hover{transform:translate(-50%,-50%) scale(1.04)}
+.ep .core svg{width:34px;height:34px;fill:var(--sun);margin-bottom:6px}
+.ep .core b{font-family:var(--disp);font-style:italic;font-size:22px;font-weight:400}
+.ep .core small{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#aaa}
+.ep .as{position:absolute;left:50%;top:50%;width:150px;padding:12px;border-radius:16px;background:var(--card);border:1px solid var(--line);font-size:13px;line-height:1.3;transform:translate(-50%,-50%) scale(.3);opacity:0;transition:all .8s cubic-bezier(.2,.9,.3,1.2);z-index:2;box-shadow:0 14px 30px -18px rgba(0,0,0,.4)}
+.ep .as b{display:block;font-weight:600;font-size:13.5px}
+.ep .as small{font-family:var(--mono);font-size:10px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
+.ep svg.lines{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.ep svg.lines path{stroke:var(--sun);stroke-width:1.4;fill:none;stroke-dasharray:4 5;opacity:0;transition:opacity .6s}
+.ep.boom svg.lines path{opacity:.6;animation:dash 1.2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-18}}
+.calc{margin-top:26px}
+.calc input[type=range]{width:100%;accent-color:var(--sun)}
+.calc .out{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.calc .out div{border:1px solid var(--line);border-radius:16px;padding:14px;background:var(--card)}
+.calc .out b{font-family:var(--disp);font-size:38px;font-weight:400;line-height:1;display:block}
+.calc .out small{color:var(--mute);font-size:13px}
+/* countdown */
+.cd{display:flex;gap:14px;margin:6px 0 30px;flex-wrap:wrap}
+.cd div{background:var(--ink);color:var(--paper);border-radius:18px;padding:14px 18px;min-width:96px;text-align:center}
+.cd b{display:block;font-family:var(--disp);font-size:52px;font-weight:400;line-height:1}
+.cd small{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#aaa}
+.tl{position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.tl::before{content:"";position:absolute;left:0;right:0;top:22px;height:2px;background:var(--line)}
+.wk{position:relative;text-align:left;padding-top:44px}
+.wk::before{content:"";position:absolute;top:14px;left:0;width:18px;height:18px;border-radius:50%;background:var(--paper);border:2px solid var(--ink);transition:all .3s}
+.wk.on::before{background:var(--sun);border-color:var(--sun);box-shadow:0 0 0 6px rgba(255,91,31,.18)}
+.wk.last::before{background:var(--ink)}
+.wk b{display:block;font-size:15px;font-weight:500}
+.wk small{font-family:var(--mono);font-size:11px;color:var(--mute)}
+.wkd{margin-top:24px;min-height:200px}
+.wkd h3{font-size:30px;margin-bottom:12px}
+.wkd ul{list-style:none;display:grid;gap:8px}
+.wkd li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;padding:10px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.wkd li span{font-family:var(--mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;padding:3px 8px;border-radius:999px;background:#F0EBE1;color:var(--soft);white-space:nowrap;margin-top:2px}
+.wkd li span.u{background:var(--sun);color:#fff}
+.eps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.epc{border-radius:22px;padding:22px;background:var(--ink);color:var(--paper);position:relative;overflow:hidden;min-height:220px;transition:transform .3s}
+.epc:hover{transform:translateY(-4px) rotate(-.5deg)}
+.epc .mono{color:var(--sun2)}
+.epc h4{font-family:var(--disp);font-weight:400;font-size:27px;line-height:1.1;margin:10px 0}
+.epc p{font-size:14px;color:#cfc8bb}
+/* brand */
+.brand{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.kit{border-radius:22px;border:1px solid var(--line);background:#fff;padding:24px}
+.kit .row{display:flex;justify-content:space-between;align-items:baseline;padding:12px 0;border-bottom:1px solid #f0ece4}
+.kit .row:last-child{border:0}
+.kit .row span{color:var(--soft);font-size:15px}
+.kit .row b{font-family:var(--disp);font-size:30px;font-weight:400}
+.kit .row b.bad{color:var(--bad)}
+.kit .row b.ok{color:var(--good)}
+.tog{display:inline-flex;border:1px solid var(--ink);border-radius:999px;padding:4px;margin-bottom:18px}
+.tog button{padding:8px 16px;border-radius:999px;font-size:14px}
+.tog button.on{background:var(--ink);color:var(--paper)}
+.rate input{width:100%;accent-color:var(--sun)}
+.rate .big{font-family:var(--disp);font-size:64px;line-height:1;margin:6px 0}
+.rate label{display:block;font-size:15px;margin-top:14px}
+.rate label b{font-family:var(--mono);font-weight:500}
+/* offer */
+.veq{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.vm{display:grid;gap:16px}
+.vm .r .lb{display:flex;justify-content:space-between;font-size:15px}
+.vm .r .bar{height:12px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:6px}
+.vm .r .bar i{display:block;height:100%;background:var(--ink);transition:width .9s cubic-bezier(.2,.7,.2,1)}
+.vbig{font-family:var(--disp);font-size:120px;line-height:.9;letter-spacing:-.04em}
+.rcpt{background:#fff;border-radius:6px;padding:34px 30px 40px;font-family:var(--mono);font-size:14px;max-width:560px;margin:0 auto;position:relative;box-shadow:0 30px 60px -30px rgba(0,0,0,.35);transform:rotate(-.6deg)}
+.rcpt::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:14px;background:radial-gradient(circle at 7px 0,transparent 7px,#fff 7.5px) 0 0/14px 14px repeat-x}
+.rcpt h4{font-family:var(--disp);font-size:30px;font-weight:400;text-align:center;letter-spacing:-.01em}
+.rcpt .c{text-align:center;color:#888;font-size:11.5px;margin:4px 0 18px}
+.rcpt .ln{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-bottom:1px dashed #ddd;opacity:0;transform:translateY(6px);transition:all .4s}
+.rcpt .ln.on{opacity:1;transform:none}
+.rcpt .ln span:last-child{white-space:nowrap;color:#666}
+.rcpt .ln button{text-decoration:underline;color:var(--sun);font-family:var(--mono);font-size:12px}
+.rcpt .tot{display:flex;justify-content:space-between;align-items:baseline;gap:18px;font-size:15px;font-weight:500;padding-top:12px}
+.rcpt .tot span:first-child{white-space:nowrap}
+.rcpt .tot span:last-child{text-align:right;max-width:62%}
+.rcpt .ln button{text-align:left}
+.rcpt .sub{font-size:11.5px;color:#888;margin:16px 0 6px;letter-spacing:.06em}
+.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.proof div{border:1px solid var(--line);border-radius:22px;padding:24px;background:var(--card)}
+.proof b{font-family:var(--disp);font-size:58px;font-weight:400;line-height:1;display:block}
+.proof small{color:var(--soft);font-size:14.5px}
+/* modal */
+.mod{position:fixed;inset:0;z-index:90;background:rgba(22,19,15,.55);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px}
+.mod.on{display:flex}
+.mod .bx{background:var(--paper);border-radius:26px;max-width:640px;width:100%;max-height:86vh;overflow:auto;padding:32px;position:relative}
+.mod .x{position:absolute;right:18px;top:14px;font-size:28px;line-height:1}
+.mod h3{font-size:34px;margin-bottom:14px}
+.mod .post{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;font-size:14.5px;white-space:pre-line;margin-top:12px;font-family:-apple-system,system-ui,sans-serif}
+.mod ul{padding-left:20px}.mod li{margin:6px 0}
+/* book */
+.book{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
+.book h2{font-size:clamp(40px,5vw,68px)}
+.cal{border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#fff;min-height:620px}
+.cal iframe{width:100%;height:680px;border:0;display:block}
+.badge{width:130px;height:130px;position:relative;margin-top:30px}
+.badge svg{width:100%;height:100%;animation:spin 14s linear infinite}
+.badge text{font-family:var(--mono);font-size:10.6px;letter-spacing:.2em;text-transform:uppercase;fill:var(--ink)}
+.badge .nb{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.badge .nb div{width:56px;height:56px;border-radius:50%;background:var(--sun);display:flex;align-items:center;justify-content:center}
+.badge .nb svg{width:16px;height:26px;fill:#fff;animation:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.float{position:fixed;left:50%;bottom:20px;transform:translate(-50%,120px);z-index:60;display:flex;align-items:center;gap:14px;background:var(--ink);color:var(--paper);padding:8px 8px 8px 22px;border-radius:999px;box-shadow:0 18px 40px -16px rgba(0,0,0,.5);transition:transform .5s cubic-bezier(.2,.8,.2,1);white-space:nowrap}
+.float.on{transform:translate(-50%,0)}
+.float span{font-size:14.5px}
+.float .btn{min-height:42px;font-size:14px;padding:0 18px}
+.marq{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;margin-top:80px;position:relative;z-index:2}
+.marq div{display:flex;gap:50px;white-space:nowrap;animation:mq 30s linear infinite;width:max-content}
+.marq span{font-family:var(--disp);font-size:44px;font-style:italic}
+.marq span i{color:var(--sun);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+.plans{display:grid;grid-template-columns:1.08fr 1fr;gap:18px;margin-top:40px;align-items:stretch}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:30px;position:relative;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.plan:hover{transform:translateY(-4px)}
+.plan.rec{background:var(--ink);color:var(--paper);border-color:var(--ink);box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.plan.rec .mono{color:var(--sun2)}
+.plan h3{font-size:36px;margin:10px 0 10px}
+.plan .pl{font-size:16px;opacity:.85;margin-bottom:14px}
+.plan ul{list-style:none;display:grid;gap:8px;margin-bottom:18px}
+.plan li{font-size:15px;padding-left:24px;position:relative}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--sun);font-weight:600}
+.grt{font-size:14px;border-radius:14px;padding:12px 14px;background:rgba(255,91,31,.1);margin-bottom:10px}
+.plan.rec .grt{background:rgba(255,255,255,.07)}
+.grt b{display:block;font-weight:600;margin-bottom:2px}
+.plan .btn{margin-top:auto;align-self:flex-start}
+.plan.rec .btn.sun:hover{background:#fff;color:var(--ink)}
+.pbadge{position:absolute;top:-12px;right:24px;background:var(--sun);color:#fff;font-size:12.5px;font-weight:500;padding:6px 12px;border-radius:999px}
+.qz{min-height:430px}
+.qz.dn{min-height:0}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.skip{font-size:13.5px;color:var(--mute);text-decoration:underline}
+.qbar{height:6px;border-radius:9px;background:var(--line);margin:14px 0 26px;overflow:hidden}
+.qbar i{display:block;height:100%;width:0;background:var(--sun);transition:width .5s}
+.qq{animation:qin .5s cubic-bezier(.2,.7,.2,1)}
+@keyframes qin{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+.qq h3{font-size:32px;margin-bottom:6px}
+.qq p{color:var(--soft);font-size:15px;margin-bottom:18px}
+.qo{display:grid;gap:10px}
+.qo button{text-align:left;border:1px solid var(--line);background:#fff;border-radius:16px;padding:14px 18px;font-size:16px;transition:all .2s}
+.qo button:hover,.qo button.on{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+.qq textarea{width:100%;min-height:120px;border:1px solid var(--line);border-radius:16px;padding:14px;font:inherit;font-size:16px;background:#fff;resize:vertical}
+.qnav{display:flex;justify-content:space-between;margin-top:18px}
+.qnav .back{font-size:14px;color:var(--mute)}
+.qdone{text-align:center;padding:30px 0}
+.qdone h3{font-size:36px;margin:10px 0}
+@media (max-width:900px){.rcpt{padding:28px 20px 34px;font-size:13px;transform:none}.rcpt .tot{font-size:13.5px}.plans{grid-template-columns:1fr}.plan h3{font-size:30px}}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+footer{padding:60px 0 120px;color:var(--mute);font-size:13.5px}
+footer .src{margin-top:10px;font-size:12.5px}
+footer a{color:var(--soft)}
+.tiny{font-size:13px;color:var(--mute);margin-top:10px}
+@media (max-width:900px){
+ .hero-grid,.ten,.buyer,.score,.xray,.engine,.brand,.veq,.book,.rw,.hooks,.bench{grid-template-columns:1fr}
+ .nav .l{display:none}
+ .logo span{display:none}
+ .nav .btn{font-size:14px;padding:0 14px!important}
+ section{padding:84px 0 20px}
+ .xp{position:static}
+ .dial{grid-template-columns:110px 1fr 40px}
+ .eps,.proof,.avg,.calc .out{grid-template-columns:1fr}
+ .tl{grid-template-columns:repeat(3,1fr);row-gap:24px}
+ .tl::before{display:none}
+ .fx{grid-template-columns:1fr;gap:10px}
+ .fx .btns{flex-direction:row;flex-wrap:wrap}
+ .timer{font-size:90px}
+ .ep{height:540px}
+ .ep .as{width:118px;padding:9px;font-size:12px}
+ .ep .core{width:130px;height:130px}
+ .ep .core b{font-size:17px}
+ .panel{padding:22px;border-radius:22px}
+ .wrap{padding:0 18px}
+ .live{margin:0 auto 18px}
+ .float span{display:none}
+ .marq span{font-size:30px}
+ .rw .side{min-height:0}
+}
+</style>
+</head>
+<body>
+<canvas id="bg"></canvas><div class="grain"></div>
+<div id="cur"><span></span></div>
+<nav class="nav" id="nav"><div class="wrap">
+ <a class="logo" href="#top"><svg class="nib" viewBox="0 0 62.7 100" aria-hidden="true"><path fill-rule="evenodd" d="M53.08 41.09 L43.08 41.09 L39.94 41.54 L38.33 42.05 L36.15 43.14 L34.49 44.42 L32.76 46.54 L31.60 48.78 L30.83 51.73 L30.71 53.27 L30.83 53.53 L41.60 53.53 L41.67 53.65 L41.41 53.85 L40.19 54.23 L38.21 55.26 L36.22 56.73 L35.00 57.88 L33.72 59.55 L32.76 61.09 L31.92 62.95 L31.35 64.81 L31.03 66.47 L30.83 68.53 L30.83 83.33 L30.96 85.58 L30.90 88.14 L31.03 97.95 L31.22 97.50 L31.28 96.41 L32.69 90.32 L34.74 83.59 L35.71 81.03 L37.63 76.54 L39.42 72.95 L41.35 69.49 L45.19 63.72 L47.69 60.51 L50.06 57.82 L52.95 54.94 L54.81 53.27 L57.82 50.90 L60.64 48.97 L57.24 45.71ZM31.99 1.99 L31.35 5.00 L30.58 7.50 L28.21 13.40 L25.13 19.55 L21.73 25.32 L17.50 31.47 L12.50 37.88 L7.31 43.72 L1.92 49.04 L5.19 51.09 L7.95 53.27 L12.37 57.56 L15.90 61.99 L17.31 64.04 L19.36 67.37 L22.12 72.82 L23.40 75.90 L24.81 79.74 L26.35 84.94 L27.12 88.27 L27.31 89.87 L27.69 91.47 L27.69 92.12 L28.14 94.94 L27.95 91.73 L27.95 89.55 L27.82 88.72 L27.82 86.35 L27.24 76.67 L27.24 74.36 L27.05 71.73 L26.41 52.69 L26.47 48.14 L26.86 45.77 L27.24 44.36 L28.40 41.73 L29.36 40.38 L30.45 39.29 L31.67 38.40 L33.46 37.56 L34.94 37.18 L36.86 36.92 L49.68 36.92 L49.68 36.73 L46.92 33.08 L43.72 28.33 L40.96 23.78 L37.88 18.14 L36.28 14.94 L34.36 10.51 L32.82 5.96 L32.24 3.65Z"/></svg>Founder Pen <span id="navfor"></span></a>
+ <div class="right" id="navr"></div>
+</div></nav>
+<main id="main"></main>
+<footer><div class="wrap"><p id="foot"></p><p class="src" id="srcs"></p></div></footer>
+<div class="float" id="float"><span>Want us to walk you through this?</span><a class="btn sun" href="#book">Book your call</a></div>
+<div class="mod" id="mod"><div class="bx"><button class="x" id="mx">×</button><div id="mbody"></div></div></div>
+<script>window.AUDIT={"first": "Vardan", "full": "Vardan Karapetyan", "initials": "VK", "pron": "he", "obj": "him", "date": "December 12, 2026", "dateShort": "DEC 12 2026", "bannerWord": "VOGIS", "footBrands": "VOGIS Gin, Forbes, Beverage Testing Institute, Global Gin Masters, The Spirits Business, SIMEI, Instagram", "particles": ["1986", "7", "25K", "5", "6,387", "VOGIS"], "profile": {"headline": "Co-Founder & CEO, VOGIS Gin | Armenia’s first premium gin, 7 international awards | Helping distributors grow with a gin their market hasn’t seen", "sub": "Vogis Gin · Yerevan, Armenia", "followers": 6387, "connections": "500+ connections", "buttons": ["Follow", "Message"], "about": "Crafting, Distilling Heritage | Co-Founder & CEO of Armenia’s First Premium Gin. Welcome to my world of exquisite craftsmanship and timeless tradition…", "featured": [["Post", "Forbes doesn’t write about you by accident… (21 reactions)"], ["Post", "A New Language of Luxury, Z&A Stores photoshoot (41 reactions)"], ["Post", "GOLD again at the Global Gin Masters 2025 (45 reactions)"]], "services": [], "activity": "Poll in Wine and Spirits group · Poll in Spirits & Liquors group · Poll in Wine and Spirits group…"}, "hero": {"lede": "You asked for an honest audit. We went through your profile, your last 15 posts and polls, your Featured section and your experience. Then we turned it into something you can click through instead of read.", "stats": [[6387, "followers"], [15, "posts and polls in 3 weeks"], [5, "median reactions a post"]]}, "flags": [{"sec": "hl", "step": "Reading your headline", "html": "Your headline names your buyer. <b>That's rare.<\/b> We'd only sharpen it."}, {"sec": "ab", "step": "Reading About", "html": "About opens with <b>\"Welcome to my world\"<\/b>. None of your numbers are in it."}, {"sec": "ft", "step": "Checking Featured", "html": "<b>5 Featured posts<\/b>, and no way for an importer to ask for samples."}, {"sec": "ac", "step": "Scanning activity", "html": "<b>6 of your last 15<\/b> are group polls. Together they got 2 reactions."}], "marquee": ["6,387 people follow you", "your stories get 30 to 44 reactions", "your group polls get 0"], "ten": {"intro": "An importer in Germany, a distributor you met at SIMEI, a bar group buyer. Press start and watch where their eyes actually go on your profile.", "steps": [[0, "hl", 0.3, 0.42, "Lands on your headline. Gin, Armenia, distributors. Clear.", true], [1.6, "hl", 0.7, 0.5, "Sees 7 international awards. Good sign.", true], [3.2, "ab", 0.4, 0.45, "Opens About. \"Welcome to my world of exquisite craftsmanship.\"", false], [4.8, "ab", 0.6, 0.6, "Looks for volumes and markets. Finds a single gold medal and a list.", false], [6.4, "ft", 0.2, 0.5, "Featured: Forbes, a fashion shoot, a medal. Nice, but no next step.", false], [8, "ac", 0.4, 0.5, "Activity is group polls with no reactions. Leaves without messaging.", false]], "lights": ["g", "r", "r"]}, "visitors": {"intro": "Pick one. The parts of your profile they care about stay lit and everything else fades, so you can see exactly what each one gets from you.", "list": {"importer": {"n": "Importer in a new market", "lit": ["h1", "h2", "stats", "f0", "f2"], "m": 55, "v": "\"Awards, Forbes, good. What do they sell and how do I order?\"", "s": "Importers check proof first and volumes second. Your 25,000 bottles and 5 markets only live in a birthday post, and nothing on the profile says how to ask for samples or a price list."}, "dist": {"n": "Distributor you met at a show", "lit": ["h0", "h2", "sub", "ac"], "m": 48, "v": "\"I remember him from Milan. Is this brand moving?\"", "s": "They come back after a trade show to check you're serious. Your Milan and SIMEI posts answer that well. Then they hit 6 group polls with no reactions in a row, which reads like a quiet page."}, "bar": {"n": "Bar group buyer", "lit": ["h1", "ab", "f1"], "m": 40, "v": "\"Premium gin from Armenia. What serves does it do?\"", "s": "Your own poll says bartenders sell a new gin, 77% of 40 votes. But the profile has no serves, no bar names and no reorder story, so the person who sells your gin has least to go on."}, "press": {"n": "Drinks journalist", "lit": ["h1", "f0", "f2", "ab"], "m": 62, "v": "\"A 1986 family recipe and back to back golds. There's a story here.\"", "s": "Your grandfather's recipe, the 2 golds and the Forbes piece are a ready story. It's spread across Featured and old posts instead of told once, plainly, in About."}}}, "score": {"total": 58, "dials": [["Clarity", 64, "Your headline names the buyer. About drifts into luxury talk and branding services."], ["Proof", 60, "7 medals, Forbes, 25,000 bottles, 5 markets. Strong, but only the medals are on the profile."], ["Next step", 34, "No line telling an importer what to do. \"Always seeking collaboration\" isn't an ask."], ["Content fit", 54, "Your stories land with buyers. 6 of 15 recent items are group polls that barely reach anyone."], ["Consistency", 78, "15 posts and polls in 3 weeks, from a trade show floor. That's rare."]]}, "xray": {"hl": {"t": "Headline", "k": ["Seen first", "Shows in every comment"], "r": "Co-Founder & CEO, VOGIS Gin | Armenia’s first premium gin, 7 international awards | Helping distributors grow with a gin their market hasn’t seen", "c": "Already better than most founders: it says who you help. It says awards where medals is the word buyers trust, and it leaves out the 5 markets you're already in.", "n": "Cofounder and CEO, VOGIS Gin | Armenia’s first premium gin, in 5 markets with 7 international medals | For importers and distributors who want a gin their market hasn’t seen yet"}, "ab": {"t": "About", "k": ["Read by importers", "Read by press"], "r": "Crafting, Distilling Heritage… Welcome to my world of exquisite craftsmanship and timeless tradition… Gold Medal Winner… Business Beyond Spirits, offering branding, strategic partnerships…", "c": "The first 3 lines are all most people see, and yours are a welcome line. Your best facts (1986, 20 cases, 25,000 bottles, 5 markets) aren't in it at all, and \"branding services\" makes buyers wonder what you sell.", "n": "My grandfather wrote a gin recipe in 1986. In December 2021 I sold the first 20 cases of it to a liquor store chain in Armenia, and the next morning I was walking from bar to bar with 3 bottles in my hands.\n\nThat gin is VOGIS, Armenia’s first premium gin, made with juniper from the Armenian Highlands. In 2022 we sold 2,000 bottles. This year we passed 25,000. You can find us in Armenia, Italy, Cyprus, the USA and Nigeria, and we have 7 international medals, including Gold at the Global Gin Masters 2025.\n\nBefore Vogis I spent 7 years as a senior food technologist, and I hold a PhD in Food Technology, so I care a lot about what’s actually in the glass.\n\nIf you import or distribute spirits and want a gin your market hasn’t seen yet, message me. I’ll send you our numbers and we can talk about samples."}, "ft": {"t": "Featured", "k": ["Your shop window"], "r": "1. Forbes, BTI article (21 reactions)  2. Z&A Stores photoshoot (41)  3. Gold, Global Gin Masters 2025 (45)  4. BCB Berlin 2025 (36)  5. Night shifts to a gin brand (77)", "c": "Good proof, all of it pointing back at you. Nothing pointing an importer forward. Your best post, the 5 year story with 44 reactions, isn't here.", "n": "1. For importers: one page with markets, volumes, medals and how to order samples\n2. The 5 years post: 20 cases to 25,000 bottles\n3. Forbes and the Global Gin Masters gold\n4. The Milan bartender post"}, "ac": {"t": "Activity", "k": ["Checked after every meeting"], "r": "Poll in Wine and Spirits · Poll in Spirits & Liquors · Poll in Wine and Spirits…", "c": "Polls inside groups reach the group, not your followers, and they show on your page with no reactions. 6 of your last 15 items are these.", "n": "Run 1 poll a month on your own profile, then post the results as a story. Your 109 people post shows how."}}, "ba": {"beforeHead": "Co-Founder & CEO, VOGIS Gin | Armenia’s first premium gin, 7 international awards | Helping distributors grow with a gin their market hasn’t seen", "beforeBody": "Crafting, Distilling Heritage | Co-Founder & CEO of Armenia’s First Premium Gin. Welcome to my world of exquisite craftsmanship and timeless tradition…", "afterHead": "Cofounder and CEO, VOGIS Gin | Armenia’s first premium gin, in 5 markets with 7 international medals | For importers and distributors who want a gin their market hasn’t seen yet", "afterBody": "My grandfather wrote a gin recipe in 1986. In December 2021 I sold the first 20 cases of it to a liquor store chain in Armenia, and the next morning I was walking from bar to bar with 3 bottles in my hands."}, "posts": {"types": {"pe": ["pe", "Stories from the road"], "pa": ["pa", "Data, topic and promo posts"], "jo": ["jo", "Polls in groups"]}, "median": [5, 1], "benchTitle": "Your stories average 37 reactions. Your group polls average less than 1, in the same 3 weeks.", "list": [["pa", "\"Importers ask me for our presentation. Then they open our Instagram.\"", 16, 2, "Smart idea. The ask sends buyers off LinkedIn, so LinkedIn shows it to fewer."], ["pe", "Five years ago today: the first 20 cases", 44, 3, "Your best post. Every number a buyer wants is in it. Pin it."], ["jo", "Poll: EU bonded warehouse stock, 25 day delivery", 0, 0, "A real question importers argue about. Ask it on your own profile."], ["pa", "Armenian inventors behind everyday tools", 8, 0, "Nice read, but nothing in it for an importer, and the bold letters read as AI."], ["jo", "Poll: where spirits growth is happening", 0, 0, "14 votes, 0 reactions. The group got it, your followers didn't."], ["jo", "Poll: what's killing velocity for mid sized brands", 1, 5, "Your best poll. The topic buyers care about most."], ["pe", "A cigar evening in Yerevan, Vogis in the glass", 30, 3, "A real room, real people. These land every time."], ["pa", "33 importers on what makes them reply", 4, 0, "Great finding, 4 lines. It needed a hook and a story."], ["pa", "\"Only 2% said awards.\" 46 people on premium price", 5, 0, "Your strongest data, told too fast. We rewrote it below."], ["pa", "109 people on gin from a country not known for it", 8, 3, "The answer every importer wants. The opening hid it."], ["jo", "Poll: gift box or plain bottle in December", 0, 1, "39 votes in a group. Nobody outside it saw them."], ["jo", "Poll: hardest part of bringing in a new gin", 0, 0, "45% said proving it will sell. That's a whole post."], ["pe", "Milan: the hotel bartender already knew us", 43, 6, "Your top post by comments. Proof told as a moment."], ["pe", "Day one at SIMEI, meet me between the halls", 32, 0, "Clear ask, real event. The only post people reposted."], ["jo", "Poll: bartender or shelf, who sells a new gin", 1, 3, "77% said bartenders. Your profile should show bars."]]}, "hook": {"intro": "Same post, same facts. One is how you opened it 2 weeks ago. The other is how we'd open it. Everything above the dashed line is all people see before \"see more\".", "a": "I asked 109 people in the drinks trade if they'd list a gin from a country not known for gin. 66% said yes, that's the appeal.", "b": "I make gin in Armenia, a country nobody thinks of for gin. So I asked 109 people in the drinks trade if they'd list one from a country like mine. I was ready for the answer to hurt, and it didn't:", "why": "B is ours. A gives away the answer in the first line, so there's no reason to click. B starts with you and Armenia, names the fear every new brand has and stops right before the answer, so the click comes."}, "rewrite": {"title": "Your data posts can land <em>like your stories.<\/em>", "intro": "Your \"Only 2% said awards\" post got 5 reactions. Here's the same finding, same numbers, written the way your Milan post sounds.", "oldLabel": "Yours · 5 reactions · 0 comments", "old": "Only 2% said awards.\n\nI asked 46 people in a spirits group what justifies a premium price for a gin. 76% said the liquid in the glass. 10% said the story and origin, and another 10% said the bottle and design.\n\nWe have 7 international medals, so I read that twice.\n\nI think medals can get a bottle noticed. Whether someone buys a second one is down to what's in the glass.", "new": "We have 7 international medals for our gin. Then I asked 46 people in a spirits group what justifies a premium price, and only 2% said awards. I read it twice, because it changes how a brand like mine should pitch:\n\n76% said the liquid in the glass. 10% said the story and origin. Another 10% said the bottle and design.\n\nLook, medals still matter. They get a bottle picked up off the shelf, and they get an importer to open your email.\n\nBut nobody reorders a pallet because of a medal. They reorder because the bars keep asking for it.\n\nSo if I had one meeting with a new importer tomorrow, I’d pour the gin before I showed a single award.\n\nImporters and distributors, be honest: what made you reorder the last brand you took on?", "why": "The hook puts your medals and the 2% side by side, the middle says what it means for buyers, and the close asks importers a question only they can answer."}, "fixes": [[9, "Put an importer page in Featured slot 1", "30 minutes", "Biggest jump in Next step", ["One page: markets, volumes, medals, how to order samples.", "Pin it first, above Forbes.", "Move the 5 years post into slot 2.", "Say \"message me for samples\" at the end of About."]], [7, "Rewrite About with your real numbers", "20 minutes", "Lifts Clarity and Proof", ["Open on 1986 and the first 20 cases.", "Add 2,000 bottles, 25,000 bottles and the 5 markets.", "Drop \"Business Beyond Spirits\" and the branding services line.", "Use ours from the X ray, or write your own."]], [6, "Move polls to your own profile", "Every week", "Lifts Content fit", ["1 poll a month on your profile, not in groups.", "Post every result as a story, like your 109 people post.", "Open on you, close on a question to importers.", "Drop the bold unicode letters."]]], "engine": {"label": "The weekly interview", "navLabel": "Weekly interview", "title": "One conversation should become <em>a whole week.<\/em>", "intro": "You already come back from every trade show with a phone full of notes. Give us 45 minutes a week talking through them and this is what comes out. Tap the interview.", "core": "Your weekly interview", "coreSub": "45 minutes", "unit": "Interviews", "assets": [["Full interview", "45 minutes"], ["Clip 1", "LinkedIn video"], ["Clip 2", "LinkedIn video"], ["Clip 3", "LinkedIn video"], ["Post", "A story from the road"], ["Post", "What importers told you"], ["Post", "A number that surprises"], ["Post", "Vogis on a bar counter"], ["Report", "Importers it brought in"]], "perUnit": [9, 3, 1], "thirdLabel": "weekly reports on the importers and distributors it brought in", "basis": "1 interview, 3 clips, 4 posts and 1 report per week."}, "offer": {"title": "You've got the fixes. Here's <em>how we can help.<\/em>", "lede": "If you'd rather spend your week with importers than writing posts.", "value": {"diy": [["Dream outcome: importers messaging you first", 50], ["Likelihood you keep it up every week", 40], ["Your time each week", 80], ["Effort and stress", 75]], "fp": [["Dream outcome: importers messaging you first", 88], ["Likelihood you keep it up every week", 90], ["Your time each week", 15], ["Effort and stress", 20]]}, "plans": [{"rec": true, "kind": "Done for you · monthly", "name": "Founder Authority", "pitch": "You talk to us for one hour a week. We turn it into a LinkedIn that brings importers and distributors to you.", "items": ["Profile rewrite, live in week 1", "A weekly podcast style interview: 45 minutes, plus 15 of approvals", "4 posts and 3 short clips a week, in your voice", "Daily comment engine on 20 to 25 importers, distributors and bar groups", "A weekly report on the conversations it started"], "guarantees": [["Voice guarantee", "If the first batch doesn't sound like you after one round of edits, you walk away and owe nothing for month one."]], "pick": "Done for you: one hour a week, we run the rest", "cta": "I want it done for me"}], "priceNote": "Exact pricing on the call, once we've seen your numbers. It starts with one hour of your week.", "receipt": {"title": "Founder Authority, line by line", "lines": [["Podcast style interview with you", "1 a week"], ["Posts written in your voice, approved by you", "4 a week"], ["Short video clips from the interview", "3 a week"], ["Comments drafted on importers' and distributors' posts", "every day"], ["Report on the conversations it started", "every Friday"]], "bonuses": [["Profile rewrite, live in week 1", "<h3>Profile rewrite, live in week 1<\/h3><p>Headline, About and Featured from the X ray, written and put live after you approve them.<\/p>"], ["Daily comment engine", "<h3>Daily comment engine<\/h3><p>Every day, a list of 20 to 25 importers, distributors and bar groups to comment on, with the comments already drafted.<\/p>"]], "totals": [["Your time", "1 hour a week"], ["Approvals", "nothing goes live without you"], ["Investment", "one monthly fee"]]}}, "book": {"cal": "creator-strategy-call", "lede": "6 quick questions, then pick a time. We'll go through every fix with you and whether working together makes sense. If it doesn't, you keep everything on this page.", "questions": [["interest", "Which sounds closest to what you want?", "No wrong answer. It just helps us prep.", ["Done for you: one hour a week, we run the rest", "I'd rather make the fixes myself first", "Not sure yet, show me"], "Interested in"], ["pipeline", "How many importers or distributors are you talking to right now?", "", ["None yet", "1 to 3", "4 to 10", "More than 10"], "Importers in conversation"], ["hours", "How many hours a week go into LinkedIn right now?", "", ["Under 2", "2 to 5", "5 to 10", "10+"], "Hours a week on LinkedIn"], ["win", "If the next 90 days went perfectly, what would you be seeing?", "A new market signed, importers asking for samples, time back. Anything.", null, "90 day win"], ["budget", "What monthly budget have you set aside for growing on LinkedIn?", "So we only show you what fits.", ["Under $1,000", "$1,000 to $2,500", "$2,500 to $5,000", "$5,000+"], "Budget"], ["start", "If it makes sense, when would you want to start?", "", ["Right away", "Within 30 days", "In 1 to 3 months", "Just exploring for now"], "Start"]]}, "sources": [], "slug": "vardan"};const NIB=`<path fill-rule="evenodd" d="M53.08 41.09 L43.08 41.09 L39.94 41.54 L38.33 42.05 L36.15 43.14 L34.49 44.42 L32.76 46.54 L31.60 48.78 L30.83 51.73 L30.71 53.27 L30.83 53.53 L41.60 53.53 L41.67 53.65 L41.41 53.85 L40.19 54.23 L38.21 55.26 L36.22 56.73 L35.00 57.88 L33.72 59.55 L32.76 61.09 L31.92 62.95 L31.35 64.81 L31.03 66.47 L30.83 68.53 L30.83 83.33 L30.96 85.58 L30.90 88.14 L31.03 97.95 L31.22 97.50 L31.28 96.41 L32.69 90.32 L34.74 83.59 L35.71 81.03 L37.63 76.54 L39.42 72.95 L41.35 69.49 L45.19 63.72 L47.69 60.51 L50.06 57.82 L52.95 54.94 L54.81 53.27 L57.82 50.90 L60.64 48.97 L57.24 45.71ZM31.99 1.99 L31.35 5.00 L30.58 7.50 L28.21 13.40 L25.13 19.55 L21.73 25.32 L17.50 31.47 L12.50 37.88 L7.31 43.72 L1.92 49.04 L5.19 51.09 L7.95 53.27 L12.37 57.56 L15.90 61.99 L17.31 64.04 L19.36 67.37 L22.12 72.82 L23.40 75.90 L24.81 79.74 L26.35 84.94 L27.12 88.27 L27.31 89.87 L27.69 91.47 L27.69 92.12 L28.14 94.94 L27.95 91.73 L27.95 89.55 L27.82 88.72 L27.82 86.35 L27.24 76.67 L27.24 74.36 L27.05 71.73 L26.41 52.69 L26.47 48.14 L26.86 45.77 L27.24 44.36 L28.40 41.73 L29.36 40.38 L30.45 39.29 L31.67 38.40 L33.46 37.56 L34.94 37.18 L36.86 36.92 L49.68 36.92 L49.68 36.73 L46.92 33.08 L43.72 28.33 L40.96 23.78 L37.88 18.14 L36.28 14.94 L34.36 10.51 L32.82 5.96 L32.24 3.65Z"/>`;</script>
+<script>
+{
+const A=window.AUDIT,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const fine=matchMedia('(pointer:fine)').matches,sleep=ms=>new Promise(r=>setTimeout(r,ms)),fmt=n=>Number(n).toLocaleString('en-US');
+const P=A.profile,first=A.first;
+let n=0;const tag=t=>`<div class="tag"><i></i>${String(++n).padStart(2,'0')} · ${t}</div>`;
+const head=(t,h,l)=>`<div class="sec-head"><div>${tag(t)}<h2 class="split">${h}</h2></div><p class="lede rv">${l}</p></div>`;
+const ini=A.initials;
+const hlSegs=P.headline.split(' | ');
+const mock=(id,opts={})=>{const z=opts.z,x=opts.x;
+ const hl=opts.segs?hlSegs.map((h,i)=>`<span data-z="h${i}">${h}</span>`).join(' | '):P.headline;
+ return `<div class="li${opts.blur?' blur':''}" id="${id}">${opts.inner||''}<div class="ban" data-word="${A.bannerWord||''}"></div><div class="av">${ini}</div>
+ <div class="bd" ${x?'data-x="hl"':''} id="${id}-hl"><div class="nm">${A.full}</div><div class="hl">${hl}</div><div class="sub" ${opts.segs?'data-z="sub"':''}>${P.sub}</div>${opts.short?'':`<div class="stats" ${opts.segs?'data-z="stats"':''}>${fmt(P.followers)} followers · ${P.connections}</div><div class="acts">${P.buttons.map(b=>`<span>${b}</span>`).join('')}</div>`}</div>
+ <div class="blk" ${x?'data-x="ab"':''} ${opts.segs?'data-z="ab"':''} id="${id}-ab"><h5>About</h5><p>${P.about}</p></div>
+ <div class="blk" ${x?'data-x="ft"':''} id="${id}-ft"><h5>Featured</h5><div class="feat">${P.featured.slice(0,3).map((f,i)=>`<div ${opts.segs?`data-z="f${i}"`:''}><b>${f[0]}</b>${f[1]}</div>`).join('')}</div></div>
+ ${opts.noSv?'':`<div class="blk" ${x?'data-x="sv"':''} id="${id}-sv"><h5>Services</h5><div class="svc">${(P.services.length?P.services:['None listed']).map(s=>`<span>${s}</span>`).join('')}</div></div>`}
+ <div class="blk" ${x?'data-x="ac"':''} ${opts.segs?'data-z="ac"':''} id="${id}-ac"><h5>Activity</h5><p>${P.activity}</p></div>
+ ${x?`<div class="blk" data-x="bn"><h5>Banner and photo</h5><p>${A.xray.bn?A.xray.bn.r:''}</p></div>`:''}
+ ${opts.flags?A.flags.map((f,i)=>`<div class="flag" id="fl${i}" style="left:${30+i*25}px;top:0">${f.html}</div>`).join(''):''}
+ </div>`};
+let H='';
+/* HERO */
+H+=`<header class="hero" id="top"><div class="wrap hero-grid"><div>
+ <div class="tag"><i></i>Your free LinkedIn audit, as promised</div>
+ <h1 class="split">${first}, here's what a stranger sees in <em>10 seconds.</em></h1>
+ <p class="lede rv">${A.hero.lede}</p>
+ <div class="rv" style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn sun mag" id="run" data-c="Run">Run my audit</button><a class="btn ghost mag" href="#fixes">Skip to the fixes</a></div>
+ <div class="meta rv">${A.hero.stats.map(s=>`<div><b data-cnt="${s[0]}">0</b><small>${s[1]}</small></div>`).join('')}</div>
+</div><div class="hero-mock rv">${mock('mock1',{flags:1,inner:'<div class="scanline" id="scan"></div>'})}<div class="runbar"><div class="prog"><i id="prog"></i></div><span class="mono" id="runtxt">Ready when you are</span></div></div></div></header>`;
+H+=`<div class="marq"><div>${('<span>'+A.marquee.map(m=>m+' <i>✶</i> ').join('').repeat(2)+'</span>').repeat(2)}</div></div>`;
+/* TEN */
+H+=`<section id="test"><div class="wrap">${head('The 10 second test','Most people decide in <em>10 seconds.</em>',A.ten.intro)}
+ <div class="ten"><div class="hero-mock rv">${mock('mock2',{short:0,noSv:1,inner:'<div class="trail"><svg id="trail" width="100%" height="100%"></svg></div><div class="eye" id="eye"></div>'})}</div>
+ <div class="rv"><div class="timer"><span id="tsec">10</span><small>.0s</small></div><div class="log" id="tlog"></div><button class="btn mag" id="tstart">Start the clock</button>
+ <div class="lights" style="margin-top:24px"><div class="light" id="L1"><i></i><b>Who is ${A.pron||'she'}?</b><small>Clear in one read</small></div><div class="light" id="L2"><i></i><b>Why trust ${A.obj||'her'}?</b><small>Proof you can see</small></div><div class="light" id="L3"><i></i><b>What do I do next?</b><small>One obvious step</small></div></div></div></div></div></section>`;
+/* VISITORS */
+const V=A.visitors;
+H+=`<section id="buyer"><div class="wrap">${head('Be the visitor',`Your page has <em>${Object.keys(V.list).length} different visitors.</em>`,V.intro)}
+ <div class="chips rv" id="bchips">${Object.entries(V.list).map(([k,b])=>`<button class="chip" data-b="${k}">${b.n}</button>`).join('')}</div>
+ <div class="buyer"><div class="rv">${mock('mock3',{blur:1,segs:1,noSv:1})}</div><div class="rv"><div class="verdict" id="bverd">Pick a visitor above.<small>We'll tell you what they see, what they're looking for, and whether your page gives it to them.</small></div><div class="meter"><div class="mono">How much of your page speaks to them</div><div class="bar"><i id="bmeter"></i></div></div></div></div></div></section>`;
+/* SCORE */
+H+=`<section id="score"><div class="wrap">${head('Your score','Your profile, <em>scored.</em>',`We scored 5 things a stranger judges in their first visit. This is our read from your public profile on ${A.date}, not a LinkedIn number.`)}
+ <div class="panel spot score"><div class="ring rv"><svg viewBox="0 0 200 200"><circle class="bgc" cx="100" cy="100" r="86"/><circle class="gh" id="rgh" cx="100" cy="100" r="86"/><circle class="fg" id="rfg" cx="100" cy="100" r="86"/></svg><div class="c"><b id="snum">0</b><small>out of 100</small></div></div>
+ <div class="dials">${A.score.dials.map(d=>`<div class="dial rv"><span class="lb">${d[0]}</span><div class="bar"><i data-w="${d[1]}"></i></div><span class="n">${d[1]}</span><div class="why">${d[2]}</div></div>`).join('')}</div></div></div></section>`;
+/* XRAY */
+H+=`<section id="xray"><div class="wrap">${head('Profile X ray','Tap any part of <em>your profile.</em>','Each section shows what a stranger reads, what it\'s costing you, and the version we\'d put live instead.')}
+ <div class="xray"><div class="rv">${mock('mock4',{x:1,short:1})}<p class="hint">Tap a section on the profile.</p></div><div class="xp panel" id="xp"></div></div>
+ <div class="ba rv" id="ba" data-c="Drag"><div class="side bef"><span class="mono">Today</span><div class="hd">${A.ba.beforeHead}</div><p>${A.ba.beforeBody}</p></div><div class="side aft"><span class="mono" style="color:var(--sun)">After our rewrite</span><div class="hd">${A.ba.afterHead}</div><p>${A.ba.afterBody}</p></div><div class="knob" id="knob"><span>⇆</span></div></div></div></section>`;
+/* POSTS */
+const PO=A.posts,TY=PO.types;
+H+=`<section id="posts"><div class="wrap">${head('Post autopsy',`Your last ${PO.list.length} posts, <em>taken apart.</em>`,'Every dot is a real reaction, every square a real comment. Filter by type and watch where the conversation actually happens. Tap a post for our note.')}
+ <div class="filters rv" id="pfil"><button class="chip on" data-f="all">All ${PO.list.length}</button>${Object.entries(TY).map(([k,v])=>`<button class="chip" data-f="${k}">${v[1]}</button>`).join('')}</div>
+ <div class="wall" id="wall"></div><div class="legend"><span><i></i>1 reaction</span><span><i class="c"></i>1 comment</span><span>Counts as shown on ${A.date}</span></div><div class="avg" id="avg"></div>
+ <div class="panel spot rv" style="margin-top:40px"><div class="tag"><i></i>How that compares</div><h3 style="font-size:36px;max-width:720px">${PO.benchTitle}</h3>
+ <div class="bench" id="bench"><div class="col"><div class="stack"><div data-h="34" style="background:var(--li)"><span>34</span></div><div data-h="8.4" style="background:var(--sun)"><span>8.4</span></div></div><p class="mono" style="margin-top:12px">Average LinkedIn post, Feb 2026</p></div>
+ <div class="col"><div class="stack"><div data-h="${PO.median[0]}" style="background:var(--li)"><span>${PO.median[0]}</span></div><div data-h="${PO.median[1]}" style="background:var(--sun)"><span>${PO.median[1]}</span></div></div><p class="mono" style="margin-top:12px">Your median post, ${fmt(P.followers)} followers</p></div></div>
+ <p class="tiny">Blue is reactions, orange is comments. Benchmark: Taplio's analysis of 203,087 posts in February 2026. Your numbers: median of your last ${PO.list.length} posts.</p></div></div></section>`;
+/* HOOK */
+H+=`<section id="hooks"><div class="wrap">${head('The hook test','Which one would <em>you</em> stop for?',A.hook.intro)}
+ <div class="hooks rv"><button class="hook" data-h="a"><span class="mono">Option A</span>${A.hook.a}<div class="cut">see more</div></button><button class="hook" data-h="b"><span class="mono">Option B</span>${A.hook.b}<div class="cut">see more</div></button></div>
+ <div class="reveal" id="hrev"><div class="panel" style="margin-top:6px"><p>${A.hook.why}</p></div></div></div></section>`;
+/* REWRITE */
+const RW=A.rewrite;
+H+=`<section id="rewrite"><div class="wrap">${head('One post, rewritten',RW.title,RW.intro)}
+ <div class="rw rv"><div class="side old"><span class="mono">${RW.oldLabel}</span>${RW.old}</div><div class="side newp"><span class="mono">Ours · same idea, written to land</span><span id="rwtxt"></span><span class="caret"></span></div></div><p class="tiny">${RW.why}</p></div></section>`;
+/* LINKS (optional) */
+if(A.links)H+=`<section id="links"><div class="wrap"><div class="panel spot">${tag(A.links.label)}<h2 class="split" style="font-size:clamp(34px,4.6vw,60px)">${A.links.title}</h2><p class="lede rv" style="margin-top:14px">${A.links.intro}</p><div class="links" id="lkbox">${A.links.list.map(l=>`<div class="lk"><b>${l[0]}</b><small>${l[1]}</small></div>`).join('')}</div><p class="tiny">${A.links.fix}</p></div></div></section>`;
+/* FIXES */
+const base=A.score.total;
+H+=`<section id="fixes"><div class="wrap">${head('Fix these 3 first','Everything you need to <em>fix it yourself.</em>','No gatekeeping. Each fix has the full steps. Tap "I\'ll do it" and watch what it does to your score.')}
+ <div class="live"><span class="mono">Your score</span><b id="lnum">${base}</b><span class="pill" id="lpill">3 fixes to go</span></div>
+ <div class="fixes">${A.fixes.map((f,i)=>`<div class="fx rv" id="fx${i}"><div class="no">0${i+1}</div><div><h3>${f[1]}</h3><div class="ie"><span>Time: ${f[2]}</span><span>${f[3]}</span><span>+${f[0]} points</span></div><ol>${f[4].map(s=>`<li>${s}</li>`).join('')}</ol></div><div class="btns"><button class="btn mag" data-fx="${i}">I'll do it</button><a class="btn ghost" href="#plans">Do it for me</a></div></div>`).join('')}</div></div></section>`;
+/* ENGINE */
+const E=A.engine;
+H+=`<section id="launch"><div class="wrap">${head(E.label,E.title,E.intro)}
+ <div class="engine"><div class="ep rv" id="ep" data-c="Tap"><svg class="lines" id="eplines"></svg><button class="core" id="core"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><b>${E.core}</b><small>${E.coreSub}</small></button></div>
+ <div class="rv"><div class="calc panel"><div class="mono">${E.unit} a month</div><input type="range" id="epr" min="1" max="8" value="4"><div style="display:flex;justify-content:space-between" class="mono"><span>1</span><span id="epv"></span><span>8</span></div>
+ <div class="out"><div><b id="o1">0</b><small>pieces of content a year</small></div><div><b id="o2">0</b><small>short clips across LinkedIn, Shorts and X</small></div><div><b id="o3">0</b><small>${E.thirdLabel}</small></div></div><p class="tiny">Based on ${E.basis}</p></div></div></div>
+ ${E.countdown?`<div style="margin-top:70px"><div class="tag"><i></i>${E.countdown.label}</div><div class="cd" id="cd"></div><div class="tl rv" id="tl"></div><div class="wkd panel" id="wkd"></div></div>`:''}
+ ${E.ideas?`<div class="tag" style="margin-top:60px"><i></i>${E.ideas.label}</div><div class="eps">${E.ideas.list.map(e=>`<div class="epc rv"><span class="mono">${e[0]}</span><h4>${e[1]}</h4><p>${e[2]}</p></div>`).join('')}</div>`:''}</div></section>`;
+/* BRAND (optional) */
+if(A.brand)H+=`<section id="brand"><div class="wrap">${head(A.brand.label,A.brand.title,A.brand.intro)}
+ <div class="brand"><div class="rv"><div class="kit"><div class="mono" style="margin-bottom:6px">${A.brand.kitTitle}</div>${A.brand.kit.map(k=>`<div class="row"><span>${k[0]}</span><b class="${k[2]?'ok':'bad'}">${k[1]}</b></div>`).join('')}</div><p class="tiny">${A.brand.note}</p></div>
+ <div class="rv panel rate"><div class="mono">${A.brand.calcTitle}</div><p style="color:var(--soft);font-size:15.5px;margin-top:6px">${A.brand.calcIntro}</p>
+ <label>${A.brand.l1} <b id="rv1"></b><input type="range" id="r1" min="${A.brand.r1[0]}" max="${A.brand.r1[1]}" step="${A.brand.r1[2]}" value="${A.brand.r1[3]}"></label><label>${A.brand.l2} <b id="rv2"></b><input type="range" id="r2" min="1" max="12" value="${A.brand.r2}"></label>
+ <div class="mono" style="margin-top:22px">${A.brand.totLabel}</div><div class="big" id="rtot"></div><p style="font-size:15px;color:var(--soft)">${A.brand.upLine}</p></div></div></div></section>`;
+/* OFFER */
+const O=A.offer;
+H+=`<section id="offer"><div class="wrap">${head('Or hand it to us',O.title,O.lede)}
+ <div class="panel spot veq"><div><div class="tog" id="vtog"><button class="on" data-v="diy">Doing it yourself</button><button data-v="fp">With Founder Pen</button></div><div class="vm" id="vm"></div></div><div style="text-align:center"><div class="vbig" id="vbig"></div><p class="mono">value you get for the time you put in</p></div></div>
+ <div class="plans rv" id="plans" ${O.plans.length===1?'style="grid-template-columns:1fr;max-width:640px;margin-left:auto;margin-right:auto"':''}>${O.plans.map((p,i)=>`<div class="plan${p.rec?' rec':''}">${p.rec?'<span class="pbadge">Start here</span>':''}<span class="mono">${p.kind}</span><h3>${p.name}</h3><p class="pl">${p.pitch}</p><ul>${p.items.map(x=>`<li>${x}</li>`).join('')}</ul>${p.guarantees.map(g=>`<div class="grt"><b>${g[0]}</b>${g[1]}</div>`).join('')}<button class="btn ${p.rec?'sun':'ghost'} mag" data-pick="${p.pick}">${p.cta}</button></div>`).join('')}</div>
+ <p class="tiny" style="text-align:center;margin-top:14px">${O.priceNote}</p>
+ <div style="margin-top:50px" class="rv"><div class="rcpt" id="rcpt"><h4>${O.receipt.title}</h4><div class="c">FOUNDER PEN · PREPARED FOR ${A.full.toUpperCase()} · ${A.dateShort}</div>
+ <div class="sub">EVERY WEEK</div>${O.receipt.lines.map(l=>`<div class="ln"><span>${l[0]}</span><span>${l[1]}</span></div>`).join('')}
+ <div class="sub">BONUSES</div>${O.receipt.bonuses.map((b,i)=>`<div class="ln"><span><button data-pv="${i}">${b[0]}</button></span><span>included</span></div>`).join('')}
+ ${O.receipt.totals.map((t,i)=>`<div class="tot" ${i?'':'style="border-top:2px solid #222;margin-top:14px"'}><span>${t[0]}</span><span>${t[1]}</span></div>`).join('')}</div></div>
+ <div class="proof"><div class="rv"><b data-cnt="57" data-suf="k+">0</b><small>followers on Lyzr AI's company page. We took over their LinkedIn and built a system where we posted for the founder, the leaders and 70+ employees.</small></div><div class="rv"><b data-cnt="250" data-pre="$" data-suf="M">0</b><small>the valuation Lyzr AI has since raised at, with a flood of weekly demos coming from LinkedIn.</small></div><div class="rv"><b data-cnt="13" data-suf="x">0</b><small>more LinkedIn engagement for Multimodal during their Series A push.</small></div></div></div></section>`;
+/* BOOK */
+H+=`<section id="book"><div class="wrap book"><div>${tag('Let\'s walk through it')}<h2 class="split">30 minutes. Your audit, <em>live, with us.</em></h2><p class="lede rv" style="margin-top:18px">${A.book.lede}</p>
+ <div class="badge rv"><svg viewBox="0 0 130 130"><defs><path id="cp" d="M65,65 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text><textPath href="#cp" textLength="306" lengthAdjust="spacing">Book your free call ✶ Book your free call ✶</textPath></text></svg><div class="nb"><div><svg viewBox="0 0 62.7 100">${NIB}</svg></div></div></div></div>
+ <div><div class="qz panel rv" id="qz"><div class="qtop"><span class="mono" id="qstep"></span></div><div class="qbar"><i id="qbar"></i></div><div id="qbody"></div></div>
+ <div class="cal" id="calbox" style="display:none"><iframe id="calf" title="Book a call with Founder Pen" loading="lazy"></iframe></div><a class="btn sun mag" id="calnew" style="margin-top:16px;display:none" target="_blank" rel="noopener">Open the calendar in a new tab</a></div></div></section>`;
+$('#main').innerHTML=H;
+$('#navfor').textContent='for '+first;
+$('#navr').innerHTML=`<a class="l" href="#test">The audit</a><a class="l" href="#posts">Your posts</a><a class="l" href="#launch">${E.navLabel}</a><a class="l" href="#fixes">Fix list</a><a class="btn sun mag" href="#book" style="min-height:40px;padding:0 18px">Book a walkthrough</a>`;
+$('#foot').innerHTML=`A free LinkedIn audit by Founder Pen, made for ${A.full}. Not affiliated with or endorsed by ${A.footBrands} or any brand named. Profile and post numbers are from your public LinkedIn on ${A.date}. Scores, projections and rewrites are our estimates and suggestions.`;
+$('#srcs').innerHTML='Sources: '+[['Taplio LinkedIn Benchmark, Feb 2026','https://taplio.com/linkedin-benchmarks/feb-26']].concat(A.sources||[]).map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join(' · ');
+document.querySelectorAll('.ban').forEach(b=>b.style.setProperty('--w',`"${A.bannerWord||''}"`));
+
+/* split words, reveal, counters */
+$$('.split').forEach(el=>{const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t)){f.appendChild(document.createTextNode(t));return}const w=document.createElement('span');w.className='w';const i=document.createElement('span');i.textContent=t;w.appendChild(i);f.appendChild(w)});c.replaceWith(f)}else if(c.nodeType===1)walk(c)})};walk(el);el.querySelectorAll('.w>span').forEach((s,i)=>s.style.transitionDelay=(i*0.04)+'s')});
+function count(el){if(el.dataset.done)return;el.dataset.done=1;const t=+el.dataset.cnt,pre=el.dataset.pre||'',suf=el.dataset.suf||'';const s=performance.now();(function f(now){const p=Math.min(1,(now-s)/1600),e=1-Math.pow(1-p,3);el.textContent=pre+fmt(Math.round(t*e))+suf;if(p<1)requestAnimationFrame(f)})(s)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-cnt]').forEach(count);if(e.target.dataset.cnt)count(e.target);if(e.target.onIn)e.target.onIn();io.unobserve(e.target)}}),{threshold:.15});
+addEventListener('scroll',()=>{$('#nav').classList.toggle('s',scrollY>20);const b=$('#book').getBoundingClientRect();$('#float').classList.toggle('on',scrollY>700&&b.top>innerHeight*.6)},{passive:true});
+if(fine){document.body.classList.add('cur');const c=$('#cur');c.style.display='block';let x=0,y=0,cx=0,cy=0;addEventListener('mousemove',e=>{x=e.clientX;y=e.clientY});(function l(){cx+=(x-cx)*.22;cy+=(y-cy)*.22;c.style.transform=`translate(${cx}px,${cy}px) translate(-50%,-50%)`;requestAnimationFrame(l)})();document.addEventListener('mouseover',e=>{const t=e.target.closest('a,button,[data-c],.pc,[data-x]');c.classList.toggle('big',!!t);c.querySelector('span').textContent=t?(t.dataset.c||(t.matches('[data-x]')?'Inspect':t.matches('.pc')?'Open':'')):''})}
+if(fine)$$('.mag').forEach(b=>{b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});b.addEventListener('mouseleave',()=>b.style.transform='')});
+$$('.panel.spot').forEach(p=>p.addEventListener('mousemove',e=>{const r=p.getBoundingClientRect();p.style.setProperty('--mx',(e.clientX-r.left)+'px');p.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+
+/* hero scan */
+let ran=false;const SEC={hl:'mock1-hl',ab:'mock1-ab',ft:'mock1-ft',sv:'mock1-sv',ac:'mock1-ac'};
+$('#run').onclick=async()=>{if(ran)return;ran=true;const scan=$('#scan'),m=$('#mock1'),Hh=m.offsetHeight,mob=innerWidth<900,prog=$('#prog');const follow=el=>{if(!mob)return;const r=el.getBoundingClientRect();scrollTo({top:scrollY+r.top-innerHeight*.28,behavior:'smooth'})};if(mob){m.scrollIntoView({behavior:'smooth',block:'start'});await sleep(650)}scan.style.opacity=1;
+ for(let i=0;i<A.flags.length;i++){const f=A.flags[i],s=document.getElementById(SEC[f.sec]);const fe=document.getElementById('fl'+i);fe.style.top=(s.offsetTop+Math.min(s.offsetHeight-10,f.sec==='hl'?140:40))+'px';$('#runtxt').textContent=f.step;follow(s);scan.style.transition='top .9s cubic-bezier(.5,0,.3,1)';scan.style.top=(s.offsetTop+s.offsetHeight-60)+'px';prog.style.transition='width .9s';prog.style.width=((i+1)/A.flags.length*100)+'%';await sleep(950);fe.classList.add('on');await sleep(500)}
+ scan.style.top=Hh+'px';await sleep(700);scan.style.opacity=0;follow($('.runbar'));$('#runtxt').textContent=A.flags.length+' issues found';$('#run').textContent='Scroll for the full audit ↓';$('#run').onclick=()=>document.getElementById('test').scrollIntoView()};
+
+/* 10 second test */
+let trun=false;
+$('#tstart').onclick=async()=>{if(trun)return;trun=true;const m=$('#mock2'),eye=$('#eye'),log=$('#tlog'),svg=$('#trail'),mob=innerWidth<900;const goY=y=>{if(mob)scrollTo({top:y,behavior:'smooth'})};if(mob){goY(scrollY+m.getBoundingClientRect().top-80);await sleep(700)}
+ log.innerHTML='';svg.innerHTML='';['L1','L2','L3'].forEach(i=>document.getElementById(i).className='light');eye.style.opacity=1;let pts=[];const st=performance.now();const tick=()=>{const t=Math.max(0,10-(performance.now()-st)/1000);$('#tsec').textContent=Math.floor(t);if(t>0)requestAnimationFrame(tick)};tick();
+ for(const [at,sec,fx,fy,txt,ok] of A.ten.steps){while((performance.now()-st)/1000<at)await sleep(40);const s=document.getElementById('mock2-'+sec);const x=s.offsetLeft+s.offsetWidth*fx,y=s.offsetTop+s.offsetHeight*fy;eye.style.left=x+'px';eye.style.top=y+'px';goY(scrollY+m.getBoundingClientRect().top+y-innerHeight*.4);pts.push([x,y]);svg.innerHTML=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#FF5B1F" stroke-width="1.5" stroke-dasharray="4 4" opacity=".7"/>`+pts.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="4" fill="#FF5B1F" opacity=".5"/>`).join('');const d=document.createElement('div');d.innerHTML=`<span class="t">${at.toFixed(1)}s</span><span class="${ok?'ok':'no'}">${ok?'✓':'✕'}</span><span>${txt}</span>`;log.appendChild(d);requestAnimationFrame(()=>d.classList.add('on'))}
+ while((performance.now()-st)/1000<10)await sleep(50);eye.style.opacity=0;if(mob)goY(scrollY+$('.lights').getBoundingClientRect().top-innerHeight*.45);
+ for(let i=0;i<3;i++){document.getElementById('L'+(i+1)).classList.add(A.ten.lights[i]);await sleep(450)}$('#tstart').textContent='Run it again';trun=false};
+
+/* visitors */
+$$('#bchips .chip').forEach(c=>c.onclick=()=>{$$('#bchips .chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');const b=V.list[c.dataset.b];$$('#mock3 [data-z]').forEach(z=>z.classList.toggle('lit',b.lit.includes(z.dataset.z)));$('#bverd').innerHTML=`${b.v}<small>${b.s}</small>`;$('#bmeter').style.width=b.m+'%'});
+
+/* score */
+const C=2*Math.PI*86;['#rfg','#rgh'].forEach(s=>{$(s).style.strokeDasharray=C;$(s).style.strokeDashoffset=C});
+function setScore(v,ghost){$('#rfg').style.strokeDashoffset=C*(1-v/100);if(ghost!=null)$('#rgh').style.strokeDashoffset=C*(1-ghost/100);const el=$('#snum');const from=+el.textContent||0,s=performance.now();(function f(n){const p=Math.min(1,(n-s)/1400);el.textContent=Math.round(from+(v-from)*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(s)}
+$('#score .panel').onIn=()=>{setScore(base,base);$$('.dial .bar i').forEach(i=>i.style.width=i.dataset.w+'%')};io.observe($('#score .panel'));
+
+/* xray */
+function showX(k){const x=A.xray[k];if(!x)return;$$('#mock4 [data-x]').forEach(e=>e.classList.toggle('sel',e.dataset.x===k));$('#xp').innerHTML=`<div class="k">${x.k.map(s=>`<span>${s}</span>`).join('')}</div><h3>${x.t}</h3><div class="row"><span class="mono">What they read</span><p>${x.r}</p></div><div class="row"><span class="mono">What it's costing you</span><p>${x.c}</p></div><div class="new"><span class="mono">Our version</span>${x.n.replace(/</g,'&lt;')}</div>`}
+$$('#mock4 [data-x]').forEach(e=>e.onclick=()=>showX(e.dataset.x));showX('hl');
+(()=>{const ba=$('#ba'),aft=ba.querySelector('.aft'),k=$('#knob');let drag=false,cur=50;const put=p=>{cur=Math.max(0,Math.min(100,p));aft.style.clipPath=`inset(0 0 0 ${cur}%)`;k.style.left=cur+'%';{const W=ba.clientWidth,x=W*cur/100,c=Math.max(24,Math.min(W-24,x));k.style.setProperty('--o',(c-x)+'px')}k.setAttribute('aria-valuenow',Math.round(cur))};const set=x=>{const r=ba.getBoundingClientRect();put((x-r.left)/r.width*100)};ba.addEventListener('pointerdown',e=>{drag=true;try{ba.setPointerCapture(e.pointerId)}catch(_){}set(e.clientX);e.preventDefault()});ba.addEventListener('pointermove',e=>{if(drag)set(e.clientX)});['pointerup','pointercancel','lostpointercapture'].forEach(ev=>ba.addEventListener(ev,()=>drag=false));k.tabIndex=0;k.setAttribute('role','slider');k.setAttribute('aria-label','Compare today with our rewrite');k.setAttribute('aria-valuemin','0');k.setAttribute('aria-valuemax','100');k.addEventListener('keydown',e=>{const m={ArrowLeft:-5,ArrowRight:5,Home:-100,End:100}[e.key];if(m!==undefined){put(cur+m);e.preventDefault()}});addEventListener('resize',()=>put(cur));put(50);ba.onIn=async()=>{for(let p=50;p>=18;p-=2){put(p);await sleep(16)}};io.observe(ba)})();
+
+/* posts */
+$('#wall').innerHTML=PO.list.map(p=>`<div class="pc rv" data-t="${p[0]}"><span class="ty ${TY[p[0]][0]}">${TY[p[0]][1]}</span><p>${p[1]}</p><div class="dots">${'<i></i>'.repeat(Math.min(p[2],120))}${'<i class="c"></i>'.repeat(Math.min(p[3],60))}</div><div class="nums">${p[2]} reactions · ${p[3]} comments</div><div class="note">${p[4]}</div></div>`).join('');
+$$('.pc').forEach(c=>c.onclick=()=>c.classList.toggle('open'));
+const grp=t=>PO.list.filter(p=>p[0]===t),av=(a,i)=>a.length?a.reduce((s,p)=>s+p[i],0)/a.length:0;
+const cols={0:'var(--sun)',1:'var(--li)',2:'var(--mute)'};const groups=Object.keys(TY).filter(t=>grp(t).length);const maxc=Math.max(...groups.map(t=>av(grp(t),3)),1);
+$('#avg').innerHTML=groups.map((t,i)=>{const g=grp(t),cm=av(g,3);return `<div class="a rv"><span class="mono">${TY[t][1]} · ${g.length} post${g.length>1?'s':''}</span><div style="margin-top:8px"><b>${cm.toFixed(1)}</b> <span style="color:var(--soft)">comments a post</span></div><div class="bar"><i data-w="${cm/maxc*100}" style="background:${cols[i%3]}"></i></div><small style="color:var(--mute)">${av(g,2).toFixed(1)} reactions a post</small></div>`}).join('');
+$$('#avg .a').forEach(a=>a.onIn=()=>a.querySelector('.bar i').style.width=a.querySelector('.bar i').dataset.w+'%');
+$$('#pfil .chip').forEach(c=>c.onclick=()=>{$$('#pfil .chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');const f=c.dataset.f;$$('.pc').forEach(p=>p.classList.toggle('off',f!=='all'&&p.dataset.t!==f))});
+const bmax=Math.max(34,PO.median[0]);$('#bench').onIn=()=>$$('#bench .stack div').forEach(d=>d.style.height=(d.dataset.h/bmax*190)+'px');io.observe($('#bench'));
+
+/* hook, rewrite, links */
+$$('.hook').forEach(h=>h.onclick=()=>{$$('.hook').forEach(x=>{x.classList.toggle('win',x.dataset.h==='b');x.classList.toggle('lose',x.dataset.h!=='b')});$('#hrev').classList.add('on')});
+$('#rewrite .rw').onIn=async()=>{const el=$('#rwtxt'),T=RW.new;for(let i=0;i<=T.length;i+=3){el.textContent=T.slice(0,i);await sleep(14)}el.textContent=T};io.observe($('#rewrite .rw'));
+if(A.links){$('#lkbox').onIn=async()=>{for(const l of $$('.lk')){l.classList.add('on');await sleep(160)}};io.observe($('#lkbox'))}
+
+/* fixes */
+let fixed=0;$$('[data-fx]').forEach(b=>b.onclick=()=>{const i=+b.dataset.fx,el=$('#fx'+i);const on=!el.classList.contains('done');el.classList.toggle('done',on);b.textContent=on?'Done ✓':"I'll do it";fixed+=on?1:-1;const sc=base+A.fixes.reduce((s,f,j)=>s+($('#fx'+j).classList.contains('done')?f[0]:0),0);const ln=$('#lnum'),from=+ln.textContent,st=performance.now();(function f(n){const p=Math.min(1,(n-st)/700);ln.textContent=Math.round(from+(sc-from)*p);if(p<1)requestAnimationFrame(f)})(st);$('#lpill').textContent=fixed===3?'Now the hard part: doing it every week':`${3-fixed} fix${3-fixed===1?'':'es'} to go`;setScore(sc)});
+
+/* engine */
+(()=>{const ep=$('#ep');E.assets.forEach(a=>{const d=document.createElement('div');d.className='as';d.innerHTML=`<small>${a[1]}</small><b>${a[0]}</b>`;ep.appendChild(d)});let boom=false;const go=()=>{boom=!boom;ep.classList.toggle('boom',boom);const W=ep.offsetWidth,Hh=ep.offsetHeight,R=Math.min(W,Hh)*(W<500?.36:.40),els=$$('#ep .as');let paths='';els.forEach((e,i)=>{const a=-Math.PI/2+i/els.length*Math.PI*2;const Rx=W<500?W*.36:R*1.05,Ry=W<500?Hh*.42:R;const x=W/2+Math.cos(a)*Rx,y=Hh/2+Math.sin(a)*Ry;if(boom){e.style.left=x+'px';e.style.top=y+'px';e.style.transform='translate(-50%,-50%) scale(1)';e.style.opacity=1;e.style.transitionDelay=(i*.06)+'s';paths+=`<path d="M${W/2} ${Hh/2} L${x} ${y}"/>`}else{e.style.left='50%';e.style.top='50%';e.style.transform='translate(-50%,-50%) scale(.3)';e.style.opacity=0}});$('#eplines').innerHTML=paths};$('#core').onclick=go;ep.onIn=()=>setTimeout(()=>{if(!boom)go()},500);io.observe(ep)})();
+const epu=()=>{const e=+$('#epr').value;$('#epv').textContent=e+' '+E.unit.toLowerCase().replace(/s$/,'')+(e>1?'s':'');const y=e*12;$('#o1').textContent=fmt(y*E.perUnit[0]);$('#o2').textContent=fmt(y*E.perUnit[1]);$('#o3').textContent=Math.min(52,y*E.perUnit[2])};$('#epr').oninput=epu;epu();
+if(E.countdown){const LD=new Date(E.countdown.date);const cdu=()=>{let s=Math.max(0,(LD-new Date())/1000);const d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),sc=Math.floor(s%60);$('#cd').innerHTML=[[d,'days'],[h,'hours'],[m,'minutes'],[sc,'seconds']].map(x=>`<div><b>${x[0]}</b><small>${x[1]}</small></div>`).join('')};cdu();setInterval(cdu,1000);
+ const WK=E.countdown.weeks;$('#tl').innerHTML=WK.map((w,i)=>`<button class="wk${i===WK.length-1?' last':''}" data-w="${i}"><small>${w[0]}</small><b>${w[1]}</b></button>`).join('');let wkAuto=true,wkI=0;const showW=i=>{wkI=i;$$('.wk').forEach((w,j)=>w.classList.toggle('on',j===i));const w=WK[i];$('#wkd').innerHTML=`<span class="mono">${w[0]}</span><h3>${w[1]}</h3><ul>${w[2].map(t=>`<li><span class="${t[0]==='you'?'u':''}">${t[0]==='you'?'You':'Us'}</span>${t[1]}</li>`).join('')}</ul>`};$$('.wk').forEach(w=>w.onclick=()=>{wkAuto=false;showW(+w.dataset.w)});showW(0);setInterval(()=>{if(wkAuto)showW((wkI+1)%WK.length)},4200)}
+
+/* brand calc */
+if(A.brand){const rc=()=>{const r=+$('#r1').value,k=+$('#r2').value,mult=A.brand.r1[4]||12;$('#rv1').textContent=A.brand.money?'$'+fmt(r):fmt(r);$('#rv2').textContent=k;$('#rtot').textContent=(A.brand.money?'$':'')+fmt(r*k*mult);$$('[data-lo]').forEach(e=>e.textContent='$'+fmt(r));$$('[data-hi]').forEach(e=>e.textContent='$'+fmt(r*2));$$('[data-diff]').forEach(e=>e.textContent='$'+fmt(r*k*mult))};$('#r1').oninput=rc;$('#r2').oninput=rc;rc()}
+
+/* value equation */
+const VQ=A.offer.value||{diy:[['Dream outcome',55],['Likelihood it happens',35],['Your time each week',90],['Effort and stress',85]],fp:[['Dream outcome',90],['Likelihood it happens',88],['Your time each week',15],['Effort and stress',20]]};
+const vset=k=>{$$('#vtog button').forEach(b=>b.classList.toggle('on',b.dataset.v===k));$('#vm').innerHTML=VQ[k].map((r,i)=>`<div class="r"><div class="lb"><span>${r[0]}</span><span class="mono">${r[1]>50?'high':'low'}</span></div><div class="bar"><i style="width:0;background:${i>1?(r[1]>50?'var(--bad)':'var(--good)'):(r[1]>50?'var(--good)':'var(--amb)')}"></i></div></div>`).join('');requestAnimationFrame(()=>requestAnimationFrame(()=>$$('#vm .bar i').forEach((b,i)=>b.style.width=VQ[k][i][1]+'%')));const v=VQ[k],val=(v[0][1]*v[1][1])/(v[2][1]*v[3][1]);$('#vbig').textContent=(val<1?val.toFixed(1):Math.round(val))+'x'};
+$$('#vtog button').forEach(b=>b.onclick=()=>vset(b.dataset.v));vset('diy');
+$('#rcpt').onIn=async()=>{for(const l of $$('#rcpt .ln')){l.classList.add('on');await sleep(140)}};io.observe($('#rcpt'));
+$$('[data-pv]').forEach(b=>b.onclick=()=>{$('#mbody').innerHTML=O.receipt.bonuses[+b.dataset.pv][1];$('#mod').classList.add('on')});
+$('#mx').onclick=()=>$('#mod').classList.remove('on');$('#mod').onclick=e=>{if(e.target.id==='mod')$('#mod').classList.remove('on')};
+
+/* qualifier then calendar (no skip) */
+const CAL='https://cal.com/founderbrand/'+(A.book.cal||'creator-strategy-call');const QS=A.book.questions;const ans={};let qi=0;
+const showCal=()=>{const notes=['From the audit page: thefounderpen.com/audit/'+A.slug].concat(QS.filter(q=>ans[q[0]]).map(q=>q[4]+': '+ans[q[0]])).join('\n');const q='name='+encodeURIComponent(A.full)+'&notes='+encodeURIComponent(notes);$('#calf').src=CAL+'?embed=true&layout=month_view&theme=light&'+q;$('#calnew').href=CAL+'?'+q;$('#calbox').style.display='block';$('#calnew').style.display='inline-flex'};
+const renderQ=()=>{if(qi>=QS.length){$('#qbar').style.width='100%';$('#qstep').textContent='All done';$('#qz').classList.add('dn');$('#qbody').innerHTML=`<div class="qdone qq"><span class="mono">Thank you, ${first}</span><h3>Pick a time below.</h3><p style="color:var(--soft)">Your answers come with the booking, so we can show up with the right plan already built.</p></div>`;showCal();setTimeout(()=>$('#calbox').scrollIntoView({behavior:'smooth',block:'center'}),400);return}
+ const [k,t,sub,opts]=QS[qi];$('#qstep').textContent=`Question ${qi+1} of ${QS.length}`;$('#qbar').style.width=(qi/QS.length*100)+'%';
+ $('#qbody').innerHTML=`<div class="qq"><h3>${t}</h3><p>${sub||''}</p>${opts?`<div class="qo">${opts.map(o=>`<button class="${ans[k]===o?'on':''}">${o}</button>`).join('')}</div>`:`<textarea id="qta" placeholder="Type a sentence or two">${ans[k]||''}</textarea>`}<div class="qnav"><button class="back" ${qi?'':'style="visibility:hidden"'}>← Back</button>${opts?'':'<button class="btn" id="qnext" style="min-height:44px">Next</button>'}</div></div>`;
+ $$('#qbody .qo button').forEach(b=>b.onclick=()=>{ans[k]=b.textContent;qi++;setTimeout(renderQ,180)});const nx=$('#qnext');if(nx)nx.onclick=()=>{const v=$('#qta').value.trim();if(!v){$('#qta').focus();return}ans[k]=v;qi++;renderQ()};$('#qbody .back').onclick=()=>{qi=Math.max(0,qi-1);renderQ()}};
+renderQ();
+$$('[data-pick]').forEach(b=>b.onclick=()=>{ans[QS[0][0]]=b.dataset.pick;qi=1;renderQ();$('#book').scrollIntoView({behavior:'smooth'})});
+
+$$('.rv:not(.in),.split,[data-cnt]').forEach(el=>io.observe(el));
+/* particles */
+(()=>{const cv=$('#bg'),ctx=cv.getContext('2d');let W,Hh,dpr=Math.min(2,devicePixelRatio||1);const N=innerWidth<700?700:1500;const Pp=[];const shapes=[];
+ const words=A.particles||['10s',String(base),String(PO.list.length),'▶','$','FP'];const secs=['#top','#score','#posts','#launch',A.brand?'#brand':'#launch','#offer'];
+ function sample(txt){const c=document.createElement('canvas');c.width=420;c.height=240;const x=c.getContext('2d');x.font=`italic 500 ${txt.length>3?110:190}px Newsreader, Georgia, serif`;x.textAlign='center';x.textBaseline='middle';x.lineWidth=5;x.strokeText(txt,210,124);const d=x.getImageData(0,0,420,240).data;const pts=[];for(let y=0;y<240;y+=2)for(let X=0;X<420;X+=2)if(d[(y*420+X)*4+3]>128)pts.push([X/420-.5,y/240-.5]);const out=[];for(let i=0;i<N;i++){const p=pts[Math.floor(Math.random()*pts.length)]||[0,0];out.push([p[0]+(Math.random()-.5)*.006,p[1]*0.57+(Math.random()-.5)*.006])}return out}
+ function size(){W=cv.width=innerWidth*dpr;Hh=cv.height=innerHeight*dpr;cv.style.width=innerWidth+'px';cv.style.height=innerHeight+'px'}size();addEventListener('resize',size);
+ (document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{words.forEach(w=>shapes.push(sample(w)));for(let i=0;i<N;i++)Pp.push({x:Math.random()*W,y:Math.random()*Hh,vx:0,vy:0});loop()});
+ let mx=-999,my=-999;addEventListener('mousemove',e=>{mx=e.clientX*dpr;my=e.clientY*dpr});addEventListener('click',e=>{const cx=e.clientX*dpr,cy=e.clientY*dpr;Pp.forEach(p=>{const dx=p.x-cx,dy=p.y-cy,d=Math.hypot(dx,dy)+1;if(d<260*dpr){p.vx+=dx/d*18;p.vy+=dy/d*18}})});
+ let rot=0;function loop(){ctx.clearRect(0,0,W,Hh);let idx=0;secs.forEach((s,i)=>{const el=$(s);if(el&&el.getBoundingClientRect().top<innerHeight*.5)idx=i});const sh=shapes[idx];const mob=innerWidth<900;const S=(mob?.62:.42)*Math.min(W,Hh*1.6);const cx=mob?W*.72:W*.80,cy=mob?Hh*.16:Hh*.5;rot+=.004;const cr=Math.cos(Math.sin(rot)*.35);
+  ctx.fillStyle=idx%2?`rgba(22,19,15,${mob?.12:.22})`:`rgba(255,91,31,${mob?.18:.30})`;for(let i=0;i<N;i++){const p=Pp[i],t=sh[i];const tx=cx+t[0]*S*cr,ty=cy+t[1]*S;p.vx+=(tx-p.x)*.012;p.vy+=(ty-p.y)*.012;const dx=p.x-mx,dy=p.y-my,d2=dx*dx+dy*dy;if(d2<(90*dpr)**2){const d=Math.sqrt(d2)+1;p.vx+=dx/d*2.2;p.vy+=dy/d*2.2}p.vx*=.86;p.vy*=.86;p.x+=p.vx;p.y+=p.vy;ctx.fillRect(p.x,p.y,1.6*dpr,1.6*dpr)}requestAnimationFrame(loop)}})();
+}
+</script>
+</body>
+</html>
