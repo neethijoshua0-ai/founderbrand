@@ -181,11 +181,120 @@ button:focus-visible,a:focus-visible,[tabindex]:focus-visible,summary:focus-visi
 .mtk{display:inline-flex;align-items:center;gap:6px;font:500 11px var(--ui);color:var(--mute);margin-top:2px}
 .sun{display:inline-block;width:.9em;height:.9em;vertical-align:-.08em;margin-right:.18em}
 .sun line{stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
-.btot .big b,.cwo b,.tk .n,.vbig,.side .t b,.tg b,.acc .f b{font-variant-numeric:normal;letter-spacing:-.03em}
+
+/* v2: dark hero, intro, story, rewrites, cta */
+body{background:transparent}
+.hbd{position:absolute;left:0;right:0;top:0;height:900px;z-index:-1;background:radial-gradient(900px 520px at 78% 8%,rgba(230,144,50,.30),transparent 60%),radial-gradient(700px 500px at 10% 30%,rgba(230,144,50,.10),transparent 60%),linear-gradient(180deg,#141212,#1F1C1C)}
+.nav{background:rgba(20,18,18,.78)!important;color:#F7F5F1}.nav.sh{border-color:#2E2929!important}
+.logo svg.nib{fill:#F7F5F1!important}.logo span,.nav .right a.l{color:#BDB5AC!important}
+.hero h1{color:#F7F5F1}.hero .lede{color:#BDB5AC}.hero .pill{background:#231F1F;border-color:#3A3333;color:#D9D2C8}
+.hero .comp{background:#262121;border-color:#3A3333}.hero .comp .tx{color:#F7F5F1}
+.hero .reply{background:#231F1F;border-color:#3A3333;color:#E9E3D9}.hero .reply small{color:#9A928A}.hero .reply i{background:#E69032}.hero .reply i svg{fill:#1B1919}
+.hero .proofs{color:#9A928A;padding-bottom:30px}.hero .proofs b{color:#F7F5F1}
+.split .w>b{font-weight:inherit}
+/* intro phone */
+.intro{position:fixed;inset:0;z-index:120;display:grid;place-items:center;background:radial-gradient(700px 500px at 50% 20%,rgba(230,144,50,.28),transparent 65%),#100E0E;transition:opacity .8s ease .25s,visibility 0s 1.1s}
+.intro.out{opacity:0;visibility:hidden}
+.iph{width:min(330px,82vw);aspect-ratio:9/19;max-height:86svh;border-radius:46px;background:#0B0A0A;padding:12px;box-shadow:0 0 0 2px #2C2626,0 60px 120px -40px rgba(230,144,50,.45),0 40px 80px -30px #000;transition:transform 1.1s cubic-bezier(.7,0,.2,1),opacity .9s;position:relative}
+.intro.out .iph{transform:scale(4.5);opacity:0}
+.isc{height:100%;border-radius:36px;background:linear-gradient(180deg,#1E1A1A,#141212);color:#F7F5F1;padding:18px 16px;display:flex;flex-direction:column;gap:12px;overflow:hidden;font-family:var(--ui)}
+.ist{display:flex;justify-content:space-between;font:600 12.5px var(--ui);color:#D9D2C8}
+.isl{display:flex;align-items:center;gap:8px;font:500 13px var(--ui);color:#BDB5AC;margin-top:6px}.isl svg{width:20px;height:20px}
+.igr{font:500 26px/1.1 var(--disp);letter-spacing:-.03em;margin-top:4px}.igr span{display:block;font:400 14px var(--ui);color:#9A928A;letter-spacing:0;margin-top:6px}
+.icard{background:#F7F5F1;color:#1B1919;border-radius:20px;padding:14px;display:grid;gap:9px;animation:cardin .9s cubic-bezier(.2,.8,.2,1) .5s both}
+@keyframes cardin{from{opacity:0;transform:translateY(24px) scale(.96)}}
+.icard .tg2{display:flex;justify-content:space-between;font:600 11.5px var(--ui)}.icard .tg2 span:first-child{background:#F6D7A7;padding:3px 8px;border-radius:999px}.icard .tg2 span:last-child{color:#CF7A26}
+.icard h4{margin:0;font:500 19px/1.15 var(--disp);letter-spacing:-.02em}
+.icard p{font-size:12.5px;color:#6E6862;line-height:1.4}
+.ibt{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:6px}.ibt button{min-height:44px;border-radius:12px;border:1px solid #E1DACF;background:#fff;font:600 13.5px var(--ui);cursor:pointer;color:#1B1919}
+.ibt button.ap{background:#E69032;border-color:#E69032;color:#1B1919;animation:glow 1.8s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 0 6px rgba(230,144,50,.25)}}
+.ials{font:500 11.5px var(--ui);color:#9A928A;margin-top:2px}
+.ial{display:flex;justify-content:space-between;align-items:center;padding:11px 12px;border-radius:14px;background:#262121;font-size:13px;color:#E9E3D9;border:0;width:100%;text-align:left;cursor:pointer}
+.ial small{color:#9A928A;font-size:11.5px}
+.iskip{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);background:none;border:0;color:#9A928A;font:500 13px var(--ui);cursor:pointer;padding:12px}
+/* 5 beat story */
+.beats{position:relative;height:460vh;background:#141212;color:#F7F5F1;z-index:1}
+.bst{position:sticky;top:0;height:100svh;display:grid;place-items:start center;padding-top:max(90px,13svh);overflow:hidden}
+.bst canvas{position:absolute;inset:0;width:100%;height:100%}
+.btx{position:relative;text-align:center;padding:0 20px;max-width:900px;pointer-events:none}
+.btx h2{font-size:clamp(40px,7vw,96px);letter-spacing:-.04em;transition:opacity .5s,transform .5s}
+.btx h2 em{font-style:italic;font-family:'Instrument Serif',Georgia,serif;font-weight:400;color:#E69032}
+.btx p{color:#9A928A;margin-top:14px;font-size:15px}
+.bdots{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);display:flex;gap:8px}.bdots i{width:28px;height:3px;border-radius:2px;background:#3A3333;transition:background .4s}.bdots i.on{background:#E69032}
+/* outcome strip */
+.oc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:34px}
+.oc div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+.oc small{font:500 12.5px var(--ui);color:var(--red)}.oc b{display:block;font:500 clamp(20px,2vw,24px)/1.2 var(--disp);letter-spacing:-.02em;margin-top:8px}
+.oc div.mid{background:#1B1919;color:#F7F5F1;border-color:#1B1919}
+@media(max-width:760px){.oc{grid-template-columns:minmax(0,1fr)}}
+/* video slot */
+.vid{display:none;margin-top:34px;border-radius:16px;overflow:hidden;background:#1B1919;position:relative}.vid.on{display:block}
+.vid video{width:100%;display:block;max-height:70svh;object-fit:cover}
+/* rewrites */
+.rwg{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:34px}
+.rw{background:#141212;color:#E9E3D9;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:12px;border:1px solid #2C2626}
+.rwh{display:flex;align-items:center;gap:10px;font-size:14px}.rwh i{width:36px;height:36px;border-radius:50%;background:#E69032;display:grid;place-items:center;font:700 14px var(--ui);color:#1B1919;font-style:normal}.rwh b{color:#F7F5F1}.rwh small{color:#8A827A;display:block}
+.rwt{display:flex;background:#231F1F;border-radius:999px;padding:3px;align-self:flex-start;margin-left:auto}.rwt button{border:0;background:none;color:#9A928A;font:600 12px var(--ui);padding:7px 12px;border-radius:999px;cursor:pointer;min-height:32px}.rwt button.on{background:#F7F5F1;color:#1B1919}
+.rwb{white-space:pre-line;font-size:14.5px;line-height:1.5;color:#F2EDE6;min-height:150px}
+.rwm{display:flex;gap:16px;font:500 12px var(--ui);color:#8A827A;border-top:1px solid #2C2626;padding-top:10px}
+.rwy{font-size:13px;color:#BDB5AC;background:#1F1B1B;border-radius:10px;padding:10px 12px}.rwy b{color:#E69032;font-weight:600}
+/* host chips */
+.hosts{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}.hosts button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font:500 13.5px var(--ui);cursor:pointer;min-height:40px}.hosts button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+/* roles */
+.roles{margin-top:6px}.roles .rl{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #F1EEE7;font-size:14.5px}.roles .rl b{font-weight:500;white-space:nowrap}.roles .rl small{display:block;color:var(--mute);font-size:12px}
+.roles .rt{display:flex;justify-content:space-between;padding:10px 0;font:500 15px var(--ui)}.roles .rt b{font:500 24px var(--disp);color:var(--ink);text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px}
+/* approve edit hold */
+.mv2{background:#F7F5F1;color:#1B1919;border-radius:20px;padding:18px;display:grid;gap:10px;max-width:460px;margin:26px auto 0;text-align:left;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.mv2 .tg2{display:flex;justify-content:space-between;font:600 12px var(--ui)}.mv2 .tg2 span:first-child{background:#F6D7A7;padding:3px 9px;border-radius:999px}.mv2 .tg2 span:last-child{color:#CF7A26}
+.mv2 h4{margin:0;font:500 22px/1.15 var(--disp);letter-spacing:-.02em}.mv2 p{font-size:13.5px;color:#6E6862}
+.slide{position:relative;height:58px;border-radius:999px;background:#1B1919;overflow:hidden;touch-action:none;user-select:none}
+.slide .fill{position:absolute;inset:0;width:0;background:#E69032;opacity:.35}
+.slide .lab{position:absolute;inset:0;display:grid;place-items:center;color:#D9D2C8;font:600 14.5px var(--ui);pointer-events:none}
+.slide .knob{position:absolute;left:5px;top:5px;width:48px;height:48px;border-radius:50%;background:#E69032;display:grid;place-items:center;cursor:grab;box-shadow:0 6px 16px -6px rgba(0,0,0,.6)}
+.slide .knob svg{width:20px;height:20px;stroke:#1B1919;fill:none;stroke-width:2.4}
+.slide.done .lab{color:#1B1919}.slide.done{background:#E69032}
+.mv2 .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mv2 .two button{min-height:46px;border-radius:12px;border:1px solid #E1DACF;background:#fff;font:600 14px var(--ui);cursor:pointer}
+.mv2 .alt{font-size:12.5px;color:#6E6862;text-align:center}.mv2 .alt a{color:#CF7A26}
+.fm{display:none;position:fixed;inset:0;z-index:90;background:rgba(16,14,14,.72);backdrop-filter:blur(8px);place-items:center;padding:16px}.fm.on{display:grid}
+.fmb{width:min(480px,100%);background:#F7F5F1;border-radius:20px;padding:22px;display:grid;gap:12px;position:relative;max-height:92svh;overflow:auto}
+.fmb h3{font-size:26px}.fmb label{display:grid;gap:6px;font:500 13.5px var(--ui)}.fmb input,.fmb textarea,.fmb select{font:16px var(--ui);padding:12px;border-radius:10px;border:1px solid #E1DACF;background:#fff;color:#1B1919}
+.fmb textarea{min-height:76px;resize:vertical}.fmb .btn{justify-content:center}.fmb .ok{font-size:14px;color:#6E6862}
+.fmx{position:absolute;top:10px;right:10px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:20px;cursor:pointer}
+.rcard{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.rcard .btn{min-height:42px;font-size:14px}
+
+.btot .big b,.cwo b,.tk .n,.vbig,.side .t b,.tg b,.acc .f b,.btot b{font-variant-numeric:normal!important;letter-spacing:-.02em!important}
 </style>
 </head>
 <body>
 <canvas id="gl3" aria-hidden="true"></canvas>
+<div class="hbd" id="hbd" aria-hidden="true"></div>
+<div class="intro" id="intro" role="dialog" aria-label="A prepared decision">
+  <div class="iph"><div class="isc">
+    <div class="ist"><span id="iTime">8:02</span><span>Dubai</span></div>
+    <div class="isl"><svg viewBox="0 0 40 40" aria-hidden="true"><g stroke="#E69032" stroke-width="3" stroke-linecap="round"><line x1="23.0" y1="20.0" x2="37.0" y2="20.0"/><line x1="22.6" y1="21.5" x2="34.7" y2="28.5"/><line x1="21.5" y1="22.6" x2="28.5" y2="34.7"/><line x1="20.0" y1="23.0" x2="20.0" y2="37.0"/><line x1="18.5" y1="22.6" x2="11.5" y2="34.7"/><line x1="17.4" y1="21.5" x2="5.3" y2="28.5"/><line x1="17.0" y1="20.0" x2="3.0" y2="20.0"/><line x1="17.4" y1="18.5" x2="5.3" y2="11.5"/><line x1="18.5" y1="17.4" x2="11.5" y2="5.3"/><line x1="20.0" y1="17.0" x2="20.0" y2="3.0"/><line x1="21.5" y1="17.4" x2="28.5" y2="5.3"/><line x1="22.6" y1="18.5" x2="34.7" y2="11.5"/></g></svg>Focus</div>
+    <div class="igr"><span id="iHi">Good morning, Dmitry.</span>1 decision needs you.</div>
+    <div class="icard">
+      <div class="tg2"><span>Decision</span><span>Due today</span></div>
+      <h4>Grow @solantcom with founders, not ads</h4>
+      <p>Prepared by Founder Pen, from your 195 posts, your 13 followers and the role you posted.</p>
+      <div class="ibt"><button class="ap" type="button" data-go="top">Approve</button><button type="button" data-go="rewrites">Edit</button><button type="button" data-go="offer">Hold</button></div>
+    </div>
+    <div class="ials">Also prepared for you</div>
+    <button class="ial" type="button" data-go="rewrites">Your X posts, rewritten<small>5 posts</small></button>
+    <button class="ial" type="button" data-go="piece">Your Middleware Tax<small>try it</small></button>
+  </div></div>
+  <button class="iskip" type="button" data-go="top">Skip to the proposal</button>
+</div>
+<script>
+{const q=new URLSearchParams(location.search),h=location.hash.replace('#','');window.WHO=(q.get('for')||h||'').toLowerCase()==='daria'?'daria':'dima';
+let res;window.__introDone=new Promise(r=>res=r);const it=document.getElementById('intro');
+const now=new Date(Date.now()+(new Date().getTimezoneOffset()+240)*60000),hr=now.getHours();
+document.getElementById('iTime').textContent=hr+':'+String(now.getMinutes()).padStart(2,'0');
+document.getElementById('iHi').textContent=(hr<12?'Good morning, ':hr<18?'Good afternoon, ':'Good evening, ')+(window.WHO==='daria'?'Daria.':'Dmitry.');
+let seen=false;try{seen=sessionStorage.getItem('fpIntro')==='1'}catch(e){}
+if(q.has('nointro')||seen){it.remove();res()}else{it.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;try{sessionStorage.setItem('fpIntro','1')}catch(err){}it.classList.add('out');const g=b.dataset.go;setTimeout(()=>{res();if(g!=='top'){const t=document.getElementById(g);if(t)t.scrollIntoView({behavior:'smooth'})}},700);setTimeout(()=>it.remove(),1300)})}}
+</script>
 <div class="prog" id="prog"></div><div class="cur" id="cur"></div><div class="cur2" id="cur2"><b id="curL"></b></div>
 
 <style>
@@ -233,9 +342,9 @@ button:focus-visible,a:focus-visible,[tabindex]:focus-visible,summary:focus-visi
 @media(max-width:700px){.shots{grid-template-columns:minmax(0,1fr)}.shot:nth-child(2){display:none}.comp .tx{white-space:normal}}
 </style>
 <header class="hero" id="top"><div class="floaters" id="floaters" aria-hidden="true"></div><div class="wrap">
-  <span class="pill"><i></i>A proposal for Solant's X growth role</span>
+  <span class="pill"><i></i><span data-d="A proposal for Solant's X growth role, prepared for Daria">A proposal for Solant's X growth role</span></span>
   <h1 class="split">From 13 followers<br>to a founder <em class="pl">waitlist.<svg class="ul" viewBox="0 0 300 24" aria-hidden="true"><path d="M4 16 C 60 4, 120 22, 180 10 S 270 6, 296 14"/></svg></em></h1>
-  <p class="lede">Founders don't follow brands. They follow founders who say the true thing out loud. We turn what you already know into the X account founders check every morning, live in 10 days.</p>
+  <p class="lede" data-d="You get a team to direct, not a hire to manage. X, LinkedIn and Reddit, running on your plan, live in 10 days.">Founders follow founders, not brands. We turn what you already know into the X account founders check every morning, live in 10 days.</p>
   <div class="comp" id="comp"><svg class="c" viewBox="0 0 24 24"><path d="M3 20c3-1 5-3 6-6l-4-2 6-1 2-7 2 6 5 1-4 3c0 5-5 8-13 6z"/></svg><span class="tx"><span id="typed"></span><span class="caret"></span></span><button class="go" id="send" type="button">Send <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 2l4 4-4 4"/></svg></button></div>
   <div class="reply" id="reply"><i><svg class="nib" viewBox="0 0 62.7 100" aria-hidden="true"><path fill-rule="evenodd" d="M53.08 41.09 L43.08 41.09 L39.94 41.54 L38.33 42.05 L36.15 43.14 L34.49 44.42 L32.76 46.54 L31.60 48.78 L30.83 51.73 L30.71 53.27 L30.83 53.53 L41.60 53.53 L41.67 53.65 L41.41 53.85 L40.19 54.23 L38.21 55.26 L36.22 56.73 L35.00 57.88 L33.72 59.55 L32.76 61.09 L31.92 62.95 L31.35 64.81 L31.03 66.47 L30.83 68.53 L30.83 83.33 L30.96 85.58 L30.90 88.14 L31.03 97.95 L31.22 97.50 L31.28 96.41 L32.69 90.32 L34.74 83.59 L35.71 81.03 L37.63 76.54 L39.42 72.95 L41.35 69.49 L45.19 63.72 L47.69 60.51 L50.06 57.82 L52.95 54.94 L54.81 53.27 L57.82 50.90 L60.64 48.97 L57.24 45.71ZM31.99 1.99 L31.35 5.00 L30.58 7.50 L28.21 13.40 L25.13 19.55 L21.73 25.32 L17.50 31.47 L12.50 37.88 L7.31 43.72 L1.92 49.04 L5.19 51.09 L7.95 53.27 L12.37 57.56 L15.90 61.99 L17.31 64.04 L19.36 67.37 L22.12 72.82 L23.40 75.90 L24.81 79.74 L26.35 84.94 L27.12 88.27 L27.31 89.87 L27.69 91.47 L27.69 92.12 L28.14 94.94 L27.95 91.73 L27.95 89.55 L27.82 88.72 L27.82 86.35 L27.24 76.67 L27.24 74.36 L27.05 71.73 L26.41 52.69 L26.47 48.14 L26.86 45.77 L27.24 44.36 L28.40 41.73 L29.36 40.38 L30.45 39.29 L31.67 38.40 L33.46 37.56 L34.94 37.18 L36.86 36.92 L49.68 36.92 L49.68 36.73 L46.92 33.08 L43.72 28.33 L40.96 23.78 L37.88 18.14 L36.28 14.94 L34.36 10.51 L32.82 5.96 L32.24 3.65Z"/></svg></i><div><b>Founder Pen</b><small>prepared, waiting on your yes</small><p>A writer, a designer, a clip editor and a growth lead, running X, LinkedIn and Reddit, for less than one hire. Approve?</p></div></div>
   <div class="shots">
@@ -245,6 +354,15 @@ button:focus-visible,a:focus-visible,[tabindex]:focus-visible,summary:focus-visi
   <div class="proofs"><span><b data-cnt="57" data-suf="k+">0</b>Lyzr AI page followers</span><span><b data-cnt="250" data-pre="$" data-suf="M">0</b>valuation they went on to raise at</span><span><b data-cnt="13" data-suf="x">0</b>engagement at Multimodal</span></div>
 </div></header>
 
+<section class="beats" id="beats" aria-label="The story in 5 steps"><div class="bst"><canvas id="bcv"></canvas>
+  <div class="btx"><h2 id="bh">195 posts.</h2><p id="bp">Shipped on @solantcom since July.</p></div>
+  <div class="bdots" id="bdots"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+</div></section>
+<section class="sec" id="now"><div class="wrap">
+  <span class="tick"></span><h2 class="h2">Where you are. Where you want to be.</h2>
+  <div class="oc rv"><div><small>Now</small><b>195 posts, 13 followers, a private beta about to open.</b></div><div class="mid"><small>What you want</small><b>A waitlist of founders worth choosing from, before the first batch.</b></div><div><small>In the way</small><b>Founders follow founders. The account still speaks as a brand.</b></div></div>
+  <div class="vid" id="vid"><video id="vidv" controls playsinline preload="metadata" poster="img/hero.webp"></video></div>
+</div></section>
 <style>
 .tix{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;margin-top:34px;scrollbar-width:thin}
 .tk{flex:0 0 clamp(230px,24vw,270px);scroll-snap-align:start;background:#fff;border-radius:12px;position:relative;padding:18px 18px 16px;display:grid;grid-template-rows:auto 1fr auto;min-height:220px;box-shadow:0 1px 0 rgba(0,0,0,.04)}
@@ -329,17 +447,23 @@ button:focus-visible,a:focus-visible,[tabindex]:focus-visible,summary:focus-visi
 .score .st.on{color:var(--ink)}.score .st.on.r{color:var(--red)}
 @media(max-width:820px){.stage{aspect-ratio:auto;min-height:340px}.row{grid-template-columns:minmax(0,1fr)}.row:nth-child(even) .txt{order:0}}
 </style>
+<section class="sec" id="rewrites"><div class="wrap">
+  <span class="tick"></span><h2 class="h2">Your X posts, rewritten.</h2><p class="lede">Your post asks for an X case. Here's a faster one: 5 of your real posts from this week, and how we'd ship them. Flip each card.</p>
+  <div class="rwg" id="rwg"></div>
+  <p class="note" style="margin-top:10px">Originals and view counts from @solantcom, read Dec 11, 2026. Rewrites are ours, as samples.</p>
+</div></section>
+<script>window.RW=[["8 Dec, pinned", "83 views", "your lead investor has been waiting since friday.\n\n@solantcom already pulled the context, laid out the options, and drafted the update in your voice. every draft shows the thread it came from.\n\nyou edit. you hit send. nothing goes out without your yes.\n\nwe're letting in the first batch of founders... join the waitlist", "your lead investor has been waiting since friday.\n\nyou know what the update says. you just haven't had 40 minutes to dig through email, chat and the deck to write it.\n\nsolant drafts it in your voice, shows the thread every line came from, and waits.\n\nyou change one sentence. you hit send.\n\nwhat's the email you've been avoiding this week?", "Opens on a moment every founder has lived, then ends on a question they'll answer. Replies are the strongest signal X ranks, and the waitlist link moves to the first reply."], ["10 Dec", "9 views", "Your calendar is a list of other people's priorities with your name on it.", "open your calendar for next week.\n\ncount the meetings you asked for.\nnow count the ones other people asked for.\n\nreply with your 2 numbers. we'll post what founders sent back on friday.", "Turns a good line into a 30 second task. Every reply is a data point, and Friday's follow up thread gives the post a second life."], ["10 Dec", "22 views", "mom: are you bringing a girl home for christmas\nmy lock screen: 5 AI agents who need me right now", "mom: are you bringing anyone home for christmas\n\nme, holding a lock screen with 47 unread, 3 \"quick question?\" and 1 overdue investor update:", "Same joke, sharper. A real lock screen image beats a stock GIF, because founders see their own phone in it. Built to be quote posted."], ["10 Dec", "20 views", "The best AI assistant doesn't do more.\nIt makes sure you do less of the stuff that doesn't matter.", "most AI assistants are built to do more.\n\nmore drafts. more summaries. more pings.\n\nthat's the opposite of what a founder needs.\n\nthe test we use for every solant feature: does it leave you with fewer things to decide?\n\nhere's what failed that test \ud83e\uddf5", "A contrarian opener with a thread promise. Single lines earn likes. Threads earn follows."], ["9 Dec", "35 views", "1/ early access is open. save your seat.\n\nSolant waitlist, in one line: your AI chief of staff gets you the decisions, not the work.\n\nhere's who the first batch is for", "we're choosing solant's first batch of founders by hand.\n\nnot the biggest companies. the most overloaded founders.\n\nif every decision in your company waits on you, reply \"me\" and tell us the one thing that waited on you today.\n\nwe read every reply.", "Being chosen is the hook, not access. A reply as the entry ticket turns the waitlist post into the account's most replied post."]];</script>
 <div class="ribbon" aria-hidden="true"><div class="rtr" id="rtr"></div></div>
 <section class="sec" id="how"><div class="wrap">
   <span class="tick"></span><h2 class="h2">One hour of you.<br>A whole growth team.</h2><p class="lede">The same system behind Lyzr AI and Multimodal, pointed at X first.</p>
   <div class="rows">
-    <div class="row"><div class="txt rv"><div class="num">1. You talk</div><h3>One hour a week. No more.</h3><p>Your own weekly podcast, working title Not Middleware, after your line "A founder is not middleware." We interview you for 45 minutes with questions built from what founders ask, then you spend 15 minutes on approvals. You show up, we run the show.</p></div>
+    <div class="row"><div class="txt rv"><div class="num">1. You talk</div><h3>One hour a week. No more.</h3><p id="hostP">A weekly podcast, working title Not Middleware, after your line. 45 minutes of questions built from what founders ask, then 15 minutes of approvals. You show up, we run the show.</p><div class="hosts" id="hosts" role="group" aria-label="Who hosts"><button type="button" class="on" data-h="0">Dmitry hosts</button><button type="button" data-h="1">Daria hosts</button><button type="button" data-h="2">Voice notes only</button></div></div>
       <div class="panel p-plum stage rv"><div class="ui rec"><div class="h"><b><i></i>Not Middleware. Ep. 01</b><span id="rtime">00:00</span></div><div class="wave" id="wave"></div><div class="qs"><div>Why did your AI newsroom lose its only reader?</div><div>What should an AI never send without your yes?</div><div>What did running a holding teach you about being the bottleneck?</div></div></div></div></div>
-    <div class="row"><div class="txt rv"><div class="num">2. It becomes everything</div><h3>One episode becomes a week of X.</h3><p>Every episode goes out in full on YouTube, then gets cut into posts, threads and clips for X, LinkedIn and YouTube Shorts, plus AI made short video for Reels and TikTok, in your voice and Solant's look.</p></div>
+    <div class="row"><div class="txt rv"><div class="num">2. It becomes everything</div><h3>One episode becomes a week of X.</h3><p>Full episode on YouTube. Then posts, threads and clips for X, LinkedIn and Shorts, plus AI made video for Reels and TikTok.</p></div>
       <div class="panel p-must stage rv"><div class="outs"><div class="out ui" style="transition-delay:.05s"><i style="--c:var(--y)">5</i>Threads and posts for X<span>this week</span></div><div class="out ui" style="transition-delay:.15s"><i style="--c:var(--p)">3</i>LinkedIn page posts<span>this week</span></div><div class="out ui" style="transition-delay:.25s"><i style="--c:var(--b)">12</i>Short clips<span>X, LinkedIn, Shorts</span></div><div class="out ui" style="transition-delay:.35s"><i style="--c:var(--g)">3</i>AI made shorts<span>Reels, TikTok</span></div><div class="out ui" style="transition-delay:.45s"><i style="--c:#F1EEE7">1</i>Full episode<span>YouTube</span></div></div></div></div>
-    <div class="row"><div class="txt rv"><div class="num">3. It finds the right people</div><h3>Founders and CEOs, every day.</h3><p>A list of 300 to 500 founder, CEO and investor accounts on X, plus the founder subreddits, with daily replies so Solant shows up in the conversations your buyers already have.</p></div>
+    <div class="row"><div class="txt rv"><div class="num">3. It finds the right people</div><h3>Founders and CEOs, every day.</h3><p>300 to 500 founder, CEO and investor accounts on X, plus the founder subreddits. Daily replies, so Solant is in the conversations your buyers already have.</p></div>
       <div class="panel p-beige stage rv"><div class="ui acc" id="acc"><div class="h"><b>Founders on X, seed to Series B</b><span>Sample</span></div><div class="l"><div style="transition-delay:.1s"><i>FC</i><div>Founder and CEO<small>Seed, AI tools</small></div></div><div style="transition-delay:.2s"><i>CE</i><div>CEO<small>Series A, fintech</small></div></div><div style="transition-delay:.3s"><i>CS</i><div>Chief of Staff<small>Series B, SaaS</small></div></div><div style="transition-delay:.4s"><i>r/</i><div>r/startups<small>thread on founder overload</small></div></div></div><div class="f"><div><b data-count="38">0</b><span>replies</span></div><div><b data-count="12">0</b><span>follow backs</span></div><div><b data-count="4">0</b><span>sign ups</span></div></div></div></div></div>
-    <div class="row"><div class="txt rv"><div class="num">4. Attention becomes sign ups</div><h3>Every Friday, the note.</h3><p>When a founder engages, they get a reply worth answering and a reason to want early access. Every Friday you get the note your post asks for: what worked, what changes next.</p></div>
+    <div class="row"><div class="txt rv"><div class="num">4. Attention becomes sign ups</div><h3>Every Friday, the note.</h3><p>Every engaged founder gets a reply worth answering and a reason to want in. Every Friday: what worked, what changes next.</p></div>
       <div class="panel p-red rv"><div class="panel p-sage stage" style="border-radius:8px"><div class="burst"></div><div class="ui score" id="score"><div class="to"><span>A Series A founder, via X</span><span>Day 1</span></div><h4>Replied to your thread</h4><div class="st"><i></i>Replied to the thread<small>Day 1</small></div><div class="st"><i></i>Followed @solantcom<small>Day 1</small></div><div class="st"><i></i>Joined the waitlist<small>Day 3</small></div><div class="st r"><i></i>Invited a co founder<small>Day 5</small></div></div></div></div></div>
   </div>
   <p class="note" style="margin-top:16px">Panels show sample activity to illustrate the system.</p>
@@ -497,11 +621,11 @@ button:focus-visible,a:focus-visible,[tabindex]:focus-visible,summary:focus-visi
 
 <section class="sec" id="plan"><div class="wrap">
   <span class="tick"></span><h2 class="h2">Your first 30 days.</h2>
-  <p class="lede">Built from the role you wrote: own the X account and ship daily, grow founders and CEOs organically, turn attention into waitlist sign ups, extend to LinkedIn and Reddit, and send a short weekly note.</p>
+  <p class="lede">Built from the role you wrote: ship daily on X, grow founders and CEOs, turn attention into sign ups, extend to LinkedIn and Reddit, send a weekly note.</p>
   <div class="tgts rv">
-    <div class="tg r"><small>X followers</small><b data-tn="1000">0</b><span>up from 13, founders and CEOs</span></div>
-    <div class="tg"><small>Waitlist sign ups</small><b data-tn="300">0</b><span>from social, each tagged to a source</span></div>
-    <div class="tg"><small>Posts and replies on X</small><b data-tn="600">0</b><span>every day, written by people</span></div>
+    <div class="tg r"><small>Founders on the waitlist</small><b data-tn="300">0</b><span>from social, each tagged to a source</span></div>
+    <div class="tg"><small>Qualified for the beta</small><b data-tn="40">0</b><span>founders you'd actually pick</span></div>
+    <div class="tg"><small>A thread past 50 replies</small><b data-tn="1">0</b><span>the post founders send each other</span></div>
     <div class="tg"><small>Weekly notes</small><b data-tn="4">0</b><span>what worked, what changes next</span></div>
   </div>
   <p class="tgnote">Proposed targets. We confirm them against your real baseline on day 1.</p>
@@ -605,13 +729,14 @@ a founder is not middleware. that's why we're building solant.
 
 we made a calculator so you can count yours. link in the first reply. what did you get?</div>
       <span class="tag">Sample draft. Numbers from the calculator above.</span>
+      <div class="rcard"><button class="btn red" id="rcSave" type="button">Save my result card</button><button class="btn" id="rcCopy" type="button">Copy the post</button></div>
     </div>
     <div class="panel p-beige wy rv">
       <h4>Why this piece, first.</h4>
       <ol>
-        <li>It's your manifesto as a number. "A founder is not middleware" becomes something every founder can check against their own week.</li>
-        <li>Founders love a number about themselves. They post their result and argue in the replies, and on X replies are what push a post wider.</li>
-        <li>It feeds the waitlist. The result card ends with early access, and the tool keeps working long after launch day.</li>
+        <li>Your manifesto, as a number founders can check against their own week.</li>
+        <li>People post numbers about themselves, and the replies push it wider on X.</li>
+        <li>Every result card ends with early access, long after launch day.</li>
       </ol>
       <div class="whr">
         <div><b>Day 4</b><span>Your post, plus the calculator live on solant.com</span></div>
@@ -664,7 +789,7 @@ let done=false;new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&
       <div class="mt"><div class="ml"><b>Dream outcome</b><span>Founders on X, turned into sign ups</span></div><div class="bar"><i data-hire="92" data-fp="92"></i></div><div class="mv" data-hire="Same goal" data-fp="Same goal">Same goal</div></div>
       <div class="mt"><div class="ml"><b>Odds it works</b><span data-hire="One person, starting from 13 followers" data-fp="A system that worked at Lyzr AI and Multimodal">One person, starting from 13 followers</span></div><div class="bar up"><i data-hire="38" data-fp="90"></i></div><div class="mv" data-hire="Unproven" data-fp="Proven, guaranteed">Unproven</div></div>
       <div class="mt"><div class="ml"><b>Time to results</b><span data-hire="Hire, ramp, then start" data-fp="Live on day 10">Hire, ramp, then start</span></div><div class="bar dn"><i data-hire="90" data-fp="12"></i></div><div class="mv" data-hire="60 to 90 days" data-fp="10 days">60 to 90 days</div></div>
-      <div class="mt"><div class="ml"><b>Effort from you</b><span data-hire="Recruit, onboard, manage, review" data-fp="One podcast interview, one approval pass">Recruit, onboard, manage, review</span></div><div class="bar dn"><i data-hire="85" data-fp="10"></i></div><div class="mv" data-hire="Hours every week" data-fp="1 hour a week">Hours every week</div></div>
+      <div class="mt"><div class="ml"><b>Effort from you</b><span data-hire="Recruit, onboard, manage, review" data-fp="One interview or voice note, one approval pass">Recruit, onboard, manage, review</span></div><div class="bar dn"><i data-hire="85" data-fp="10"></i></div><div class="mv" data-hire="Hours every week" data-fp="1 hour a week">Hours every week</div></div>
     </div>
     <div class="verd"><span class="vl">Value</span><span class="vbig" id="vbig">1&times;</span><span class="vtx" id="vtx">The baseline. Toggle to compare.</span></div>
   </div>
@@ -683,18 +808,20 @@ let done=false;new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&
       <button class="li bn" type="button" data-pv="signs"><span><em>Bonus 2</em>The waitlist card: every sign up shares their Middleware Tax</span><b>Preview</b></button>
       <button class="li bn" type="button" data-pv="bingo"><span><em>Bonus 3</em>Founder Bingo, the post people quote</span><b>Preview</b></button>
       <button class="li bn" type="button" data-pv="deck"><span><em>Bonus 4</em>Your first 4 posts, written and ready</span><b>Preview</b></button>
-      <div class="tot"><div><span>Replaces</span><b>A writer, a designer, a clip editor and a social lead</b></div><div><span>Your time</span><b>1 hour a week</b></div><div><span>Your risk</span><b>Covered by 4 guarantees</b></div><div class="big"><span>Investment</span><b>Less than one hire</b></div></div>
+      <div class="grp">What your post describes, hired separately</div>
+      <div class="roles"><div class="rl"><span>X and social lead<small>Social media manager, US average, Indeed 2026</small></span><b>$65,848</b></div><div class="rl"><span>Video editor for clips and AI video<small>Film and video editors, US median, BLS 2025</small></span><b>$75,100</b></div><div class="rl"><span>LinkedIn and Reddit community<small>Community manager, US average, Payscale 2026</small></span><b>$59,559</b></div><div class="rt"><span>A year, before recruiting and tools</span><b>$200,507</b></div></div>
+      <div class="tot"><div><span>Replaces</span><b>All 3 roles, plus a writer and a designer</b></div><div><span>Your time</span><b>1 hour a week, or a voice note</b></div><div><span>Your risk</span><b>Covered by 4 guarantees</b></div><div class="big"><span>Investment</span><b>Less than one hire</b></div></div>
       <a class="btn red" href="https://cal.com/founderbrand/strategy-call" style="width:100%;justify-content:center;margin-top:16px">Get the full numbers on a call</a>
     </div>
     <div class="panel p-plum cow rv">
       <div class="cw ui">
         <div class="cwh"><b>The cost of waiting</b><span>Your own numbers</span></div>
-        <label class="sl2"><span>Months until a hire is producing <b id="mV">3</b></span><input type="range" id="mR" min="1" max="6" value="3"></label>
-        <label class="sl2"><span>Posts a month on @solantcom <b id="pV">30</b></span><input type="range" id="pR" min="10" max="60" value="30"></label>
-        <div class="cwo"><b id="cwN">90</b><span id="cwS">posts into a quiet room, worth about 6 followers at today's rate</span></div>
-        <div class="cwb"><div><i style="background:var(--ink)"></i>Posts since July <b>195</b></div><div><i style="background:var(--red)"></i>Followers <b>13</b></div></div>
+        <label class="sl2"><span>Weeks until your first batch opens <b id="mV">6</b></span><input type="range" id="mR" min="1" max="12" value="6"></label>
+        <label class="sl2"><span>Founders the engine reaches a week <b id="pV">250</b></span><input type="range" id="pR" min="50" max="1000" step="50" value="250"></label>
+        <div class="cwo"><b id="cwN">1,500</b><span id="cwS">founders who could hear about Solant before the first batch opens, if we start this week</span></div>
+        <div class="cwb"><div><i style="background:var(--ink)"></i>Following @solantcom today <b>13</b></div><div><i style="background:var(--red)"></i>Your inputs, your call</div></div>
       </div>
-      <p class="cwn">195 posts since July earned 13 followers. Every month the account posts into a quiet room is a month of founders who never hear about the beta.</p>
+      <p class="cwn">Set both sliders to what you believe. Every week before the engine runs is a week of founders who never hear about the beta.</p>
     </div>
   </div>
 </div></section>
@@ -738,13 +865,13 @@ let done=false;new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&
   <div class="gts">
     <button class="gt rv" type="button"><span class="f"><small>Guarantee 1</small><b>Live in 10 days or the sprint is free.</b></span><span class="bk"><b>Day 10</b>If your first posts and The Middleware Tax aren't live by day 10, you don't pay for the sprint.</span></button>
     <button class="gt rv" type="button"><span class="f"><small>Guarantee 2</small><b>Sounds like you, or you pay nothing.</b></span><span class="bk"><b>One round</b>If posts don't sound like you after one round of edits, you pay nothing for that month.</span></button>
-    <button class="gt rv" type="button"><span class="f"><small>Guarantee 3</small><b>10 founder conversations in 90 days.</b></span><span class="bk"><b>Or we keep going</b>10 qualified founder or CEO conversations from X and LinkedIn in 90 days, or we keep working free until we get there.</span></button>
+    <button class="gt rv" type="button"><span class="f"><small>Guarantee 3</small><b>Your waitlist number, guaranteed.</b></span><span class="bk"><b>Day 60</b>We set the number of qualified founders together on day 1. If we're short by day 60, we keep working free until we hit it.</span></button>
     <button class="gt rv" type="button"><span class="f"><small>Guarantee 4</small><b>You keep everything we build.</b></span><span class="bk"><b>Yours</b>Every post, clip, film, list and playbook belongs to Solant, whether we stay or not.</span></button>
   </div>
   <div class="faq rv">
-    <details><summary>Does this replace the hire?</summary><p>It can. Your post describes one person covering X, LinkedIn, Reddit, AI video and Reels. That's a team, and it's what we run. If you still hire, they inherit a working engine on day one instead of an empty account.</p></details>
+    <details><summary>Does this replace the hire?</summary><p data-d="It gives you the team behind the hire. You set the direction and approve, we ship every day. If you still hire, they join a working engine instead of an empty account.">It can. Your post describes one person covering X, LinkedIn, Reddit, AI video and Reels. That's a team, and it's what we run. If you still hire, they inherit a working engine on day one instead of an empty account.</p></details>
     <details><summary>What about the X case your post asks for?</summary><p>Our published cases are on LinkedIn: Lyzr AI grew to 57k+ followers, and Multimodal saw 13x engagement during its Series A. The 30 day plan and The Middleware Tax on this page are our X work sample, with targets you can hold us to from day 1.</p></details>
-    <details><summary>How much of your time does it take?</summary><p>One hour a week. A 45 minute podcast interview and 15 minutes of approvals. We handle everything else.</p></details>
+    <details><summary>How much of your time does it take?</summary><p>One hour a week: a 45 minute interview and 15 minutes of approvals. Or a 20 minute voice note instead, if that suits you better. We handle everything else.</p></details>
     <details><summary>Will it sound like AI?</summary><p>No. Everything starts from your own words in the weekly podcast, edited by people. If it doesn't sound like you after one round of edits, you don't pay.</p></details>
     <details><summary>What does it cost?</summary><p>Less than one senior hire. We share pricing on the call, with the plan for your first 90 days.</p></details>
   </div>
@@ -768,7 +895,12 @@ let done=false;new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&
 footer{padding:28px 0 40px;font-size:12.5px;color:var(--mute)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </style>
-<section class="end rv"><div class="panel p-red" style="border-radius:16px"><div class="in2"><div class="burst"></div><div><h2>Shall we<span class="sc">make the <span>call?</span></span></h2><p>You keep the decisions. We bring the rest, every day, on X.</p><a class="comp" href="https://cal.com/founderbrand/strategy-call" style="text-decoration:none"><svg class="c" viewBox="0 0 24 24"><path d="M3 20c3-1 5-3 6-6l-4-2 6-1 2-7 2 6 5 1-4 3c0 5-5 8-13 6z"/></svg><span class="tx"><span id="typed2"></span><span class="caret"></span></span><span class="go">Book 30 min</span></a></div>
+<section class="end rv"><div class="panel p-red" style="border-radius:16px"><div class="in2"><div class="burst"></div><div><h2>Shall we<span class="sc">make the <span>call?</span></span></h2><p>Nothing goes out without your yes.</p><span id="typed2" hidden></span>
+  <div class="mv2"><div class="tg2"><span>Decision</span><span>Prepared by Founder Pen</span></div><h4>A free 30 minute call: your 90 day plan for X, LinkedIn and Reddit</h4><p>We bring the plan and the numbers. You decide.</p>
+    <div class="slide" id="slide" role="slider" aria-label="Slide to approve and book" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><div class="fill" id="sfill"></div><div class="lab" id="slab">Slide to approve</div><div class="knob" id="knob"><svg viewBox="0 0 24 24"><path d="M5 12h12M12 6l6 6-6 6"/></svg></div></div>
+    <div class="two"><button type="button" data-fm="edit">Edit the plan</button><button type="button" data-fm="hold">Hold for later</button></div>
+    <p class="alt">Or book directly: <a href="https://cal.com/founderbrand/strategy-call" id="calA">cal.com/founderbrand/strategy-call</a></p>
+  </div></div>
   <a class="ring" href="https://cal.com/founderbrand/strategy-call" aria-label="Book a free 30 minute call"><svg class="t" viewBox="0 0 132 132" aria-hidden="true"><defs><path id="cp" d="M66,66 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text><textPath href="#cp">BOOK A FREE 30 MIN CALL &#10038; BOOK A FREE 30 MIN CALL &#10038; </textPath></text></svg><svg class="a" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
 </div></div></section>
 <div class="pvm" id="pvm" role="dialog" aria-label="Bonus preview"><div class="pvb"><button class="pvx" type="button" data-close aria-label="Close">&times;</button>
@@ -777,7 +909,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
  <div class="pane p-plum" data-p="bingo"><div class="ph2"><b>Bonus 3</b><h3>Founder Bingo</h3><p id="bmsg">Mark what happened to you this week.</p></div><div class="bingo" id="bingo" role="group" aria-label="GTM bingo"></div></div>
  <div class="pane p-must" data-p="deck"><div class="ph2" style="color:var(--ink)"><b>Bonus 4</b><h3>Posts in your voice</h3><p>Lowercase, plain, the way you already write.</p></div><div class="deck" id="deck"></div><div class="dr"><button class="btn red" id="dNext" type="button">Next post</button><button class="btn" id="dCopy" type="button">Copy</button></div></div>
 </div></div>
-<div class="fbar" id="fbar"><span><i></i>A proposal for Solant</span><a href="https://cal.com/founderbrand/strategy-call">Book a free 30 minute call</a></div>
+<div class="fm" id="fmEdit" role="dialog" aria-label="Edit the plan"><form class="fmb" data-kind="edit"><button class="fmx" type="button" data-x aria-label="Close">&times;</button><h3>Edit the plan</h3><p class="ok">3 quick questions. We'll send back a revised plan.</p>
+<label>What would you change?<textarea name="change" required></textarea></label><label>What would make this a clear yes?<textarea name="yes"></textarea></label><label>Who else should see it?<input name="who" placeholder="Name or role"></label><label>Your email<input name="email" type="email" required></label><button class="btn red" type="submit">Send my edits</button><p class="ok" data-msg></p></form></div>
+<div class="fm" id="fmHold" role="dialog" aria-label="Hold for later"><form class="fmb" data-kind="hold"><button class="fmx" type="button" data-x aria-label="Close">&times;</button><h3>Hold for later</h3><p class="ok">No call now. We'll check back once, when you choose.</p>
+<label>Check back in<select name="when"><option>2 weeks</option><option selected>30 days</option><option>After the first batch opens</option></select></label><label>Your email<input name="email" type="email" required></label><button class="btn red" type="submit">Hold it</button><p class="ok" data-msg></p></form></div>
+<div class="fbar" id="fbar"><span><i></i>A proposal for Solant</span><a href="https://cal.com/founderbrand/strategy-call" data-track="fbar">Book a free 30 minute call</a></div>
 <footer><div class="wrap"><span>Made for you and the Solant team by Founder Pen. thefounderpen.com</span><span>A proposal, not affiliated with or endorsed by Solant. Photographs are illustrative.</span></div></footer>
 
 <div class="modal" id="mPost" role="dialog" aria-label="Your launch post" style="position:fixed;inset:0;z-index:80;background:rgba(20,20,18,.7);display:none;place-items:center;padding:20px"><div style="position:relative;width:min(560px,92vw);max-height:84svh;overflow:auto;background:#fff;border-radius:16px;padding:24px;white-space:pre-line;font-size:16px;line-height:1.55"><button type="button" data-close aria-label="Close" style="position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer">&times;</button><b style="white-space:normal">Your draft X thread</b>
@@ -814,7 +950,7 @@ $$('.rv,.tk .n,.shot').forEach(el=>io.observe(el));
 const ask="Prepare a plan to grow @solantcom with founders, not ads";let sent=false;
 const doSend=()=>{if(sent)return;sent=true;$('#typed').textContent=ask;$('#send').classList.add('hit');setTimeout(()=>{$('#send').classList.remove('hit');$('#reply').classList.add('on')},180)};
 $('#send').addEventListener('click',doSend);
-if(RM)doSend();else{let i=0;const f=()=>{if(sent)return;$('#typed').textContent=ask.slice(0,++i);if(i<ask.length)setTimeout(f,22+Math.random()*30);else setTimeout(doSend,450)};setTimeout(f,700)}
+if(RM)doSend();else{let i=0;const f=()=>{if(sent)return;$('#typed').textContent=ask.slice(0,++i);if(i<ask.length)setTimeout(f,22+Math.random()*30);else setTimeout(doSend,450)};window.__introDone.then(()=>setTimeout(f,500))}
 let endT=false;function typeEnd(){if(endT)return;endT=true;const s='@Founder Pen prepare it',el=$('#typed2');let i=0;const f=()=>{el.textContent=s.slice(0,++i);if(i<s.length)setTimeout(f,RM?0:45)};setTimeout(f,500)}
 
 /* tickets nav */
@@ -900,7 +1036,9 @@ const clock=g=>{g.save();g.translate(SZ/2,SZ/2);g.lineWidth=13;g.beginPath();g.a
 const yes=g=>{g.save();g.translate(SZ/2,SZ/2);g.lineWidth=13;g.beginPath();g.arc(0,0,SZ*.4,0,7);g.stroke();g.lineCap='round';g.lineJoin='round';g.lineWidth=26;g.beginPath();g.moveTo(-SZ*.18,0);g.lineTo(-SZ*.04,SZ*.14);g.lineTo(SZ*.2,-SZ*.13);g.stroke();g.restore()};
 const send=g=>{g.save();g.lineWidth=14;rr(g,62,62,196,196,56);g.stroke();g.lineCap='round';g.lineJoin='round';g.lineWidth=28;
  g.beginPath();g.moveTo(160,214);g.lineTo(160,112);g.moveTo(114,154);g.lineTo(160,108);g.lineTo(206,154);g.stroke();g.restore()};
-const SH=[sample(sunburst),sample(ratio),sample(card),sample(cal),sample(clock),sample(yes),sample(send)];
+const dots13=g=>{g.save();const P=[[160,160]];for(let i=0;i<12;i++){const a=i/12*Math.PI*2;P.push([160+Math.cos(a)*108,160+Math.sin(a)*108])}g.lineWidth=7;P.forEach((p,i)=>{g.beginPath();g.arc(p[0],p[1],i?17:30,0,7);i?g.stroke():g.fill()});g.restore()};
+const field=g=>{g.save();let s=11;const r=()=>(s=s*16807%2147483647)/2147483647;for(let i=0;i<300;i++){const a=r()*Math.PI*2,d=Math.sqrt(r())*150;g.beginPath();g.arc(160+Math.cos(a)*d,160+Math.sin(a)*d,3.2,0,7);g.fill()}g.restore()};
+const SH=[sample(sunburst),sample(dots13),sample(card),sample(field),sample(clock),sample(yes),sample(send)];
 const TINT=[[[.902,.565,.196],.4],[[.106,.098,.098],.45],[[.902,.565,.196],.4],[[.55,.48,.42],.5],[[.902,.565,.196],.45],[[.106,.098,.098],.4],[[.902,.565,.196],.35]];
 const SECS=['.hero','#receipts','#how','#plan','#piece','#offer','.end'];
 /* where each shape sits: x as fraction of half width, y fraction of half height, size fraction of view height */
@@ -969,7 +1107,7 @@ const STAR='<svg viewBox="0 0 200 200"><g fill="none" stroke="#E69032" stroke-wi
 /* split headings */
 $$('.split,.h2').forEach(h=>{if(h.dataset.sp)return;h.dataset.sp=1;h.classList.add('split');const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){f.appendChild(document.createTextNode(w));return}const s=document.createElement('span');s.className='w';const b=document.createElement('b');b.textContent=w;s.appendChild(b);f.appendChild(s)});c.replaceWith(f)}else if(c.nodeType===1&&c.tagName!=='svg'&&c.tagName!=='BR')walk(c)})};walk(h);h.querySelectorAll('.w>b').forEach((b,i)=>b.style.transitionDelay=(i*.055)+'s')});
 const hio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');hio.unobserve(e.target)}}),{threshold:.3});
-$$('.split').forEach(h=>{if(h.closest('.hero'))setTimeout(()=>h.classList.add('in'),150);else hio.observe(h)});
+$$('.split').forEach(h=>{if(h.closest('.hero'))window.__introDone.then(()=>setTimeout(()=>h.classList.add('in'),150));else hio.observe(h)});
 /* cursor */
 const c1=$('#cur'),c2=$('#cur2'),cl=$('#curL');let mx=-99,my=-99,rx=-99,ry=-99;
 addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;const t=e.target.closest?e.target:null;const lab=t&&t.closest('[data-cursor]'),hot=t&&t.closest('a,button,summary,.fl,.tix,.sq');c2.classList.toggle('lab',!!lab&&!t.closest('button,a'));c2.classList.toggle('hot',!!hot&&!(lab&&!t.closest('button,a')));if(lab)cl.textContent=lab.dataset.cursor},{passive:true});
@@ -1031,13 +1169,72 @@ pvm.addEventListener('click',e=>{if(e.target===pvm||e.target.closest('[data-clos
 addEventListener('keydown',e=>{if(e.key==='Escape'&&pvm.classList.contains('on'))closePv()});
 /* cost of waiting */
 const mR=$('#mR'),pR=$('#pR'),out=$('#cwN');let shown=0;
-function calc(){const m=+mR.value,pp=+pR.value;$('#mV').textContent=m;$('#pV').textContent=pp;const target=m*pp,from=shown,t0=performance.now();$('#cwS').textContent=`posts into a quiet room, worth about ${Math.max(1,Math.round(target*13/195))} followers at today's rate`;
+function calc(){const m=+mR.value,pp=+pR.value;$('#mV').textContent=m;$('#pV').textContent=pp;const target=m*pp,from=shown,t0=performance.now();
  (function st(n){const k=Math.min(1,(n-t0)/600),e=1-Math.pow(1-k,3);shown=Math.round(from+(target-from)*e);out.textContent=shown.toLocaleString('en-US');if(k<1)requestAnimationFrame(st)})(t0)}
 mR.addEventListener('input',calc);pR.addEventListener('input',calc);
 new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){calc();o.disconnect()}}),{threshold:.4}).observe(out);
 /* floating bar */
 const fb=$('#fbar'),hero=$('.hero'),end=$('.end');
 addEventListener('scroll',()=>{const y=scrollY,show=y>hero.offsetHeight*.7&&end.getBoundingClientRect().top>innerHeight*.6;fb.classList.toggle('on',show)},{passive:true});
+}
+</script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const FORM='https://formspree.io/f/mrpqedoe',LIVE=/thefounderpen\.com$/.test(location.hostname);
+const ref=new URLSearchParams(location.search).get('r')||window.WHO;
+/* who: daria variant */
+if(window.WHO==='daria')$$('[data-d]').forEach(e=>e.textContent=e.dataset.d);
+/* hero backdrop height */
+const hb=$('#hbd'),hero=$('.hero');const sizeHb=()=>{hb.style.height=(hero.offsetTop+hero.offsetHeight)+'px'};sizeHb();addEventListener('resize',sizeHb);addEventListener('load',sizeHb);
+/* open ping, live site only, once a session */
+function ping(ev,extra){if(!LIVE)return;try{fetch(FORM,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.assign({_subject:'Solant pitch: '+ev+' ('+ref+')',event:ev,who:window.WHO,ref,page:location.href,time:new Date().toString()},extra||{}))})}catch(e){}}
+let pinged=false;try{pinged=sessionStorage.getItem('fpPing')==='1';sessionStorage.setItem('fpPing','1')}catch(e){}if(!pinged)ping('opened');
+$$('a[href*="cal.com"]').forEach(a=>a.addEventListener('click',()=>ping('clicked book a call')));
+/* video slot: shows only if img/intro.mp4 exists */
+fetch('img/intro.mp4',{method:'HEAD'}).then(r=>{if(r.ok&&(r.headers.get('content-type')||'').includes('video')){$('#vidv').src='img/intro.mp4';$('#vid').classList.add('on')}}).catch(()=>{});
+/* 5 beat story */
+{const sec=$('#beats'),cv=$('#bcv'),x=cv.getContext('2d'),bh=$('#bh'),bp=$('#bp'),dots=$$('#bdots i');
+const B=[['195 posts.','Shipped on @solantcom since July.'],['13 followers.','That\'s the whole room, today.'],['Founders follow <em>founders.</em>','Not brands. The voice has to change before the numbers do.'],['30 days to a <em>waitlist.</em>','300 founders, 40 you\'d actually pick.'],['Nothing goes out without your <em>yes.</em>','Same rule as Solant. Here\'s the plan.']];
+const N=300;let W=0,H=0,dpr=1,beat=-1;const P=Array.from({length:N},(_,i)=>({x:0,y:0,a:0,tx:0,ty:0,ta:0,c:i<13?1:0}));
+function lay(){const r=sec.querySelector('.bst').getBoundingClientRect();dpr=Math.min(devicePixelRatio,2);W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);target(beat<0?0:beat,true)}
+function grid(i,n){const cols=Math.ceil(Math.sqrt(n*(W/H)*1.6)),rows=Math.ceil(n/cols),g=Math.min(W*.82/cols,H*.42/rows),ox=W/2-(cols-1)*g/2,oy=H*.64-(rows-1)*g/2;return [ox+(i%cols)*g,oy+Math.floor(i/cols)*g]}
+function check(i){const t=i/N,ax=-.3,ay=0,bx=-.08,by=.22,cx=.34,cy=-.22,s=Math.min(W,H)*.5;let px,py;if(t<.35){const k=t/.35;px=ax+(bx-ax)*k;py=ay+(by-ay)*k}else{const k=(t-.35)/.65;px=bx+(cx-bx)*k;py=by+(cy-by)*k}return [W/2+px*s,H*.66+py*s]}
+function target(b,snap){P.forEach((p,i)=>{let q,a;if(b===0){q=grid(i,195);a=i<195?.75:0}else if(b===1){q=grid(i,195);a=i<13?1:i<195?.08:0}else if(b===2){const ang=i/13*Math.PI*2;q=i===0?[W/2,H*.66]:i<13?[W/2+Math.cos(ang)*80,H*.66+Math.sin(ang)*80]:grid(i,195);a=i<13?1:i<195?.05:0}else if(b===3){q=grid(i,300);a=.85}else{q=check(i);a=.95}p.tx=q[0];p.ty=q[1];p.ta=a;if(snap){p.x=q[0];p.y=q[1];p.a=a}})}
+function setBeat(b){if(b===beat)return;beat=b;bh.style.opacity=0;setTimeout(()=>{bh.innerHTML=B[b][0];bp.textContent=B[b][1];bh.style.opacity=1},RM?0:200);dots.forEach((d,i)=>d.classList.toggle('on',i<=b));target(b)}
+function tick(){requestAnimationFrame(tick);const r=sec.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const p=Math.min(.999,Math.max(0,-r.top/(r.height-innerHeight)));setBeat(Math.floor(p*5));x.clearRect(0,0,W,H);P.forEach((d,i)=>{const k=RM?1:.08;d.x+=(d.tx-d.x)*k;d.y+=(d.ty-d.y)*k;d.a+=(d.ta-d.a)*k;if(d.a<.01)return;x.globalAlpha=d.a;x.fillStyle=(beat===1||beat===2)&&i<13?'#E69032':beat>=3?'#E69032':'#8C7B6B';x.beginPath();x.arc(d.x,d.y,beat===2&&i===0?10:(beat===1||beat===2)&&i<13?6:3.4,0,6.283);x.fill()});x.globalAlpha=1}
+lay();addEventListener('resize',lay);setBeat(0);tick()}
+/* rewrites */
+{const g=$('#rwg');g.innerHTML=window.RW.map((r,i)=>`<article class="rw"><div class="rwh"><i>S</i><div><b>SOLANT</b><small>@solantcom · ${esc(r[0])}</small></div><div class="rwt" role="group" aria-label="Version"><button type="button" class="on" data-v="0">Yours</button><button type="button" data-v="1">Rewritten</button></div></div><div class="rwb">${esc(r[2])}</div><div class="rwm"><span>${esc(r[1])}</span><span>original</span></div><div class="rwy" hidden><b>Why it works.</b> ${esc(r[4])}</div></article>`).join('');
+const set=(c,v)=>{const r=window.RW[[...g.children].indexOf(c)];c.querySelector('.rwb').textContent=v?r[3]:r[2];c.querySelector('.rwy').hidden=!v;c.querySelector('.rwm').innerHTML=v?'<span>Sample rewrite</span><span>built for replies</span>':`<span>${esc(r[1])}</span><span>original</span>`;c.querySelectorAll('.rwt button').forEach(b=>b.classList.toggle('on',+b.dataset.v===v))};
+g.addEventListener('click',e=>{const b=e.target.closest('.rwt button');if(!b)return;set(b.closest('.rw'),+b.dataset.v)});
+let auto=false;new IntersectionObserver(es=>{if(es[0].isIntersecting&&!auto){auto=true;[...g.children].forEach((c,i)=>setTimeout(()=>set(c,1),RM?0:900+i*450))}},{threshold:.25}).observe(g)}
+/* host choice */
+{const T=['A weekly podcast, working title Not Middleware, after your line. 45 minutes of questions built from what founders ask, then 15 minutes of approvals. You show up, we run the show.','Daria hosts the weekly show and you join when it suits you. Same 45 minutes, same 15 minutes of approvals, one less thing on your calendar.','No show at all. A 20 minute voice note a week, answering 5 questions we send. We turn it into the same week of posts, threads and clips.'];
+$('#hosts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#hosts button').forEach(x=>x.classList.toggle('on',x===b));$('#hostP').textContent=T[+b.dataset.h]});
+if(window.WHO==='daria'){$('#hosts [data-h="1"]').click()}}
+/* result card */
+{const card=()=>{const c=document.createElement('canvas');c.width=1200;c.height=630;const g=c.getContext('2d');const gr=g.createLinearGradient(0,0,1200,630);gr.addColorStop(0,'#141212');gr.addColorStop(1,'#2A2424');g.fillStyle=gr;g.fillRect(0,0,1200,630);g.fillStyle='#E69032';g.font='600 34px Inter, sans-serif';g.fillText('My Middleware Tax',70,110);g.fillStyle='#F7F5F1';g.font='600 190px "Schibsted Grotesk", Inter, sans-serif';g.fillText(($('#sbT').textContent||'0')+' h',64,330);g.font='500 40px Inter, sans-serif';g.fillStyle='#D9D2C8';g.fillText('a week spent being the operating system.',70,410);g.fillText(($('#sbTot').textContent||'0')+' hours a year. '+($('#sbY').textContent||'')+' of a 62.5 hour week.',70,470);g.fillStyle='#E69032';g.font='italic 400 46px "Instrument Serif", Georgia, serif';g.fillText('A founder is not middleware.',70,560);return c};
+$('#rcSave').addEventListener('click',e=>{const b=e.currentTarget;try{card().toBlob(bl=>{const a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download='my-middleware-tax.png';document.body.appendChild(a);a.click();a.remove();b.textContent='Saved'})}catch(err){b.textContent='Open the live page to save'}setTimeout(()=>b.textContent='Save my result card',2200)});
+$('#rcCopy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText($('.lp .pt').textContent);b.textContent='Copied'}catch(err){b.textContent='Select the text to copy'}setTimeout(()=>b.textContent='Copy the post',1800)})}
+/* slide to approve */
+{const s=$('#slide'),k=$('#knob'),f=$('#sfill'),l=$('#slab');let down=false,sx=0,x0=0,done=false;const max=()=>s.clientWidth-k.offsetWidth-10;
+const setX=v=>{v=Math.max(0,Math.min(max(),v));k.style.transform=`translateX(${v}px)`;f.style.width=(v+50)+'px';s.setAttribute('aria-valuenow',Math.round(v/max()*100));return v};
+const finish=()=>{if(done)return;done=true;setX(max());s.classList.add('done');l.textContent='Approved. Opening your calendar';ping('approved on the slider');setTimeout(()=>{const a=$('#calA');try{window.location.href=a.href}catch(e){a.click()}},700)};
+k.addEventListener('pointerdown',e=>{if(done)return;down=true;sx=e.clientX;k.setPointerCapture(e.pointerId);k.style.transition='none'});
+k.addEventListener('pointermove',e=>{if(!down)return;x0=setX(e.clientX-sx)});
+const up=()=>{if(!down)return;down=false;k.style.transition='transform .35s cubic-bezier(.2,.8,.2,1)';if(x0>max()*.85)finish();else{x0=setX(0)}};k.addEventListener('pointerup',up);k.addEventListener('pointercancel',up);
+s.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '||e.key==='ArrowRight'){e.preventDefault();finish()}})}
+/* edit and hold forms */
+{const open=id=>{const m=$(id);m.classList.add('on');setTimeout(()=>m.querySelector('textarea,select,input').focus(),60)};
+$$('[data-fm]').forEach(b=>b.addEventListener('click',()=>open(b.dataset.fm==='edit'?'#fmEdit':'#fmHold')));
+$$('.fm').forEach(m=>{m.addEventListener('click',e=>{if(e.target===m||e.target.closest('[data-x]'))m.classList.remove('on')});
+ m.querySelector('form').addEventListener('submit',async e=>{e.preventDefault();const fm=e.currentTarget,msg=fm.querySelector('[data-msg]'),data=Object.fromEntries(new FormData(fm));msg.textContent='Sending...';
+  try{const r=await fetch(FORM,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.assign({_subject:'Solant pitch: '+fm.dataset.kind+' ('+ref+')',kind:fm.dataset.kind,who:window.WHO,page:location.href},data))});if(!r.ok)throw 0;msg.textContent=fm.dataset.kind==='edit'?'Got it. A revised plan is on its way.':'Held. We\'ll check back once, when you said.';fm.querySelector('button[type=submit]').disabled=true}
+  catch(err){msg.textContent='This preview can\'t send forms. Open thefounderpen.com/solant, or reply to Esther on LinkedIn.'}})});
+addEventListener('keydown',e=>{if(e.key==='Escape')$$('.fm.on').forEach(m=>m.classList.remove('on'))})}
 }
 </script>
 </body>
