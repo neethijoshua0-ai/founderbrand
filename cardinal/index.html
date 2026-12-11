@@ -176,7 +176,7 @@ button:focus-visible,a:focus-visible,[tabindex]:focus-visible,summary:focus-visi
 .fbar{position:fixed;left:50%;bottom:18px;z-index:55;transform:translate(-50%,140%);display:flex;align-items:center;gap:14px;background:rgba(26,26,26,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#F2EBDD;border-radius:999px;padding:6px 6px 6px 18px;font-size:14px;transition:transform .6s cubic-bezier(.2,.8,.2,1);box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
 .fbar.on{transform:translate(-50%,0)}
 .fbar i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:8px;animation:pulse 1.6s infinite}
-.fbar a{background:var(--red);color:#fff;text-decoration:none;border-radius:999px;padding:11px 18px;font-weight:500}
+.fbar a{white-space:nowrap;background:var(--red);color:#fff;text-decoration:none;border-radius:999px;padding:11px 18px;font-weight:500}
 @media(max-width:560px){.fbar span{display:none}}
 #pts{position:fixed;inset:0;width:100vw;height:100vh;z-index:0;pointer-events:none}
 </style>
@@ -196,7 +196,7 @@ button:focus-visible,a:focus-visible,[tabindex]:focus-visible,summary:focus-visi
 .nav .right a.l{text-decoration:none;color:var(--soft)}
 @media(max-width:640px){.nav .right a.l,.logo span{display:none}}
 </style>
-<nav class="nav" id="nav"><div class="wrap"><a class="logo" href="#top"><svg class="nib" viewBox="0 0 62.7 100" aria-hidden="true"><path fill-rule="evenodd" d="M53.08 41.09 L43.08 41.09 L39.94 41.54 L38.33 42.05 L36.15 43.14 L34.49 44.42 L32.76 46.54 L31.60 48.78 L30.83 51.73 L30.71 53.27 L30.83 53.53 L41.60 53.53 L41.67 53.65 L41.41 53.85 L40.19 54.23 L38.21 55.26 L36.22 56.73 L35.00 57.88 L33.72 59.55 L32.76 61.09 L31.92 62.95 L31.35 64.81 L31.03 66.47 L30.83 68.53 L30.83 83.33 L30.96 85.58 L30.90 88.14 L31.03 97.95 L31.22 97.50 L31.28 96.41 L32.69 90.32 L34.74 83.59 L35.71 81.03 L37.63 76.54 L39.42 72.95 L41.35 69.49 L45.19 63.72 L47.69 60.51 L50.06 57.82 L52.95 54.94 L54.81 53.27 L57.82 50.90 L60.64 48.97 L57.24 45.71ZM31.99 1.99 L31.35 5.00 L30.58 7.50 L28.21 13.40 L25.13 19.55 L21.73 25.32 L17.50 31.47 L12.50 37.88 L7.31 43.72 L1.92 49.04 L5.19 51.09 L7.95 53.27 L12.37 57.56 L15.90 61.99 L17.31 64.04 L19.36 67.37 L22.12 72.82 L23.40 75.90 L24.81 79.74 L26.35 84.94 L27.12 88.27 L27.31 89.87 L27.69 91.47 L27.69 92.12 L28.14 94.94 L27.95 91.73 L27.95 89.55 L27.82 88.72 L27.82 86.35 L27.24 76.67 L27.24 74.36 L27.05 71.73 L26.41 52.69 L26.47 48.14 L26.86 45.77 L27.24 44.36 L28.40 41.73 L29.36 40.38 L30.45 39.29 L31.67 38.40 L33.46 37.56 L34.94 37.18 L36.86 36.92 L49.68 36.92 L49.68 36.73 L46.92 33.08 L43.72 28.33 L40.96 23.78 L37.88 18.14 L36.28 14.94 L34.36 10.51 L32.82 5.96 L32.24 3.65Z"/></svg>Founder Pen <span>for Cardinal</span></a><div class="right"><a class="l" href="#how">How it works</a><a class="l" href="#offer">The offer</a><a class="btn red" href="https://cal.com/founderbrand/strategy-call" style="min-height:40px;padding:0 16px">Book a call</a></div></div></nav>
+<nav class="nav" id="nav"><div class="wrap"><a class="logo" href="#top"><svg class="nib" viewBox="0 0 62.7 100" aria-hidden="true"><path fill-rule="evenodd" d="M53.08 41.09 L43.08 41.09 L39.94 41.54 L38.33 42.05 L36.15 43.14 L34.49 44.42 L32.76 46.54 L31.60 48.78 L30.83 51.73 L30.71 53.27 L30.83 53.53 L41.60 53.53 L41.67 53.65 L41.41 53.85 L40.19 54.23 L38.21 55.26 L36.22 56.73 L35.00 57.88 L33.72 59.55 L32.76 61.09 L31.92 62.95 L31.35 64.81 L31.03 66.47 L30.83 68.53 L30.83 83.33 L30.96 85.58 L30.90 88.14 L31.03 97.95 L31.22 97.50 L31.28 96.41 L32.69 90.32 L34.74 83.59 L35.71 81.03 L37.63 76.54 L39.42 72.95 L41.35 69.49 L45.19 63.72 L47.69 60.51 L50.06 57.82 L52.95 54.94 L54.81 53.27 L57.82 50.90 L60.64 48.97 L57.24 45.71ZM31.99 1.99 L31.35 5.00 L30.58 7.50 L28.21 13.40 L25.13 19.55 L21.73 25.32 L17.50 31.47 L12.50 37.88 L7.31 43.72 L1.92 49.04 L5.19 51.09 L7.95 53.27 L12.37 57.56 L15.90 61.99 L17.31 64.04 L19.36 67.37 L22.12 72.82 L23.40 75.90 L24.81 79.74 L26.35 84.94 L27.12 88.27 L27.31 89.87 L27.69 91.47 L27.69 92.12 L28.14 94.94 L27.95 91.73 L27.95 89.55 L27.82 88.72 L27.82 86.35 L27.24 76.67 L27.24 74.36 L27.05 71.73 L26.41 52.69 L26.47 48.14 L26.86 45.77 L27.24 44.36 L28.40 41.73 L29.36 40.38 L30.45 39.29 L31.67 38.40 L33.46 37.56 L34.94 37.18 L36.86 36.92 L49.68 36.92 L49.68 36.73 L46.92 33.08 L43.72 28.33 L40.96 23.78 L37.88 18.14 L36.28 14.94 L34.36 10.51 L32.82 5.96 L32.24 3.65Z"/></svg>Founder Pen <span>for Cardinal</span></a><div class="right"><a class="l" href="#how">How it works</a><a class="l" href="#plan">30 days</a><a class="l" href="#offer">The offer</a><a class="btn red" href="https://cal.com/founderbrand/strategy-call" style="min-height:40px;padding:0 16px">Book a call</a></div></div></nav>
 
 <style>
 .hero{padding-top:clamp(56px,9vh,100px);text-align:center}
@@ -388,6 +388,288 @@ button:focus-visible,a:focus-visible,[tabindex]:focus-visible,summary:focus-visi
 .cnt{font:400 44px/1 var(--disp);color:#fff;font-variant-numeric:tabular-nums;margin-top:10px}
 @media(max-width:820px){.grid4{grid-template-columns:minmax(0,1fr)}.cell{min-height:480px}}
 </style>
+
+<canvas id="conf" aria-hidden="true"></canvas>
+
+<style>
+.tgts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:40px}
+.tg{background:#fff;border-radius:12px;padding:18px 18px 16px;border:1px solid var(--line)}
+.tg small{display:block;font:500 12.5px var(--ui);color:var(--mute)}
+.tg b{display:block;font:400 clamp(40px,4vw,54px)/1.05 var(--disp);letter-spacing:-.03em;margin-top:8px;font-variant-numeric:tabular-nums}
+.tg span{display:block;font-size:13px;color:var(--soft);margin-top:4px}
+.tg.r b{color:var(--red)}
+.tgnote{font-size:12.5px;color:var(--mute);margin-top:10px}
+.wk{margin-top:26px}
+.wtabs{display:flex;gap:6px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px;width:max-content;max-width:100%}
+.wtabs button{border:0;background:none;border-radius:999px;padding:10px 18px;font:500 14px var(--ui);cursor:pointer;color:var(--soft);position:relative;overflow:hidden;transition:background .3s,color .3s}
+.wtabs button.on{background:var(--ink);color:#fff}
+.wtabs button i{position:absolute;left:12px;right:12px;bottom:5px;height:2px;border-radius:2px;background:rgba(255,255,255,.35);transform:scaleX(0);transform-origin:left}
+.wtabs button.on i{animation:wfill 9s linear forwards}
+.wk.paused .wtabs button.on i{animation-play-state:paused}
+@keyframes wfill{to{transform:scaleX(1)}}
+.wpanes{margin-top:14px}
+.wp{display:none;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:14px}
+.wp.on{display:grid;animation:wpin .55s cubic-bezier(.2,.8,.2,1)}
+@keyframes wpin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.wl{background:#fff;border-radius:14px;border:1px solid var(--line);padding:clamp(18px,2.4vw,28px)}
+.wl .wh small{font:500 12.5px var(--ui);color:var(--red)}
+.wl .wh h3{font:400 clamp(26px,2.6vw,34px)/1.1 var(--disp);margin:6px 0 4px}
+.wl .wh p{font-size:15px;color:var(--soft);max-width:56ch}
+.it{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:14px;align-items:start;padding:14px 0;border-top:1px solid #F1EEE7}
+.it:first-of-type{margin-top:16px}
+.it .d{font:500 12.5px var(--ui);color:var(--mute);padding-top:2px}
+.it .tx{font-size:15px;line-height:1.5}
+.it .tx em{font-style:normal;color:var(--soft);display:block;font-size:13.5px;margin-top:2px}
+.it .ch{font:500 11.5px var(--ui);padding:4px 9px;border-radius:999px;background:var(--c,#F1EEE7);white-space:nowrap}
+.it.you .d{color:var(--red)}
+.wr{display:grid;gap:14px;align-content:start}
+.xp{padding:18px}
+.xp .xl{font:500 12px var(--ui);color:var(--mute)}
+.xp h4{font:400 21px/1.2 var(--disp);margin:6px 0 10px}
+.xp dl{display:grid;gap:8px;font-size:13.5px}
+.xp dt{font-weight:600;font-size:12.5px;color:var(--soft)}
+.xp dd{margin:0;color:var(--ink)}
+.rs{padding:18px;color:#F2EBDD}
+.rs .xl{font:500 12px var(--ui);opacity:.8}
+.rs p{font-size:14px;line-height:1.55;margin-top:8px}
+.rs p+p{margin-top:8px}
+.rs a{color:inherit}
+@media(max-width:900px){.wp{grid-template-columns:minmax(0,1fr)}.tgts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.it{grid-template-columns:minmax(0,1fr)}.it .ch{justify-self:start}.wtabs button{padding:9px 13px}}
+
+/* stack bill */
+.sbg{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:14px;margin-top:40px;align-items:start}
+.sbc{padding:clamp(18px,2.6vw,30px);display:grid;gap:16px}
+.sbc .ui{padding:20px}
+.sbt small{font:500 12.5px var(--ui);color:var(--red)}
+.sbt h3{font:400 clamp(30px,3vw,40px)/1.05 var(--disp);margin:6px 0}
+.sbt p{font-size:14.5px;color:var(--soft)}
+.ctl{display:grid;gap:8px;margin-top:16px;font-size:14px}
+.ctl span{display:flex;justify-content:space-between;align-items:baseline}
+.ctl b{font:400 22px var(--disp);color:var(--red)}
+.ctl input[type=range]{width:100%;accent-color:var(--red);height:28px}
+.sw{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;font-size:14px;padding-top:14px;border-top:1px solid var(--line)}
+.sw small{display:block;color:var(--mute);font-size:12.5px}
+.tgl{position:relative;width:48px;height:28px;border-radius:999px;border:0;background:#D8D3C7;cursor:pointer;flex:none;transition:background .3s}
+.tgl::after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.tgl[aria-checked=true]{background:var(--red)}
+.tgl[aria-checked=true]::after{transform:translateX(20px)}
+.bill{background:#fff;border-radius:14px;padding:clamp(18px,2.4vw,28px);position:relative}
+.bill::before,.bill::after{content:"";position:absolute;top:70px;width:18px;height:18px;border-radius:50%;background:var(--paper);left:-9px}
+.bill::after{left:auto;right:-9px}
+.bh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5px dashed var(--line);padding-bottom:16px}
+.bh b{font:400 28px var(--disp)}.bh span{font:500 12.5px var(--ui);color:var(--mute)}
+.bl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:10px 0;border-bottom:1px solid #F1EEE7;font-size:14.5px;transition:opacity .4s,background .4s}
+.bl span{grid-column:1;grid-row:1}
+.bl small{grid-column:1;grid-row:2;color:var(--mute);font-size:12.5px}
+.bl b{grid-column:2;grid-row:1/span 2;font-weight:500;font-variant-numeric:tabular-nums;align-self:center}
+.bl.eng{background:#FBF0F0;margin:0 -10px;padding:10px;border-radius:8px;border:0}
+.bl.off{opacity:.3}
+.btot{margin-top:14px;border-top:1.5px dashed var(--line);padding-top:12px;display:grid;gap:6px}
+.btot div{display:flex;justify-content:space-between;align-items:baseline;font-size:14.5px}
+.btot span{color:var(--mute)}
+.btot .big b{font:400 clamp(40px,4.6vw,58px)/1 var(--disp);color:var(--red);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.split2{margin-top:14px;height:12px;border-radius:6px;overflow:hidden;display:flex;background:#F1EEE7}
+.split2 i{display:block;height:100%;transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.splitl{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-top:8px;gap:12px}
+.splitl em{font-style:normal;display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+.punch{font:400 clamp(20px,2vw,24px)/1.3 var(--disp);margin-top:16px}
+.punch b{color:var(--red);font-weight:400}
+.src{font-size:12px;color:var(--mute);margin-top:12px;line-height:1.5}
+.ship{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:14px;margin-top:14px;align-items:start}
+.lp{padding:20px}
+.lp .who{display:flex;gap:10px;align-items:center}
+.lp .who i{width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:600 15px var(--ui);font-style:normal}
+.lp .who b{display:block;font-weight:600;font-size:14.5px}.lp .who small{color:var(--mute);font-size:12.5px}
+.lp .pt{margin-top:14px;font-size:15px;line-height:1.6;white-space:pre-line}
+.lp .tag{display:inline-block;margin-top:12px;font:500 11.5px var(--ui);padding:4px 9px;border-radius:999px;background:#F1EEE7;color:var(--soft)}
+.wy{padding:clamp(18px,2.4vw,26px);color:var(--ink)}
+.wy h4{font:400 24px/1.15 var(--disp)}
+.wy ol{margin:12px 0 0;padding-left:20px;display:grid;gap:10px;font-size:14.5px;line-height:1.5}
+.wy .whr{margin-top:16px;border-top:1px solid rgba(0,0,0,.12);padding-top:14px;font-size:13.5px;display:grid;gap:6px}
+.wy .whr div{display:flex;gap:10px}
+.wy .whr b{min-width:76px;font-weight:600}
+@media(max-width:900px){.sbg,.ship{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<section class="sec" id="plan"><div class="wrap">
+  <span class="tick"></span><h2 class="h2">Your first 30 days.</h2>
+  <p class="lede">Built from the role you wrote: own pipeline, run Cardinal on Cardinal, make content GTM people read, launch things, stand up channels and review it every week.</p>
+  <div class="tgts rv">
+    <div class="tg r"><small>Demos sourced by growth</small><b data-tn="25">0</b><span>booked from content, signals and launches</span></div>
+    <div class="tg"><small>New pipeline</small><b data-tn="250" data-pre="$" data-suf="k">0</b><span>tagged to a source, in your CRM</span></div>
+    <div class="tg"><small>Founder posts live</small><b data-tn="24">0</b><span>from 4 hours of your time in total</span></div>
+    <div class="tg"><small>Growth reviews</small><b data-tn="4">0</b><span>every Friday, keep, kill or scale</span></div>
+  </div>
+  <p class="tgnote">Proposed targets. We confirm them against your real baseline on day 1.</p>
+
+  <div class="wk rv" id="wk">
+    <div class="wtabs" role="tablist" aria-label="Weeks">
+      <button type="button" role="tab" class="on" aria-selected="true" data-w="0">Week 1<i></i></button>
+      <button type="button" role="tab" aria-selected="false" data-w="1">Week 2<i></i></button>
+      <button type="button" role="tab" aria-selected="false" data-w="2">Week 3<i></i></button>
+      <button type="button" role="tab" aria-selected="false" data-w="3">Week 4<i></i></button>
+    </div>
+    <div class="wpanes">
+
+      <div class="wp on" role="tabpanel">
+        <div class="wl">
+          <div class="wh"><small>Days 1 to 7</small><h3>Measure first, then ship.</h3><p>Every lead gets a source before anything new goes out, so by Friday we know what works.</p></div>
+          <div class="it"><span class="d">Day 1</span><span class="tx">Kickoff in Slack. Baseline numbers and targets locked with you.<em>Signups, demos and sourced revenue for the last 90 days.</em></span><span class="ch" style="--c:#F1EEE7">Review</span></div>
+          <div class="it"><span class="d">Days 1 to 2</span><span class="tx">Cardinal on Cardinal. Visitor tracking on trycardinal.com, plus engager capture on your, Jianna's and the company's posts, each routed into its own sequence.<em>We become your loudest power user from day one.</em></span><span class="ch" style="--c:var(--b)">Attribution</span></div>
+          <div class="it"><span class="d">Day 2</span><span class="tx">A "how did you hear about us" field on the demo form, UTMs on every link, and the Friday review doc.</span><span class="ch" style="--c:var(--b)">Attribution</span></div>
+          <div class="it you"><span class="d">Day 3</span><span class="tx">Your first 45 minute recording. That's your hour for the week.</span><span class="ch" style="--c:var(--p)">You</span></div>
+          <div class="it"><span class="d">Day 4</span><span class="tx">Ship The Stack Bill, the piece below: a calculator, your launch post and a thread for Jianna on X.</span><span class="ch" style="--c:var(--y)">Content</span></div>
+          <div class="it"><span class="d">Day 5</span><span class="tx">The Trigify play. Trigify shut down in October, and its users are shopping for what's next. A "moving off Trigify" page, plus outreach to people engaging with posts about Trigify alternatives.</span><span class="ch" style="--c:var(--g)">Pipeline</span></div>
+          <div class="it"><span class="d">Days 5 to 7</span><span class="tx">4 posts from your recording, 2 for Jianna, and the company page rebuilt.</span><span class="ch" style="--c:#E9E1F0">LinkedIn and X</span></div>
+        </div>
+        <div class="wr">
+          <div class="ui xp"><span class="xl">Experiment of the week</span><h4>A tool people use beats a post people scroll.</h4><dl><dt>Measure</dt><dd>Calculator uses, then demo clicks</dd><dt>Scale if</dt><dd>More than 3% of users click to book</dd><dt>Kill if</dt><dd>Under 1% after 500 uses</dd></dl></div>
+          <div class="panel p-plum rs"><span class="xl">Why</span><p>Exit Five's breakdown of Clay says its best SEO assets are interactive tools, not articles.</p><p>Half of the 300 GTM leaders in the 2026 State of B2B GTM report call founder and employee LinkedIn a core channel.</p></div>
+        </div>
+      </div>
+
+      <div class="wp" role="tabpanel">
+        <div class="wl">
+          <div class="wh"><small>Days 8 to 14</small><h3>Make proof travel.</h3><p>Your launches average 775 reactions and your customer proof averages 9. This week closes that gap.</p></div>
+          <div class="it"><span class="d">Day 8</span><span class="tx">Wrapped relaunched as a story people tap through, with a 45 second film.</span><span class="ch" style="--c:var(--y)">Launch</span></div>
+          <div class="it"><span class="d">Days 8 to 12</span><span class="tx">3 customer teardowns: Seltz going from 4 to 151 conversations, Autosana closing $100k in three weeks, and Altur's $2M pipeline. The signal, the message, the reply and the meeting.<em>Posted with their founder tagged, so each one lands in another network.</em></span><span class="ch" style="--c:var(--y)">Content</span></div>
+          <div class="it"><span class="d">Day 10</span><span class="tx">Seller sign cards for every customer to post. The referral loop.</span><span class="ch" style="--c:var(--g)">Referral</span></div>
+          <div class="it"><span class="d">Days 11 to 13</span><span class="tx">A plays library: pricing page follow up, champion job change, lookalikes, reviving stalled deals. Each play is a page that ranks and a template people copy.</span><span class="ch" style="--c:var(--b)">SEO</span></div>
+          <div class="it you"><span class="d">Day 12</span><span class="tx">Recording 2. Approvals in Slack.</span><span class="ch" style="--c:var(--p)">You</span></div>
+          <div class="it"><span class="d">Day 14</span><span class="tx">Newsletter issue 1. One play and one benchmark a week, sent to every calculator user who opts in.</span><span class="ch" style="--c:#E9E1F0">Newsletter</span></div>
+        </div>
+        <div class="wr">
+          <div class="ui xp"><span class="xl">Experiment of the week</span><h4>Customer co posts against page only posts.</h4><dl><dt>Measure</dt><dd>Reactions, engagers captured, demos</dd><dt>Scale if</dt><dd>A co post clears 100 reactions</dd><dt>Kill if</dt><dd>Two co posts in a row stay under 30</dd></dl></div>
+          <div class="panel p-plum rs"><span class="xl">Why</span><p>These are your own numbers. Your Cardinal launch got 947 reactions. Jianna's Wrapped post, showing $100M+ in pipeline built on Cardinal, got 11.</p></div>
+        </div>
+      </div>
+
+      <div class="wp" role="tabpanel">
+        <div class="wl">
+          <div class="wh"><small>Days 15 to 21</small><h3>Own the words "revenue agents".</h3><p>The goal from your post: the name people think of when they think revenue agents.</p></div>
+          <div class="it"><span class="d">Day 15</span><span class="tx">"What is a revenue agent?" A definitive page written to be quoted by ChatGPT, Claude and Perplexity, as well as Google.</span><span class="ch" style="--c:var(--b)">AI search</span></div>
+          <div class="it"><span class="d">Days 15 to 18</span><span class="tx">Honest comparison pages: Cardinal against Clay, Unify, Apollo, 11x and Artisan.</span><span class="ch" style="--c:var(--b)">SEO</span></div>
+          <div class="it"><span class="d">Day 17</span><span class="tx">Benchmark 1, from your 100+ customers: reply rates by signal type. The data only you have.</span><span class="ch" style="--c:var(--y)">Content</span></div>
+          <div class="it you"><span class="d">Day 19</span><span class="tx">Recording 3. Your post on why precision beats AI SDR volume.</span><span class="ch" style="--c:var(--p)">You</span></div>
+          <div class="it"><span class="d">Days 19 to 21</span><span class="tx">A small paid test: retarget calculator users and post engagers with the benchmark.</span><span class="ch" style="--c:#F1EEE7">Paid</span></div>
+        </div>
+        <div class="wr">
+          <div class="ui xp"><span class="xl">Experiment of the week</span><h4>"Revenue agents" or "precision outbound"?</h4><dl><dt>Measure</dt><dd>Reply rate on each phrase in outbound, plus mentions in AI answers</dd><dt>Scale if</dt><dd>One phrase wins replies by 20% or more</dd><dt>Then</dt><dd>It goes on the homepage and every post</dd></dl></div>
+          <div class="panel p-plum rs"><span class="xl">Why</span><p>Clay named the GTM Engineer role and became the tool it runs on. Unify used "warm outbound" in its seed round headline.</p><p>Artisan spent $2M on "Stop hiring humans" billboards and retired the slogan in August 2026. Reach without trust doesn't last.</p></div>
+        </div>
+      </div>
+
+      <div class="wp" role="tabpanel">
+        <div class="wl">
+          <div class="wh"><small>Days 22 to 30</small><h3>Launch, gather, review.</h3><p>Launches are what already travels for you, so we run one properly and bring people into a room.</p></div>
+          <div class="it"><span class="d">Days 22 to 24</span><span class="tx">Feature drop week, run like your Cardinal launch: founders, team and customers all post on the same morning. Product Hunt gets prepared for the next big launch.</span><span class="ch" style="--c:var(--y)">Launch</span></div>
+          <div class="it you"><span class="d">Day 24</span><span class="tx">Recording 4, about the launch.</span><span class="ch" style="--c:var(--p)">You</span></div>
+          <div class="it"><span class="d">Day 27</span><span class="tx">GTM After Hours 2: about 40 GTM leaders, recorded and cut into clips the next day.</span><span class="ch" style="--c:var(--g)">Events</span></div>
+          <div class="it"><span class="d">Day 28</span><span class="tx">A partner swap with one tool you integrate with, such as Circleback, who hosted After Hours with you.</span><span class="ch" style="--c:var(--g)">Partners</span></div>
+          <div class="it"><span class="d">Day 30</span><span class="tx">The 30 day review: what we keep, what we kill, and the 90 day plan with new targets.</span><span class="ch" style="--c:#F1EEE7">Review</span></div>
+        </div>
+        <div class="wr">
+          <div class="ui xp"><span class="xl">Experiment of the week</span><h4>Event clips against a written recap.</h4><dl><dt>Measure</dt><dd>Reach, engagers captured, demos from attendees' networks</dd><dt>Scale if</dt><dd>Clips beat the recap on demos</dd><dt>Then</dt><dd>After Hours becomes monthly</dd></dl></div>
+          <div class="panel p-plum rs"><span class="xl">Why</span><p>Growth Unhinged and GTM Strategist found that nearly every early stage team that invested in small in person events was happy with the results.</p></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="piece"><div class="wrap">
+  <span class="tick"></span><h2 class="h2">The piece we'd ship in week one.</h2>
+  <p class="lede">Your site says "Ten tools. Unlimited teammates." So the first piece puts a real price on those ten tools. Try it.</p>
+  <div class="sbg">
+    <div class="panel p-must sbc rv">
+      <div class="ui">
+        <div class="sbt"><small>The Stack Bill</small><h3>What does your outbound stack really cost?</h3><p>Precision outbound, assembled the usual way. Real list prices, monthly billing.</p></div>
+        <label class="ctl"><span>Sellers on the team <b id="sbN">3</b></span><input type="range" id="sbR" min="1" max="10" value="3" aria-label="Sellers on the team"></label>
+        <div class="sw"><div>A GTM engineer to glue it together<small>San Francisco median, $170k a year</small></div><button class="tgl" id="sbE" type="button" role="switch" aria-checked="true" aria-label="Include a GTM engineer"></button></div>
+      </div>
+      <p class="punch" id="sbP">The tools aren't the expensive part. <b>The glue is.</b></p>
+    </div>
+    <div class="bill rv" id="bill" aria-live="polite">
+      <div class="bh"><b>Your stack</b><span id="sbM">3 sellers, 7 tools</span></div>
+      <div id="sbL"></div>
+      <div class="btot">
+        <div><span>Tools a month</span><b id="sbT">$0</b></div>
+        <div class="big"><span>Total a month</span><b id="sbTot">$0</b></div>
+        <div><span>A year</span><b id="sbY">$0</b></div>
+      </div>
+      <div class="split2"><i id="sbBt" style="background:var(--ink)"></i><i id="sbBe" style="background:var(--red)"></i></div>
+      <div class="splitl"><span><em style="background:var(--ink)"></em>Tools <b id="sbPt">0%</b></span><span><em style="background:var(--red)"></em>The engineer gluing them <b id="sbPe">0%</b></span></div>
+      <p class="src">Before inboxes, domains and a CRM. Prices: Apollo Professional, Sales Navigator Core, HeyReach Growth and Clay Growth from their pricing pages and docs, RB2B Pro, OutX Growth, Instantly Hypergrowth, checked December 2026. Engineer pay is Cargo's San Francisco median, from 509 GTM engineer job postings.</p>
+    </div>
+  </div>
+  <div class="ship">
+    <div class="ui lp rv">
+      <div class="who"><i>D</i><div><b>Devi Jha</b><small>Draft launch post, for your edit</small></div></div>
+      <div class="pt">We priced out the outbound stack most startups run today.
+
+3 sellers, 7 tools, and 1 GTM engineer to glue them together.
+
+The tools come to $1,734 a month.
+The engineer is $14,167.
+
+89% of the bill is the person moving data between tools. Not the data, not the sending, not the signals.
+
+That's the part we built Cardinal to take over.
+
+We made a calculator so you can price your own stack. Link in the comments. Curious what yours comes to.</div>
+      <span class="tag">Sample draft. Numbers from the calculator above.</span>
+    </div>
+    <div class="panel p-beige wy rv">
+      <h4>Why this piece, first.</h4>
+      <ol>
+        <li>It's your pitch as a number. "Doing this well used to mean 10+ tools and a GTM engineer" turns into a bill people can check.</li>
+        <li>Your buyers price stacks for a living. They'll run their own numbers and argue in the comments, and every comment is an engager we capture.</li>
+        <li>It keeps working after launch day. A tool ranks, gets cited in AI answers and becomes the first issue of the newsletter.</li>
+      </ol>
+      <div class="whr">
+        <div><b>Day 4</b><span>Your post, plus the calculator live on trycardinal.com</span></div>
+        <div><b>Day 4</b><span>Jianna's thread on X</span></div>
+        <div><b>Day 5</b><span>A sequence to everyone who engages, run on Cardinal</span></div>
+        <div><b>Day 14</b><span>Newsletter issue 1 goes to everyone who used it</span></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* targets count up */
+const tio=new IntersectionObserver((es,o)=>es.forEach(e=>{if(!e.isIntersecting)return;o.unobserve(e.target);const el=e.target,to=+el.dataset.tn,pre=el.dataset.pre||'',suf=el.dataset.suf||'',t0=performance.now();(function st(n){const k=RM?1:Math.min(1,(n-t0)/1400),v=Math.round(to*(1-Math.pow(1-k,3)));el.textContent=pre+v+suf;if(k<1)requestAnimationFrame(st)})(t0)}),{threshold:.5});
+$$('[data-tn]').forEach(e=>tio.observe(e));
+/* week tabs, auto advance until touched */
+const wk=$('#wk'),tabs=$$('.wtabs button'),panes=$$('.wp');let cur=0,auto=!RM,tm=null,seen=false;
+function show(i,user){cur=i;tabs.forEach((b,k)=>{const on=k===i;b.classList.toggle('on',on);b.setAttribute('aria-selected',on);if(on){const ii=b.querySelector('i');ii.style.animation='none';void ii.offsetWidth;ii.style.animation=''}});panes.forEach((p,k)=>p.classList.toggle('on',k===i));if(user){auto=false;wk.classList.add('paused');tabs.forEach(b=>b.querySelector('i').style.animation='none')}clearTimeout(tm);if(auto&&seen)tm=setTimeout(()=>show((cur+1)%4),9000)}
+tabs.forEach((b,i)=>{b.addEventListener('click',()=>show(i,true));b.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const n=(i+(e.key==='ArrowRight'?1:3))%4;show(n,true);tabs[n].focus()}})});
+wk.addEventListener('pointerenter',()=>{wk.classList.add('paused');clearTimeout(tm)});
+wk.addEventListener('pointerleave',()=>{if(auto){wk.classList.remove('paused');show(cur)}});
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!seen){seen=true;show(0)}}),{threshold:.3}).observe(wk);
+/* stack bill */
+const TOOLS=[['Apollo','Professional, lead data',99,1],['Sales Navigator','Core, LinkedIn search',119.99,1],['HeyReach','Growth, LinkedIn sending',79,1],['Clay','Growth, enrichment and workflows',495,0],['RB2B','Pro, website visitor ID',149,0],['OutX','Growth, LinkedIn signals',99,0],['Instantly','Hypergrowth, email sending',97,0]];
+const ENG=170000/12;
+const R=$('#sbR'),E=$('#sbE'),L=$('#sbL');
+const f=v=>'$'+Math.round(v).toLocaleString('en-US');
+const shown={};
+function tween(id,val,fmt){const el=document.getElementById(id),from=shown[id]||0,t0=performance.now();shown[id]=val;(function st(n){const k=RM?1:Math.min(1,(n-t0)/650),e=1-Math.pow(1-k,3);el.textContent=fmt(from+(val-from)*e);if(k<1)requestAnimationFrame(st)})(t0)}
+function calc(){const n=+R.value,eng=E.getAttribute('aria-checked')==='true';$('#sbN').textContent=n;
+ let tools=0;L.innerHTML=TOOLS.map(t=>{const c=t[2]*(t[3]?n:1);tools+=c;return `<div class="bl"><span>${t[0]}</span><small>${t[1]}${t[3]?`, ${n} seat${n>1?'s':''}`:''}</small><b>${f(c)}</b></div>`}).join('')+`<div class="bl eng${eng?'':' off'}"><span>GTM engineer</span><small>To glue the seven together</small><b>${eng?f(ENG):'$0'}</b></div>`;
+ const tot=tools+(eng?ENG:0);$('#sbM').textContent=`${n} seller${n>1?'s':''}, 7 tools`;
+ tween('sbT',tools,f);tween('sbTot',tot,f);tween('sbY',tot*12,f);
+ const pt=tools/tot*100;$('#sbBt').style.width=pt+'%';$('#sbBe').style.width=(100-pt)+'%';$('#sbPt').textContent=Math.round(pt)+'%';$('#sbPe').textContent=Math.round(100-pt)+'%';
+ $('#sbP').innerHTML=eng?'The tools aren\'t the expensive part. <b>The glue is.</b>':'Without the engineer, someone on your team <b>is the glue.</b>'}
+R.addEventListener('input',calc);E.addEventListener('click',()=>{E.setAttribute('aria-checked',E.getAttribute('aria-checked')==='true'?'false':'true');calc()});
+let done=false;new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!done){done=true;calc()}}),{threshold:.2}).observe($('#bill'));
+}
+</script>
+
 <section class="sec" id="offer"><div class="wrap">
   <span class="tick"></span><h2 class="h2">More value than a hire.<br>Less risk, too.</h2><p class="lede">Judge any growth option on four things: the outcome, the odds it works, how fast it works, and how much it takes from you.</p>
   <div class="panel p-beige veq rv">
@@ -428,32 +710,6 @@ button:focus-visible,a:focus-visible,[tabindex]:focus-visible,summary:focus-visi
       </div>
       <p class="cwn">Your launches average 775 reactions. Your customer proof averages 9. Every month the gap stays open is word of mouth nobody hears.</p>
     </div>
-  </div>
-</div></section>
-<canvas id="conf" aria-hidden="true"></canvas>
-
-<style>
-.days{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:44px}
-.days::before{content:"";position:absolute;left:0;right:0;top:15px;height:2px;background:var(--line)}
-.days .fill{position:absolute;left:0;top:15px;height:2px;background:var(--red);width:0;transition:width 2.2s cubic-bezier(.4,0,.2,1)}
-.in .days .fill{width:100%}
-.dy{position:relative;padding-top:42px}
-.dy::before{content:"";position:absolute;left:0;top:8px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:2px solid var(--line);transition:.4s;transition-delay:calc(var(--i) * .35s)}
-.in .dy::before{border-color:var(--red);background:var(--red)}
-.dy b{font:500 12.5px var(--ui);color:var(--red)}
-.dy h4{font:400 21px/1.15 var(--disp);margin:6px 0}
-.dy p{font-size:13.5px;color:var(--soft)}
-@media(max-width:820px){.days{grid-template-columns:minmax(0,1fr);gap:4px}.days::before,.days .fill{left:7px;right:auto;top:0;bottom:0;width:2px;height:auto}.in .days .fill{width:2px;height:100%}.days .fill{height:0;transition:height 2.2s}.dy{padding:0 0 18px 34px}.dy::before{top:2px}}
-</style>
-<section class="sec" id="days"><div class="wrap rv">
-  <span class="tick"></span><h2 class="h2">Live in 10 days.<br>Here is every step.</h2>
-  <div class="days"><div class="fill"></div>
-    <div class="dy" style="--i:0"><b>Day 1</b><h4>Kickoff</h4><p>We join your Slack and map goals with you and Lorraine.</p></div>
-    <div class="dy" style="--i:1"><b>Days 2 to 4</b><h4>Buyer research</h4><p>Your ICP, objections and stories, from calls and customers.</p></div>
-    <div class="dy" style="--i:2"><b>Day 5</b><h4>First recording</h4><p>45 minutes with you, questions sent the day before.</p></div>
-    <div class="dy" style="--i:3"><b>Days 6 to 8</b><h4>Rebuild</h4><p>Founder profiles and company page, content calendar, 300 account list.</p></div>
-    <div class="dy" style="--i:4"><b>Day 9</b><h4>Approvals</h4><p>15 minutes. You change anything that doesn't sound like you.</p></div>
-    <div class="dy" style="--i:5"><b>Day 10</b><h4>Live</h4><p>First posts, clips and the Wrapped relaunch go out.</p></div>
   </div>
 </div></section>
 
@@ -675,11 +931,12 @@ const money=g=>{g.save();g.textAlign='center';g.textBaseline='middle';g.font='60
 const burst=g=>{g.save();g.translate(SZ/2,SZ/2);for(let i=0;i<24;i++){g.rotate(Math.PI*2/24);g.beginPath();g.moveTo(-6,SZ*.08);g.lineTo(0,SZ*.49);g.lineTo(6,SZ*.08);g.closePath();g.fill()}g.beginPath();g.arc(0,0,SZ*.09,0,7);g.fill();g.restore()};
 const phone=g=>{g.save();g.translate(SZ/2,SZ/2);g.lineWidth=SZ*.07;g.lineCap='round';g.beginPath();g.arc(0,-SZ*.02,SZ*.3,Math.PI*1.08,Math.PI*1.92);g.stroke();g.fillRect(-SZ*.36,-SZ*.12,SZ*.14,SZ*.1);g.fillRect(SZ*.22,-SZ*.12,SZ*.14,SZ*.1);g.beginPath();g.moveTo(-SZ*.22,SZ*.02);g.lineTo(SZ*.22,SZ*.02);g.lineTo(SZ*.3,SZ*.3);g.lineTo(-SZ*.3,SZ*.3);g.closePath();g.fill();g.globalCompositeOperation='destination-out';g.beginPath();g.arc(0,SZ*.15,SZ*.08,0,7);g.fill();g.restore()};
 
-const SH=[sample(bird),sample(ticket),sample(send),sample(money),sample(burst),sample(phone)];
-const TINT=[[[.765,.129,.18],.35],[[.85,.72,.29],.5],[[.765,.129,.18],.35],[[.357,.227,.341],.45],[[.49,.61,.51],.6],[[.765,.129,.18],.35]];
-const SECS=['.hero','#receipts','#how','#offer','#days','.end'];
+const stack=g=>{g.save();g.lineWidth=11;g.lineJoin='round';for(let k=0;k<5;k++){const y=74+k*40,w=232-k*0;g.beginPath();g.moveTo(160,y-22);g.lineTo(160+w/2,y);g.lineTo(160,y+22);g.lineTo(160-w/2,y);g.closePath();if(k===0)g.fill();else g.stroke()}g.restore()};
+const SH=[sample(bird),sample(ticket),sample(send),sample(burst),sample(stack),sample(money),sample(phone)];
+const TINT=[[[.765,.129,.18],.35],[[.85,.72,.29],.5],[[.765,.129,.18],.35],[[.49,.61,.51],.6],[[.85,.72,.29],.5],[[.357,.227,.341],.45],[[.765,.129,.18],.35]];
+const SECS=['.hero','#receipts','#how','#plan','#piece','#offer','.end'];
 /* where each shape sits: x as fraction of half width, y fraction of half height, size fraction of view height */
-const PLACE=small?[[.5,.62,.3],[.5,.66,.28],[.5,.66,.28],[.45,.66,.28],[.5,.66,.28],[0,.05,.55]]:[[.8,.34,.42],[.62,.44,.4],[.66,.16,.5],[.58,.5,.36],[.66,.56,.4],[.6,.0,.6]];
+const PLACE=small?[[.5,.62,.3],[.5,.66,.28],[.5,.66,.28],[.5,.66,.28],[.5,.66,.28],[.45,.66,.28],[0,.05,.55]]:[[.8,.34,.42],[.62,.44,.4],[.66,.16,.5],[.66,.56,.38],[.66,.58,.36],[.58,.5,.36],[.6,.0,.6]];
 const pos=new Float32Array(N*3),vel3=new Float32Array(N*3),col=new Float32Array(N*3),sz=new Float32Array(N),dust=new Uint8Array(N);
 const PAL=[[.765,.129,.18],[.765,.129,.18],[.765,.129,.18],[.765,.129,.18],[.102,.102,.102],[.357,.227,.341],[.85,.72,.29],[.96,.71,.76],[.49,.61,.51]];
 for(let i=0;i<N;i++){const c=PAL[Math.floor(rnd()*PAL.length)];col.set(c,i*3);sz[i]=lerp(.6,1.5,rnd()*rnd());dust[i]=0;pos[i*3]=(rnd()-.5)*20;pos[i*3+1]=(rnd()-.5)*12;pos[i*3+2]=(rnd()-.5)*4}
