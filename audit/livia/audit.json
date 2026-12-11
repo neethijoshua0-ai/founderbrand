@@ -255,8 +255,8 @@
     "Shows in every comment"
    ],
    "r": "Co-Founder & CEO @ Flivro | 30u30 Nominee | HR & Tech | Onboarding that gets new hires productive from day one | Raising SEIS/EIS",
-   "c": "Your headline follows you into every comment, so it's doing a lot of selling. The Forbes nomination is your strongest proof, but \"HR & Tech\" says nothing, and a Head of People has to reach the 4th part to find out what Flivro does for them.",
-   "n": "Co-Founder & CEO @ Flivro | Forbes 30u30 Nominee | New hires productive from day one, without HR answering the same questions twice | Raising SEIS/EIS"
+   "c": "Your headline follows you into every comment, and the part people see is \"CEO @ Flivro\", a name that doesn't say what Flivro is. \"HR & Tech\" takes a slot and says nothing, and what a new hire actually gets sits in slot 4, past the cut.",
+   "n": "Co-Founder & CEO @ Flivro, the onboarding platform for startups hiring fast | Forbes 30u30 Nominee | Every new hire gets a plan, a buddy and instant answers, from day one to year one"
   },
   "ab": {
    "t": "About",
@@ -299,7 +299,7 @@
  "ba": {
   "beforeHead": "Co-Founder & CEO @ Flivro | 30u30 Nominee | HR & Tech | Onboarding that gets new hires productive from day one | Raising SEIS/EIS",
   "beforeBody": "As Co-Founder and CEO of Flivro, I lead a smart AI platform that revolutionizes HR and team management by integrating AI and ML to streamline onboarding, task management, and collaboration…",
-  "afterHead": "Co-Founder & CEO @ Flivro | Forbes 30u30 Nominee | New hires productive from day one, without HR answering the same questions twice | Raising SEIS/EIS",
+  "afterHead": "Co-Founder & CEO @ Flivro, the onboarding platform for startups hiring fast | Forbes 30u30 Nominee | Every new hire gets a plan, a buddy and instant answers, from day one to year one",
   "afterBody": "I've started 2 jobs where HR quit in my first week, and one where the onboarding lived in a paper notebook.…"
  },
  "posts": {
