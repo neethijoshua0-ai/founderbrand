@@ -849,7 +849,7 @@ let done=false;new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&
 <style>
 .gts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:40px;perspective:1200px}
 .gt{aspect-ratio:3/3.6;border:0;padding:0;background:none;cursor:pointer;position:relative;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
-.gt.flip{transform:rotateY(180deg)}
+.gt.flip,.js .gt.rv.in.flip{transform:rotateY(180deg)}
 .gt>span{position:absolute;inset:0;border-radius:14px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;text-align:left;backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .gt .f{background:#fff;border:1px solid var(--line)}
 .gt .f b{font:400 clamp(22px,2vw,28px)/1.1 var(--disp)}
