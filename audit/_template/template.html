@@ -93,6 +93,12 @@ const base=A.score.total;
 H+=`<section id="fixes"><div class="wrap">${head('Fix these 3 first','Everything you need to <em>fix it yourself.</em>','No gatekeeping. Each fix has the full steps. Tap "I\'ll do it" and watch what it does to your score.')}
  <div class="live"><span class="mono">Your score</span><b id="lnum">${base}</b><span class="pill" id="lpill">3 fixes to go</span></div>
  <div class="fixes">${A.fixes.map((f,i)=>`<div class="fx rv" id="fx${i}"><div class="no">0${i+1}</div><div><h3>${f[1]}</h3><div class="ie"><span>Time: ${f[2]}</span><span>${f[3]}</span><span>+${f[0]} points</span></div><ol>${f[4].map(s=>`<li>${s}</li>`).join('')}</ol></div><div class="btns"><button class="btn mag" data-fx="${i}">I'll do it</button><a class="btn ghost" href="#plans">Do it for me</a></div></div>`).join('')}</div></div></section>`;
+/* GTM (optional): where to sell next and money moves beyond LinkedIn */
+if(A.gtm){const G=A.gtm,ST={now:'Now',next:'Next',later:'Later',watch:'Watch'};
+H+=`<section id="gtm"><div class="wrap">${head(G.label,G.title,G.intro)}
+ <div class="gmk">${G.markets.map(m=>`<details class="gm rv st-${m[0]}"><summary><span class="gst">${ST[m[0]]||m[0]}</span><h3>${m[1]}</h3><div class="fit"><span class="mono">Fit</span><div class="fb"><i style="--w:${m[2]}%"></i></div><b>${m[2]}</b></div><p class="why">${m[3]}</p><span class="more mono">The move ↓</span></summary><div class="gbody"><p><b>The move.</b> ${m[4]}</p><p class="gli"><b>Where LinkedIn helps.</b> ${m[5]}</p></div></details>`).join('')}</div>
+ ${G.moves?`<h3 class="gmt rv">${G.movesTitle}</h3><div class="gmv">${G.moves.map((v,i)=>`<div class="mv rv"><div class="no">0${i+1}</div><div><h4>${v[0]}</h4><p>${v[1]}</p></div><div class="mtags"><span>Effort: ${v[2]}</span><span class="pay">${v[3]}</span></div></div>`).join('')}</div>`:''}
+ <p class="tiny">${G.note}</p></div></section>`;}
 /* ENGINE */
 const E=A.engine;
 H+=`<section id="launch"><div class="wrap">${head(E.label,E.title,E.intro)}
@@ -125,7 +131,7 @@ H+=`<section id="book"><div class="wrap book"><div>${tag('Let\'s walk through it
  <div class="cal" id="calbox" style="display:none"><iframe id="calf" title="Book a call with Founder Pen" loading="lazy"></iframe></div><a class="btn sun mag" id="calnew" style="margin-top:16px;display:none" target="_blank" rel="noopener">Open the calendar in a new tab</a></div></div></section>`;
 $('#main').innerHTML=H;
 $('#navfor').textContent='for '+first;
-$('#navr').innerHTML=`<a class="l" href="#test">The audit</a><a class="l" href="#posts">Your posts</a><a class="l" href="#launch">${E.navLabel}</a><a class="l" href="#fixes">Fix list</a><a class="btn sun mag" href="#book" style="min-height:40px;padding:0 18px">Book a walkthrough</a>`;
+$('#navr').innerHTML=`<a class="l" href="#test">The audit</a><a class="l" href="#posts">Your posts</a><a class="l" href="#launch">${E.navLabel}</a>${A.gtm?`<a class="l" href="#gtm">${A.gtm.navLabel||'Growth'}</a>`:''}<a class="l" href="#fixes">Fix list</a><a class="btn sun mag" href="#book" style="min-height:40px;padding:0 18px">Book a walkthrough</a>`;
 $('#foot').innerHTML=`A free LinkedIn audit by Founder Pen, made for ${A.full}. Not affiliated with or endorsed by ${A.footBrands} or any brand named. Profile and post numbers are from your public LinkedIn on ${A.date}. Scores, projections and rewrites are our estimates and suggestions.`;
 $('#srcs').innerHTML='Sources: '+[['Taplio LinkedIn Benchmark, Feb 2026','https://taplio.com/linkedin-benchmarks/feb-26']].concat(A.sources||[]).map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join(' · ');
 document.querySelectorAll('.ban').forEach(b=>b.style.setProperty('--w',`"${A.bannerWord||''}"`));

@@ -4,7 +4,7 @@ from playwright.sync_api import sync_playwright
 from PIL import Image
 T=os.path.dirname(os.path.abspath(__file__));ROOT=os.path.dirname(os.path.dirname(T));slug=sys.argv[1]
 srv=subprocess.Popen([sys.executable,'-m','http.server','8767'],cwd=ROOT,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);time.sleep(1)
-sels=['#top','#test','#buyer','#score','#xray','#posts','#hooks','#rewrite','#fixes','#launch','#brand','#offer','#book']
+sels=['#top','#test','#buyer','#score','#xray','#posts','#hooks','#rewrite','#fixes','#gtm','#launch','#brand','#offer','#book']
 try:
   with sync_playwright() as p:
     b=p.chromium.launch()

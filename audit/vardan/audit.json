@@ -7,7 +7,7 @@
  "date": "December 12, 2026",
  "dateShort": "DEC 12 2026",
  "bannerWord": "VOGIS",
- "footBrands": "VOGIS Gin, Forbes, Beverage Testing Institute, Global Gin Masters, The Spirits Business, SIMEI, Instagram",
+ "footBrands": "VOGIS Gin, Forbes, Beverage Testing Institute, Global Gin Masters, The Spirits Business, SIMEI, Instagram, IWSR, IndexBox, Bar Convent Berlin",
  "particles": [
   "1986",
   "7",
@@ -509,8 +509,8 @@
   "basis": "1 interview, 3 clips, 4 posts and 1 report per week."
  },
  "offer": {
-  "title": "You've got the fixes. Here's <em>how we can help.</em>",
-  "lede": "If you'd rather spend your week with importers than writing posts.",
+  "title": "You've got the fixes. Here are <em>2 ways we can help.</em>",
+  "lede": "Pick how much of it you want off your plate.",
   "value": {
    "diy": [
     [
@@ -552,6 +552,31 @@
   "plans": [
    {
     "rec": true,
+    "kind": "Done with you · 6 weeks · one fixed fee",
+    "name": "The Importer Sprint",
+    "pitch": "We build your importer engine with you. You leave with a system you can run yourself.",
+    "items": [
+     "Profile rewrite and an importer page in Featured, live in week 1",
+     "Your EU duty free pitch, written once and used everywhere",
+     "A list of 100 importers and distributors in Italy, the EU and the US",
+     "Your first 12 posts written in your voice",
+     "A weekly 30 minute working session with us"
+    ],
+    "guarantees": [
+     [
+      "Launch guarantee",
+      "If everything above isn't live by week 6, we keep working for free until it is."
+     ],
+     [
+      "Nothing wasted",
+      "Move to Founder Authority within 30 days and the full Sprint fee comes off your first months."
+     ]
+    ],
+    "pick": "A done with you sprint: we build it together",
+    "cta": "I want the Sprint"
+   },
+   {
+    "rec": false,
     "kind": "Done for you · monthly",
     "name": "Founder Authority",
     "pitch": "You talk to us for one hour a week. We turn it into a LinkedIn that brings importers and distributors to you.",
@@ -572,7 +597,7 @@
     "cta": "I want it done for me"
    }
   ],
-  "priceNote": "Exact pricing on the call, once we've seen your numbers. It starts with one hour of your week.",
+  "priceNote": "Exact pricing on the call, once we've seen your numbers. Both start with one hour of your week.",
   "receipt": {
    "title": "Founder Authority, line by line",
    "lines": [
@@ -625,16 +650,16 @@
  },
  "book": {
   "cal": "creator-strategy-call",
-  "lede": "6 quick questions, then pick a time. We'll go through every fix with you and whether working together makes sense. If it doesn't, you keep everything on this page.",
+  "lede": "6 quick questions, then pick a time. We'll go through every fix with you and which option fits. If neither does, you keep everything on this page.",
   "questions": [
    [
     "interest",
     "Which sounds closest to what you want?",
     "No wrong answer. It just helps us prep.",
     [
+     "A done with you sprint: we build it together",
      "Done for you: one hour a week, we run the rest",
-     "I'd rather make the fixes myself first",
-     "Not sure yet, show me"
+     "Not sure yet, show me both"
     ],
     "Interested in"
    ],
@@ -671,13 +696,14 @@
    ],
    [
     "budget",
-    "What monthly budget have you set aside for growing on LinkedIn?",
+    "What budget have you set aside for growing on LinkedIn?",
     "So we only show you what fits.",
     [
      "Under $1,000",
-     "$1,000 to $2,500",
-     "$2,500 to $5,000",
-     "$5,000+"
+     "$1,000 to $2,500 one time",
+     "$2,500 to $5,000 one time",
+     "$1,000 to $2,500 a month",
+     "$2,500+ a month"
     ],
     "Budget"
    ],
@@ -695,5 +721,118 @@
    ]
   ]
  },
- "sources": []
+ "sources": [
+  [
+   "The Spirits Business, global gin volumes 2025",
+   "https://www.thespiritsbusiness.com/2026/06/global-gin-volumes-up-1-in-2025/"
+  ],
+  [
+   "IndexBox, Europe gin market",
+   "https://www.indexbox.io/blog/gin-and-geneva-europe-market-overview-2024-4/"
+  ],
+  [
+   "JAMnews, EU preferential regime for Armenian goods",
+   "https://jam-news.net/from-uzbekistan-to-eu-where-armenian-goods-are-exported-after-russia-imposes-restrictions/"
+  ],
+  [
+   "Armenpress, 2.26 million tourists in 2025",
+   "https://armenpress.am/en/article/1239079"
+  ],
+  [
+   "ARKA, tourist arrivals March 2026",
+   "https://arka.am/en/news/economy/tourist-flow-to-armenia-increased-by-17-4-in-march-reaching-152-400-people/"
+  ],
+  [
+   "The Spirits Business, RTDs and IWSR 2025",
+   "https://www.thespiritsbusiness.com/?p=913664"
+  ],
+  [
+   "IMARC via ResearchAndMarkets, gin market drivers",
+   "https://www.researchandmarkets.com/report/gin"
+  ]
+ ],
+ "gtm": {
+  "label": "Beyond LinkedIn",
+  "navLabel": "Where to grow",
+  "title": "Where Vogis should <em>sell next.</em>",
+  "intro": "An audit of your LinkedIn is only half the job. Your LinkedIn should point at the markets most likely to buy. Here's our read on where to focus in 2027 and what else could grow the business. Tap a market for the move.",
+  "markets": [
+   [
+    "now",
+    "Italy, as your EU base",
+    88,
+    "You're already there. In IndexBox's latest data Italy is Europe's biggest gin market by value, about $208M, and the fastest growing by volume.",
+    "Keep EU stock in a bonded warehouse in Italy. That answers your own poll: every new EU importer can start with one pallet and short delivery.",
+    "Post the Italy story: which bars pour Vogis and how Italians drink it. Buyers elsewhere in the EU see proof from a market they respect."
+   ],
+   [
+    "now",
+    "The rest of the EU, duty free",
+    84,
+    "Since October 10, 2026, Armenian goods get a preferential duty free regime in the EU, and it covers most drinks exports. Most EU buyers won't know yet.",
+    "Put \"duty free into the EU\" in your importer page and every first message. It's a price reason for an importer to say yes.",
+    "One post explaining what changed, aimed at EU importers. It's news, so it travels further than a product post."
+   ],
+   [
+    "now",
+    "Tourists in Armenia",
+    80,
+    "2.26 million tourists came to Armenia in 2025, and arrivals were up 17% in early 2026. Each one can taste Vogis before they fly home.",
+    "Hotel bars in Yerevan, a tasting at the distillery and the airport duty free shelf. A tourist who loved it asks for it at home.",
+    "Post every hotel bar that pours Vogis and tag the hotel. Hotels share it, and their guests find you."
+   ],
+   [
+    "next",
+    "Germany",
+    74,
+    "Big, premium minded and full of craft gin bars, and you already met buyers at Bar Convent Berlin. Gin volumes there have dipped since 2019, so it's a bar market, not a supermarket one.",
+    "Before next year's Bar Convent, warm up 20 German importers and bar groups on LinkedIn so the show is meetings, not introductions.",
+    "The daily comment engine on German importers' posts, so your name is familiar before you ask for a meeting."
+   ],
+   [
+    "next",
+    "USA, one state at a time",
+    70,
+    "You're already in, and the US is the biggest export market for UK gin. California is also home to a large Armenian community.",
+    "Pick the state where your importer is strongest and win 20 bars there before adding the next one.",
+    "Show US bars pouring Vogis. US buyers trust what's already moving in their own market."
+   ],
+   [
+    "watch",
+    "Russia and the EAEU",
+    25,
+    "Russia has blocked Armenian alcohol since May 2026, and Armenian exports have been shifting to Georgia, Kazakhstan and Uzbekistan.",
+    "Don't build 2027 on Russia. If you test the region, start small in Georgia or Kazakhstan.",
+    "Keep LinkedIn pointed at the EU and US buyers you want most."
+   ]
+  ],
+  "movesTitle": "4 more ways to grow, <em>beyond new markets.</em>",
+  "moves": [
+   [
+    "A gift box for December and corporate gifting",
+    "Your own poll: 53% of 39 trade votes said the gift box sells more gin in December. A box with the 1986 story inside sells at a higher price, and companies buy them in bulk.",
+    "Medium",
+    "Higher price a bottle"
+   ],
+   [
+    "A bartender program in every new market",
+    "77% of 40 votes in your poll said bartenders make a new gin sell. Give each new market a signature Vogis serve, a short staff tasting and a reorder bonus for the bar.",
+    "Low",
+    "Faster reorders"
+   ],
+   [
+    "A tasting room at the distillery",
+    "Gin tourism is one of the drivers analysts name for the category, and Armenia's arrivals keep setting records. A paid tasting earns money and sends tourists home with a bottle.",
+    "Medium",
+    "New revenue and fans abroad"
+   ],
+   [
+    "Test a gin and tonic in a can, later",
+    "Spirits based ready to drink volumes grew 7% worldwide in 2025 while malt based ones fell 5%. A small test batch with your Wild Cherry or Peach could open shelves your bottle can't reach.",
+    "High",
+    "New shelves, new buyers"
+   ]
+  ],
+  "note": "Our read from public data on December 12, 2026, not from your own numbers. Fit scores are our estimate. On the call we'd sharpen all of it with your margins and current importers."
+ }
 }
