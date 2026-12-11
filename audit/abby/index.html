@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abby, your LinkedIn audit · Founder Pen</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Your free interactive LinkedIn audit, from Founder Pen.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Abby, here's what a stranger sees in 10 seconds.">
+<meta property="og:description" content="Your free interactive LinkedIn audit, from Founder Pen.">
+<meta property="og:url" content="https://thefounderpen.com/audit/abby/">
+<meta property="og:image" content="https://thefounderpen.com/audit/abby/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="An interactive LinkedIn profile audit page for a creator: a profile scan, a 10 second first impression test, a score dial, a tap to inspect profile X ray, a post autopsy with reaction dots, a hook test, a YouTube launch plan and a booking calendar. Warm paper, black ink and sunrise orange, editorial serif headings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F6F2EA;--card:#FFFDF8;--ink:#16130F;--soft:#5B554B;--mute:#8C8578;--line:#E3DBCB;--sun:#FF5B1F;--sun2:#FFB089;--li:#0A66C2;--good:#1E9A5A;--bad:#E0442B;--amb:#E39A12;--disp:'Newsreader',Georgia,serif;--body:'Geist',system-ui,-apple-system,sans-serif;--mono:'Geist Mono',ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.cur,body.cur a,body.cur button{cursor:none}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+#bg{position:fixed;inset:0;z-index:0;pointer-events:none}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+main,nav,footer{position:relative;z-index:2}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+h1,h2,h3{font-family:var(--disp);font-weight:400;letter-spacing:-.02em;line-height:1.02}
+h2{font-size:clamp(38px,5.4vw,72px)}
+h2 em,h1 em{font-style:italic;color:var(--sun)}
+.lede{font-size:20px;color:var(--soft);max-width:640px}
+section{padding:120px 0 40px;position:relative}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+.sec-head .lede{max-width:460px;font-size:18px}
+.tag{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-bottom:18px}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--sun);display:inline-block;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,91,31,.5)}50%{box-shadow:0 0 0 7px rgba(255,91,31,0)}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:34px;position:relative;overflow:hidden}
+.panel.spot::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(255,91,31,.07),transparent 60%);pointer-events:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--ink);color:var(--paper);font-weight:500;font-size:16px;text-decoration:none;transition:transform .25s,background .25s;will-change:transform}
+.btn.sun{background:var(--sun);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn:hover{background:var(--sun);color:#fff}
+.btn.sun:hover{background:var(--ink)}
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,box-shadow .3s}
+.nav.s{background:rgba(246,242,234,.86);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:17px}
+.logo span{font-weight:400;color:var(--mute)}
+.nib{width:15px;height:24px;fill:currentColor}
+.nav .right{display:flex;align-items:center;gap:26px}
+.nav .l{text-decoration:none;font-size:15px;color:var(--soft)}
+.nav .l:hover{color:var(--ink)}
+/* cursor */
+#cur{position:fixed;left:0;top:0;width:12px;height:12px;border-radius:50%;background:var(--sun);z-index:100;pointer-events:none;transform:translate(-50%,-50%);transition:width .25s,height .25s,background .25s;mix-blend-mode:multiply;display:none}
+#cur.big{width:64px;height:64px;background:rgba(255,91,31,.18)}
+#cur span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);opacity:0;transition:opacity .2s}
+#cur.big span{opacity:1}
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.split .w{display:inline-block;overflow:hidden;vertical-align:top}
+.split .w>span{display:inline-block;transform:translateY(105%);transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.split.in .w>span{transform:none}
+/* hero */
+.hero{padding:130px 0 60px;min-height:100vh}
+.hero-grid{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(46px,6.6vw,96px);margin:6px 0 24px}
+.hero .lede{margin-bottom:34px}
+.hero .meta{display:flex;gap:26px;margin-top:38px;flex-wrap:wrap}
+.hero .meta div{border-left:1px solid var(--line);padding-left:14px}
+.hero .meta b{display:block;font-family:var(--disp);font-size:34px;font-weight:400;line-height:1}
+.hero .meta small{color:var(--mute);font-size:13px}
+/* linkedin mock */
+.li{background:#fff;border:1px solid #DDD6C8;border-radius:18px;overflow:hidden;position:relative;font-family:-apple-system,system-ui,'Segoe UI',Roboto,sans-serif;color:#191919;box-shadow:0 30px 80px -40px rgba(30,20,10,.35)}
+.li .ban{height:92px;background:linear-gradient(120deg,#2B2622,#5a4a3e 60%,#a16a47);position:relative}
+.li .ban::after{content:"BUILT";position:absolute;right:18px;bottom:8px;font-family:var(--disp);font-style:italic;color:rgba(255,255,255,.18);font-size:46px;letter-spacing:-.02em}
+.li .av{width:84px;height:84px;border-radius:50%;border:4px solid #fff;background:linear-gradient(135deg,#f0c7a8,#c98a64);position:absolute;left:20px;top:46px;display:flex;align-items:center;justify-content:center;font-family:var(--disp);font-size:30px;color:#fff}
+.li .bd{padding:46px 20px 16px}
+.li .nm{font-size:19px;font-weight:600}
+.li .hl{font-size:13.5px;line-height:1.4;color:#333;margin:4px 0 6px}
+.li .sub{font-size:12.5px;color:#666}
+.li .stats{font-size:12.5px;color:var(--li);font-weight:600;margin:6px 0 10px}
+.li .acts{display:flex;gap:8px;margin-bottom:6px}
+.li .acts span{font-size:12.5px;font-weight:600;border-radius:999px;padding:5px 12px;border:1px solid var(--li);color:var(--li)}
+.li .acts span:first-child{background:var(--li);color:#fff}
+.li .blk{border-top:1px solid #eee;padding:12px 20px}
+.li .blk h5{font-size:14px;font-weight:600;margin-bottom:6px}
+.li .blk p{font-size:12.5px;color:#444;line-height:1.45}
+.li .feat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.li .feat div{border:1px solid #e6e6e6;border-radius:8px;padding:8px;font-size:11px;line-height:1.35;color:#444;min-height:62px}
+.li .feat div b{display:block;font-size:9.5px;color:#888;font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-bottom:3px}
+.li .svc{display:flex;flex-wrap:wrap;gap:5px}
+.li .svc span{font-size:10.5px;background:#f3f3f3;border-radius:999px;padding:3px 8px;color:#555}
+.li [data-z]{position:relative;transition:filter .5s,opacity .5s,background .4s}
+.li.blur [data-z]{filter:blur(3px);opacity:.35}
+.li.blur [data-z].lit{filter:none;opacity:1;background:rgba(255,91,31,.08)}
+.flag{position:absolute;z-index:5;background:var(--ink);color:#fff;font-family:var(--body);font-size:12px;line-height:1.3;padding:7px 10px;border-radius:10px;max-width:210px;opacity:0;transform:scale(.8) translateY(6px);transition:all .45s cubic-bezier(.2,.9,.3,1.3);pointer-events:none;box-shadow:0 10px 30px -10px rgba(0,0,0,.4)}
+.flag.on{opacity:1;transform:none}
+.flag::before{content:"";position:absolute;left:12px;top:-5px;width:10px;height:10px;background:inherit;transform:rotate(45deg)}
+.flag b{color:var(--sun2);font-weight:600}
+.scanline{position:absolute;left:0;right:0;height:70px;top:-80px;background:linear-gradient(180deg,transparent,rgba(255,91,31,.22),transparent);border-bottom:2px solid var(--sun);z-index:4;pointer-events:none;opacity:0}
+.hero-mock{position:relative}
+.runbar{display:flex;align-items:center;gap:14px;margin-top:18px}
+.prog{flex:1;height:6px;border-radius:9px;background:var(--line);overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--sun);border-radius:9px}
+.runbar .mono{min-width:120px;text-align:right}
+/* 10 second test */
+.ten{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.ten .li{max-width:520px}
+.eye{position:absolute;width:26px;height:26px;border-radius:50%;border:2px solid var(--sun);background:rgba(255,91,31,.15);z-index:6;transform:translate(-50%,-50%);left:50%;top:20%;opacity:0;transition:left .7s cubic-bezier(.5,0,.3,1),top .7s cubic-bezier(.5,0,.3,1),opacity .3s}
+.trail{position:absolute;inset:0;z-index:5;pointer-events:none}
+.timer{font-family:var(--disp);font-size:120px;line-height:.9;letter-spacing:-.04em}
+.timer small{font-size:30px;color:var(--mute)}
+.log{margin:20px 0 26px;min-height:150px}
+.log div{display:flex;gap:10px;align-items:baseline;font-size:15.5px;padding:6px 0;border-bottom:1px dashed var(--line);opacity:0;transform:translateX(-10px);transition:all .4s}
+.log div.on{opacity:1;transform:none}
+.log .t{font-family:var(--mono);font-size:12px;color:var(--mute);min-width:40px}
+.log .ok{color:var(--good)}.log .no{color:var(--bad)}
+.lights{display:flex;gap:12px;flex-wrap:wrap}
+.light{flex:1;min-width:140px;border:1px solid var(--line);border-radius:18px;padding:14px 16px;background:var(--card);transition:all .5s}
+.light i{display:block;width:16px;height:16px;border-radius:50%;background:var(--line);margin-bottom:10px;transition:all .5s}
+.light b{display:block;font-weight:500;font-size:15px}
+.light small{color:var(--mute);font-size:13px}
+.light.r i{background:var(--bad);box-shadow:0 0 18px rgba(224,68,43,.7)}
+.light.a i{background:var(--amb);box-shadow:0 0 18px rgba(227,154,18,.7)}
+.light.g i{background:var(--good);box-shadow:0 0 18px rgba(30,154,90,.7)}
+/* buyer */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.chip{border:1px solid var(--ink);border-radius:999px;padding:10px 18px;font-size:15px;transition:all .25s}
+.chip.on,.chip:hover{background:var(--ink);color:var(--paper)}
+.buyer{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.verdict{font-family:var(--disp);font-size:30px;line-height:1.2;min-height:150px}
+.verdict small{display:block;font-family:var(--body);font-size:16px;color:var(--soft);margin-top:14px;line-height:1.55}
+.meter{margin-top:18px}
+.meter .bar{height:10px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:6px}
+.meter .bar i{display:block;height:100%;background:var(--sun);width:0;transition:width 1s cubic-bezier(.2,.7,.2,1)}
+/* score */
+.score{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+.ring{position:relative;width:min(360px,80vw);aspect-ratio:1;margin:0 auto}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:14}
+.ring .bgc{stroke:var(--line)}
+.ring .fg{stroke:var(--sun);stroke-linecap:round;transition:stroke-dashoffset 1.6s cubic-bezier(.2,.7,.2,1)}
+.ring .gh{stroke:var(--good);stroke-linecap:round;opacity:.35;transition:stroke-dashoffset 1s}
+.ring .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring .c b{font-family:var(--disp);font-size:110px;font-weight:400;line-height:.9;letter-spacing:-.04em}
+.ring .c small{color:var(--mute);font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.dials{display:grid;gap:14px}
+.dial{display:grid;grid-template-columns:150px 1fr 46px;gap:14px;align-items:center;cursor:default}
+.dial .lb{font-weight:500}
+.dial .bar{height:12px;border-radius:9px;background:var(--line);overflow:hidden;position:relative}
+.dial .bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:9px;background:var(--ink);transition:width 1.3s cubic-bezier(.2,.7,.2,1)}
+.dial .n{font-family:var(--mono);font-size:14px;text-align:right}
+.dial .why{grid-column:1/-1;font-size:14.5px;color:var(--soft);margin-top:-6px}
+/* xray */
+.xray{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.xray .li [data-x]{cursor:pointer;transition:background .25s,box-shadow .25s}
+.xray .li [data-x]:hover{background:rgba(255,91,31,.07)}
+.xray .li [data-x].sel{background:rgba(255,91,31,.1);box-shadow:inset 3px 0 0 var(--sun)}
+.xp{position:sticky;top:90px}
+.xp .k{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+.xp .k span{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:5px 10px;color:var(--soft)}
+.xp h3{font-size:34px;margin-bottom:16px}
+.xp .row{margin-bottom:16px}
+.xp .row .mono{display:block;margin-bottom:4px}
+.xp .row p{font-size:16px}
+.xp .new{background:#FFF4EC;border:1px solid #FFD7C0;border-radius:16px;padding:16px;font-size:15.5px;white-space:pre-line}
+.xp .new .mono{color:var(--sun);display:block;margin-bottom:6px}
+.hint{font-size:14px;color:var(--mute);margin-top:12px}
+/* before after */
+.ba{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);user-select:none;touch-action:pan-y;margin-top:30px}
+.ba .side{padding:26px 30px;min-height:290px}
+.ba .bef{background:#fff}
+.ba .aft{position:absolute;inset:0;background:#FFF7F1;clip-path:inset(0 0 0 50%)}
+.ba .side .mono{margin-bottom:10px;display:block}
+.ba .side .hd{font-size:15px;font-weight:600;line-height:1.4;margin-bottom:12px;font-family:-apple-system,system-ui,sans-serif}
+.ba .side p{font-size:14px;color:#444;line-height:1.5;font-family:-apple-system,system-ui,sans-serif;white-space:pre-line}
+.ba .knob{position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--sun);z-index:3}
+.ba .knob span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:var(--sun);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 8px 24px -6px rgba(255,91,31,.6)}
+/* posts */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;transition:opacity .45s,transform .45s,filter .45s;cursor:pointer;position:relative}
+.pc:hover{transform:translateY(-4px)}
+.pc.off{opacity:.18;filter:grayscale(1);transform:scale(.97)}
+.pc .ty{display:inline-block;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px;margin-bottom:10px}
+.ty.pe{background:#FFE9DE;color:#B4400F}.ty.pa{background:#E6EEF8;color:#0A4F96}.ty.jo{background:#EEECE6;color:#5B554B}
+.pc p{font-size:14.5px;line-height:1.4;min-height:60px}
+.pc .dots{display:flex;flex-wrap:wrap;gap:3px;margin:12px 0 8px;min-height:22px}
+.pc .dots i{width:7px;height:7px;border-radius:50%;background:var(--li);opacity:.8}
+.pc .dots i.c{background:var(--sun);border-radius:2px}
+.pc .nums{font-family:var(--mono);font-size:12px;color:var(--soft)}
+.pc .note{font-size:13.5px;color:var(--soft);margin-top:10px;border-top:1px dashed var(--line);padding-top:10px;display:none}
+.pc.open .note{display:block}
+.avg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.avg .a{border:1px solid var(--line);border-radius:20px;padding:20px;background:var(--card)}
+.avg .a b{font-family:var(--disp);font-size:46px;font-weight:400;line-height:1}
+.avg .a .bar{height:8px;border-radius:9px;background:var(--line);margin:12px 0 6px;overflow:hidden}
+.avg .a .bar i{display:block;height:100%;width:0;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.legend{display:flex;gap:18px;font-size:13px;color:var(--soft);margin-top:14px;flex-wrap:wrap}
+.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--li);margin-right:6px}
+.legend i.c{background:var(--sun);border-radius:2px}
+/* bench */
+.bench{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}
+.bench .col{text-align:center}
+.bench .stack{height:220px;display:flex;align-items:flex-end;justify-content:center;gap:16px}
+.bench .stack div{width:64px;border-radius:12px 12px 4px 4px;position:relative;height:0;transition:height 1.4s cubic-bezier(.2,.7,.2,1)}
+.bench .stack div span{position:absolute;top:-28px;left:0;right:0;font-family:var(--mono);font-size:13px}
+/* hook test */
+.hooks{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.hook{border:1px solid var(--line);border-radius:22px;padding:24px;background:var(--card);text-align:left;transition:all .35s;font-size:16px;line-height:1.5;position:relative}
+.hook:hover{border-color:var(--ink)}
+.hook .mono{display:block;margin-bottom:10px}
+.hook .cut{border-top:2px dashed #ccc;margin-top:12px;padding-top:6px;font-family:var(--mono);font-size:11px;color:var(--mute)}
+.hook.win{border-color:var(--good);background:#F1FAF4}
+.hook.lose{opacity:.55}
+.reveal{margin-top:18px;font-size:16.5px;max-height:0;overflow:hidden;transition:max-height .7s}
+.reveal.on{max-height:420px}
+/* rewrite */
+.rw{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.rw .side{border-radius:22px;padding:24px;font-size:14.5px;line-height:1.5;white-space:pre-line;font-family:-apple-system,system-ui,sans-serif;min-height:440px}
+.rw .old{background:#fff;border:1px solid var(--line);color:#555;max-height:520px;overflow:auto}
+.rw .newp{background:#16130F;color:#F6F2EA}
+.rw .newp .caret{display:inline-block;width:2px;height:1em;background:var(--sun);vertical-align:-2px;animation:bl 1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+.rw .mono{display:block;margin-bottom:10px;white-space:normal}
+.rw .newp .mono{color:var(--sun2)}
+/* links */
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.lk{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;font-size:13px;transform:scale(.6);opacity:0;transition:all .45s cubic-bezier(.2,.9,.3,1.3)}
+.lk.on{transform:none;opacity:1}
+.lk b{font-weight:500}
+.lk small{font-family:var(--mono);color:var(--bad);font-size:11px}
+/* fixes */
+.fixes{display:grid;gap:16px}
+.fx{display:grid;grid-template-columns:60px 1fr auto;gap:22px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px;transition:all .4s}
+.fx.done{background:#F1FAF4;border-color:#BFE6CF}
+.fx .no{font-family:var(--disp);font-size:54px;line-height:.9;color:var(--sun)}
+.fx h3{font-size:30px;margin-bottom:8px}
+.fx .ie{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.fx .ie span{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:#F0EBE1;color:var(--soft)}
+.fx ol{padding-left:20px;font-size:15.5px;color:var(--soft)}
+.fx ol li{margin:5px 0}
+.fx .btns{display:flex;flex-direction:column;gap:10px}
+.fx .btns .btn{min-height:44px;font-size:14px;padding:0 18px}
+.live{position:sticky;top:84px;z-index:5;display:flex;align-items:center;gap:16px;background:var(--ink);color:var(--paper);border-radius:999px;padding:10px 12px 10px 22px;width:max-content;max-width:100%;margin:0 0 22px auto;box-shadow:0 12px 30px -14px rgba(0,0,0,.5)}
+.live b{font-family:var(--disp);font-size:30px;font-weight:400;line-height:1}
+.live .mono{color:#bbb}
+.live .pill{background:var(--sun);border-radius:999px;padding:6px 12px;font-size:13px}
+/* engine */
+.engine{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+.ep{position:relative;height:460px}
+.ep .core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:170px;height:170px;border-radius:50%;background:var(--ink);color:var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3;transition:transform .3s}
+.ep .core:hover{transform:translate(-50%,-50%) scale(1.04)}
+.ep .core svg{width:34px;height:34px;fill:var(--sun);margin-bottom:6px}
+.ep .core b{font-family:var(--disp);font-style:italic;font-size:22px;font-weight:400}
+.ep .core small{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#aaa}
+.ep .as{position:absolute;left:50%;top:50%;width:150px;padding:12px;border-radius:16px;background:var(--card);border:1px solid var(--line);font-size:13px;line-height:1.3;transform:translate(-50%,-50%) scale(.3);opacity:0;transition:all .8s cubic-bezier(.2,.9,.3,1.2);z-index:2;box-shadow:0 14px 30px -18px rgba(0,0,0,.4)}
+.ep .as b{display:block;font-weight:600;font-size:13.5px}
+.ep .as small{font-family:var(--mono);font-size:10px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
+.ep svg.lines{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.ep svg.lines path{stroke:var(--sun);stroke-width:1.4;fill:none;stroke-dasharray:4 5;opacity:0;transition:opacity .6s}
+.ep.boom svg.lines path{opacity:.6;animation:dash 1.2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-18}}
+.calc{margin-top:26px}
+.calc input[type=range]{width:100%;accent-color:var(--sun)}
+.calc .out{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.calc .out div{border:1px solid var(--line);border-radius:16px;padding:14px;background:var(--card)}
+.calc .out b{font-family:var(--disp);font-size:38px;font-weight:400;line-height:1;display:block}
+.calc .out small{color:var(--mute);font-size:13px}
+/* countdown */
+.cd{display:flex;gap:14px;margin:6px 0 30px;flex-wrap:wrap}
+.cd div{background:var(--ink);color:var(--paper);border-radius:18px;padding:14px 18px;min-width:96px;text-align:center}
+.cd b{display:block;font-family:var(--disp);font-size:52px;font-weight:400;line-height:1}
+.cd small{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#aaa}
+.tl{position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.tl::before{content:"";position:absolute;left:0;right:0;top:22px;height:2px;background:var(--line)}
+.wk{position:relative;text-align:left;padding-top:44px}
+.wk::before{content:"";position:absolute;top:14px;left:0;width:18px;height:18px;border-radius:50%;background:var(--paper);border:2px solid var(--ink);transition:all .3s}
+.wk.on::before{background:var(--sun);border-color:var(--sun);box-shadow:0 0 0 6px rgba(255,91,31,.18)}
+.wk.last::before{background:var(--ink)}
+.wk b{display:block;font-size:15px;font-weight:500}
+.wk small{font-family:var(--mono);font-size:11px;color:var(--mute)}
+.wkd{margin-top:24px;min-height:200px}
+.wkd h3{font-size:30px;margin-bottom:12px}
+.wkd ul{list-style:none;display:grid;gap:8px}
+.wkd li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;padding:10px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.wkd li span{font-family:var(--mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;padding:3px 8px;border-radius:999px;background:#F0EBE1;color:var(--soft);white-space:nowrap;margin-top:2px}
+.wkd li span.u{background:var(--sun);color:#fff}
+.eps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.epc{border-radius:22px;padding:22px;background:var(--ink);color:var(--paper);position:relative;overflow:hidden;min-height:220px;transition:transform .3s}
+.epc:hover{transform:translateY(-4px) rotate(-.5deg)}
+.epc .mono{color:var(--sun2)}
+.epc h4{font-family:var(--disp);font-weight:400;font-size:27px;line-height:1.1;margin:10px 0}
+.epc p{font-size:14px;color:#cfc8bb}
+/* brand */
+.brand{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.kit{border-radius:22px;border:1px solid var(--line);background:#fff;padding:24px}
+.kit .row{display:flex;justify-content:space-between;align-items:baseline;padding:12px 0;border-bottom:1px solid #f0ece4}
+.kit .row:last-child{border:0}
+.kit .row span{color:var(--soft);font-size:15px}
+.kit .row b{font-family:var(--disp);font-size:30px;font-weight:400}
+.kit .row b.bad{color:var(--bad)}
+.kit .row b.ok{color:var(--good)}
+.tog{display:inline-flex;border:1px solid var(--ink);border-radius:999px;padding:4px;margin-bottom:18px}
+.tog button{padding:8px 16px;border-radius:999px;font-size:14px}
+.tog button.on{background:var(--ink);color:var(--paper)}
+.rate input{width:100%;accent-color:var(--sun)}
+.rate .big{font-family:var(--disp);font-size:64px;line-height:1;margin:6px 0}
+.rate label{display:block;font-size:15px;margin-top:14px}
+.rate label b{font-family:var(--mono);font-weight:500}
+/* offer */
+.veq{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.vm{display:grid;gap:16px}
+.vm .r .lb{display:flex;justify-content:space-between;font-size:15px}
+.vm .r .bar{height:12px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:6px}
+.vm .r .bar i{display:block;height:100%;background:var(--ink);transition:width .9s cubic-bezier(.2,.7,.2,1)}
+.vbig{font-family:var(--disp);font-size:120px;line-height:.9;letter-spacing:-.04em}
+.rcpt{background:#fff;border-radius:6px;padding:34px 30px 40px;font-family:var(--mono);font-size:14px;max-width:560px;margin:0 auto;position:relative;box-shadow:0 30px 60px -30px rgba(0,0,0,.35);transform:rotate(-.6deg)}
+.rcpt::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:14px;background:radial-gradient(circle at 7px 0,transparent 7px,#fff 7.5px) 0 0/14px 14px repeat-x}
+.rcpt h4{font-family:var(--disp);font-size:30px;font-weight:400;text-align:center;letter-spacing:-.01em}
+.rcpt .c{text-align:center;color:#888;font-size:11.5px;margin:4px 0 18px}
+.rcpt .ln{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-bottom:1px dashed #ddd;opacity:0;transform:translateY(6px);transition:all .4s}
+.rcpt .ln.on{opacity:1;transform:none}
+.rcpt .ln span:last-child{white-space:nowrap;color:#666}
+.rcpt .ln button{text-decoration:underline;color:var(--sun);font-family:var(--mono);font-size:12px}
+.rcpt .tot{display:flex;justify-content:space-between;font-size:15px;font-weight:500;padding-top:12px}
+.rcpt .sub{font-size:11.5px;color:#888;margin:16px 0 6px;letter-spacing:.06em}
+.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.proof div{border:1px solid var(--line);border-radius:22px;padding:24px;background:var(--card)}
+.proof b{font-family:var(--disp);font-size:58px;font-weight:400;line-height:1;display:block}
+.proof small{color:var(--soft);font-size:14.5px}
+/* modal */
+.mod{position:fixed;inset:0;z-index:90;background:rgba(22,19,15,.55);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px}
+.mod.on{display:flex}
+.mod .bx{background:var(--paper);border-radius:26px;max-width:640px;width:100%;max-height:86vh;overflow:auto;padding:32px;position:relative}
+.mod .x{position:absolute;right:18px;top:14px;font-size:28px;line-height:1}
+.mod h3{font-size:34px;margin-bottom:14px}
+.mod .post{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;font-size:14.5px;white-space:pre-line;margin-top:12px;font-family:-apple-system,system-ui,sans-serif}
+.mod ul{padding-left:20px}.mod li{margin:6px 0}
+/* book */
+.book{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
+.book h2{font-size:clamp(40px,5vw,68px)}
+.cal{border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#fff;min-height:620px}
+.cal iframe{width:100%;height:680px;border:0;display:block}
+.badge{width:130px;height:130px;position:relative;margin-top:30px}
+.badge svg{width:100%;height:100%;animation:spin 14s linear infinite}
+.badge text{font-family:var(--mono);font-size:10.6px;letter-spacing:.2em;text-transform:uppercase;fill:var(--ink)}
+.badge .nb{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.badge .nb div{width:56px;height:56px;border-radius:50%;background:var(--sun);display:flex;align-items:center;justify-content:center}
+.badge .nb svg{width:16px;height:26px;fill:#fff;animation:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.float{position:fixed;left:50%;bottom:20px;transform:translate(-50%,120px);z-index:60;display:flex;align-items:center;gap:14px;background:var(--ink);color:var(--paper);padding:8px 8px 8px 22px;border-radius:999px;box-shadow:0 18px 40px -16px rgba(0,0,0,.5);transition:transform .5s cubic-bezier(.2,.8,.2,1);white-space:nowrap}
+.float.on{transform:translate(-50%,0)}
+.float span{font-size:14.5px}
+.float .btn{min-height:42px;font-size:14px;padding:0 18px}
+.marq{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;margin-top:80px;position:relative;z-index:2}
+.marq div{display:flex;gap:50px;white-space:nowrap;animation:mq 30s linear infinite;width:max-content}
+.marq span{font-family:var(--disp);font-size:44px;font-style:italic}
+.marq span i{color:var(--sun);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+footer{padding:60px 0 120px;color:var(--mute);font-size:13.5px}
+footer .src{margin-top:10px;font-size:12.5px}
+footer a{color:var(--soft)}
+.tiny{font-size:13px;color:var(--mute);margin-top:10px}
+@media (max-width:900px){
+ .hero-grid,.ten,.buyer,.score,.xray,.engine,.brand,.veq,.book,.rw,.hooks,.bench{grid-template-columns:1fr}
+ .nav .l{display:none}
+ .logo span{display:none}
+ .nav .btn{font-size:14px;padding:0 14px!important}
+ section{padding:84px 0 20px}
+ .xp{position:static}
+ .dial{grid-template-columns:110px 1fr 40px}
+ .eps,.proof,.avg,.calc .out{grid-template-columns:1fr}
+ .tl{grid-template-columns:repeat(3,1fr);row-gap:24px}
+ .tl::before{display:none}
+ .fx{grid-template-columns:1fr;gap:10px}
+ .fx .btns{flex-direction:row;flex-wrap:wrap}
+ .timer{font-size:90px}
+ .ep{height:540px}
+ .ep .as{width:118px;padding:9px;font-size:12px}
+ .ep .core{width:130px;height:130px}
+ .ep .core b{font-size:17px}
+ .panel{padding:22px;border-radius:22px}
+ .wrap{padding:0 18px}
+ .live{margin:0 auto 18px}
+ .float span{display:none}
+ .marq span{font-size:30px}
+ .rw .side{min-height:0}
+}
+</style>
+</head>
+<body>
+<canvas id="bg"></canvas><div class="grain"></div>
+<div id="cur"><span></span></div>
+
+<nav class="nav" id="nav"><div class="wrap">
+ <a class="logo" href="#top"><svg class="nib" viewBox="0 0 62.7 100" aria-hidden="true"><path fill-rule="evenodd" d="M53.08 41.09 L43.08 41.09 L39.94 41.54 L38.33 42.05 L36.15 43.14 L34.49 44.42 L32.76 46.54 L31.60 48.78 L30.83 51.73 L30.71 53.27 L30.83 53.53 L41.60 53.53 L41.67 53.65 L41.41 53.85 L40.19 54.23 L38.21 55.26 L36.22 56.73 L35.00 57.88 L33.72 59.55 L32.76 61.09 L31.92 62.95 L31.35 64.81 L31.03 66.47 L30.83 68.53 L30.83 83.33 L30.96 85.58 L30.90 88.14 L31.03 97.95 L31.22 97.50 L31.28 96.41 L32.69 90.32 L34.74 83.59 L35.71 81.03 L37.63 76.54 L39.42 72.95 L41.35 69.49 L45.19 63.72 L47.69 60.51 L50.06 57.82 L52.95 54.94 L54.81 53.27 L57.82 50.90 L60.64 48.97 L57.24 45.71ZM31.99 1.99 L31.35 5.00 L30.58 7.50 L28.21 13.40 L25.13 19.55 L21.73 25.32 L17.50 31.47 L12.50 37.88 L7.31 43.72 L1.92 49.04 L5.19 51.09 L7.95 53.27 L12.37 57.56 L15.90 61.99 L17.31 64.04 L19.36 67.37 L22.12 72.82 L23.40 75.90 L24.81 79.74 L26.35 84.94 L27.12 88.27 L27.31 89.87 L27.69 91.47 L27.69 92.12 L28.14 94.94 L27.95 91.73 L27.95 89.55 L27.82 88.72 L27.82 86.35 L27.24 76.67 L27.24 74.36 L27.05 71.73 L26.41 52.69 L26.47 48.14 L26.86 45.77 L27.24 44.36 L28.40 41.73 L29.36 40.38 L30.45 39.29 L31.67 38.40 L33.46 37.56 L34.94 37.18 L36.86 36.92 L49.68 36.92 L49.68 36.73 L46.92 33.08 L43.72 28.33 L40.96 23.78 L37.88 18.14 L36.28 14.94 L34.36 10.51 L32.82 5.96 L32.24 3.65Z"/></svg>Founder Pen <span>for Abby</span></a>
+ <div class="right"><a class="l" href="#test">The audit</a><a class="l" href="#posts">Your posts</a><a class="l" href="#launch">YouTube launch</a><a class="l" href="#fixes">Fix list</a><a class="btn sun mag" href="#book" style="min-height:40px;padding:0 18px">Book a walkthrough</a></div>
+</div></nav>
+
+<main>
+<!-- HERO -->
+<header class="hero" id="top"><div class="wrap hero-grid">
+ <div>
+  <div class="tag"><i></i>Your free LinkedIn audit, as promised</div>
+  <h1 class="split">Abby, here's what a stranger sees in <em>10 seconds.</em></h1>
+  <p class="lede rv">You asked for an honest audit. We went through your profile, your last 11 posts, your Featured section and your newsletter. Then we turned it into something you can click through instead of read.</p>
+  <div class="rv" style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn sun mag" id="run" data-c="Run">Run my audit</button><a class="btn ghost mag" href="#fixes">Skip to the fixes</a></div>
+  <div class="meta rv">
+   <div><b data-cnt="24290">0</b><small>followers</small></div>
+   <div><b data-cnt="3326">0</b><small>newsletter readers</small></div>
+   <div><b data-cnt="9">0</b><small>median reactions a post</small></div>
+  </div>
+ </div>
+ <div class="hero-mock rv">
+  <div class="li" id="mock1">
+   <div class="scanline" id="scan"></div>
+   <div class="ban"></div><div class="av">AC</div>
+   <div class="bd" data-z="hl" id="f-hl">
+    <div class="nm">Abby Charbonneau</div>
+    <div class="hl">Talent Acquisition Executive &amp; Business Leader | LI Content Creator | Leadership • Talent Strategy • High Performance | Author, BUILT Every Day | Athletic Strategist • Former D1 Athlete • Performance &amp; Wellness Coach</div>
+    <div class="sub">Kforce Inc · Tampa, Florida</div>
+    <div class="stats">24,290 followers · 500+ connections</div>
+    <div class="acts"><span>Follow</span><span>Message</span><span>View my newsletter</span></div>
+   </div>
+   <div class="blk" data-z="ab" id="f-ab"><h5>About</h5><p>Corporate Leader. 20+ years in global recruitment. Relentless about performance, in business and in life. Leadership, to me, is about more than driving results, it's about building people…</p></div>
+   <div class="blk" data-z="ft" id="f-ft"><h5>Featured</h5><div class="feat"><div><b>Post · Paid partnership</b>I delegate all day at work. So why was I still doing everything at home…</div><div><b>Newsletter</b>BUILT Every Day · 3,326 subscribers</div><div><b>Post</b>Co moderating a leadership discussion with Kforce board members…</div></div></div>
+   <div class="blk" data-z="sv" id="f-sv"><h5>Services</h5><div class="svc"><span>Business Consulting</span><span>HR Consulting</span><span>Management Consulting</span><span>Lead Generation</span><span>Customer Service</span><span>Human Resources</span><span>Strategic Planning</span><span>Career Coaching</span><span>Resume Writing</span><span>Market Research</span></div></div>
+   <div class="blk" data-z="ac" id="f-ac"><h5>Activity</h5><p>Reshared a link to Global Recruiter's Hub · Reshared a link to Engineering, Tech and IT Jobs · Paid partnership with Collective.work…</p></div>
+   <div class="flag" id="fl1" style="left:30px;top:250px"><b>7 hats</b> in one headline. A stranger can't tell which one you are.</div>
+   <div class="flag" id="fl2" style="left:60px;top:395px">Your first <b>Featured</b> slot is an ad. It got 9 reactions.</div>
+   <div class="flag" id="fl3" style="left:40px;top:470px"><b>10 services</b>, from resume writing to customer service.</div>
+   <div class="flag" id="fl4" style="left:120px;top:540px"><b>7 bare links</b> dropped into groups this week.</div>
+  </div>
+  <div class="runbar"><div class="prog"><i id="prog"></i></div><span class="mono" id="runtxt">Ready when you are</span></div>
+ </div>
+</div></header>
+
+<div class="marq"><div><span>24,290 people follow you <i>✶</i> 9 of them react <i>✶</i> let's fix that <i>✶</i> 24,290 people follow you <i>✶</i> 9 of them react <i>✶</i> let's fix that <i>✶</i></span><span>24,290 people follow you <i>✶</i> 9 of them react <i>✶</i> let's fix that <i>✶</i> 24,290 people follow you <i>✶</i> 9 of them react <i>✶</i> let's fix that <i>✶</i></span></div></div>
+
+<!-- 10 SECOND TEST -->
+<section id="test"><div class="wrap">
+ <div class="sec-head"><div><div class="tag"><i></i>01 · The 10 second test</div><h2 class="split">Most people decide in <em>10 seconds.</em></h2></div><p class="lede rv">A brand manager, a future guest for your show, a VP of HR you're trying to hire. Press start and watch where their eyes actually go on your profile.</p></div>
+ <div class="ten">
+  <div class="hero-mock rv"><div class="li" id="mock2">
+   <div class="trail"><svg id="trail" width="100%" height="100%"></svg></div><div class="eye" id="eye"></div>
+   <div class="ban"></div><div class="av">AC</div>
+   <div class="bd" id="t-hl"><div class="nm">Abby Charbonneau</div><div class="hl">Talent Acquisition Executive &amp; Business Leader | LI Content Creator | Leadership • Talent Strategy • High Performance | Author, BUILT Every Day | Athletic Strategist • Former D1 Athlete • Performance &amp; Wellness Coach</div><div class="sub">Kforce Inc · Tampa, Florida</div><div class="stats">24,290 followers · 500+ connections</div><div class="acts"><span>Follow</span><span>Message</span><span>View my newsletter</span></div></div>
+   <div class="blk" id="t-ab"><h5>About</h5><p>Corporate Leader. 20+ years in global recruitment. Relentless about performance, in business and in life…</p></div>
+   <div class="blk" id="t-ft"><h5>Featured</h5><div class="feat"><div><b>Post · Paid partnership</b>I delegate all day at work…</div><div><b>Newsletter</b>BUILT Every Day</div><div><b>Post</b>Leadership discussion…</div></div></div>
+   <div class="blk" id="t-ac"><h5>Activity</h5><p>Reshared a link · Reshared a link · Paid partnership…</p></div>
+  </div></div>
+  <div class="rv">
+   <div class="timer"><span id="tsec">10</span><small>.0s</small></div>
+   <div class="log" id="tlog"></div>
+   <button class="btn mag" id="tstart">Start the clock</button>
+   <div class="lights" style="margin-top:24px">
+    <div class="light" id="L1"><i></i><b>Who is she?</b><small>Clear in one read</small></div>
+    <div class="light" id="L2"><i></i><b>Why trust her?</b><small>Proof you can see</small></div>
+    <div class="light" id="L3"><i></i><b>What do I do next?</b><small>One obvious step</small></div>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<!-- BE THE BUYER -->
+<section id="buyer"><div class="wrap">
+ <div class="sec-head"><div><div class="tag"><i></i>02 · Be the visitor</div><h2 class="split">Your page has <em>5 different visitors.</em></h2></div><p class="lede rv">Pick one. The parts of your profile they care about stay lit and everything else fades, so you can see exactly what each one gets from you.</p></div>
+ <div class="chips rv" id="bchips"></div>
+ <div class="buyer">
+  <div class="rv"><div class="li blur" id="mock3">
+   <div class="ban"></div><div class="av">AC</div>
+   <div class="bd"><div class="nm">Abby Charbonneau</div>
+    <div class="hl"><span data-z="a1">Talent Acquisition Executive &amp; Business Leader</span> | <span data-z="a2">LI Content Creator</span> | <span data-z="a3">Leadership • Talent Strategy • High Performance</span> | <span data-z="a4">Author, BUILT Every Day</span> | <span data-z="a5">Athletic Strategist • Former D1 Athlete</span> • <span data-z="a6">Performance &amp; Wellness Coach</span></div>
+    <div class="sub" data-z="a7">Kforce Inc · Tampa, Florida</div><div class="stats" data-z="a8">24,290 followers · 500+ connections</div></div>
+   <div class="blk" data-z="a9"><h5>About</h5><p>20+ years in global recruitment… a full time working mom… fitness, longevity and biohacking… I also enjoy partnership with brands aligned to performance, wellness and lifestyle…</p></div>
+   <div class="blk"><h5>Featured</h5><div class="feat"><div data-z="b1"><b>Paid partnership</b>Viktor, our AI employee…</div><div data-z="b2"><b>Newsletter</b>BUILT Every Day</div><div data-z="b3"><b>Post</b>Kforce leadership event</div></div></div>
+   <div class="blk" data-z="b4"><h5>Recent posts</h5><p>VP of HR opening at Kforce · Dear Alani · Sherlock and ChatGPT · Stop waiting until you feel ready…</p></div>
+  </div></div>
+  <div class="rv">
+   <div class="verdict" id="bverd">Pick a visitor above.<small>We'll tell you what they see, what they're looking for, and whether your page gives it to them.</small></div>
+   <div class="meter"><div class="mono">How much of your page speaks to them</div><div class="bar"><i id="bmeter"></i></div></div>
+  </div>
+ </div>
+</div></section>
+
+<!-- SCORE -->
+<section id="score"><div class="wrap">
+ <div class="sec-head"><div><div class="tag"><i></i>03 · Your score</div><h2 class="split">Your profile, <em>scored.</em></h2></div><p class="lede rv">We scored 5 things a stranger judges in their first visit. This is our read from your public profile on December 11, not a LinkedIn number.</p></div>
+ <div class="panel spot score">
+  <div class="ring rv"><svg viewBox="0 0 200 200"><circle class="bgc" cx="100" cy="100" r="86"/><circle class="gh" id="rgh" cx="100" cy="100" r="86"/><circle class="fg" id="rfg" cx="100" cy="100" r="86"/></svg><div class="c"><b id="snum">0</b><small>out of 100</small></div></div>
+  <div class="dials" id="dials"></div>
+ </div>
+</div></section>
+
+<!-- XRAY -->
+<section id="xray"><div class="wrap">
+ <div class="sec-head"><div><div class="tag"><i></i>04 · Profile X ray</div><h2 class="split">Tap any part of <em>your profile.</em></h2></div><p class="lede rv">Each section shows what a stranger reads, what it's costing you, and the version we'd put live instead.</p></div>
+ <div class="xray">
+  <div class="rv"><div class="li" id="mock4">
+   <div class="ban"></div><div class="av">AC</div>
+   <div class="bd" data-x="hl"><div class="nm">Abby Charbonneau</div><div class="hl">Talent Acquisition Executive &amp; Business Leader | LI Content Creator | Leadership • Talent Strategy • High Performance | Author, BUILT Every Day | Athletic Strategist • Former D1 Athlete • Performance &amp; Wellness Coach</div><div class="sub">Kforce Inc · Tampa, Florida</div></div>
+   <div class="blk" data-x="ab"><h5>About</h5><p>Corporate Leader. 20+ years in global recruitment. Relentless about performance, in business and in life…</p></div>
+   <div class="blk" data-x="ft"><h5>Featured</h5><div class="feat"><div><b>Paid partnership</b>Viktor</div><div><b>Newsletter</b>BUILT Every Day</div><div><b>Post</b>Kforce event</div></div></div>
+   <div class="blk" data-x="sv"><h5>Services</h5><div class="svc"><span>Business Consulting</span><span>HR Consulting</span><span>Lead Generation</span><span>Customer Service</span><span>Resume Writing</span><span>+5</span></div></div>
+   <div class="blk" data-x="ac"><h5>Activity</h5><p>Reshared a link · Reshared a link · Paid partnership…</p></div>
+   <div class="blk" data-x="bn"><h5>Banner and photo</h5><p>Default style banner, no show name, no launch date</p></div>
+  </div><p class="hint">Tap a section on the profile.</p></div>
+  <div class="xp panel" id="xp"></div>
+ </div>
+ <div class="ba rv" id="ba" data-c="Drag">
+  <div class="side bef"><span class="mono">Today</span><div class="hd">Talent Acquisition Executive &amp; Business Leader | LI Content Creator | Leadership • Talent Strategy • High Performance | Author, BUILT Every Day | Athletic Strategist • Former D1 Athlete • Performance &amp; Wellness Coach</div><p>Corporate Leader. 20+ years in global recruitment. Relentless about performance, in business and in life.
+
+Leadership, to me, is about more than driving results, it's about building people. I believe great leaders don't just manage outcomes…</p></div>
+  <div class="side aft"><span class="mono" style="color:var(--sun)">After our rewrite</span><div class="hd">Sr. Director of Talent Acquisition at Kforce | 20+ years hiring people who perform | Host of BUILT Every Day: building a career, a body and a family you're proud of</div><p>I've hired people for 20+ years, and the ones who win at work almost always run the same habits at home.
+
+I lead talent acquisition at Kforce, I'm a mom to a toddler at 46, a former D1 athlete, and yes, I genuinely enjoy 3 a.m. workouts.
+
+That's what BUILT Every Day is about…</p></div>
+  <div class="knob" id="knob"><span>⇆</span></div>
+ </div>
+</div></section>
+
+<!-- POSTS -->
+<section id="posts"><div class="wrap">
+ <div class="sec-head"><div><div class="tag"><i></i>05 · Post autopsy</div><h2 class="split">Your last 11 posts, <em>taken apart.</em></h2></div><p class="lede rv">Every dot is a real reaction, every square a real comment. Filter by type and watch where the conversation actually happens. Tap a post for our note.</p></div>
+ <div class="filters rv" id="pfil"><button class="chip on" data-f="all">All 11</button><button class="chip" data-f="pe">You, being you</button><button class="chip" data-f="pa">Paid partnerships</button><button class="chip" data-f="jo">Job posts and reshares</button></div>
+ <div class="wall" id="wall"></div>
+ <div class="legend"><span><i></i>1 reaction</span><span><i class="c"></i>1 comment</span><span>Counts as shown on December 11</span></div>
+ <div class="avg" id="avg"></div>
+ <div class="panel spot rv" style="margin-top:40px">
+  <div class="tag"><i></i>How that compares</div>
+  <h3 style="font-size:36px;max-width:720px">A typical LinkedIn post gets more interaction than yours, with a fraction of your audience.</h3>
+  <div class="bench" id="bench">
+   <div class="col"><div class="stack"><div data-h="34" style="background:var(--li)"><span>34</span></div><div data-h="8.4" style="background:var(--sun)"><span>8.4</span></div></div><p class="mono" style="margin-top:12px">Average LinkedIn post, Feb 2026</p></div>
+   <div class="col"><div class="stack"><div data-h="9" style="background:var(--li)"><span>9</span></div><div data-h="3" style="background:var(--sun)"><span>3</span></div></div><p class="mono" style="margin-top:12px">Your median post, 24,290 followers</p></div>
+  </div>
+  <p class="tiny">Blue is reactions, orange is comments. Benchmark: Taplio's analysis of 203,087 posts in February 2026. Your numbers: median of your last 11 posts.</p>
+ </div>
+</div></section>
+
+<!-- HOOK TEST -->
+<section id="hooks"><div class="wrap">
+ <div class="sec-head"><div><div class="tag"><i></i>06 · The hook test</div><h2 class="split">Which one would <em>you</em> stop for?</h2></div><p class="lede rv">Same post, same idea. One is how you opened it on December 10. The other is how we'd open it. Everything above the dashed line is all people see before "see more".</p></div>
+ <div class="hooks rv">
+  <button class="hook" data-h="a"><span class="mono">Option A</span>December 10th already!!!! It's time to have that passive career conversation with the Recruiter who has been pinging you for weeks, maybe even months.<div class="cut">see more</div></button>
+  <button class="hook" data-h="b"><span class="mono">Option B</span>I've hired people for 20+ years and I still take almost every recruiter call I get. Every single one hands me one of 3 things, and most people ignoring their inbox never find out what they are:<div class="cut">see more</div></button>
+ </div>
+ <div class="reveal" id="hrev"><div class="panel" style="margin-top:6px"><p><b style="font-weight:600">B is ours.</b> A opens on a date, which every other post that week also did, and it tells the reader what to do before giving them a reason. B leads with your 20 years, says something surprising (you still take the calls) and stops on a promise: 3 things, and you only find out by clicking. That's the click that tells LinkedIn to show it to more people. Your post was great underneath. The first 2 lines just weren't doing their job.</p></div></div>
+</div></section>
+
+<!-- REWRITE -->
+<section id="rewrite"><div class="wrap">
+ <div class="sec-head"><div><div class="tag"><i></i>07 · One post, rewritten</div><h2 class="split">Your paid posts can earn <em>like your best ones.</em></h2></div><p class="lede rv">Your Viktor post got 2 reactions. It's a great story buried under a pitch. Here's the same deal, same facts, written the way your best posts sound.</p></div>
+ <div class="rw rv">
+  <div class="side old"><span class="mono">Yours · 2 reactions · 2 comments</span>I just promoted my AI employee to Chief of Staff. And apparently, I'm not the only one who sees Viktor's potential.
+
+Viktor just reached a $2 BILLION valuation in just 10 months.
+
+And check out these numbers:
+80,000+ teams signed up
+Nearly 30,000 tools were built in Viktor
+Just over 50 employees
+
+Pretty incredible momentum. But then things got personal. So naturally, I gave Viktor, my AI Chief of Staff, a pretty big assignment.
+
+Help me launch BUILT Every Day, my new YouTube series, by the end of January 2027…</div>
+  <div class="side newp" id="rwnew"><span class="mono">Ours · same deal, story first</span><span id="rwtxt"></span><span class="caret"></span></div>
+ </div>
+ <p class="tiny">Why it works: the first line is a moment people relate to (a project you keep putting off), the brand shows up as the helper in your story, and the close asks working parents about their own life. Sponsors care about comments, and this one invites them.</p>
+</div></section>
+
+<!-- LINKS -->
+<section id="links"><div class="wrap">
+ <div class="panel spot">
+  <div class="tag"><i></i>08 · The quiet reach killer</div>
+  <h2 class="split" style="font-size:clamp(34px,4.6vw,60px)">7 bare links into groups. <em>In one week.</em></h2>
+  <p class="lede rv" style="margin-top:14px">LinkedIn pushes posts with outside links down the feed, and a link with no words around it looks automated to the people who see it. Every one of these was shared from your profile:</p>
+  <div class="links" id="lkbox"></div>
+  <p class="tiny">Fix: stop the group drops. If a link matters, write 3 lines on why, post it on your own profile, and put the link in the first comment.</p>
+ </div>
+</div></section>
+
+<!-- FIXES -->
+<section id="fixes"><div class="wrap">
+ <div class="sec-head"><div><div class="tag"><i></i>09 · Fix these 3 first</div><h2 class="split">Everything you need to <em>fix it yourself.</em></h2></div><p class="lede rv">No gatekeeping. Each fix has the full steps. Tap "I'll do it" and watch what it does to your score.</p></div>
+ <div class="live" id="live"><span class="mono">Your score</span><b id="lnum">48</b><span class="pill" id="lpill">3 fixes to go</span></div>
+ <div class="fixes" id="fixlist"></div>
+</div></section>
+
+<!-- ENGINE -->
+<section id="launch"><div class="wrap">
+ <div class="sec-head"><div><div class="tag"><i></i>10 · The YouTube launch</div><h2 class="split">One episode should become <em>a whole week.</em></h2></div><p class="lede rv">You wrote that you want every BUILT Every Day episode to have a second life on LinkedIn. This is what that looks like. Tap the episode.</p></div>
+ <div class="engine">
+  <div class="ep rv" id="ep" data-c="Tap">
+   <svg class="lines" id="eplines"></svg>
+   <button class="core" id="core"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><b>BUILT Every Day</b><small>Episode 1</small></button>
+  </div>
+  <div class="rv">
+   <div class="calc panel">
+    <div class="mono">Episodes a month</div>
+    <input type="range" id="epr" min="1" max="8" value="4">
+    <div style="display:flex;justify-content:space-between" class="mono"><span>1</span><span id="epv">4 episodes</span><span>8</span></div>
+    <div class="out"><div><b id="o1">0</b><small>pieces of content a year</small></div><div><b id="o2">0</b><small>short clips across LinkedIn, Shorts and X</small></div><div><b id="o3">0</b><small>newsletter editions written for you</small></div></div>
+    <p class="tiny">Based on 1 full episode, 4 clips, 2 posts, 1 newsletter edition and 1 carousel per episode.</p>
+   </div>
+  </div>
+ </div>
+ <div style="margin-top:70px">
+  <div class="tag"><i></i>Launch countdown to January 26</div>
+  <div class="cd" id="cd"></div>
+  <div class="tl rv" id="tl"></div>
+  <div class="wkd panel" id="wkd"></div>
+ </div>
+ <div class="tag" style="margin-top:60px"><i></i>3 episode ideas, already sitting in your posts</div>
+ <div class="eps" id="eps"></div>
+</div></section>
+
+<!-- BRAND -->
+<section id="brand"><div class="wrap">
+ <div class="sec-head"><div><div class="tag"><i></i>11 · The brand's eye view</div><h2 class="split">What a sponsor checks <em>before they pay you.</em></h2></div><p class="lede rv">Brands don't price on followers anymore. They look at what your posts actually get, especially the paid ones. Here's your page through their eyes.</p></div>
+ <div class="brand">
+  <div class="rv"><div class="kit">
+   <div class="mono" style="margin-bottom:6px">Media kit, as a brand sees it today</div>
+   <div class="row"><span>Followers</span><b class="ok">24,290</b></div>
+   <div class="row"><span>Newsletter subscribers</span><b class="ok">3,326</b></div>
+   <div class="row"><span>Median reactions a post</span><b class="bad">9</b></div>
+   <div class="row"><span>Median comments a post</span><b class="bad">3</b></div>
+   <div class="row"><span>Average reactions on your paid posts</span><b class="bad">5.5</b></div>
+   <div class="row"><span>Monthly impressions, your best month</span><b class="ok">200.5K</b></div>
+  </div><p class="tiny">From your profile on December 11 and your own November post. Paid posts: Viktor and Collective.work.</p></div>
+  <div class="rv panel rate">
+   <div class="mono">Your deal maths</div>
+   <p style="color:var(--soft);font-size:15.5px;margin-top:6px">Most LinkedIn creator deals land between $200 and $2,000 a post. Plug in your own numbers.</p>
+   <label>Your rate per sponsored post <b id="rv1">$750</b><input type="range" id="r1" min="200" max="3000" step="50" value="750"></label>
+   <label>Sponsored posts a month <b id="rv2">4</b><input type="range" id="r2" min="1" max="12" value="4"></label>
+   <div class="mono" style="margin-top:22px">A year of brand deals</div>
+   <div class="big" id="rtot">$36,000</div>
+   <p style="font-size:15px;color:var(--soft)">Every step up in what your posts earn moves your rate. Going from <span id="rlo">$750</span> to <span id="rhi">$1,500</span> a post is worth <b id="rdiff" style="color:var(--sun);font-weight:600">$36,000</b> more a year, on the same number of deals.</p>
+  </div>
+ </div>
+</div></section>
+
+<!-- OFFER -->
+<section id="offer"><div class="wrap">
+ <div class="sec-head"><div><div class="tag"><i></i>12 · Or hand it to us</div><h2 class="split">You've got the fixes. Here's what it looks like <em>done for you.</em></h2></div><p class="lede rv">You already run a full time leadership role, a toddler and half marathon training. We run everything around the show, in one hour of your week.</p></div>
+ <div class="panel spot veq">
+  <div>
+   <div class="tog" id="vtog"><button class="on" data-v="diy">Doing it yourself</button><button data-v="fp">With Founder Pen</button></div>
+   <div class="vm" id="vm"></div>
+  </div>
+  <div style="text-align:center"><div class="vbig" id="vbig">1.1x</div><p class="mono" id="vtx">value you get for the time you put in</p></div>
+ </div>
+ <div style="margin-top:50px" class="rv">
+  <div class="rcpt" id="rcpt">
+   <h4>BUILT Every Day, run for you</h4>
+   <div class="c">FOUNDER PEN · PREPARED FOR ABBY CHARBONNEAU · DEC 11 2026</div>
+   <div class="sub">EVERY WEEK</div>
+   <div class="ln"><span>Your episode, edited for YouTube</span><span>1 a week</span></div>
+   <div class="ln"><span>Short clips for LinkedIn, Shorts and X</span><span>3 to 4 a week</span></div>
+   <div class="ln"><span>Posts written in your voice, approved by you</span><span>4 a week</span></div>
+   <div class="ln"><span>BUILT Every Day newsletter edition</span><span>1 a week</span></div>
+   <div class="ln"><span>Daily comment engine on the accounts that matter</span><span>every day</span></div>
+   <div class="ln"><span>Sponsor ready numbers report</span><span>every Friday</span></div>
+   <div class="sub">BONUSES</div>
+   <div class="ln"><span><button data-pv="p1">Profile rewrite, live in week 1</button></span><span>included</span></div>
+   <div class="ln"><span><button data-pv="p2">6 week launch plan to January 26</button></span><span>included</span></div>
+   <div class="ln"><span><button data-pv="p3">Media kit page for brands</button></span><span>included</span></div>
+   <div class="ln"><span><button data-pv="p4">Your first 4 posts, drafted</button></span><span>included</span></div>
+   <div class="tot" style="border-top:2px solid #222;margin-top:14px"><span>Your time</span><span>1 hour a week</span></div>
+   <div class="tot"><span>Approvals</span><span>nothing goes live without you</span></div>
+   <div class="tot"><span>Investment</span><span>less than one hire</span></div>
+  </div>
+ </div>
+ <div class="proof">
+  <div class="rv"><b data-cnt="57" data-suf="k+">0</b><small>followers on Lyzr AI's company page. We took over their LinkedIn and built a system where we posted for the founder, the leaders and 70+ employees.</small></div>
+  <div class="rv"><b data-cnt="250" data-pre="$" data-suf="M">0</b><small>the valuation Lyzr AI has since raised at, with a flood of weekly demos coming from LinkedIn.</small></div>
+  <div class="rv"><b data-cnt="13" data-suf="x">0</b><small>more LinkedIn engagement for Multimodal during their Series A push.</small></div>
+ </div>
+</div></section>
+
+<!-- BOOK -->
+<section id="book"><div class="wrap book">
+ <div>
+  <div class="tag"><i></i>13 · Let's walk through it</div>
+  <h2 class="split">30 minutes. Your audit, <em>live, with us.</em></h2>
+  <p class="lede rv" style="margin-top:18px">We'll go through every fix with you, show you the launch plan for January 26 in full, and if it makes sense, how we'd run it. If it doesn't, you keep everything on this page.</p>
+  <div class="badge rv"><svg viewBox="0 0 130 130"><defs><path id="cp" d="M65,65 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text><textPath href="#cp">Book a free 30 min call ✶ Book a free 30 min call ✶</textPath></text></svg><div class="nb"><div><svg viewBox="0 0 62.7 100"><path fill-rule="evenodd" d="M53.08 41.09 L43.08 41.09 L39.94 41.54 L38.33 42.05 L36.15 43.14 L34.49 44.42 L32.76 46.54 L31.60 48.78 L30.83 51.73 L30.71 53.27 L30.83 53.53 L41.60 53.53 L41.67 53.65 L41.41 53.85 L40.19 54.23 L38.21 55.26 L36.22 56.73 L35.00 57.88 L33.72 59.55 L32.76 61.09 L31.92 62.95 L31.35 64.81 L31.03 66.47 L30.83 68.53 L30.83 83.33 L30.96 85.58 L30.90 88.14 L31.03 97.95 L31.22 97.50 L31.28 96.41 L32.69 90.32 L34.74 83.59 L35.71 81.03 L37.63 76.54 L39.42 72.95 L41.35 69.49 L45.19 63.72 L47.69 60.51 L50.06 57.82 L52.95 54.94 L54.81 53.27 L57.82 50.90 L60.64 48.97 L57.24 45.71ZM31.99 1.99 L31.35 5.00 L30.58 7.50 L28.21 13.40 L25.13 19.55 L21.73 25.32 L17.50 31.47 L12.50 37.88 L7.31 43.72 L1.92 49.04 L5.19 51.09 L7.95 53.27 L12.37 57.56 L15.90 61.99 L17.31 64.04 L19.36 67.37 L22.12 72.82 L23.40 75.90 L24.81 79.74 L26.35 84.94 L27.12 88.27 L27.31 89.87 L27.69 91.47 L27.69 92.12 L28.14 94.94 L27.95 91.73 L27.95 89.55 L27.82 88.72 L27.82 86.35 L27.24 76.67 L27.24 74.36 L27.05 71.73 L26.41 52.69 L26.47 48.14 L26.86 45.77 L27.24 44.36 L28.40 41.73 L29.36 40.38 L30.45 39.29 L31.67 38.40 L33.46 37.56 L34.94 37.18 L36.86 36.92 L49.68 36.92 L49.68 36.73 L46.92 33.08 L43.72 28.33 L40.96 23.78 L37.88 18.14 L36.28 14.94 L34.36 10.51 L32.82 5.96 L32.24 3.65Z"/></svg></div></div></div>
+ </div>
+ <div><div class="cal rv"><iframe src="https://cal.com/founderbrand/30min?embed=true&amp;layout=month_view&amp;theme=light" title="Book a call with Founder Pen" loading="lazy"></iframe></div><a class="btn sun mag" style="margin-top:16px" href="https://cal.com/founderbrand/30min" target="_blank" rel="noopener">Open the calendar in a new tab</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <p>A free LinkedIn audit by Founder Pen, made for Abby Charbonneau. Not affiliated with or endorsed by Kforce, Viktor, Collective.work, TrackMedia or any brand named. Profile and post numbers are from your public LinkedIn on December 11, 2026. Scores, projections and rewrites are our estimates and suggestions.</p>
+ <p class="src">Sources: <a href="https://taplio.com/linkedin-benchmarks/feb-26" target="_blank" rel="noopener">Taplio LinkedIn Benchmark, Feb 2026</a> · <a href="https://www.contentgrip.com/linkedin-influencer-pricing/" target="_blank" rel="noopener">ContentGrip, LinkedIn influencer pricing 2026</a> · <a href="https://buffer.com/resources/sponsored-post-rates/" target="_blank" rel="noopener">Buffer, sponsored post rates</a> · <a href="https://www.visla.us/blog/guides/linkedin-video-in-2026-whats-working-and-how-to-make-it/" target="_blank" rel="noopener">Visla, LinkedIn in 2026</a></p>
+</div></footer>
+
+<div class="float" id="float"><span>Want us to walk you through this?</span><a class="btn sun" href="#book">Book 30 min</a></div>
+
+<div class="mod" id="mod"><div class="bx"><button class="x" id="mx">×</button><div id="mbody"></div></div></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const fine=matchMedia('(pointer:fine)').matches;
+/* split words */
+$$('.split').forEach(el=>{const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t)){f.appendChild(document.createTextNode(t));return}const w=document.createElement('span');w.className='w';const i=document.createElement('span');i.textContent=t;w.appendChild(i);f.appendChild(w)});c.replaceWith(f)}else if(c.nodeType===1)walk(c)})};walk(el);el.querySelectorAll('.w>span').forEach((s,i)=>s.style.transitionDelay=(i*0.04)+'s')});
+/* reveal + counters */
+const fmt=n=>n.toLocaleString('en-US');
+function count(el){if(el.dataset.done)return;el.dataset.done=1;const t=+el.dataset.cnt,pre=el.dataset.pre||'',suf=el.dataset.suf||'';const s=performance.now();const d=1600;(function f(now){const p=Math.min(1,(now-s)/d),e=1-Math.pow(1-p,3);el.textContent=pre+fmt(Math.round(t*e))+suf;if(p<1)requestAnimationFrame(f)})(s)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-cnt]').forEach(count);if(e.target.dataset.cnt)count(e.target);if(e.target.onIn)e.target.onIn();io.unobserve(e.target)}}),{threshold:.15});
+
+/* nav */
+addEventListener('scroll',()=>{$('#nav').classList.toggle('s',scrollY>20);const b=$('#book').getBoundingClientRect();$('#float').classList.toggle('on',scrollY>700&&b.top>innerHeight*.6)},{passive:true});
+/* cursor */
+if(fine){document.body.classList.add('cur');const c=$('#cur');c.style.display='block';let x=0,y=0,cx=0,cy=0;addEventListener('mousemove',e=>{x=e.clientX;y=e.clientY});(function l(){cx+=(x-cx)*.22;cy+=(y-cy)*.22;c.style.transform=`translate(${cx}px,${cy}px) translate(-50%,-50%)`;requestAnimationFrame(l)})();document.addEventListener('mouseover',e=>{const t=e.target.closest('a,button,[data-c],.pc,[data-x]');c.classList.toggle('big',!!t);c.querySelector('span').textContent=t?(t.dataset.c||(t.matches('[data-x]')?'Inspect':t.matches('.pc')?'Open':'')):''})}
+/* magnetic */
+if(fine)$$('.mag').forEach(b=>{b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});b.addEventListener('mouseleave',()=>b.style.transform='')});
+$$('.panel.spot').forEach(p=>p.addEventListener('mousemove',e=>{const r=p.getBoundingClientRect();p.style.setProperty('--mx',(e.clientX-r.left)+'px');p.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+
+/* HERO SCAN */
+let ran=false;
+$('#run').onclick=async()=>{if(ran)return;ran=true;const scan=$('#scan'),m=$('#mock1'),H=m.offsetHeight;scan.style.opacity=1;const steps=[['f-hl','fl1','Reading your headline'],['f-ft','fl2','Checking Featured'],['f-sv','fl3','Counting services'],['f-ac','fl4','Scanning activity']];const prog=$('#prog');
+ // position flags under their sections
+ for(let i=0;i<steps.length;i++){const [sec,fl,txt]=steps[i];const s=document.getElementById(sec);const top=s.offsetTop;const fe=document.getElementById(fl);fe.style.top=(top+Math.min(s.offsetHeight-10,sec==='f-hl'?140:40))+'px';$('#runtxt').textContent=txt;scan.style.transition='top .9s cubic-bezier(.5,0,.3,1)';scan.style.top=(top+s.offsetHeight-60)+'px';prog.style.transition='width .9s';prog.style.width=((i+1)/steps.length*100)+'%';await sleep(950);fe.classList.add('on');await sleep(500)}
+ scan.style.top=(H)+'px';await sleep(700);scan.style.opacity=0;$('#runtxt').textContent='4 issues found';$('#run').textContent='Scroll for the full audit ↓';$('#run').onclick=()=>document.getElementById('test').scrollIntoView();
+};
+
+/* 10 SECOND TEST */
+const tsteps=[[0,'t-hl',.35,.42,'Lands on your headline. Sees 7 different roles.','no'],[1.6,'t-hl',.8,.47,'Tries to work out which one is you. Gives up.','no'],[3.2,'t-hl',.2,.62,'Sees 24,290 followers. Good sign.','ok'],[4.6,'t-ft',.18,.5,'Opens Featured. First thing is an ad.','no'],[6.2,'t-ft',.5,.5,'Spots the newsletter. 3,326 readers. Interested.','ok'],[7.6,'t-ab',.5,.5,'Skims About. Long, and about 4 things at once.','no'],[9,'t-ac',.4,.5,'Activity is reshared links. Leaves.','no']];
+let trun=false;
+$('#tstart').onclick=async()=>{if(trun)return;trun=true;const m=$('#mock2'),eye=$('#eye'),log=$('#tlog'),svg=$('#trail');log.innerHTML='';svg.innerHTML='';['L1','L2','L3'].forEach(i=>document.getElementById(i).className='light');eye.style.opacity=1;let pts=[];const st=performance.now();const tick=()=>{const t=Math.max(0,10-(performance.now()-st)/1000);$('#tsec').textContent=Math.floor(t);if(t>0)requestAnimationFrame(tick);else $('#tsec').textContent='0'};tick();
+ for(const [at,sec,fx,fy,txt,cls] of tsteps){while((performance.now()-st)/1000<at)await sleep(40);const s=document.getElementById(sec);const x=s.offsetLeft+s.offsetWidth*fx,y=s.offsetTop+s.offsetHeight*fy;eye.style.left=x+'px';eye.style.top=y+'px';pts.push([x,y]);svg.innerHTML=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#FF5B1F" stroke-width="1.5" stroke-dasharray="4 4" opacity=".7"/>`+pts.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="4" fill="#FF5B1F" opacity=".5"/>`).join('');const d=document.createElement('div');d.innerHTML=`<span class="t">${at.toFixed(1)}s</span><span class="${cls}">${cls==='ok'?'✓':'✕'}</span><span>${txt}</span>`;log.appendChild(d);requestAnimationFrame(()=>d.classList.add('on'))}
+ while((performance.now()-st)/1000<10)await sleep(50);eye.style.opacity=0;
+ const L=[['L1','r'],['L2','a'],['L3','r']];for(const [i,c] of L){document.getElementById(i).classList.add(c);await sleep(450)}
+ $('#tstart').textContent='Run it again';trun=false;
+};
+
+/* BUYER */
+const buyers={brand:{n:'Brand manager',lit:['a2','a8','a9','b2'],m:38,v:'"Good audience. But your paid posts get 2 to 9 reactions."',s:'A brand checks your follower count, then scrolls straight to your last sponsored post. Yours are pinned first in Featured and show the lowest engagement on your page. There\'s no media kit or rates link anywhere.'},
+peer:{n:'Recruiter or HR peer',lit:['a1','a3','a7','b3','b4'],m:62,v:'"20 years in TA at Kforce. I want her take on hiring."',s:'This is the visitor your page serves best. Your Kforce role and leadership posts land. They just have to dig past fitness, coaching and brand deals to find it.'},
+parent:{n:'Working parent',lit:['a6','a9','b2'],m:30,v:'"Is this a recruiter or a fitness page?"',s:'Your best performing posts (the Alani letter, the 5 to 9 newsletter) were written for this person. But your headline never mentions being a mom, and the newsletter that speaks to them sits second in Featured.'},
+guest:{n:'Future show guest',lit:['a4','a8','b2'],m:22,v:'"What show? I can\'t find it."',s:'You\'re inviting 27 guests to BUILT Every Day. When they check you out, there\'s no mention of the YouTube show, no launch date, no trailer. The banner is empty. That\'s your first impression on the people you need yes from.'},
+seeker:{n:'Job seeker',lit:['a1','a7','b4'],m:48,v:'"She hires at Kforce. Is she hiring for me?"',s:'They find your job posts and the VP of HR update. But there\'s no line telling them how to reach your team, and 10 unrelated Services make it unclear what to message you about.'}};
+$('#bchips').innerHTML=Object.entries(buyers).map(([k,b])=>`<button class="chip" data-b="${k}">${b.n}</button>`).join('');
+$$('#bchips .chip').forEach(c=>c.onclick=()=>{$$('#bchips .chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');const b=buyers[c.dataset.b];$$('#mock3 [data-z]').forEach(z=>z.classList.toggle('lit',b.lit.includes(z.dataset.z)));$('#bverd').innerHTML=`${b.v}<small>${b.s}</small>`;$('#bmeter').style.width=b.m+'%'});
+
+/* SCORE */
+const dials=[['Clarity',34,'7 roles in your headline. A stranger can\'t say what you do in one breath.'],['Proof',58,'20+ years and 24K followers are strong. Nothing shows a result from the creator side yet.'],['Next step',31,'No single action. Follow, message, newsletter, Substack, Passionfroot, email, all at once.'],['Content fit',47,'4 audiences in one feed, and the paid posts read like ads.'],['Consistency',72,'You post most days and protect time for comments. That\'s rare and it shows.']];
+$('#dials').innerHTML=dials.map(d=>`<div class="dial rv"><span class="lb">${d[0]}</span><div class="bar"><i data-w="${d[1]}"></i></div><span class="n">${d[1]}</span><div class="why">${d[2]}</div></div>`).join('');
+const C=2*Math.PI*86;['#rfg','#rgh'].forEach(s=>{$(s).style.strokeDasharray=C;$(s).style.strokeDashoffset=C});
+function setScore(v,ghost){$('#rfg').style.strokeDashoffset=C*(1-v/100);if(ghost!=null)$('#rgh').style.strokeDashoffset=C*(1-ghost/100);const el=$('#snum');const from=+el.textContent||0,s=performance.now();(function f(n){const p=Math.min(1,(n-s)/1400);el.textContent=Math.round(from+(v-from)*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(s)}
+$('#score .panel').onIn=()=>{setScore(48,48);$$('.dial .bar i').forEach(i=>i.style.width=i.dataset.w+'%')};
+io.observe($('#score .panel'));
+
+/* XRAY */
+const xr={hl:{t:'Headline',k:['Seen first','Shows in every comment'],r:'Talent Acquisition Executive & Business Leader | LI Content Creator | Leadership • Talent Strategy • High Performance | Author, BUILT Every Day | Athletic Strategist • Former D1 Athlete • Performance & Wellness Coach',c:'216 characters and 7 roles. Your headline shows next to every comment you leave, and you said comments drove your best month. Each one is introducing you as a list.',n:'Sr. Director of Talent Acquisition at Kforce | 20+ years hiring people who perform | Host of BUILT Every Day: building a career, a body and a family you\'re proud of'},
+ab:{t:'About',k:['Read by brands','Read by guests'],r:'Corporate Leader. 20+ years in global recruitment. Relentless about performance… (around 2,200 characters covering leadership, motherhood, fitness, biohacking and brand partnerships)',c:'The first 3 lines are the only ones most people see, and yours are a job title. The good stuff, a 46 year old mom who lifts at 3 a.m. and runs a recruiting org, is buried in paragraph 5.',n:'I\'ve hired people for 20+ years, and the ones who win at work almost always run the same habits at home.\n\nI lead talent acquisition at Kforce, I\'m a mom to a toddler at 46, a former D1 athlete, and yes, I genuinely enjoy 3 a.m. workouts.\n\nThat\'s what BUILT Every Day is about. Every week I share:\n→ What 20 years of hiring taught me about who gets ahead\n→ The real version of running a career and a family at once\n→ The routines that keep me going when life gets messy\n\nBUILT Every Day comes to YouTube on January 26, with leaders, athletes and parents who built something the hard way.\n\nBrands: I partner with a few products I actually use. Media kit: Abby@builteverydaytalent.com'},
+ft:{t:'Featured',k:['Your shop window'],r:'1. Viktor paid partnership (9 reactions)  2. Newsletter  3. Kforce leadership event post (77 reactions)  4. Newsletter link  5. Newsletter launch post (87 reactions)',c:'Your shop window opens with an ad that underperformed. Your newsletter launch post, which got 87 reactions and 18 comments, sits fifth.',n:'1. BUILT Every Day on YouTube: trailer and launch date\n2. The newsletter (3,326 readers)\n3. Your best personal post\n4. Media kit for brands'},
+sv:{t:'Services',k:['Shows in search'],r:'Business Consulting, HR Consulting, Management Consulting, Lead Generation, Customer Service, Human Resources, Strategic Planning, Career Development Coaching, Resume Writing, Market Research',c:'10 services, most unrelated to what you post about. It makes you look available for anything, which reads as focused on nothing.',n:'Keep 3: Career Development Coaching, HR Consulting, Public Speaking. Rewrite the description around BUILT Every Day and brand partnerships.'},
+ac:{t:'Activity',k:['Checked by brands'],r:'Reshared links to Global Recruiter\'s Hub, Engineering Tech and IT Jobs, Recruiter.com Network, HR & Recruiting, Jobs n Career Success Network…',c:'A brand or guest who clicks "Show all" sees bare link drops before your real posts. It looks automated and buries your best writing.',n:'Stop the group drops. Your activity should read like your feed: your own posts, and your comments on other people\'s.'},
+bn:{t:'Banner and photo',k:['Free billboard'],r:'No show name, no launch date, no message.',c:'The biggest space on your profile is empty while you\'re weeks from launching a show.',n:'BUILT Every Day · New episodes on YouTube from January 26 · Your face, the show logo, one line on what it\'s about.'}};
+function showX(k){const x=xr[k];$$('#mock4 [data-x]').forEach(e=>e.classList.toggle('sel',e.dataset.x===k));$('#xp').innerHTML=`<div class="k">${x.k.map(s=>`<span>${s}</span>`).join('')}</div><h3>${x.t}</h3><div class="row"><span class="mono">What they read</span><p>${x.r}</p></div><div class="row"><span class="mono">What it's costing you</span><p>${x.c}</p></div><div class="new"><span class="mono">Our version</span>${x.n.replace(/</g,'&lt;')}</div>`}
+$$('#mock4 [data-x]').forEach(e=>e.onclick=()=>showX(e.dataset.x));showX('hl');
+/* before after */
+(()=>{const ba=$('#ba'),aft=ba.querySelector('.aft'),k=$('#knob');let drag=false;const set=x=>{const r=ba.getBoundingClientRect();let p=Math.max(4,Math.min(96,(x-r.left)/r.width*100));aft.style.clipPath=`inset(0 0 0 ${p}%)`;k.style.left=p+'%'};ba.addEventListener('pointerdown',e=>{drag=true;set(e.clientX)});addEventListener('pointermove',e=>{if(drag)set(e.clientX)});addEventListener('pointerup',()=>drag=false);ba.onIn=async()=>{for(let p=50;p>=18;p-=2){const r=ba.getBoundingClientRect();set(r.left+r.width*p/100);await sleep(16)}};io.observe(ba)})();
+
+/* POSTS */
+const posts=[['pa','"I just promoted my AI employee to Chief of Staff." Viktor partnership',2,2,'Great story (your YouTube launch) hidden under a funding announcement. We rewrote it below.'],
+['jo','VP of HR opening at Kforce: an update for applicants',22,2,'Kind and useful. Reactions come, but nobody has anything to say back.'],
+['pe','"December 10th already!!!!" Take the recruiter call',13,3,'Strong idea with a 3 part rule people can save. The opening line hid it. See the hook test.'],
+['pa','"I connected Sherlock to ChatGPT and cut my recruitment time tenfold." Collective.work',9,5,'Your best paid post, because it starts with a result. Still reads like a product sheet in the middle.'],
+['pe','The biggest change I made on LinkedIn this year (200.5K impressions in November)',23,5,'Your top post this month. Real numbers, a real lesson. More of this.'],
+['pe','"Dear Alani, we need to talk about our relationship"',6,9,'More comments than reactions. People love you being funny and honest. This is your voice.'],
+['jo','Reshare: leadership role on Tyler Greene\'s team',7,0,'Reshares with 2 lines rarely travel. Zero comments.'],
+['pe','"HR PEOPLE… since apparently there are A LOT more of you here now"',15,12,'Your most commented post. A real question to a specific group. Gold.'],
+['pe','Newsletter: what did I do between 5 and 9 PM before I became a mom?',7,4,'The topic is perfect for working parents. The post was a link with 3 lines, so LinkedIn held it back.'],
+['jo','Tampa job seekers: Tech Staffing AE interviews next Wednesday',8,0,'Useful for Kforce, quiet for your audience.'],
+['pe','"Stop waiting until you feel ready." Half marathon on 2/7/2027',10,3,'A list of 6 short commands is the most copied post shape on LinkedIn. Your half marathon story deserved to lead.']];
+$('#wall').innerHTML=posts.map((p,i)=>`<div class="pc rv" data-t="${p[0]}"><span class="ty ${p[0]}">${{pe:'You, being you',pa:'Paid partnership',jo:'Job post or reshare'}[p[0]]}</span><p>${p[1]}</p><div class="dots">${'<i></i>'.repeat(p[2])}${'<i class="c"></i>'.repeat(p[3])}</div><div class="nums">${p[2]} reactions · ${p[3]} comments</div><div class="note">${p[4]}</div></div>`).join('');
+$$('.pc').forEach(c=>{io.observe(c);c.onclick=()=>c.classList.toggle('open')});
+const grp=t=>posts.filter(p=>p[0]===t),av=(a,i)=>a.reduce((s,p)=>s+p[i],0)/a.length;
+const A=[['pe','You, being you','var(--sun)'],['pa','Paid partnerships','var(--li)'],['jo','Job posts and reshares','var(--mute)']];
+$('#avg').innerHTML=A.map(([t,n,c])=>{const g=grp(t),cm=av(g,3);return `<div class="a rv"><span class="mono">${n} · ${g.length} posts</span><div style="margin-top:8px"><b>${cm.toFixed(1)}</b> <span style="color:var(--soft)">comments a post</span></div><div class="bar"><i data-w="${cm/6*100}" style="background:${c}"></i></div><small style="color:var(--mute)">${av(g,2).toFixed(1)} reactions a post</small></div>`}).join('');
+$$('#avg .a').forEach(a=>{a.onIn=()=>a.querySelector('.bar i').style.width=a.querySelector('.bar i').dataset.w+'%';io.observe(a)});
+$$('#pfil .chip').forEach(c=>c.onclick=()=>{$$('#pfil .chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');const f=c.dataset.f;$$('.pc').forEach(p=>p.classList.toggle('off',f!=='all'&&p.dataset.t!==f))});
+$('#bench').onIn=()=>$$('#bench .stack div').forEach(d=>d.style.height=(d.dataset.h/34*190)+'px');io.observe($('#bench'));
+
+/* HOOK */
+$$('.hook').forEach(h=>h.onclick=()=>{$$('.hook').forEach(x=>{x.classList.toggle('win',x.dataset.h==='b');x.classList.toggle('lose',x.dataset.h!=='b')});$('#hrev').classList.add('on')});
+
+/* REWRITE typing */
+const RW=`I gave an AI the one project I keep pushing to "next week": launching my YouTube show.
+
+BUILT Every Day goes live on January 26. Between leading recruiting at Kforce, a toddler and half marathon training, it's the kind of thing that slides.
+
+So I handed the whole plan to Viktor, the AI employee I've been testing.
+
+It came back with:
+→ a 6 month roadmap
+→ 27 guests worth inviting
+→ a production calendar that fits around my actual week
+→ 10 decisions it wouldn't make without me
+
+That last one is what sold me. I'm still the one deciding. It just does the chasing.
+
+It's drafting the guest invites right now.
+
+Working parents, be honest: what's the project you keep moving to next week?
+
+Paid partnership with Viktor. Link in the first comment.`;
+$('#rewrite .rw').onIn=async()=>{const el=$('#rwtxt');for(let i=0;i<=RW.length;i+=3){el.textContent=RW.slice(0,i);await sleep(14)}el.textContent=RW};io.observe($('#rewrite .rw'));
+
+/* LINKS */
+const LK=[['Engineering, Tech and IT Jobs','2h ago'],['Engineering, Tech and IT Jobs','1d ago'],['Global Recruiter\'s Hub','1d ago'],['HR & Recruiting: AI Hiring','3d ago'],['The Recruiter.com Network','3d ago'],['Global Recruiter\'s Hub','1w ago'],['Jobs n Career Success Network','1w ago']];
+$('#lkbox').innerHTML=LK.map(l=>`<div class="lk"><b>${l[0]}</b><small>link only · ${l[1]}</small></div>`).join('');
+$('#lkbox').onIn=async()=>{for(const l of $$('.lk')){l.classList.add('on');await sleep(160)}};io.observe($('#lkbox'));
+
+/* FIXES */
+const FX=[[11,'Pick one headline and put the show in it','30 minutes','Biggest jump in Clarity',['Choose the one sentence you want next to every comment you leave: who you are, plus what BUILT Every Day gives people.','Use ours from the X ray, or write your own in under 220 characters.','Update your banner the same day: show name, "New episodes from January 26", your face.','Rewrite the first 3 lines of About so they work without "see more".']],
+[13,'Turn Featured into a launch pad','20 minutes','Fixes Next step and Proof',['Unpin the Viktor post. Paid posts should never be the first thing people see.','Slot 1: BUILT Every Day trailer or a "coming January 26" post. Slot 2: the newsletter.','Slot 3: your best personal post (the newsletter launch got 87 reactions and 18 comments).','Slot 4: a one page media kit for brands with your real numbers and an email.']],
+[9,'Write sponsored posts as your story, not their ad','Every paid post','Lifts Content fit and your rates',['Open on a moment from your life, never the brand\'s funding or features.','Bring the product in as the thing that helped, around the middle of the post.','End with a question to working parents or recruiters so the comments come in.','Stop the bare link drops into groups. Link goes in the first comment, always.']]];
+let fixed=0;
+$('#fixlist').innerHTML=FX.map((f,i)=>`<div class="fx rv" id="fx${i}"><div class="no">0${i+1}</div><div><h3>${f[1]}</h3><div class="ie"><span>Time: ${f[2]}</span><span>${f[3]}</span><span>+${f[0]} points</span></div><ol>${f[4].map(s=>`<li>${s}</li>`).join('')}</ol></div><div class="btns"><button class="btn mag" data-fx="${i}">I'll do it</button><a class="btn ghost" href="#book">Do it for me</a></div></div>`).join('');
+$$('[data-fx]').forEach(b=>b.onclick=()=>{const i=+b.dataset.fx,el=$('#fx'+i);const on=!el.classList.contains('done');el.classList.toggle('done',on);b.textContent=on?'Done ✓':"I'll do it";fixed+=on?1:-1;const sc=48+FX.reduce((s,f,j)=>s+($('#fx'+j).classList.contains('done')?f[0]:0),0);const ln=$('#lnum'),from=+ln.textContent,st=performance.now();(function f(n){const p=Math.min(1,(n-st)/700);ln.textContent=Math.round(from+(sc-from)*p);if(p<1)requestAnimationFrame(f)})(st);$('#lpill').textContent=fixed===3?'Now the hard part: doing it every week':`${3-fixed} fix${3-fixed===1?'':'es'} to go`;setScore(sc)});
+
+/* ENGINE */
+const AS=[['Full episode','YouTube'],['Clip 1','LinkedIn video'],['Clip 2','YouTube Shorts'],['Clip 3','X'],['Clip 4','LinkedIn video'],['Post','Best line, as text'],['Post','The story behind it'],['Newsletter','BUILT Every Day'],['Carousel','3 takeaways']];
+(()=>{const ep=$('#ep');AS.forEach(a=>{const d=document.createElement('div');d.className='as';d.innerHTML=`<small>${a[1]}</small><b>${a[0]}</b>`;ep.appendChild(d)});let boom=false;const go=()=>{boom=!boom;ep.classList.toggle('boom',boom);const W=ep.offsetWidth,H=ep.offsetHeight,R=Math.min(W,H)*(W<500?.36:.40),els=$$('#ep .as');let paths='';els.forEach((e,i)=>{const a=-Math.PI/2+i/els.length*Math.PI*2;const Rx=W<500?W*.36:R*1.05,Ry=W<500?H*.42:R;const x=W/2+Math.cos(a)*Rx,y=H/2+Math.sin(a)*Ry;if(boom){e.style.left=x+'px';e.style.top=y+'px';e.style.transform='translate(-50%,-50%) scale(1)';e.style.opacity=1;e.style.transitionDelay=(i*.06)+'s';paths+=`<path d="M${W/2} ${H/2} L${x} ${y}"/>`}else{e.style.left='50%';e.style.top='50%';e.style.transform='translate(-50%,-50%) scale(.3)';e.style.opacity=0}});$('#eplines').innerHTML=paths};$('#core').onclick=go;ep.onIn=()=>setTimeout(()=>{if(!boom)go()},500);io.observe(ep)})();
+const epu=()=>{const e=+$('#epr').value;$('#epv').textContent=e+' episode'+(e>1?'s':'');const y=e*12;$('#o1').textContent=fmt(y*9);$('#o2').textContent=fmt(y*4);$('#o3').textContent=Math.min(52,y)};$('#epr').oninput=epu;epu();
+/* countdown */
+const LD=new Date('2027-01-26T09:00:00-05:00');
+const cdu=()=>{let s=Math.max(0,(LD-new Date())/1000);const d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),sc=Math.floor(s%60);$('#cd').innerHTML=[[d,'days'],[h,'hours'],[m,'minutes'],[sc,'seconds']].map(x=>`<div><b>${x[0]}</b><small>${x[1]}</small></div>`).join('')};cdu();setInterval(cdu,1000);
+const WK=[['Dec 15','Week 1: Foundations',[['you','Approve the new headline, About and banner'],['us','Profile rewrite goes live'],['us','Featured rebuilt around the launch'],['us','Media kit page for brands']]],
+['Dec 22','Week 2: Tease the show',[['us','"Why I\'m starting a show at 46" post'],['you','Record a 60 second trailer on your phone'],['us','Trailer cut for LinkedIn and Shorts']]],
+['Dec 29','Week 3: Year end story',[['us','Your 2026 in posts: the year you became a creator'],['us','Newsletter: what BUILT Every Day will cover'],['us','Comment engine starts on 25 target accounts']]],
+['Jan 5','Week 4: Bring the guests in',[['us','Guest reveal posts, one a day'],['you','Record episode 1 and 2'],['us','Waitlist post: "comment SHOW and I\'ll send you episode 1 first"']]],
+['Jan 12','Week 5: Build the backlog',[['us','Episodes 1 and 2 edited'],['us','8 clips ready to schedule'],['us','Sponsor outreach list for the season']]],
+['Jan 26','Launch day',[['you','Hit publish on episode 1'],['us','Launch post, clip and newsletter go out together'],['us','Every commenter on the waitlist gets the link']]]];
+$('#tl').innerHTML=WK.map((w,i)=>`<button class="wk${i===WK.length-1?' last':''}" data-w="${i}"><small>${w[0]}</small><b>${w[1]}</b></button>`).join('');
+let wkAuto=true,wkI=0;const showW=i=>{wkI=i;$$('.wk').forEach((w,j)=>w.classList.toggle('on',j===i));const w=WK[i];$('#wkd').innerHTML=`<span class="mono">${w[0]}</span><h3>${w[1]}</h3><ul>${w[2].map(t=>`<li><span class="${t[0]==='you'?'u':''}">${t[0]==='you'?'You':'Us'}</span>${t[1]}</li>`).join('')}</ul>`};
+$$('.wk').forEach(w=>w.onclick=()=>{wkAuto=false;showW(+w.dataset.w)});showW(0);setInterval(()=>{if(wkAuto)showW((wkI+1)%WK.length)},4200);
+const EPS=[['Episode idea','The 3 things every call should give you','You were taught this rule 20 years ago and still live by it. Bring on the person who taught you and unpack it together.'],['Episode idea','What happens between 5 and 9 PM','Your most relatable newsletter, as a conversation with 2 working parents who run teams. Clips write themselves.'],['Episode idea','Training for a half marathon at 46','February 7 is 12 days after launch. Film the build up and make race week the season\'s big episode.']];
+$('#eps').innerHTML=EPS.map(e=>`<div class="epc rv"><span class="mono">${e[0]}</span><h4>${e[1]}</h4><p>${e[2]}</p></div>`).join('');$$('.epc').forEach(e=>io.observe(e));
+
+/* BRAND calc */
+const rcalc=()=>{const r=+$('#r1').value,n=+$('#r2').value;$('#rv1').textContent='$'+fmt(r);$('#rv2').textContent=n;$('#rtot').textContent='$'+fmt(r*n*12);$('#rlo').textContent='$'+fmt(r);$('#rhi').textContent='$'+fmt(r*2);$('#rdiff').textContent='$'+fmt(r*n*12)};$('#r1').oninput=rcalc;$('#r2').oninput=rcalc;rcalc();
+
+/* VALUE EQUATION */
+const VQ={diy:[['Dream outcome: a show that grows and pays',55],['Likelihood it happens on schedule',35],['Your time each week',90],['Effort and stress',85]],fp:[['Dream outcome: a show that grows and pays',90],['Likelihood it happens on schedule',88],['Your time each week',15],['Effort and stress',20]]};
+const vset=k=>{$$('#vtog button').forEach(b=>b.classList.toggle('on',b.dataset.v===k));$('#vm').innerHTML=VQ[k].map((r,i)=>`<div class="r"><div class="lb"><span>${r[0]}</span><span class="mono">${i>1?(r[1]>50?'high':'low'):(r[1]>50?'high':'low')}</span></div><div class="bar"><i style="width:0;background:${i>1?(r[1]>50?'var(--bad)':'var(--good)'):(r[1]>50?'var(--good)':'var(--amb)')}"></i></div></div>`).join('');requestAnimationFrame(()=>requestAnimationFrame(()=>$$('#vm .bar i').forEach((b,i)=>b.style.width=VQ[k][i][1]+'%')));const v=VQ[k],val=(v[0][1]*v[1][1])/(v[2][1]*v[3][1]);$('#vbig').textContent=(val<1?val.toFixed(1):Math.round(val))+'x'};
+$$('#vtog button').forEach(b=>b.onclick=()=>vset(b.dataset.v));vset('diy');
+/* receipt */
+$('#rcpt').onIn=async()=>{for(const l of $$('#rcpt .ln')){l.classList.add('on');await sleep(140)}};io.observe($('#rcpt'));
+const PV={p1:`<h3>Profile rewrite, live in week 1</h3><p>Everything from the X ray above, written, designed and put live after you approve it: headline, About, banner, Featured, Services.</p><div class="post">Sr. Director of Talent Acquisition at Kforce | 20+ years hiring people who perform | Host of BUILT Every Day: building a career, a body and a family you're proud of</div>`,
+p2:`<h3>6 week launch plan to January 26</h3><p>The full plan from the countdown above, run by us: trailer, guest reveals, waitlist post, backlog of clips, launch day package. You record. We do the rest.</p><ul><li>Week 1: profile and media kit</li><li>Week 2: trailer and tease</li><li>Week 3: year end story</li><li>Week 4: guest reveals and waitlist</li><li>Week 5: backlog and sponsor list</li><li>Launch day: episode, clip, post and newsletter together</li></ul>`,
+p3:`<h3>Media kit page for brands</h3><p>One page with your audience, your best numbers, your formats (posts, newsletter, show mentions) and how to book you. The link a brand gets instead of a long email thread. Updated monthly from your Friday report.</p>`,
+p4:`<h3>Your first 4 posts, drafted</h3><p>Sample drafts, written from things you've already said. You'd approve or change every word.</p><div class="post">I'm 46, I lead recruiting at Kforce, I have a toddler, and on January 26 I'm launching a YouTube show.
+
+People keep asking why now. Honestly? Because I've spent 20 years telling candidates to take the call before they feel ready.
+
+It's my turn to take my own advice.</div><div class="post">I've interviewed thousands of people. The ones who get ahead almost never have the best résumé. They have the best Tuesday.</div>`};
+$$('[data-pv]').forEach(b=>b.onclick=()=>{$('#mbody').innerHTML=PV[b.dataset.pv];$('#mod').classList.add('on')});
+$('#mx').onclick=()=>$('#mod').classList.remove('on');$('#mod').onclick=e=>{if(e.target.id==='mod')$('#mod').classList.remove('on')};
+
+$$('.rv:not(.in),.split,[data-cnt]').forEach(el=>io.observe(el));
+/* BACKGROUND PARTICLES morphing per section */
+(()=>{const cv=$('#bg'),ctx=cv.getContext('2d');let W,H,dpr=Math.min(2,devicePixelRatio||1);const N=innerWidth<700?700:1500;const P=[];const shapes=[];
+ const words=['10s','48','11','26','$','BUILT'];
+ const secs=['#top','#score','#posts','#launch','#brand','#offer'];
+ function sample(txt){const c=document.createElement('canvas');c.width=420;c.height=240;const x=c.getContext('2d');x.fillStyle='#000';x.font=`italic 500 ${txt.length>3?110:190}px Newsreader, Georgia, serif`;x.textAlign='center';x.textBaseline='middle';x.lineWidth=5;x.strokeStyle='#000';x.strokeText(txt,210,124);const d=x.getImageData(0,0,420,240).data;const pts=[];for(let y=0;y<240;y+=2)for(let X=0;X<420;X+=2)if(d[(y*420+X)*4+3]>128)pts.push([X/420-.5,y/240-.5]);const out=[];for(let i=0;i<N;i++){const p=pts[Math.floor(Math.random()*pts.length)]||[0,0];out.push([p[0]+(Math.random()-.5)*.006,p[1]*0.57+(Math.random()-.5)*.006])}return out}
+ function size(){W=cv.width=innerWidth*dpr;H=cv.height=innerHeight*dpr;cv.style.width=innerWidth+'px';cv.style.height=innerHeight+'px'}
+ size();addEventListener('resize',size);
+ const build=()=>{words.forEach(w=>shapes.push(sample(w)));for(let i=0;i<N;i++){P.push({x:Math.random()*W,y:Math.random()*H,vx:0,vy:0})}};
+ (document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{build();loop()});
+ let mx=-999,my=-999;addEventListener('mousemove',e=>{mx=e.clientX*dpr;my=e.clientY*dpr});
+ addEventListener('click',e=>{const cx=e.clientX*dpr,cy=e.clientY*dpr;P.forEach(p=>{const dx=p.x-cx,dy=p.y-cy,d=Math.hypot(dx,dy)+1;if(d<260*dpr){p.vx+=dx/d*18;p.vy+=dy/d*18}})});
+ let rot=0;
+ function loop(){ctx.clearRect(0,0,W,H);let idx=0;secs.forEach((s,i)=>{const el=$(s);if(el&&el.getBoundingClientRect().top<innerHeight*.5)idx=i});const sh=shapes[idx];const mob=innerWidth<900;const S=(mob?.62:.42)*Math.min(W,H*1.6);const cx=mob?W*.72:W*.80,cy=mob?H*.16:H*.5;rot+=.004;const cr=Math.cos(Math.sin(rot)*.35);
+  ctx.fillStyle=idx%2?`rgba(22,19,15,${mob?.12:.22})`:`rgba(255,91,31,${mob?.18:.30})`;
+  for(let i=0;i<N;i++){const p=P[i],t=sh[i];const tx=cx+t[0]*S*cr,ty=cy+t[1]*S;p.vx+=(tx-p.x)*.012;p.vy+=(ty-p.y)*.012;const dx=p.x-mx,dy=p.y-my,d2=dx*dx+dy*dy;if(d2<(90*dpr)**2){const d=Math.sqrt(d2)+1;p.vx+=dx/d*2.2;p.vy+=dy/d*2.2}p.vx*=.86;p.vy*=.86;p.x+=p.vx;p.y+=p.vy;ctx.fillRect(p.x,p.y,1.6*dpr,1.6*dpr)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
