@@ -330,7 +330,10 @@ section{padding:120px 0 40px;position:relative}
 .rcpt .ln.on{opacity:1;transform:none}
 .rcpt .ln span:last-child{white-space:nowrap;color:#666}
 .rcpt .ln button{text-decoration:underline;color:var(--sun);font-family:var(--mono);font-size:12px}
-.rcpt .tot{display:flex;justify-content:space-between;font-size:15px;font-weight:500;padding-top:12px}
+.rcpt .tot{display:flex;justify-content:space-between;align-items:baseline;gap:18px;font-size:15px;font-weight:500;padding-top:12px}
+.rcpt .tot span:first-child{white-space:nowrap}
+.rcpt .tot span:last-child{text-align:right;max-width:62%}
+.rcpt .ln button{text-align:left}
 .rcpt .sub{font-size:11.5px;color:#888;margin:16px 0 6px;letter-spacing:.06em}
 .proof{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
 .proof div{border:1px solid var(--line);border-radius:22px;padding:24px;background:var(--card)}
@@ -399,7 +402,7 @@ section{padding:120px 0 40px;position:relative}
 .qnav .back{font-size:14px;color:var(--mute)}
 .qdone{text-align:center;padding:30px 0}
 .qdone h3{font-size:36px;margin:10px 0}
-@media (max-width:900px){.plans{grid-template-columns:1fr}.plan h3{font-size:30px}}
+@media (max-width:900px){.rcpt{padding:28px 20px 34px;font-size:13px;transform:none}.rcpt .tot{font-size:13.5px}.plans{grid-template-columns:1fr}.plan h3{font-size:30px}}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 footer{padding:60px 0 120px;color:var(--mute);font-size:13.5px}
@@ -751,7 +754,7 @@ Help me launch BUILT Every Day, my new YouTube series, by the end of January 202
    <div class="ln"><span><button data-pv="p4">Your first 4 posts, drafted</button></span><span>included</span></div>
    <div class="tot" style="border-top:2px solid #222;margin-top:14px"><span>Your time</span><span>1 hour a week</span></div>
    <div class="tot"><span>Approvals</span><span>nothing goes live without you</span></div>
-   <div class="tot"><span>Investment</span><span>smaller monthly fee + a share of sponsor deals we bring</span></div>
+   <div class="tot"><span>Investment</span><span>monthly fee + a share of sponsor deals</span></div>
   </div>
  </div>
  <div class="proof">
