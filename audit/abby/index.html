@@ -365,6 +365,42 @@ section{padding:120px 0 40px;position:relative}
 .marq span{font-family:var(--disp);font-size:44px;font-style:italic}
 .marq span i{color:var(--sun);font-style:normal}
 @keyframes mq{to{transform:translateX(-50%)}}
+.plans{display:grid;grid-template-columns:1.08fr 1fr;gap:18px;margin-top:40px;align-items:stretch}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:30px;position:relative;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.plan:hover{transform:translateY(-4px)}
+.plan.rec{background:var(--ink);color:var(--paper);border-color:var(--ink);box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.plan.rec .mono{color:var(--sun2)}
+.plan h3{font-size:36px;margin:10px 0 10px}
+.plan .pl{font-size:16px;opacity:.85;margin-bottom:14px}
+.plan ul{list-style:none;display:grid;gap:8px;margin-bottom:18px}
+.plan li{font-size:15px;padding-left:24px;position:relative}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--sun);font-weight:600}
+.grt{font-size:14px;border-radius:14px;padding:12px 14px;background:rgba(255,91,31,.1);margin-bottom:10px}
+.plan.rec .grt{background:rgba(255,255,255,.07)}
+.grt b{display:block;font-weight:600;margin-bottom:2px}
+.plan .btn{margin-top:auto;align-self:flex-start}
+.plan.rec .btn.sun:hover{background:#fff;color:var(--ink)}
+.pbadge{position:absolute;top:-12px;right:24px;background:var(--sun);color:#fff;font-size:12.5px;font-weight:500;padding:6px 12px;border-radius:999px}
+.qz{min-height:430px}
+.qz.dn{min-height:0}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.skip{font-size:13.5px;color:var(--mute);text-decoration:underline}
+.qbar{height:6px;border-radius:9px;background:var(--line);margin:14px 0 26px;overflow:hidden}
+.qbar i{display:block;height:100%;width:0;background:var(--sun);transition:width .5s}
+.qq{animation:qin .5s cubic-bezier(.2,.7,.2,1)}
+@keyframes qin{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+.qq h3{font-size:32px;margin-bottom:6px}
+.qq p{color:var(--soft);font-size:15px;margin-bottom:18px}
+.qo{display:grid;gap:10px}
+.qo button{text-align:left;border:1px solid var(--line);background:#fff;border-radius:16px;padding:14px 18px;font-size:16px;transition:all .2s}
+.qo button:hover,.qo button.on{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+.qq textarea{width:100%;min-height:120px;border:1px solid var(--line);border-radius:16px;padding:14px;font:inherit;font-size:16px;background:#fff;resize:vertical}
+.qnav{display:flex;justify-content:space-between;margin-top:18px}
+.qnav .back{font-size:14px;color:var(--mute)}
+.qdone{text-align:center;padding:30px 0}
+.qdone h3{font-size:36px;margin:10px 0}
+@media (max-width:900px){.plans{grid-template-columns:1fr}.plan h3{font-size:30px}}
+
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 footer{padding:60px 0 120px;color:var(--mute);font-size:13.5px}
 footer .src{margin-top:10px;font-size:12.5px}
@@ -651,7 +687,7 @@ Help me launch BUILT Every Day, my new YouTube series, by the end of January 202
 
 <!-- OFFER -->
 <section id="offer"><div class="wrap">
- <div class="sec-head"><div><div class="tag"><i></i>12 · Or hand it to us</div><h2 class="split">You've got the fixes. Here's what it looks like <em>done for you.</em></h2></div><p class="lede rv">You already run a full time leadership role, a toddler and half marathon training. We run everything around the show, in one hour of your week.</p></div>
+ <div class="sec-head"><div><div class="tag"><i></i>12 · Or hand it to us</div><h2 class="split">You've got the fixes. Here are <em>2 ways we can help.</em></h2></div><p class="lede rv">You already run a full time leadership role, a toddler and half marathon training. Pick how much of the show you want off your plate.</p></div>
  <div class="panel spot veq">
   <div>
    <div class="tog" id="vtog"><button class="on" data-v="diy">Doing it yourself</button><button data-v="fp">With Founder Pen</button></div>
@@ -659,9 +695,47 @@ Help me launch BUILT Every Day, my new YouTube series, by the end of January 202
   </div>
   <div style="text-align:center"><div class="vbig" id="vbig">1.1x</div><p class="mono" id="vtx">value you get for the time you put in</p></div>
  </div>
+
+ <div class="plans rv" id="plans">
+  <div class="plan rec" data-plan="sprint">
+   <span class="pbadge">Start here</span>
+   <span class="mono">Done with you · 6 weeks · one fixed fee</span>
+   <h3>The BUILT Every Day Launch Sprint</h3>
+   <p class="pl">We build the whole launch with you, live by January 26. You leave with a system you can run yourself.</p>
+   <ul>
+    <li>Profile rewrite, banner and Featured, live in week 1</li>
+    <li>Media kit page for brands with your real numbers</li>
+    <li>The 6 week launch plan, run with you week by week</li>
+    <li>Episodes 1 and 2 edited, cut into 8 clips</li>
+    <li>Your first 12 posts written in your voice</li>
+    <li>A repurposing playbook and post templates to keep going</li>
+    <li>A weekly 30 minute working session with us</li>
+   </ul>
+   <div class="grt"><b>Launch guarantee</b>If everything above isn't live by January 26, we keep working for free until it is.</div>
+   <div class="grt"><b>Nothing wasted</b>Move to the Show Engine within 30 days of launch and the full Sprint fee comes off your first months.</div>
+   <button class="btn sun mag" data-pick="A done with you launch sprint">I want the Sprint</button>
+  </div>
+  <div class="plan" data-plan="engine">
+   <span class="mono">Done for you · monthly</span>
+   <h3>The Show Engine</h3>
+   <p class="pl">You record the episode. We run everything around it, every week, and help the show pay for itself.</p>
+   <ul>
+    <li>Everything in the Sprint, kept going every week</li>
+    <li>Episode edit, 3 to 4 clips and 4 posts a week</li>
+    <li>Your newsletter written for you</li>
+    <li>Daily comment engine, the thing behind your best month</li>
+    <li>A season sponsor package, pitched to brands that fit</li>
+    <li>Sponsor ready numbers every Friday</li>
+   </ul>
+   <div class="grt"><b>Your first sponsor pays for us</b>A smaller monthly fee plus a share of the sponsor deals we bring in. When the show earns, we earn.</div>
+   <div class="grt"><b>Sponsor ready in 90 days</b>Media kit live, sponsor package out and your median engagement up, or we keep working free until it is.</div>
+   <button class="btn ghost mag" data-pick="Done for you: you show up, we run everything around it">I want it done for me</button>
+  </div>
+ </div>
+ <p class="tiny" style="text-align:center;margin-top:14px">Exact pricing on the call, once we've seen your numbers. Both start with one hour of your week.</p>
  <div style="margin-top:50px" class="rv">
   <div class="rcpt" id="rcpt">
-   <h4>BUILT Every Day, run for you</h4>
+   <h4>The Show Engine, line by line</h4>
    <div class="c">FOUNDER PEN · PREPARED FOR ABBY CHARBONNEAU · DEC 11 2026</div>
    <div class="sub">EVERY WEEK</div>
    <div class="ln"><span>Your episode, edited for YouTube</span><span>1 a week</span></div>
@@ -677,7 +751,7 @@ Help me launch BUILT Every Day, my new YouTube series, by the end of January 202
    <div class="ln"><span><button data-pv="p4">Your first 4 posts, drafted</button></span><span>included</span></div>
    <div class="tot" style="border-top:2px solid #222;margin-top:14px"><span>Your time</span><span>1 hour a week</span></div>
    <div class="tot"><span>Approvals</span><span>nothing goes live without you</span></div>
-   <div class="tot"><span>Investment</span><span>less than one hire</span></div>
+   <div class="tot"><span>Investment</span><span>smaller monthly fee + a share of sponsor deals we bring</span></div>
   </div>
  </div>
  <div class="proof">
@@ -692,10 +766,18 @@ Help me launch BUILT Every Day, my new YouTube series, by the end of January 202
  <div>
   <div class="tag"><i></i>13 · Let's walk through it</div>
   <h2 class="split">30 minutes. Your audit, <em>live, with us.</em></h2>
-  <p class="lede rv" style="margin-top:18px">We'll go through every fix with you, show you the launch plan for January 26 in full, and if it makes sense, how we'd run it. If it doesn't, you keep everything on this page.</p>
-  <div class="badge rv"><svg viewBox="0 0 130 130"><defs><path id="cp" d="M65,65 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text><textPath href="#cp">Book a free 30 min call ✶ Book a free 30 min call ✶</textPath></text></svg><div class="nb"><div><svg viewBox="0 0 62.7 100"><path fill-rule="evenodd" d="M53.08 41.09 L43.08 41.09 L39.94 41.54 L38.33 42.05 L36.15 43.14 L34.49 44.42 L32.76 46.54 L31.60 48.78 L30.83 51.73 L30.71 53.27 L30.83 53.53 L41.60 53.53 L41.67 53.65 L41.41 53.85 L40.19 54.23 L38.21 55.26 L36.22 56.73 L35.00 57.88 L33.72 59.55 L32.76 61.09 L31.92 62.95 L31.35 64.81 L31.03 66.47 L30.83 68.53 L30.83 83.33 L30.96 85.58 L30.90 88.14 L31.03 97.95 L31.22 97.50 L31.28 96.41 L32.69 90.32 L34.74 83.59 L35.71 81.03 L37.63 76.54 L39.42 72.95 L41.35 69.49 L45.19 63.72 L47.69 60.51 L50.06 57.82 L52.95 54.94 L54.81 53.27 L57.82 50.90 L60.64 48.97 L57.24 45.71ZM31.99 1.99 L31.35 5.00 L30.58 7.50 L28.21 13.40 L25.13 19.55 L21.73 25.32 L17.50 31.47 L12.50 37.88 L7.31 43.72 L1.92 49.04 L5.19 51.09 L7.95 53.27 L12.37 57.56 L15.90 61.99 L17.31 64.04 L19.36 67.37 L22.12 72.82 L23.40 75.90 L24.81 79.74 L26.35 84.94 L27.12 88.27 L27.31 89.87 L27.69 91.47 L27.69 92.12 L28.14 94.94 L27.95 91.73 L27.95 89.55 L27.82 88.72 L27.82 86.35 L27.24 76.67 L27.24 74.36 L27.05 71.73 L26.41 52.69 L26.47 48.14 L26.86 45.77 L27.24 44.36 L28.40 41.73 L29.36 40.38 L30.45 39.29 L31.67 38.40 L33.46 37.56 L34.94 37.18 L36.86 36.92 L49.68 36.92 L49.68 36.73 L46.92 33.08 L43.72 28.33 L40.96 23.78 L37.88 18.14 L36.28 14.94 L34.36 10.51 L32.82 5.96 L32.24 3.65Z"/></svg></div></div></div>
+  <p class="lede rv" style="margin-top:18px">7 quick questions, then pick a time. We'll go through every fix with you, show you the launch plan for January 26 in full, and which option fits. If neither does, you keep everything on this page.</p>
+  <div class="badge rv"><svg viewBox="0 0 130 130"><defs><path id="cp" d="M65,65 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text><textPath href="#cp" textLength="306" lengthAdjust="spacing">Book your free call ✶ Book your free call ✶</textPath></text></svg><div class="nb"><div><svg viewBox="0 0 62.7 100"><path fill-rule="evenodd" d="M53.08 41.09 L43.08 41.09 L39.94 41.54 L38.33 42.05 L36.15 43.14 L34.49 44.42 L32.76 46.54 L31.60 48.78 L30.83 51.73 L30.71 53.27 L30.83 53.53 L41.60 53.53 L41.67 53.65 L41.41 53.85 L40.19 54.23 L38.21 55.26 L36.22 56.73 L35.00 57.88 L33.72 59.55 L32.76 61.09 L31.92 62.95 L31.35 64.81 L31.03 66.47 L30.83 68.53 L30.83 83.33 L30.96 85.58 L30.90 88.14 L31.03 97.95 L31.22 97.50 L31.28 96.41 L32.69 90.32 L34.74 83.59 L35.71 81.03 L37.63 76.54 L39.42 72.95 L41.35 69.49 L45.19 63.72 L47.69 60.51 L50.06 57.82 L52.95 54.94 L54.81 53.27 L57.82 50.90 L60.64 48.97 L57.24 45.71ZM31.99 1.99 L31.35 5.00 L30.58 7.50 L28.21 13.40 L25.13 19.55 L21.73 25.32 L17.50 31.47 L12.50 37.88 L7.31 43.72 L1.92 49.04 L5.19 51.09 L7.95 53.27 L12.37 57.56 L15.90 61.99 L17.31 64.04 L19.36 67.37 L22.12 72.82 L23.40 75.90 L24.81 79.74 L26.35 84.94 L27.12 88.27 L27.31 89.87 L27.69 91.47 L27.69 92.12 L28.14 94.94 L27.95 91.73 L27.95 89.55 L27.82 88.72 L27.82 86.35 L27.24 76.67 L27.24 74.36 L27.05 71.73 L26.41 52.69 L26.47 48.14 L26.86 45.77 L27.24 44.36 L28.40 41.73 L29.36 40.38 L30.45 39.29 L31.67 38.40 L33.46 37.56 L34.94 37.18 L36.86 36.92 L49.68 36.92 L49.68 36.73 L46.92 33.08 L43.72 28.33 L40.96 23.78 L37.88 18.14 L36.28 14.94 L34.36 10.51 L32.82 5.96 L32.24 3.65Z"/></svg></div></div></div>
  </div>
- <div><div class="cal rv"><iframe src="https://cal.com/founderbrand/30min?embed=true&amp;layout=month_view&amp;theme=light" title="Book a call with Founder Pen" loading="lazy"></iframe></div><a class="btn sun mag" style="margin-top:16px" href="https://cal.com/founderbrand/30min" target="_blank" rel="noopener">Open the calendar in a new tab</a></div>
+ <div>
+  <div class="qz panel rv" id="qz">
+   <div class="qtop"><span class="mono" id="qstep">Question 1 of 7</span><button class="skip" id="qskip">Skip to the calendar</button></div>
+   <div class="qbar"><i id="qbar"></i></div>
+   <div id="qbody"></div>
+  </div>
+  <div class="cal" id="calbox" style="display:none"><iframe id="calf" title="Book a call with Founder Pen" loading="lazy"></iframe></div>
+  <a class="btn sun mag" id="calnew" style="margin-top:16px;display:none" href="https://cal.com/founderbrand/creator-strategy-call" target="_blank" rel="noopener">Open the calendar in a new tab</a>
+ </div>
 </div></section>
 </main>
 
@@ -704,7 +786,7 @@ Help me launch BUILT Every Day, my new YouTube series, by the end of January 202
  <p class="src">Sources: <a href="https://taplio.com/linkedin-benchmarks/feb-26" target="_blank" rel="noopener">Taplio LinkedIn Benchmark, Feb 2026</a> · <a href="https://www.contentgrip.com/linkedin-influencer-pricing/" target="_blank" rel="noopener">ContentGrip, LinkedIn influencer pricing 2026</a> · <a href="https://buffer.com/resources/sponsored-post-rates/" target="_blank" rel="noopener">Buffer, sponsored post rates</a> · <a href="https://www.visla.us/blog/guides/linkedin-video-in-2026-whats-working-and-how-to-make-it/" target="_blank" rel="noopener">Visla, LinkedIn in 2026</a></p>
 </div></footer>
 
-<div class="float" id="float"><span>Want us to walk you through this?</span><a class="btn sun" href="#book">Book 30 min</a></div>
+<div class="float" id="float"><span>Want us to walk you through this?</span><a class="btn sun" href="#book">Book your call</a></div>
 
 <div class="mod" id="mod"><div class="bx"><button class="x" id="mx">×</button><div id="mbody"></div></div></div>
 
@@ -830,7 +912,7 @@ const FX=[[11,'Pick one headline and put the show in it','30 minutes','Biggest j
 [13,'Turn Featured into a launch pad','20 minutes','Fixes Next step and Proof',['Unpin the Viktor post. Paid posts should never be the first thing people see.','Slot 1: BUILT Every Day trailer or a "coming January 26" post. Slot 2: the newsletter.','Slot 3: your best personal post (the newsletter launch got 87 reactions and 18 comments).','Slot 4: a one page media kit for brands with your real numbers and an email.']],
 [9,'Write sponsored posts as your story, not their ad','Every paid post','Lifts Content fit and your rates',['Open on a moment from your life, never the brand\'s funding or features.','Bring the product in as the thing that helped, around the middle of the post.','End with a question to working parents or recruiters so the comments come in.','Stop the bare link drops into groups. Link goes in the first comment, always.']]];
 let fixed=0;
-$('#fixlist').innerHTML=FX.map((f,i)=>`<div class="fx rv" id="fx${i}"><div class="no">0${i+1}</div><div><h3>${f[1]}</h3><div class="ie"><span>Time: ${f[2]}</span><span>${f[3]}</span><span>+${f[0]} points</span></div><ol>${f[4].map(s=>`<li>${s}</li>`).join('')}</ol></div><div class="btns"><button class="btn mag" data-fx="${i}">I'll do it</button><a class="btn ghost" href="#book">Do it for me</a></div></div>`).join('');
+$('#fixlist').innerHTML=FX.map((f,i)=>`<div class="fx rv" id="fx${i}"><div class="no">0${i+1}</div><div><h3>${f[1]}</h3><div class="ie"><span>Time: ${f[2]}</span><span>${f[3]}</span><span>+${f[0]} points</span></div><ol>${f[4].map(s=>`<li>${s}</li>`).join('')}</ol></div><div class="btns"><button class="btn mag" data-fx="${i}">I'll do it</button><a class="btn ghost" href="#plans">Do it for me</a></div></div>`).join('');
 $$('[data-fx]').forEach(b=>b.onclick=()=>{const i=+b.dataset.fx,el=$('#fx'+i);const on=!el.classList.contains('done');el.classList.toggle('done',on);b.textContent=on?'Done ✓':"I'll do it";fixed+=on?1:-1;const sc=48+FX.reduce((s,f,j)=>s+($('#fx'+j).classList.contains('done')?f[0]:0),0);const ln=$('#lnum'),from=+ln.textContent,st=performance.now();(function f(n){const p=Math.min(1,(n-st)/700);ln.textContent=Math.round(from+(sc-from)*p);if(p<1)requestAnimationFrame(f)})(st);$('#lpill').textContent=fixed===3?'Now the hard part: doing it every week':`${3-fixed} fix${3-fixed===1?'':'es'} to go`;setScore(sc)});
 
 /* ENGINE */
@@ -873,6 +955,29 @@ $$('[data-pv]').forEach(b=>b.onclick=()=>{$('#mbody').innerHTML=PV[b.dataset.pv]
 $('#mx').onclick=()=>$('#mod').classList.remove('on');$('#mod').onclick=e=>{if(e.target.id==='mod')$('#mod').classList.remove('on')};
 
 $$('.rv:not(.in),.split,[data-cnt]').forEach(el=>io.observe(el));
+
+/* PLANS + QUALIFIER */
+const CAL='https://cal.com/founderbrand/creator-strategy-call';
+const QS=[['interest','Which sounds closest to what you want?','No wrong answer. It just helps us prep the right plan.',['A done with you launch sprint','Done for you: you show up, we run everything around it','Not sure yet, show me both']],
+['deals','How many paid brand deals have you done in the last 90 days?','',['None yet','1 to 3','4 to 10','More than 10']],
+['rate','What do you usually charge for a sponsored post?','',['Not set yet','Under $500','$500 to $1,000','$1,000 to $2,500','$2,500+']],
+['hours','How many hours a week go into content right now?','',['Under 2','2 to 5','5 to 10','10+']],
+['win','If the next 90 days went perfectly, what would you be seeing?','Subscribers, deals, a launch that lands, time back. Anything.',null],
+['budget','What budget have you set aside for growing the show and your brand?','So we only show you what fits.',['Under $1,000','$1,000 to $2,500 one time','$2,500 to $5,000 one time','$1,000 to $2,500 a month','$2,500+ a month']],
+['start','If it makes sense, when would you want to start?','',['Right away','Within 30 days','In 1 to 3 months','Just exploring for now']]];
+const QL={interest:'Interested in',deals:'Brand deals last 90 days',rate:'Rate per sponsored post',hours:'Hours a week on content',win:'90 day win',budget:'Budget',start:'Start'};
+const ans={};let qi=0;
+const showCal=()=>{const notes=['From the BUILT Every Day audit page'].concat(Object.keys(QL).filter(k=>ans[k]).map(k=>QL[k]+': '+ans[k])).join('\n');const q='name=Abby%20Charbonneau&notes='+encodeURIComponent(notes);$('#calf').src=CAL+'?embed=true&layout=month_view&theme=light&'+q;$('#calnew').href=CAL+'?'+q;$('#calbox').style.display='block';$('#calnew').style.display='inline-flex'};
+const renderQ=()=>{if(qi>=QS.length){$('#qbar').style.width='100%';$('#qstep').textContent='All done';$('#qz').classList.add('dn');$('#qbody').innerHTML='<div class="qdone qq"><span class="mono">Thank you, Abby</span><h3>Pick a time below.</h3><p style="color:var(--soft)">Your answers come with the booking, so we can show up with the right plan already built.</p></div>';showCal();setTimeout(()=>$('#calbox').scrollIntoView({behavior:'smooth',block:'center'}),400);return}
+ const [k,t,sub,opts]=QS[qi];$('#qstep').textContent=`Question ${qi+1} of ${QS.length}`;$('#qbar').style.width=(qi/QS.length*100)+'%';
+ $('#qbody').innerHTML=`<div class="qq"><h3>${t}</h3>${sub?`<p>${sub}</p>`:'<p></p>'}${opts?`<div class="qo">${opts.map(o=>`<button class="${ans[k]===o?'on':''}">${o}</button>`).join('')}</div>`:`<textarea id="qta" placeholder="Type a sentence or two">${ans[k]||''}</textarea>`}<div class="qnav"><button class="back" ${qi?'':'style="visibility:hidden"'}>← Back</button>${opts?'':'<button class="btn" id="qnext" style="min-height:44px">Next</button>'}</div></div>`;
+ $$('#qbody .qo button').forEach(b=>b.onclick=()=>{ans[k]=b.textContent;qi++;setTimeout(renderQ,180)});
+ const nx=$('#qnext');if(nx)nx.onclick=()=>{ans[k]=$('#qta').value.trim();qi++;renderQ()};
+ $('#qbody .back').onclick=()=>{qi=Math.max(0,qi-1);renderQ()}};
+renderQ();
+$('#qskip').onclick=()=>{qi=QS.length;renderQ()};
+$$('[data-pick]').forEach(b=>b.onclick=()=>{ans.interest=b.dataset.pick;qi=1;renderQ();$('#book').scrollIntoView({behavior:'smooth'})});
+
 /* BACKGROUND PARTICLES morphing per section */
 (()=>{const cv=$('#bg'),ctx=cv.getContext('2d');let W,H,dpr=Math.min(2,devicePixelRatio||1);const N=innerWidth<700?700:1500;const P=[];const shapes=[];
  const words=['10s','48','11','26','$','BUILT'];
