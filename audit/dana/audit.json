@@ -1,0 +1,999 @@
+{
+ "first": "Dana",
+ "full": "Dana Flanagan",
+ "initials": "DF",
+ "pron": "she",
+ "obj": "her",
+ "date": "December 12, 2026",
+ "dateShort": "DEC 12 2026",
+ "bannerWord": "ACCESS",
+ "footBrands": "Capital Society, The Authority Architect, Realty of America, Sotheby's International Realty, Capital Connections Mastermind, Linxy, Skye Link Media, Flygreen, Guild Mortgage, Altss, Bizzabo, PCMA",
+ "particles": [
+  "23K",
+  "124",
+  "175",
+  "28",
+  "0",
+  "ACCESS"
+ ],
+ "profile": {
+  "headline": "Founder & CEO Capital Society | Founder & CEO, The Authority Architect | Strategic Advisor | Relationship Capital | Keynote Speaker • Family Office Partnerships & Funding• Executive Authority • Growth",
+  "sub": "Capital Society · Charlotte Metro",
+  "followers": 23079,
+  "connections": "500+ connections",
+  "buttons": [
+   "Follow",
+   "Message",
+   "Visit my website"
+  ],
+  "about": "I have spent more than two decades building businesses, developing strategic relationships, creating opportunities and connecting people across industries…",
+  "featured": [
+   [
+    "Post",
+    "It's official! My new keynote speaker reel is LIVE!…"
+   ],
+   [
+    "Post · Video",
+    "What is Capital Society and why I built it!"
+   ]
+  ],
+  "services": [
+   "Executive Coaching",
+   "Business Consulting",
+   "Public Speaking",
+   "Career Development Coaching",
+   "Leadership Development",
+   "Public Relations",
+   "Management Consulting",
+   "Growth Marketing"
+  ],
+  "activity": "Fort Lauderdale VIP sponsorship, 20h ago · Keynote speaker reel, 2d ago · Need funding? $50M+ projects, 3d ago…"
+ },
+ "hero": {
+  "lede": "You post almost every day and people clearly respond. We went through your profile, your last 19 posts, both of your websites and who is actually commenting. Then we turned it into something you can click through instead of read.",
+  "stats": [
+   [
+    23079,
+    "followers"
+   ],
+   [
+    124,
+    "median reactions a post"
+   ],
+   [
+    0,
+    "investors among 15 commenters we checked"
+   ]
+  ]
+ },
+ "flags": [
+  {
+   "sec": "hl",
+   "step": "Reading your headline",
+   "html": "9 roles in one headline. A sponsor can't tell which one to buy."
+  },
+  {
+   "sec": "ft",
+   "step": "Checking Featured",
+   "html": "Your speaker reel is there, but no way to apply, sponsor or book you."
+  },
+  {
+   "sec": "sv",
+   "step": "Counting services",
+   "html": "8 services, from Career Development Coaching to Growth Marketing."
+  },
+  {
+   "sec": "ac",
+   "step": "Scanning activity",
+   "html": "Your 2 Charlotte proof posts got 36 and 19 reactions. Opinion posts average 175."
+  }
+ ],
+ "marquee": [
+  "23,079 people follow you",
+  "15 commenters checked, 0 investors",
+  "let's change who shows up"
+ ],
+ "ten": {
+  "intro": "A family office principal you'd love in Capital Society, or a private bank weighing a Fort Lauderdale sponsorship. Press start and watch where their eyes actually go on your profile.",
+  "steps": [
+   [
+    0,
+    "hl",
+    0.3,
+    0.42,
+    "Lands on your headline. Counts 9 roles.",
+    false
+   ],
+   [
+    1.6,
+    "hl",
+    0.75,
+    0.47,
+    "Can't tell if you run a society, a PR firm or a fund.",
+    false
+   ],
+   [
+    3.2,
+    "hl",
+    0.2,
+    0.62,
+    "Sees 23,079 followers. Good sign.",
+    true
+   ],
+   [
+    4.6,
+    "ab",
+    0.5,
+    0.5,
+    "Reads About. Likes the line about relationships that change an outcome.",
+    true
+   ],
+   [
+    6.2,
+    "ft",
+    0.3,
+    0.5,
+    "Opens Featured. Speaker reel, but nowhere to apply or sponsor.",
+    false
+   ],
+   [
+    7.6,
+    "ac",
+    0.4,
+    0.5,
+    "Scrolls your posts. Lots of mindset, almost no member wins.",
+    false
+   ],
+   [
+    9,
+    "ac",
+    0.6,
+    0.5,
+    "Leaves without applying.",
+    false
+   ]
+  ],
+  "lights": [
+   "r",
+   "a",
+   "r"
+  ]
+ },
+ "visitors": {
+  "intro": "Pick one. The parts of your profile they care about stay lit and everything else fades, so you can see exactly what each one gets from you.",
+  "list": {
+   "member": {
+    "n": "Founder you want as a member",
+    "lit": [
+     "h0",
+     "stats",
+     "ab",
+     "f1"
+    ],
+    "m": 64,
+    "v": "\"Sounds great. Who's in it, and what does it cost?\"",
+    "s": "Your About sells the idea well. But there are no named members, no results from Charlotte and no dues anywhere, so a busy founder has to DM you to learn the basics."
+   },
+   "sponsor": {
+    "n": "Fort Lauderdale sponsor",
+    "lit": [
+     "h0",
+     "stats",
+     "f1",
+     "ac"
+    ],
+    "m": 41,
+    "v": "\"Who will I actually meet, and what did Charlotte sponsors get?\"",
+    "s": "Your sponsorship post says DM for details. There's no sponsor page, no packages and no recap of what Charlotte sponsors got, and your proof posts are the quietest on your page."
+   },
+   "investor": {
+    "n": "Family office principal",
+    "lit": [
+     "h4",
+     "ab",
+     "ac"
+    ],
+    "m": 38,
+    "v": "\"Is this a society of peers or someone sourcing deals?\"",
+    "s": "Family office sits at the end of your headline, and your capital posts ask developers for $50M+ projects. A principal deciding whether to join a room of peers sees a deal broker first."
+   },
+   "planner": {
+    "n": "Event planner booking a keynote",
+    "lit": [
+     "h4",
+     "f0",
+     "stats"
+    ],
+    "m": 70,
+    "v": "\"Great reel. What are her talks called?\"",
+    "s": "Your speaker reel sits first in Featured, which is right. A planner also wants 1 or 2 named talks, past stages and a booking link, and none of those are on the profile."
+   },
+   "developer": {
+    "n": "Developer looking for capital",
+    "lit": [
+     "h4",
+     "ac"
+    ],
+    "m": 55,
+    "v": "\"She works on $50M+ projects. Let me DM her.\"",
+    "s": "Your capital posts land with this visitor. They just pull your feed toward a buyer who isn't joining Capital Society or sponsoring your events."
+   }
+  }
+ },
+ "score": {
+  "total": 54,
+  "dials": [
+   [
+    "Clarity",
+    38,
+    "9 roles across 2 businesses, capital and real estate. A stranger can't say what you sell in one breath."
+   ],
+   [
+    "Proof",
+    45,
+    "25+ years and Sotheby's carry weight. Nothing shows what a member or sponsor got from Capital Society."
+   ],
+   [
+    "Next step",
+    50,
+    "Every post says apply, which is good. Sponsors only get DM me, and the site says Founding 50 while posts say 100."
+   ],
+   [
+    "Content fit",
+    52,
+    "Big engagement, mostly from coaches and consultants. The posts that show the society get the least reach."
+   ],
+   [
+    "Consistency",
+    85,
+    "17 posts in about 3 weeks, and you reply in the comments. That's rare and it shows."
+   ]
+  ]
+ },
+ "xray": {
+  "hl": {
+   "t": "Headline",
+   "k": [
+    "Seen first",
+    "Shows in every comment"
+   ],
+   "r": "Founder & CEO Capital Society | Founder & CEO, The Authority Architect | … | Executive Authority • Growth",
+   "c": "5 sections and 9 roles. Your headline shows next to every comment you leave, so each one introduces you as a list.",
+   "n": "Founder of Capital Society, where founders, CEOs, investors and family offices meet the people who move their business forward | Keynote speaker | 25+ years in real estate, capital and partnerships"
+  },
+  "ab": {
+   "t": "About",
+   "k": [
+    "Read by members",
+    "Read by sponsors"
+   ],
+   "r": "I have spent more than two decades building businesses, developing strategic relationships… (2 businesses, then both website links at the end)",
+   "c": "Your best line is in there: you don't need more networking, you need relationships that can change an outcome. It sits in paragraph 4, and most people only see the first 3 lines.",
+   "n": "I get 20 to 30 requests a day from people who want an introduction to someone I know.\n\nCapital Society is how I make those introductions on purpose. It's a private, curated group of founders, CEOs, investors and family office professionals who open doors for each other.\n\nNext gathering: Fort Lauderdale, February 3 to 4, 2027."
+  },
+  "ft": {
+   "t": "Featured",
+   "k": [
+    "Your shop window"
+   ],
+   "r": "1. Keynote speaker reel post (120 reactions)  2. What is Capital Society video (149 reactions)",
+   "c": "Both are good. Neither gives a visitor a next step: no apply link, no sponsor page, no booking link.",
+   "n": "1. Apply to Capital Society\n2. Fort Lauderdale sponsor packages\n3. Charlotte recap with member quotes\n4. Book Dana to speak"
+  },
+  "sv": {
+   "t": "Services",
+   "k": [
+    "Shows in search"
+   ],
+   "r": "8 services, from Executive Coaching to Growth Marketing",
+   "c": "Growth Marketing and Career Development Coaching don't match what you post about. It reads as available for anything.",
+   "n": "Keep 3: Public Speaking, Business Consulting, Public Relations."
+  },
+  "ac": {
+   "t": "Activity",
+   "k": [
+    "Checked by sponsors"
+   ],
+   "r": "Opinion and mindset posts most days, capital posts for $50M+ projects, a few event posts",
+   "c": "Your opinion posts average 175 reactions. Your 2 event proof posts got 36 and 19. The posts that show what Capital Society does get the least reach.",
+   "n": "One proof post a week: who met who at Capital Society and what came of it."
+  },
+  "bn": {
+   "t": "Banner and photo",
+   "k": [
+    "Free billboard"
+   ],
+   "r": "Elevating Influence. Expanding Access. Both logos.",
+   "c": "It looks sharp. It doesn't mention Fort Lauderdale on February 3, the thing you're selling hardest right now.",
+   "n": "Capital Society · Fort Lauderdale · February 3 to 4, 2027 · Apply at JoinCapitalSociety.com"
+  }
+ },
+ "ba": {
+  "beforeHead": "Founder & CEO Capital Society | Founder & CEO, The Authority Architect | Strategic Advisor | Relationship Capital | Keynote Speaker • Family Office Partnerships & Funding• Executive Authority • Growth",
+  "beforeBody": "I have spent more than two decades building businesses, developing strategic relationships, creating opportunities and connecting people across industries…",
+  "afterHead": "Founder of Capital Society, where founders, CEOs, investors and family offices meet the people who move their business forward | Keynote speaker | 25+ years in real estate, capital and partnerships",
+  "afterBody": "I get 20 to 30 requests a day from people who want an introduction to someone I know…"
+ },
+ "posts": {
+  "types": {
+   "pe": [
+    "pe",
+    "Opinion and mindset"
+   ],
+   "pa": [
+    "pa",
+    "Promo, events and proof"
+   ],
+   "jo": [
+    "jo",
+    "Reshares"
+   ]
+  },
+  "median": [
+   124,
+   67
+  ],
+  "benchTitle": "Your opinion posts average 175 reactions. Your 2 event proof posts average 28.",
+  "list": [
+   [
+    "pa",
+    "Fort Lauderdale VIP sponsorship and speaking",
+    114,
+    79,
+    "Strong offer. It asks for a DM before showing what a sponsor gets."
+   ],
+   [
+    "pa",
+    "\"It's official! My new keynote speaker reel is LIVE!\"",
+    120,
+    86,
+    "Right move for speaking. Name your 2 signature talks."
+   ],
+   [
+    "pa",
+    "\"Need funding and not having any luck?\" $50M+ projects",
+    91,
+    77,
+    "Clear and confident, but it speaks to developers, not members."
+   ],
+   [
+    "pe",
+    "\"Every single day, someone I don't know reaches out\"",
+    369,
+    178,
+    "Your best post. A real tension from your inbox, and people argued about it."
+   ],
+   [
+    "pe",
+    "\"What if I fly?\"",
+    104,
+    53,
+    "Relatable. Anyone could post it, so it doesn't sell the society."
+   ],
+   [
+    "pe",
+    "\"Say yes. Take action. Get in the room.\"",
+    89,
+    67,
+    "Good energy. The Founding 100 line is buried at the bottom."
+   ],
+   [
+    "pa",
+    "Speaking at Capital Connections in Austin",
+    104,
+    32,
+    "Worth posting. The link in the body holds it back."
+   ],
+   [
+    "pa",
+    "\"The Capital Society Charlotte Experience was a vibe!\"",
+    36,
+    2,
+    "Your best proof, posted as one line. We rewrote it below."
+   ],
+   [
+    "pe",
+    "\"Your credibility is only as strong as your follow through\"",
+    128,
+    114,
+    "Almost as many comments as reactions. People relate to this."
+   ],
+   [
+    "jo",
+    "Reshare: a speaker's recap of the Charlotte event",
+    52,
+    11,
+    "Real proof from someone else. Quote it in your own post."
+   ],
+   [
+    "pe",
+    "Reviewing applications for our Founding 100",
+    239,
+    116,
+    "Your second best. The personal invite works."
+   ],
+   [
+    "pa",
+    "Marques Ogden at the Charlotte Experience (video)",
+    19,
+    0,
+    "A great clip with no story around it. Lead with what members took away."
+   ]
+  ]
+ },
+ "hook": {
+  "intro": "Same post, same offer. One is how you opened your Fort Lauderdale post. The other is how we'd open it. Everything above the dashed line is all people see before \"see more\".",
+  "a": "Want to get your business in front of the RIGHT people? We’re opening up a limited number of VIP Sponsorship & Speaking Opportunities for our upcoming Capital Society Fort Lauderdale Experience! 🌴🥂",
+  "b": "Most event sponsors pay for a logo on a banner nobody remembers a week later. In Fort Lauderdale on February 3, our sponsors get a seat at the table with founders, CEOs and investors. Here's how it works:",
+  "why": "B is ours. A opens with a question and asks for a DM before giving a reason. B names a problem every sponsor has had, says what's different and stops on a promise, so the click comes."
+ },
+ "rewrite": {
+  "title": "Your proof posts can earn <em>like your best ones.</em>",
+  "intro": "Your Charlotte recap got 36 reactions and 2 comments. Here's the same event, written the way your top posts sound.",
+  "oldLabel": "Yours · 36 reactions · 2 comments",
+  "old": "The Capital Society Charlotte Experience was a vibe!  We are the ONLY high level curated membership that makes introductions to the people you need to meet to move your business forward!\n\nApply for Membership:\n\nwww.JoinCapitalSociety.com\n\n#network #growth #events #speakers",
+  "new": "At our first Capital Society event in Charlotte, I opened with one word: HOPE.\n\nHelp One Person Every day.\n\nThen I watched a room of founders, investors and operators actually do it.\n\n[One real introduction from that night, who met who and what came of it.]\n\nThat's the whole idea. We don't put powerful people in a room and hope something happens. We plan who meets who.\n\nFort Lauderdale is next, February 3 to 4.\n\nWhat's the one introduction that changed your business?\n\nApplication link in the first comment.",
+  "why": "It opens on a real moment from the night, gives one introduction as proof and ends on a question people can answer. Swap the bracket for a real story from Charlotte."
+ },
+ "links": {
+  "label": "Who's in your comments",
+  "title": "15 commenters checked. <em>0 investors.</em>",
+  "intro": "Your comment sections are busy, and the conversations look genuine. We checked who is actually in them on your 2 biggest posts.",
+  "list": [
+   [
+    "Coaches, consultants and speakers",
+    "9 of 15"
+   ],
+   [
+    "Founders running a company",
+    "2 of 15"
+   ],
+   [
+    "Possible sponsor or partner",
+    "1 of 15"
+   ],
+   [
+    "Investors or family office people",
+    "0 of 15"
+   ]
+  ],
+  "fix": "Fix: the people you write for are the people who comment. Write for members and sponsors: who met who, what a sponsor got, what a founder closed."
+ },
+ "fixes": [
+  [
+   10,
+   "One headline, one business",
+   "30 minutes",
+   "Biggest jump in Clarity",
+   [
+    "Lead with Capital Society, the business you're growing.",
+    "Use ours from the X ray, or write your own in under 220 characters.",
+    "Move capital and real estate lower, into Experience.",
+    "Rewrite the first 3 lines of About the same day."
+   ]
+  ],
+  [
+   9,
+   "Put the proof up front",
+   "This week",
+   "Fixes Proof and Content fit",
+   [
+    "Post one Charlotte story a week: who met who and what came of it.",
+    "Ask 3 members for a 2 line quote with their full name.",
+    "Add those quotes to JoinCapitalSociety.com.",
+    "Turn the Marques Ogden talk into 5 short clips."
+   ]
+  ],
+  [
+   7,
+   "Give every visitor a next step",
+   "1 hour",
+   "Fixes Next step",
+   [
+    "Featured slot 1: apply to Capital Society.",
+    "Slot 2: a Fort Lauderdale sponsor page with packages.",
+    "Slot 3: book Dana to speak.",
+    "Pick one number everywhere: Founding 50 or Founding 100."
+   ]
+  ]
+ ],
+ "engine": {
+  "label": "Fort Lauderdale",
+  "navLabel": "Fort Lauderdale",
+  "title": "One event should become <em>a month of content.</em>",
+  "intro": "Charlotte gave you speakers, a yacht club and a room full of members, and it became a handful of posts. Every talk filmed in Fort Lauderdale, and every member conversation after it, can become a week of content. Tap the event.",
+  "core": "Capital Society",
+  "coreSub": "Talks and member conversations",
+  "unit": "Recordings",
+  "assets": [
+   [
+    "Speaker talks",
+    "YouTube"
+   ],
+   [
+    "Clip 1",
+    "LinkedIn video"
+   ],
+   [
+    "Clip 2",
+    "Instagram Reels"
+   ],
+   [
+    "Clip 3",
+    "LinkedIn video"
+   ],
+   [
+    "Member spotlight",
+    "Post"
+   ],
+   [
+    "Introduction story",
+    "Post"
+   ],
+   [
+    "Sponsor package",
+    "Clips for sponsors"
+   ],
+   [
+    "Recap",
+    "Email to members"
+   ],
+   [
+    "Carousel",
+    "Who met who"
+   ]
+  ],
+  "perUnit": [
+   7,
+   4,
+   1
+  ],
+  "thirdLabel": "member spotlights",
+  "basis": "Per recording, a filmed talk or a member conversation: 4 clips, 2 posts and 1 member spotlight.",
+  "countdown": {
+   "label": "Countdown to Fort Lauderdale, February 3",
+   "date": "2027-02-03T09:00:00-05:00",
+   "weeks": [
+    [
+     "Dec 15",
+     "Week 1: Foundations",
+     [
+      [
+       "you",
+       "Approve the new headline, About, banner and Featured"
+      ],
+      [
+       "us",
+       "Profile rewrite and sponsor page go live"
+      ]
+     ]
+    ],
+    [
+     "Dec 22",
+     "Weeks 2 to 4: Fill the room",
+     [
+      [
+       "you",
+       "Take the sponsor and member calls we book"
+      ],
+      [
+       "us",
+       "Daily outreach to South Florida sponsors, founders and investors"
+      ]
+     ]
+    ],
+    [
+     "Jan 20",
+     "Final 2 weeks",
+     [
+      [
+       "you",
+       "Record 3 short invites to camera"
+      ],
+      [
+       "us",
+       "Proof posts from Charlotte and speaker announcements"
+      ]
+     ]
+    ],
+    [
+     "Feb 3",
+     "Event day",
+     [
+      [
+       "you",
+       "Host the room"
+      ],
+      [
+       "us",
+       "Film talks and member moments"
+      ]
+     ]
+    ],
+    [
+     "Feb 10",
+     "The month after",
+     [
+      [
+       "you",
+       "Approve the clips"
+      ],
+      [
+       "us",
+       "Clips, posts and sponsor packages go out"
+      ]
+     ]
+    ]
+   ]
+  },
+  "ideas": {
+   "label": "3 posts already sitting in your feed",
+   "list": [
+    [
+     "Post series",
+     "The 20 to 30 introduction requests you get a day",
+     "One request a week, and how you'd answer it. Your best post was this idea."
+    ],
+    [
+     "Clip and post",
+     "HOPE: Help One Person Every day",
+     "Your Charlotte opening line, which a speaker posted about. Make it yours."
+    ],
+    [
+     "Clip series",
+     "Marques Ogden on betting on yourself",
+     "Cut his talk into 5 clips, tag him, and post across a month."
+    ]
+   ]
+  }
+ },
+ "brand": {
+  "label": "The sponsor's eye view",
+  "title": "What a sponsor checks <em>before they pay you.</em>",
+  "intro": "Sponsors want more than a logo now. They look for proof the room is worth it.",
+  "kitTitle": "Your sponsor pitch, as a sponsor sees it today",
+  "kit": [
+   [
+    "Followers",
+    "23,079",
+    true
+   ],
+   [
+    "Average reactions on your opinion posts",
+    "175",
+    true
+   ],
+   [
+    "Reactions on your Charlotte recap",
+    "36",
+    false
+   ],
+   [
+    "Named member results on your site",
+    "0",
+    false
+   ]
+  ],
+  "note": "From your profile and JoinCapitalSociety.com on December 12.",
+  "calcTitle": "Your sponsor maths",
+  "calcIntro": "We don't know your sponsor pricing, so plug in your own. This assumes 4 events a year.",
+  "money": true,
+  "l1": "Your price per sponsor",
+  "r1": [
+   1000,
+   25000,
+   500,
+   5000,
+   4
+  ],
+  "l2": "Sponsors per event",
+  "r2": 4,
+  "totLabel": "A year of sponsors, at 4 events",
+  "upLine": "Going from <span data-lo></span> to <span data-hi></span> a sponsor is worth <b data-diff style=\"color:var(--sun);font-weight:600\"></b> more a year, with the same number of sponsors."
+ },
+ "offer": {
+  "title": "You've got the fixes. Here are <em>2 ways we can help.</em>",
+  "lede": "Pick how much of Fort Lauderdale, and everything after it, you want off your plate.",
+  "value": {
+   "diy": [
+    [
+     "Dream outcome: a full room and paying sponsors",
+     55
+    ],
+    [
+     "Likelihood it happens by February 3",
+     35
+    ],
+    [
+     "Your time each week",
+     90
+    ],
+    [
+     "Effort and stress",
+     85
+    ]
+   ],
+   "fp": [
+    [
+     "Dream outcome: a full room and paying sponsors",
+     90
+    ],
+    [
+     "Likelihood it happens by February 3",
+     85
+    ],
+    [
+     "Your time each week",
+     15
+    ],
+    [
+     "Effort and stress",
+     20
+    ]
+   ]
+  },
+  "plans": [
+   {
+    "rec": true,
+    "kind": "Done with you · 7 weeks · one fixed fee",
+    "name": "The Fort Lauderdale Sponsor and Seat Sprint",
+    "pitch": "We build the sponsor and member pipeline with you before February 3. You keep the system for every event after.",
+    "items": [
+     "Profile rewrite, banner and Featured, live in week 1",
+     "A sponsor packages page, built from your Charlotte proof",
+     "A list of 300 South Florida sponsors, founders and investors",
+     "Outreach and follow up messages written in your voice",
+     "A weekly 30 minute working session with us"
+    ],
+    "guarantees": [
+     [
+      "Live in 10 days",
+      "Profile, sponsor page and first outreach live in 10 days, or we keep working for free until they are."
+     ],
+     [
+      "Nothing wasted",
+      "Move to the Content Engine within 30 days of the event and the full Sprint fee comes off your first months."
+     ]
+    ],
+    "pick": "A done with you sprint before Fort Lauderdale",
+    "cta": "I want the Sprint"
+   },
+   {
+    "rec": false,
+    "kind": "Done for you · monthly",
+    "name": "The Capital Society Content Engine",
+    "pitch": "You host the room. We turn every event and conversation into content that fills the next one.",
+    "items": [
+     "Event talks edited into 20+ clips per event",
+     "4 posts a week in your voice, built on member proof",
+     "A clip package for every sponsor after each event",
+     "Daily comments on founders, investors and family offices",
+     "A Friday report on applications and sponsor conversations"
+    ],
+    "guarantees": [
+     [
+      "Your sponsors pay for us",
+      "A smaller monthly fee plus a share of the new sponsor deals we bring in."
+     ]
+    ],
+    "pick": "Done for you: you host, we run the content and outreach",
+    "cta": "I want it done for me"
+   }
+  ],
+  "priceNote": "Exact pricing on the call, once we've seen your numbers. Both start with one hour of your week.",
+  "receipt": {
+   "title": "The Content Engine, line by line",
+   "lines": [
+    [
+     "Event talks edited into clips",
+     "20+ per event"
+    ],
+    [
+     "Posts written in your voice, approved by you",
+     "4 a week"
+    ],
+    [
+     "Clip package for each sponsor",
+     "after every event"
+    ],
+    [
+     "Applications and sponsor conversations report",
+     "every Friday"
+    ]
+   ],
+   "bonuses": [
+    [
+     "Profile rewrite, live in week 1",
+     "<h3>Profile rewrite, live in week 1</h3><p>Everything from the X ray, written and put live after you approve it.</p>"
+    ],
+    [
+     "Sponsor packages page",
+     "<h3>Sponsor packages page</h3><p>One page with who's in the room, what each package includes and what Charlotte sponsors got.</p>"
+    ]
+   ],
+   "totals": [
+    [
+     "Your time",
+     "1 hour a week"
+    ],
+    [
+     "Approvals",
+     "nothing goes live without you"
+    ],
+    [
+     "Investment",
+     "monthly fee + a share of new sponsor deals"
+    ]
+   ]
+  }
+ },
+ "book": {
+  "cal": "creator-strategy-call",
+  "lede": "7 quick questions, then pick a time. We'll go through every fix with you and which option fits. If neither does, you keep everything on this page.",
+  "questions": [
+   [
+    "interest",
+    "Which sounds closest to what you want?",
+    "No wrong answer. It just helps us prep the right plan.",
+    [
+     "A done with you sprint before Fort Lauderdale",
+     "Done for you: you host, we run the content and outreach",
+     "Not sure yet, show me both"
+    ],
+    "Interested in"
+   ],
+   [
+    "sponsors",
+    "How many sponsors have you signed for Fort Lauderdale so far?",
+    "",
+    [
+     "None yet",
+     "1 to 3",
+     "4 to 8",
+     "More than 8"
+    ],
+    "Fort Lauderdale sponsors"
+   ],
+   [
+    "members",
+    "How many Capital Society members do you have today?",
+    "",
+    [
+     "Under 25",
+     "25 to 50",
+     "50 to 100",
+     "100+"
+    ],
+    "Members today"
+   ],
+   [
+    "hours",
+    "How many hours a week go into content right now?",
+    "",
+    [
+     "Under 2",
+     "2 to 5",
+     "5 to 10",
+     "10+"
+    ],
+    "Hours a week on content"
+   ],
+   [
+    "win",
+    "If the next 90 days went perfectly, what would you be seeing?",
+    "A full room, signed sponsors, new members, time back. Anything.",
+    null,
+    "90 day win"
+   ],
+   [
+    "budget",
+    "What budget have you set aside for growing Capital Society?",
+    "So we only show you what fits.",
+    [
+     "Under $1,000",
+     "$1,000 to $2,500 one time",
+     "$2,500 to $5,000 one time",
+     "$1,000 to $2,500 a month",
+     "$2,500+ a month"
+    ],
+    "Budget"
+   ],
+   [
+    "start",
+    "If it makes sense, when would you want to start?",
+    "",
+    [
+     "Right away",
+     "Within 30 days",
+     "In 1 to 3 months",
+     "Just exploring for now"
+    ],
+    "Start"
+   ]
+  ]
+ },
+ "sources": [
+  [
+   "Altss, verified Florida family offices and the Rockefeller Fort Lauderdale affiliate",
+   "https://altss.com/blog/global-single-family-office-migration-and-regional-lp-activity-trends-2025"
+  ],
+  [
+   "Bizzabo, How to craft enticing event sponsorship packages (June 2026)",
+   "https://www.bizzabo.com/blog/how-to-build-event-sponsorship-packages"
+  ],
+  [
+   "PCMA, Convene survey: what drives event sponsorships",
+   "https://www.pcma.org/convene-survey-event-sponsorships/"
+  ]
+ ],
+ "gtm": {
+  "label": "Beyond LinkedIn",
+  "navLabel": "Where to grow",
+  "title": "Where Capital Society should <em>grow next.</em>",
+  "intro": "Where we'd point your time and your content over the next 6 months. Tap a market for the move.",
+  "markets": [
+   [
+    "now",
+    "South Florida family offices and founders",
+    88,
+    "Altss has verified 245 Florida based family offices, and Rockefeller's Global Family Office added a Fort Lauderdale affiliate in 2025.",
+    "Build the Fort Lauderdale guest list from family office principals and founders in Broward and Palm Beach, then host 10 of them at a private Capital Table before the event.",
+    "Daily comments and warm DMs to that list from your account, so they know your name before the invite lands."
+   ],
+   [
+    "now",
+    "Sponsors who sell to wealthy founders",
+    80,
+    "Your Charlotte sponsors were a mortgage lender, a private aviation company and media partners. Bizzabo's 2026 research says sponsors want qualified conversations and co created content, not logo exposure alone.",
+    "Sell packages to private banks, wealth managers, estate lawyers, aviation and luxury real estate, each with curated introductions and a clip package.",
+    "A sponsor page in Featured, and sponsor clips posted after every event."
+   ],
+   [
+    "next",
+    "The Austin capital raising room",
+    66,
+    "You're speaking at Brad Blazar's Capital Connections Mastermind in Austin on February 19 to 20, 2027.",
+    "Film your talk, follow up with the best fits from the room and invite them to apply.",
+    "Post the talk as clips the week after, tagging the hosts."
+   ],
+   [
+    "later",
+    "Monthly Capital Tables in Charlotte",
+    60,
+    "JoinCapitalSociety.com mentions monthly Capital Tables, with no dates or places listed.",
+    "Publish dates for monthly tables so members have a reason to stay between the big events.",
+    "One post per table: who met who."
+   ],
+   [
+    "watch",
+    "$50M+ developer deals on the same feed",
+    35,
+    "Your capital posts ask developers for $50M+ projects, a different buyer from Capital Society members and sponsors.",
+    "Keep deal sourcing to a separate slot, like one post a month, so your feed speaks to members.",
+    "Write for the member and the sponsor first."
+   ]
+  ],
+  "movesTitle": "3 more ways to grow, <em>beyond LinkedIn.</em>",
+  "moves": [
+   [
+    "Publish membership tiers",
+    "JoinCapitalSociety.com lists no dues or tiers. Clear founding dues turn the society into steady income between events.",
+    "Low",
+    "Recurring revenue"
+   ],
+   [
+    "Sell sponsors all year",
+    "PCMA's Convene survey found only about a third of sponsorships include year round activities. Monthly tables plus content give you something to sell every month.",
+    "Medium",
+    "Bigger sponsor deals"
+   ],
+   [
+    "Bring back Stand Out Loud",
+    "Your podcast is linked on DanaFlanagan.com with no episodes showing. Interview a prospective member or sponsor each week, and every booking is a warm conversation.",
+    "Medium",
+    "Members and sponsors"
+   ]
+  ],
+  "note": "Our read from public data on December 12, 2026, not from your own numbers. Fit scores are our estimate."
+ }
+}
