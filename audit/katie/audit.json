@@ -1,0 +1,769 @@
+{
+ "first": "Katie",
+ "full": "Katie Niebling",
+ "initials": "KN",
+ "pron": "she",
+ "obj": "her",
+ "date": "December 12, 2026",
+ "dateShort": "DEC 12 2026",
+ "bannerWord": "RUINART",
+ "footBrands": "Sommurai, Geisha Girl Hospitality, Ruinart, Ventuno, the Culinary Institute of America, Substack",
+ "particles": [
+  "2",
+  "1,027",
+  "20",
+  "0",
+  "13",
+  "SOMM"
+ ],
+ "profile": {
+  "headline": "Co-Founder | Sommurai",
+  "sub": "Sommurai + 1 more · Napa, California",
+  "followers": 1027,
+  "connections": "500+ connections",
+  "buttons": [
+   "Follow",
+   "Message",
+   "Visit my website"
+  ],
+  "about": "Co-Founder | Sommurai. Wine Intelligence Platform | Where the Cellar Meets the Cloud. I'm a Certified Sommelier with twenty years across some of North America's most demanding wine programs…",
+  "featured": [
+   [
+    "Nothing pinned",
+    "Your shop window is empty"
+   ]
+  ],
+  "services": [],
+  "activity": "Every tool in a great kitchen was \"disruptive\" at some point… · Benbow Historic Inn during the holidays · Starting somewhere is everything…"
+ },
+ "hero": {
+  "lede": "You asked for an honest audit. We went through your profile, your last 13 posts and reshares, and sommur.ai. Then we turned it into something you can click through instead of read.",
+  "stats": [
+   [
+    1027,
+    "followers"
+   ],
+   [
+    20,
+    "years on the floor"
+   ],
+   [
+    2,
+    "median reactions a post"
+   ]
+  ]
+ },
+ "flags": [
+  {
+   "sec": "hl",
+   "step": "Reading your headline",
+   "html": "Your headline is <b>2 words</b>. It shows next to every comment you leave."
+  },
+  {
+   "sec": "ab",
+   "step": "Reading About",
+   "html": "About opens by <b>repeating your headline</b>. Your 20 years come third."
+  },
+  {
+   "sec": "ft",
+   "step": "Checking Featured",
+   "html": "<b>Featured is empty.</b> A beverage director has nothing to click."
+  },
+  {
+   "sec": "ac",
+   "step": "Scanning activity",
+   "html": "<b>27 reactions</b> across your last 13 posts."
+  }
+ ],
+ "marquee": [
+  "1,027 people follow you",
+  "2 of them react",
+  "let's fix that"
+ ],
+ "ten": {
+  "intro": "A beverage director at a luxury hotel, a GM, an investor. Press start and watch where their eyes actually go on your profile.",
+  "steps": [
+   [
+    0,
+    "hl",
+    0.3,
+    0.42,
+    "Lands on your headline. Co-Founder of something called Sommurai.",
+    false
+   ],
+   [
+    1.6,
+    "hl",
+    0.75,
+    0.45,
+    "Can't tell if it's an app, a wine bar or a consultancy.",
+    false
+   ],
+   [
+    3.2,
+    "ab",
+    0.5,
+    0.3,
+    "Opens About. The first lines repeat the headline.",
+    false
+   ],
+   [
+    4.8,
+    "ab",
+    0.5,
+    0.65,
+    "Finds 20 years from Nantucket to Napa. Now interested.",
+    true
+   ],
+   [
+    6.4,
+    "ft",
+    0.5,
+    0.5,
+    "Looks for a demo in Featured. Nothing there.",
+    false
+   ],
+   [
+    8,
+    "ac",
+    0.4,
+    0.5,
+    "Scrolls your posts. 2 or 3 reactions each. Leaves.",
+    false
+   ]
+  ],
+  "lights": [
+   "r",
+   "a",
+   "r"
+  ]
+ },
+ "visitors": {
+  "intro": "Pick one. The parts of your profile they care about stay lit and everything else fades, so you can see exactly what each one gets from you.",
+  "list": {
+   "bev": {
+    "n": "Hotel beverage director",
+    "lit": [
+     "h1",
+     "ab",
+     "ac"
+    ],
+    "m": 42,
+    "v": "\"Interesting. But is this for me or for diners?\"",
+    "s": "Your About speaks straight to them, but your posts swing between operators and diners, with a gift code for the free app one week and early access for hotels the next. Nothing on the page shows Sommurai on a real list."
+   },
+   "gm": {
+    "n": "Hotel GM or F&B lead",
+    "lit": [
+     "h0",
+     "sub",
+     "ab"
+    ],
+    "m": 34,
+    "v": "\"Co-Founder of what, exactly?\"",
+    "s": "A GM decides in seconds. Your headline gives them a title and a brand name they've never heard, and the line that sells it to them (no extra headcount) sits in the middle of your About."
+   },
+   "winery": {
+    "n": "Winery DTC manager",
+    "lit": [
+     "ab",
+     "ac"
+    ],
+    "m": 30,
+    "v": "\"I see wine stories. Where's the part for my tasting room?\"",
+    "s": "Wineries are in your About as a first user group, but none of your last 13 posts talks to someone running a tasting room or a wine club."
+   },
+   "investor": {
+    "n": "Investor",
+    "lit": [
+     "h0",
+     "h1",
+     "stats",
+     "ab"
+    ],
+    "m": 28,
+    "v": "\"Strong founder story. Who's paying?\"",
+    "s": "20 years and a Head Sommelier run of almost 9 years at Ventuno are real founder market fit. There's no named customer, pilot or number anywhere yet, so they can't see traction."
+   },
+   "somm": {
+    "n": "Sommelier peer",
+    "lit": [
+     "sub",
+     "ab",
+     "ac"
+    ],
+    "m": 60,
+    "v": "\"She gets it. She's worked the floor.\"",
+    "s": "This is who your page serves best. Your floor stories get your most comments. They just aren't the people who sign for Sommurai."
+   }
+  }
+ },
+ "score": {
+  "total": 38,
+  "dials": [
+   [
+    "Clarity",
+    36,
+    "2 words in your headline. A stranger can't say who Sommurai is for."
+   ],
+   [
+    "Proof",
+    35,
+    "20 years on the floor is strong. No customer, pilot or result is shown yet."
+   ],
+   [
+    "Next step",
+    38,
+    "About ends with a good invite, but Featured is empty and there's nothing to book."
+   ],
+   [
+    "Content fit",
+    46,
+    "Your floor stories work. Half your posts talk to diners, half to operators."
+   ],
+   [
+    "Consistency",
+    35,
+    "13 posts in 8 months, with a 3 month gap from August to October."
+   ]
+  ]
+ },
+ "xray": {
+  "hl": {
+   "t": "Headline",
+   "k": [
+    "Seen first",
+    "Shows in every comment"
+   ],
+   "r": "Co-Founder | Sommurai",
+   "c": "21 characters. It tells a hotel GM your title and a brand name they don't know yet, and it's what appears next to every comment you leave.",
+   "n": "Cofounder and CEO, Sommurai | AI sommelier for luxury hotels, fine dining and winery DTC | Certified Sommelier, 20 years on the floor from Nantucket to Napa"
+  },
+  "ab": {
+   "t": "About",
+   "k": [
+    "Read by operators",
+    "Read by investors"
+   ],
+   "r": "Co-Founder | Sommurai / Wine Intelligence Platform | Where the Cellar Meets the Cloud / I'm a Certified Sommelier with twenty years…",
+   "c": "The middle of your About is the best copy on your page: who it's for, what it does, your first user phase and a clear invite. But the lines people see before see more are your title and a tagline.",
+   "n": "I spent 20 years on the floor as a sommelier, from Nantucket to Aspen to Napa, and every great one I worked with eventually left and took what they knew with them.\n\nSommurai is how a hotel, restaurant or winery keeps it. Your servers get sommelier level pairings from your own list, the training to talk about them, and a memory of what each guest liked last time, without another hire.\n\nWe're working with our first hotels, restaurants and wineries in Napa, Sonoma and the Bay Area right now. If you run a wine program, message me and I'll show you how it works on your list."
+  },
+  "ft": {
+   "t": "Featured",
+   "k": [
+    "Your shop window"
+   ],
+   "r": "Empty. Nothing pinned.",
+   "c": "Your About invites people to see Sommurai in practice and there's nothing to click. Your Palate Travels post explains the product better than anything else on your page, and it's buried in your feed.",
+   "n": "1. A 60 second screen recording of Sommurai pairing a real wine list\n2. Your Palate Travels With You post\n3. A link to book a walkthrough\n4. A short story post on your years as Head Sommelier at Ventuno"
+  },
+  "sv": {
+   "t": "Services",
+   "k": [
+    "Shows in search"
+   ],
+   "r": "None listed",
+   "c": "Small for a founder, but Services is one of the ways operators find people when they search LinkedIn.",
+   "n": "Add 3: Beverage Program Development, Hospitality Consulting, Staff Training."
+  },
+  "ac": {
+   "t": "Activity",
+   "k": [
+    "Checked by buyers"
+   ],
+   "r": "13 of your own posts in 8 months plus 5 reshares, and a 3 month gap from August to October.",
+   "c": "Your floor stories (the CIA tools post, terroir, the farm) get the most comments. Your link posts and company page shares get 0 or 1 reactions.",
+   "n": "One operator story a week, links always in the first comment, no hashtag blocks."
+  },
+  "bn": {
+   "t": "Banner and photo",
+   "k": [
+    "Free billboard"
+   ],
+   "r": "A wooden crate with another champagne house's name on it.",
+   "c": "The biggest space on your profile shows a different wine brand, not Sommurai. Your photo is warm and friendly, keep it.",
+   "n": "Sommurai · AI sommelier for luxury hotels, restaurants and wineries · A phone showing a pairing on a real wine list."
+  }
+ },
+ "ba": {
+  "beforeHead": "Co-Founder | Sommurai",
+  "beforeBody": "Co-Founder | Sommurai. Wine Intelligence Platform | Where the Cellar Meets the Cloud. I'm a Certified Sommelier with twenty years…",
+  "afterHead": "Cofounder and CEO, Sommurai | AI sommelier for luxury hotels, fine dining and winery DTC | Certified Sommelier, 20 years on the floor from Nantucket to Napa",
+  "afterBody": "I spent 20 years on the floor as a sommelier, from Nantucket to Aspen to Napa, and every great one I worked with eventually left and took what they knew with them.…"
+ },
+ "posts": {
+  "types": {
+   "pe": [
+    "pe",
+    "Stories from the floor"
+   ],
+   "pa": [
+    "pa",
+    "Sommurai pitches"
+   ],
+   "jo": [
+    "jo",
+    "Links, shares and updates"
+   ]
+  },
+  "median": [
+   2,
+   0
+  ],
+  "benchTitle": "Your own posts get a median of 2 reactions. A sommelier's post you reposted got 120. Your audience is there.",
+  "list": [
+   [
+    "pe",
+    "Every tool in a great kitchen was \"disruptive\": the CIA at Copia",
+    1,
+    4,
+    "Your most commented post. A real question to hospitality people."
+   ],
+   [
+    "pa",
+    "Benbow Inn and Cyber Monday, with a gift code for the app",
+    2,
+    0,
+    "Lovely moment, then a coupon for diners. Operators scroll past."
+   ],
+   [
+    "pe",
+    "Starting somewhere is everything: the farm in Winters",
+    3,
+    1,
+    "Personal and real. Posted as a Substack link, so LinkedIn held it back."
+   ],
+   [
+    "pe",
+    "\"The best sommelier I ever worked with never recommended a wine\"",
+    3,
+    0,
+    "Your best hook of the 13. The video and the close were aimed at peers."
+   ],
+   [
+    "pe",
+    "2011 Cottanera Etna Rosso: 3 lessons for building something new",
+    2,
+    1,
+    "Great wine knowledge. Reads like a list from a writing tool."
+   ],
+   [
+    "pa",
+    "The Palate Travels With You",
+    2,
+    1,
+    "The clearest explanation of Sommurai you've written. Pin it."
+   ],
+   [
+    "pe",
+    "Everyone talks about terroir like it's about geography",
+    4,
+    1,
+    "Your top reacted post. A strong opinion from the floor."
+   ],
+   [
+    "pa",
+    "Luxury travel brands losing market share, early access",
+    3,
+    1,
+    "The right ask with no story behind it. We rewrote it below."
+   ],
+   [
+    "jo",
+    "A founder's note on Substack, link only",
+    0,
+    0,
+    "No words around the link, so nobody stopped."
+   ],
+   [
+    "jo",
+    "Quote of Alain Derouin's Sommelier Effect post",
+    2,
+    0,
+    "His post did the work. Two lines from you."
+   ],
+   [
+    "jo",
+    "82% of hotels are going all in on AI, company page share",
+    1,
+    0,
+    "Big stat, no take from you on what it means."
+   ],
+   [
+    "jo",
+    "Bare lnkd.in link with a company page share",
+    1,
+    0,
+    "Looks automated to the feed and to readers."
+   ],
+   [
+    "jo",
+    "Starting a new position as CEO of Geisha Girl Hospitality",
+    3,
+    0,
+    "The default update. A missed chance to tell the founding story."
+   ]
+  ]
+ },
+ "hook": {
+  "intro": "Same post, same idea. One is how you opened The Palate Travels With You. The other is how we'd open it. Everything above the dashed line is all people see before \"see more\".",
+  "a": "The Palate Travels With You. I can usually tell within a minute of greeting a table whether a guest is on vacation or on assignment. Lately, the honest answer is both.",
+  "b": "A guest can stay at the same hotel 10 times and the hotel knows their pillow, their coffee and their room temperature. Then they sit down for dinner and get asked red or white. Here's why it keeps happening:",
+  "why": "B is ours. A opens on a title and a nice moment, but a hotel GM doesn't see their problem in it yet. B puts the gap they already know about in front of them and stops on a promise, so the click comes."
+ },
+ "rewrite": {
+  "title": "Your Sommurai posts can earn <em>like your best ones.</em>",
+  "intro": "Your early access post got 3 reactions. Here's the same ask, written the way your floor stories sound.",
+  "oldLabel": "Yours · 3 reactions · 1 comment",
+  "old": "Why the luxury travel brands losing market share all have one thing in common: they're reacting to guests instead of anticipating them.\nThe shift that's redefining the category and the timing of Sommurai is right on track.\nReach out for more info and early access to the app!\n#luxuryhospitality #winetech #sommlife #sommelierAI #finedining",
+  "new": "In 20 years on the floor, my hardest nights were never the busiest ones. They were the nights the best sommelier on the team was off.\n\nThe list was the same and so were the guests. What was missing was the conversation at the table, and you could see it in what people ordered.\n\nThat's the night we're building Sommurai for. Your servers get pairings from your own list for every dish, the words to explain them, and a note on what each guest liked last time.\n\nWe're opening early access to a few more hotels, restaurants and wineries in Napa, Sonoma and the Bay Area.\n\nIf you run a wine program, I'm curious: what happens to your wine sales on your sommelier's night off?",
+  "why": "It opens on a night every beverage director has lived through, Sommurai comes in as the answer, and the close asks a question only operators can answer. The details are our draft for you to check."
+ },
+ "links": {
+  "label": "The quiet reach killer",
+  "title": "5 of your 13 posts send people off LinkedIn. <em>One is just a link.</em>",
+  "intro": "LinkedIn shows posts with outside links to fewer people, and a link with no words around it looks automated.",
+  "list": [
+   [
+    "A founder's note on Substack",
+    "link only · 0 reactions"
+   ],
+   [
+    "lnkd.in link and a company page share",
+    "link only · 1 reaction"
+   ],
+   [
+    "From the First Furrow, on Substack",
+    "link in post · 3 reactions"
+   ]
+  ],
+  "fix": "Fix: write the full story in the post. Put the Substack or sommur.ai link in the first comment."
+ },
+ "fixes": [
+  [
+   15,
+   "Say who Sommurai is for in your headline",
+   "20 minutes",
+   "Biggest jump in Clarity",
+   [
+    "Use ours from the X ray, or write your own in under 220 characters.",
+    "Name the buyer: hotels, fine dining, winery DTC.",
+    "Rewrite the first 3 lines of About so the 20 years leads.",
+    "Swap the banner for one with Sommurai on it."
+   ]
+  ],
+  [
+   14,
+   "Turn Featured into a walkthrough path",
+   "30 minutes",
+   "Fixes Next step and Proof",
+   [
+    "Slot 1: a 60 second recording of Sommurai on a real list.",
+    "Slot 2: The Palate Travels With You post.",
+    "Slot 3: a link to book a walkthrough.",
+    "Add your first pilot as soon as one says yes."
+   ]
+  ],
+  [
+   13,
+   "Post one operator story a week",
+   "Every week",
+   "Lifts Content fit and Consistency",
+   [
+    "Pick a night from your 20 years that an operator would recognise.",
+    "Bring Sommurai in near the end, as the answer.",
+    "Close with a question only operators can answer.",
+    "Links in the first comment, no hashtag blocks."
+   ]
+  ]
+ ],
+ "engine": {
+  "label": "Your weekly interview",
+  "navLabel": "Weekly interview",
+  "title": "One hour a week should become <em>a whole week.</em>",
+  "intro": "You already have 20 years of stories from the floor. Give us 45 minutes a week telling them and this is what comes out. Tap the interview.",
+  "core": "Your weekly interview",
+  "coreSub": "45 minutes with Katie",
+  "unit": "Interviews",
+  "assets": [
+   [
+    "Full interview",
+    "Recorded call"
+   ],
+   [
+    "Clip 1",
+    "LinkedIn video"
+   ],
+   [
+    "Clip 2",
+    "LinkedIn video"
+   ],
+   [
+    "Clip 3",
+    "LinkedIn video"
+   ],
+   [
+    "Post",
+    "A night from the floor"
+   ],
+   [
+    "Post",
+    "What operators get wrong"
+   ],
+   [
+    "Post",
+    "How Sommurai works"
+   ],
+   [
+    "Post",
+    "One clear ask"
+   ],
+   [
+    "Report",
+    "Who engaged and who's warm"
+   ]
+  ],
+  "perUnit": [
+   9,
+   3,
+   1
+  ],
+  "thirdLabel": "weekly reports on who engaged",
+  "basis": "1 interview, 3 clips, 4 posts and 1 report every week, plus a daily list of operators to comment on."
+ },
+ "offer": {
+  "title": "You've got the fixes. Here are <em>2 ways we can help.</em>",
+  "lede": "Pick how much of LinkedIn you want off your plate while you sign your first hotels, restaurants and wineries.",
+  "value": {
+   "diy": [
+    [
+     "Dream outcome: operators booking walkthroughs from LinkedIn",
+     45
+    ],
+    [
+     "Likelihood you keep it up every week",
+     30
+    ],
+    [
+     "Your time each week",
+     85
+    ],
+    [
+     "Effort and stress",
+     80
+    ]
+   ],
+   "fp": [
+    [
+     "Dream outcome: operators booking walkthroughs from LinkedIn",
+     88
+    ],
+    [
+     "Likelihood you keep it up every week",
+     90
+    ],
+    [
+     "Your time each week",
+     15
+    ],
+    [
+     "Effort and stress",
+     20
+    ]
+   ]
+  },
+  "plans": [
+   {
+    "rec": true,
+    "kind": "Done for you · monthly",
+    "name": "Founder Authority",
+    "pitch": "You talk to us for one hour a week. We turn it into a LinkedIn that brings beverage directors, GMs and wineries to you.",
+    "items": [
+     "Profile rewrite, banner and Featured, live in week 1",
+     "A weekly podcast style interview: 45 minutes, plus 15 of approvals",
+     "4 posts and 3 short clips a week, in your voice",
+     "Daily comment engine on 20 to 25 beverage directors, GMs and winery owners",
+     "A weekly report on the conversations it started"
+    ],
+    "guarantees": [
+     [
+      "Voice guarantee",
+      "If the first batch doesn't sound like you after one round of edits, you walk away and owe nothing for month one."
+     ],
+     [
+      "Nothing goes live without you",
+      "Every post is approved by you before it's published."
+     ]
+    ],
+    "pick": "Done for you: one hour a week, you run my LinkedIn",
+    "cta": "I want it done for me"
+   },
+   {
+    "rec": false,
+    "kind": "Done for you · monthly",
+    "name": "Team Voice",
+    "pitch": "Everything in Founder Authority, plus Andrew and the Sommurai page posting alongside you.",
+    "items": [
+     "Founder Authority for you",
+     "The Sommurai company page looked after",
+     "Andrew posting in his own voice, 2 posts a week",
+     "Your team commenting on your posts in the first hours"
+    ],
+    "guarantees": [
+     [
+      "Voice guarantee",
+      "Every person approves their own posts, in their own words."
+     ]
+    ],
+    "pick": "Team Voice: me, Andrew and the Sommurai page",
+    "cta": "I want the team version"
+   }
+  ],
+  "priceNote": "Exact pricing on the call, once we've seen your numbers. Both start with one hour of your week.",
+  "receipt": {
+   "title": "Founder Authority, line by line",
+   "lines": [
+    [
+     "Podcast style interview with you",
+     "1 a week"
+    ],
+    [
+     "Posts written in your voice, approved by you",
+     "4 a week"
+    ],
+    [
+     "Short video clips from the interview",
+     "3 a week"
+    ],
+    [
+     "Comments drafted on operators' posts",
+     "every day"
+    ],
+    [
+     "Report on the conversations it started",
+     "every Friday"
+    ]
+   ],
+   "bonuses": [
+    [
+     "Profile rewrite, live in week 1",
+     "<h3>Profile rewrite, live in week 1</h3><p>Headline, About, banner and Featured from the X ray, written in your voice and put live after you approve them.</p>"
+    ],
+    [
+     "Featured rebuilt as a walkthrough path",
+     "<h3>Featured rebuilt as a walkthrough path</h3><p>A short demo, your best post and a clear way to book, in the first 3 slots.</p>"
+    ]
+   ],
+   "totals": [
+    [
+     "Your time",
+     "1 hour a week"
+    ],
+    [
+     "Approvals",
+     "nothing goes live without you"
+    ],
+    [
+     "Investment",
+     "one monthly fee"
+    ]
+   ]
+  }
+ },
+ "book": {
+  "cal": "creator-strategy-call",
+  "lede": "7 quick questions, then pick a time. We'll go through every fix with you and which option fits. If neither does, you keep everything on this page.",
+  "questions": [
+   [
+    "interest",
+    "Which sounds closest to what you want?",
+    "No wrong answer. It just helps us prep the right plan.",
+    [
+     "Done for you: one hour a week, you run my LinkedIn",
+     "Team Voice: me, Andrew and the Sommurai page",
+     "Not sure yet, show me both"
+    ],
+    "Interested in"
+   ],
+   [
+    "pipeline",
+    "How many walkthroughs with hotels, restaurants or wineries do you book in a typical month?",
+    "",
+    [
+     "None yet",
+     "1 to 3",
+     "4 to 10",
+     "More than 10"
+    ],
+    "Walkthroughs a month"
+   ],
+   [
+    "source",
+    "Where do most of those conversations come from today?",
+    "",
+    [
+     "LinkedIn",
+     "My network from the floor",
+     "Outbound",
+     "Events and tastings",
+     "We haven't started selling yet"
+    ],
+    "Main source"
+   ],
+   [
+    "hours",
+    "How many hours a week go into LinkedIn right now?",
+    "",
+    [
+     "Under 2",
+     "2 to 5",
+     "5 to 10",
+     "10+"
+    ],
+    "Hours a week on LinkedIn"
+   ],
+   [
+    "win",
+    "If the next 90 days went perfectly, what would you be seeing?",
+    "First paying hotels, walkthroughs booked, investor intros, time back. Anything.",
+    null,
+    "90 day win"
+   ],
+   [
+    "budget",
+    "What budget have you set aside for growing on LinkedIn?",
+    "So we only show you what fits.",
+    [
+     "Under $1,000 a month",
+     "$1,000 to $2,500 a month",
+     "$2,500 to $5,000 a month",
+     "$5,000+ a month"
+    ],
+    "Budget"
+   ],
+   [
+    "start",
+    "If it makes sense, when would you want to start?",
+    "",
+    [
+     "Right away",
+     "Within 30 days",
+     "In 1 to 3 months",
+     "Just exploring for now"
+    ],
+    "Start"
+   ]
+  ]
+ },
+ "sources": [
+  [
+   "Katie Niebling's public LinkedIn profile and activity, December 12, 2026",
+   "https://www.linkedin.com/in/katieniebling/"
+  ],
+  [
+   "sommur.ai, read on December 12, 2026",
+   "https://sommur.ai"
+  ]
+ ]
+}
