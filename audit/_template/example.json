@@ -1,0 +1,102 @@
+{
+ "first": "Abby",
+ "full": "Abby Charbonneau",
+ "initials": "AC",
+ "pron": "she",
+ "obj": "her",
+ "date": "December 11, 2026",
+ "dateShort": "DEC 11 2026",
+ "bannerWord": "BUILT",
+ "footBrands": "Kforce, Viktor, Collective.work, TrackMedia",
+ "particles": ["10s", "48", "11", "26", "$", "BUILT"],
+ "profile": {
+  "headline": "Talent Acquisition Executive & Business Leader | LI Content Creator | Leadership • Talent Strategy • High Performance | Author, BUILT Every Day | Athletic Strategist • Former D1 Athlete • Performance & Wellness Coach",
+  "sub": "Kforce Inc · Tampa, Florida",
+  "followers": 24290,
+  "connections": "500+ connections",
+  "buttons": ["Follow", "Message", "View my newsletter"],
+  "about": "Corporate Leader. 20+ years in global recruitment. Relentless about performance, in business and in life. Leadership, to me, is about more than driving results, it's about building people…",
+  "featured": [["Post · Paid partnership", "I delegate all day at work. So why was I still doing everything at home…"], ["Newsletter", "BUILT Every Day · 3,326 subscribers"], ["Post", "Co moderating a leadership discussion with Kforce board members…"]],
+  "services": ["Business Consulting", "HR Consulting", "Management Consulting", "Lead Generation", "Customer Service", "Human Resources", "Strategic Planning", "Career Coaching", "Resume Writing", "Market Research"],
+  "activity": "Reshared a link to Global Recruiter's Hub · Reshared a link to Engineering, Tech and IT Jobs · Paid partnership with Collective.work…"
+ },
+ "hero": {
+  "lede": "You asked for an honest audit. We went through your profile, your last 11 posts, your Featured section and your newsletter. Then we turned it into something you can click through instead of read.",
+  "stats": [[24290, "followers"], [3326, "newsletter readers"], [9, "median reactions a post"]]
+ },
+ "flags": [
+  {"sec": "hl", "step": "Reading your headline", "html": "<b>7 hats</b> in one headline. A stranger can't tell which one you are."},
+  {"sec": "ft", "step": "Checking Featured", "html": "Your first <b>Featured</b> slot is an ad. It got 9 reactions."},
+  {"sec": "sv", "step": "Counting services", "html": "<b>10 services</b>, from resume writing to customer service."},
+  {"sec": "ac", "step": "Scanning activity", "html": "<b>7 bare links</b> dropped into groups this week."}
+ ],
+ "marquee": ["24,290 people follow you", "9 of them react", "let's fix that"],
+ "ten": {
+  "intro": "A brand manager, a future guest for your show, a VP of HR you're trying to hire. Press start and watch where their eyes actually go on your profile.",
+  "steps": [[0, "hl", 0.35, 0.42, "Lands on your headline. Sees 7 different roles.", false], [1.6, "hl", 0.8, 0.47, "Tries to work out which one is you. Gives up.", false], [3.2, "hl", 0.2, 0.62, "Sees 24,290 followers. Good sign.", true], [4.6, "ft", 0.18, 0.5, "Opens Featured. First thing is an ad.", false], [6.2, "ft", 0.5, 0.5, "Spots the newsletter. 3,326 readers. Interested.", true], [7.6, "ab", 0.5, 0.5, "Skims About. Long, and about 4 things at once.", false], [9, "ac", 0.4, 0.5, "Activity is reshared links. Leaves.", false]],
+  "lights": ["r", "a", "r"]
+ },
+ "visitors": {
+  "intro": "Pick one. The parts of your profile they care about stay lit and everything else fades, so you can see exactly what each one gets from you.",
+  "list": {
+   "brand": {"n": "Brand manager", "lit": ["h1", "stats", "ab", "f1"], "m": 38, "v": "\"Good audience. But your paid posts get 2 to 9 reactions.\"", "s": "A brand checks your follower count, then scrolls straight to your last sponsored post. Yours are pinned first in Featured and show the lowest engagement on your page. There's no media kit or rates link anywhere."},
+   "peer": {"n": "Recruiter or HR peer", "lit": ["h0", "h2", "sub", "f2", "ac"], "m": 62, "v": "\"20 years in TA at Kforce. I want her take on hiring.\"", "s": "This is the visitor your page serves best. Your Kforce role and leadership posts land. They just have to dig past fitness, coaching and brand deals to find it."},
+   "parent": {"n": "Working parent", "lit": ["h4", "ab", "f1"], "m": 30, "v": "\"Is this a recruiter or a fitness page?\"", "s": "Your best performing posts (the Alani letter, the 5 to 9 newsletter) were written for this person. But your headline never mentions being a mom, and the newsletter that speaks to them sits second in Featured."},
+   "guest": {"n": "Future show guest", "lit": ["h3", "stats", "f1"], "m": 22, "v": "\"What show? I can't find it.\"", "s": "You're inviting 27 guests to BUILT Every Day. When they check you out, there's no mention of the YouTube show, no launch date, no trailer. The banner is empty."},
+   "seeker": {"n": "Job seeker", "lit": ["h0", "sub", "ac"], "m": 48, "v": "\"She hires at Kforce. Is she hiring for me?\"", "s": "They find your job posts and the VP of HR update. But there's no line telling them how to reach your team, and 10 unrelated Services make it unclear what to message you about."}
+  }
+ },
+ "score": {
+  "total": 48,
+  "dials": [["Clarity", 34, "7 roles in your headline. A stranger can't say what you do in one breath."], ["Proof", 58, "20+ years and 24K followers are strong. Nothing shows a result from the creator side yet."], ["Next step", 31, "No single action. Follow, message, newsletter, Substack, Passionfroot, email, all at once."], ["Content fit", 47, "4 audiences in one feed, and the paid posts read like ads."], ["Consistency", 72, "You post most days and protect time for comments. That's rare and it shows."]]
+ },
+ "xray": {
+  "hl": {"t": "Headline", "k": ["Seen first", "Shows in every comment"], "r": "Talent Acquisition Executive & Business Leader | LI Content Creator | … | Performance & Wellness Coach", "c": "216 characters and 7 roles. Your headline shows next to every comment you leave, and you said comments drove your best month. Each one is introducing you as a list.", "n": "Sr. Director of Talent Acquisition at Kforce | 20+ years hiring people who perform | Host of BUILT Every Day: building a career, a body and a family you're proud of"},
+  "ab": {"t": "About", "k": ["Read by brands", "Read by guests"], "r": "Corporate Leader. 20+ years in global recruitment. Relentless about performance… (around 2,200 characters covering leadership, motherhood, fitness, biohacking and brand partnerships)", "c": "The first 3 lines are the only ones most people see, and yours are a job title. The good stuff is buried in paragraph 5.", "n": "I've hired people for 20+ years, and the ones who win at work almost always run the same habits at home.\n\nI lead talent acquisition at Kforce, I'm a mom to a toddler at 46, a former D1 athlete, and yes, I genuinely enjoy 3 a.m. workouts.\n\nThat's what BUILT Every Day is about."},
+  "ft": {"t": "Featured", "k": ["Your shop window"], "r": "1. Viktor paid partnership (9 reactions)  2. Newsletter  3. Kforce event post (77 reactions)  4. Newsletter link  5. Newsletter launch post (87 reactions)", "c": "Your shop window opens with an ad that underperformed. Your newsletter launch post, with 87 reactions and 18 comments, sits fifth.", "n": "1. BUILT Every Day on YouTube: trailer and launch date\n2. The newsletter (3,326 readers)\n3. Your best personal post\n4. Media kit for brands"},
+  "sv": {"t": "Services", "k": ["Shows in search"], "r": "10 services from Business Consulting to Market Research", "c": "Most are unrelated to what you post about. It reads as available for anything, focused on nothing.", "n": "Keep 3: Career Development Coaching, HR Consulting, Public Speaking."},
+  "ac": {"t": "Activity", "k": ["Checked by brands"], "r": "Reshared links to recruiting groups…", "c": "A brand or guest who clicks Show all sees bare link drops before your real posts.", "n": "Stop the group drops. Your activity should read like your feed."},
+  "bn": {"t": "Banner and photo", "k": ["Free billboard"], "r": "No show name, no launch date, no message.", "c": "The biggest space on your profile is empty while you're weeks from launching a show.", "n": "BUILT Every Day · New episodes on YouTube · Your face, the show logo, one line on what it's about."}
+ },
+ "ba": {"beforeHead": "Talent Acquisition Executive & Business Leader | LI Content Creator | Leadership • Talent Strategy • High Performance | Author, BUILT Every Day | Athletic Strategist • Former D1 Athlete • Performance & Wellness Coach", "beforeBody": "Corporate Leader. 20+ years in global recruitment. Relentless about performance, in business and in life…", "afterHead": "Sr. Director of Talent Acquisition at Kforce | 20+ years hiring people who perform | Host of BUILT Every Day: building a career, a body and a family you're proud of", "afterBody": "I've hired people for 20+ years, and the ones who win at work almost always run the same habits at home…"},
+ "posts": {
+  "types": {"pe": ["pe", "You, being you"], "pa": ["pa", "Paid partnerships"], "jo": ["jo", "Job posts and reshares"]},
+  "median": [9, 3],
+  "benchTitle": "A typical LinkedIn post gets more interaction than yours, with a fraction of your audience.",
+  "list": [["pa", "\"I just promoted my AI employee to Chief of Staff.\" Viktor partnership", 2, 2, "Great story hidden under a funding announcement. We rewrote it below."], ["jo", "VP of HR opening at Kforce: an update for applicants", 22, 2, "Kind and useful. Nobody has anything to say back."], ["pe", "\"December 10th already!!!!\" Take the recruiter call", 13, 3, "Strong idea. The opening line hid it."], ["pa", "Sherlock and ChatGPT, Collective.work", 9, 5, "Your best paid post, because it starts with a result."], ["pe", "The biggest change I made on LinkedIn this year", 23, 5, "Your top post this month. More of this."], ["pe", "\"Dear Alani, we need to talk about our relationship\"", 6, 9, "More comments than reactions. This is your voice."], ["jo", "Reshare: leadership role on Tyler Greene's team", 7, 0, "Reshares with 2 lines rarely travel."], ["pe", "\"HR PEOPLE… there are A LOT more of you here now\"", 15, 12, "Your most commented post. A real question to a specific group."], ["pe", "Newsletter: what did I do between 5 and 9 PM?", 7, 4, "Perfect topic, posted as a link, so LinkedIn held it back."], ["jo", "Tampa job seekers: Tech Staffing AE interviews", 8, 0, "Useful for Kforce, quiet for your audience."], ["pe", "\"Stop waiting until you feel ready.\" Half marathon", 10, 3, "Your half marathon story deserved to lead."]]
+ },
+ "hook": {"intro": "Same post, same idea. One is how you opened it on December 10. The other is how we'd open it. Everything above the dashed line is all people see before \"see more\".", "a": "December 10th already!!!! It's time to have that passive career conversation with the Recruiter who has been pinging you for weeks, maybe even months.", "b": "I've hired people for 20+ years and I still take almost every recruiter call I get. Every single one hands me one of 3 things, and most people ignoring their inbox never find out what they are:", "why": "B is ours. A opens on a date and tells the reader what to do before giving a reason. B leads with your 20 years, says something surprising and stops on a promise, so the click comes."},
+ "rewrite": {"title": "Your paid posts can earn <em>like your best ones.</em>", "intro": "Your Viktor post got 2 reactions. Here's the same deal, same facts, written the way your best posts sound.", "oldLabel": "Yours · 2 reactions · 2 comments", "old": "I just promoted my AI employee to Chief of Staff. And apparently, I'm not the only one who sees Viktor's potential.\n\nViktor just reached a $2 BILLION valuation in just 10 months…", "new": "I gave an AI the one project I keep pushing to \"next week\": launching my YouTube show.\n\nSo I handed the whole plan to Viktor.\n\nWorking parents, be honest: what's the project you keep moving to next week?\n\nPaid partnership with Viktor. Link in the first comment.", "why": "The first line is a moment people relate to, the brand is the helper in your story, and the close invites comments."},
+ "links": {"label": "The quiet reach killer", "title": "7 bare links into groups. <em>In one week.</em>", "intro": "LinkedIn pushes posts with outside links down the feed, and a link with no words around it looks automated.", "list": [["Engineering, Tech and IT Jobs", "link only · 2h ago"], ["Global Recruiter's Hub", "link only · 1d ago"], ["The Recruiter.com Network", "link only · 3d ago"]], "fix": "Fix: stop the group drops. Post on your own profile with 3 lines on why, link in the first comment."},
+ "fixes": [[11, "Pick one headline and put the show in it", "30 minutes", "Biggest jump in Clarity", ["Choose the one sentence you want next to every comment you leave.", "Use ours from the X ray, or write your own in under 220 characters.", "Update your banner the same day.", "Rewrite the first 3 lines of About."]], [13, "Turn Featured into a launch pad", "20 minutes", "Fixes Next step and Proof", ["Unpin the paid post.", "Slot 1: the show trailer. Slot 2: the newsletter.", "Slot 3: your best personal post.", "Slot 4: a one page media kit."]], [9, "Write sponsored posts as your story, not their ad", "Every paid post", "Lifts Content fit and your rates", ["Open on a moment from your life.", "Bring the product in around the middle.", "End with a question to your audience.", "Link in the first comment, always."]]],
+ "engine": {"label": "The YouTube launch", "navLabel": "YouTube launch", "title": "One episode should become <em>a whole week.</em>", "intro": "You wrote that you want every BUILT Every Day episode to have a second life on LinkedIn. This is what that looks like. Tap the episode.", "core": "BUILT Every Day", "coreSub": "Episode 1", "unit": "Episodes", "assets": [["Full episode", "YouTube"], ["Clip 1", "LinkedIn video"], ["Clip 2", "YouTube Shorts"], ["Clip 3", "X"], ["Clip 4", "LinkedIn video"], ["Post", "Best line, as text"], ["Post", "The story behind it"], ["Newsletter", "BUILT Every Day"], ["Carousel", "3 takeaways"]], "perUnit": [9, 4, 1], "thirdLabel": "newsletter editions written for you", "basis": "1 full episode, 4 clips, 2 posts, 1 newsletter edition and 1 carousel per episode.",
+  "countdown": {"label": "Launch countdown to January 26", "date": "2027-01-26T09:00:00-05:00", "weeks": [["Dec 15", "Week 1: Foundations", [["you", "Approve the new headline, About and banner"], ["us", "Profile rewrite goes live"]]], ["Jan 26", "Launch day", [["you", "Hit publish on episode 1"], ["us", "Launch post, clip and newsletter go out together"]]]]},
+  "ideas": {"label": "3 episode ideas, already sitting in your posts", "list": [["Episode idea", "The 3 things every call should give you", "Bring on the person who taught you and unpack it together."], ["Episode idea", "What happens between 5 and 9 PM", "Your most relatable newsletter, as a conversation."], ["Episode idea", "Training for a half marathon at 46", "Film the build up and make race week the big episode."]]}
+ },
+ "brand": {"label": "The brand's eye view", "title": "What a sponsor checks <em>before they pay you.</em>", "intro": "Brands don't price on followers anymore. They look at what your posts actually get.", "kitTitle": "Media kit, as a brand sees it today", "kit": [["Followers", "24,290", true], ["Newsletter subscribers", "3,326", true], ["Median reactions a post", "9", false], ["Median comments a post", "3", false]], "note": "From your profile on December 11.", "calcTitle": "Your deal maths", "calcIntro": "Most LinkedIn creator deals land between $200 and $2,000 a post. Plug in your own numbers.", "money": true, "l1": "Your rate per sponsored post", "r1": [200, 3000, 50, 750, 12], "l2": "Sponsored posts a month", "r2": 4, "totLabel": "A year of brand deals", "upLine": "Going from <span data-lo></span> to <span data-hi></span> a post is worth <b data-diff style=\"color:var(--sun);font-weight:600\"></b> more a year, on the same number of deals."},
+ "offer": {
+  "title": "You've got the fixes. Here are <em>2 ways we can help.</em>",
+  "lede": "Pick how much of the show you want off your plate.",
+  "value": {"diy": [["Dream outcome: a show that grows and pays", 55], ["Likelihood it happens on schedule", 35], ["Your time each week", 90], ["Effort and stress", 85]], "fp": [["Dream outcome: a show that grows and pays", 90], ["Likelihood it happens on schedule", 88], ["Your time each week", 15], ["Effort and stress", 20]]},
+  "plans": [
+   {"rec": true, "kind": "Done with you · 6 weeks · one fixed fee", "name": "The BUILT Every Day Launch Sprint", "pitch": "We build the whole launch with you. You leave with a system you can run yourself.", "items": ["Profile rewrite, banner and Featured, live in week 1", "Media kit page for brands", "Episodes 1 and 2 edited, cut into 8 clips", "Your first 12 posts written in your voice", "A weekly 30 minute working session with us"], "guarantees": [["Launch guarantee", "If everything above isn't live by launch day, we keep working for free until it is."], ["Nothing wasted", "Move to the Show Engine within 30 days of launch and the full Sprint fee comes off your first months."]], "pick": "A done with you launch sprint", "cta": "I want the Sprint"},
+   {"rec": false, "kind": "Done for you · monthly", "name": "The Show Engine", "pitch": "You record the episode. We run everything around it, every week.", "items": ["Episode edit, 3 to 4 clips and 4 posts a week", "Your newsletter written for you", "Daily comment engine", "A season sponsor package, pitched to brands that fit"], "guarantees": [["Your first sponsor pays for us", "A smaller monthly fee plus a share of the sponsor deals we bring in."]], "pick": "Done for you: you show up, we run everything around it", "cta": "I want it done for me"}
+  ],
+  "priceNote": "Exact pricing on the call, once we've seen your numbers. Both start with one hour of your week.",
+  "receipt": {"title": "The Show Engine, line by line", "lines": [["Your episode, edited for YouTube", "1 a week"], ["Short clips for LinkedIn, Shorts and X", "3 to 4 a week"], ["Posts written in your voice, approved by you", "4 a week"], ["Sponsor ready numbers report", "every Friday"]], "bonuses": [["Profile rewrite, live in week 1", "<h3>Profile rewrite, live in week 1</h3><p>Everything from the X ray, written and put live after you approve it.</p>"], ["Media kit page for brands", "<h3>Media kit page for brands</h3><p>One page with your audience, your best numbers and how to book you.</p>"]], "totals": [["Your time", "1 hour a week"], ["Approvals", "nothing goes live without you"], ["Investment", "monthly fee + a share of sponsor deals"]]}
+ },
+ "book": {
+  "cal": "creator-strategy-call",
+  "lede": "7 quick questions, then pick a time. We'll go through every fix with you and which option fits. If neither does, you keep everything on this page.",
+  "questions": [
+   ["interest", "Which sounds closest to what you want?", "No wrong answer. It just helps us prep the right plan.", ["A done with you launch sprint", "Done for you: you show up, we run everything around it", "Not sure yet, show me both"], "Interested in"],
+   ["deals", "How many paid brand deals have you done in the last 90 days?", "", ["None yet", "1 to 3", "4 to 10", "More than 10"], "Brand deals last 90 days"],
+   ["rate", "What do you usually charge for a sponsored post?", "", ["Not set yet", "Under $500", "$500 to $1,000", "$1,000 to $2,500", "$2,500+"], "Rate per sponsored post"],
+   ["hours", "How many hours a week go into content right now?", "", ["Under 2", "2 to 5", "5 to 10", "10+"], "Hours a week on content"],
+   ["win", "If the next 90 days went perfectly, what would you be seeing?", "Subscribers, deals, a launch that lands, time back. Anything.", null, "90 day win"],
+   ["budget", "What budget have you set aside for growing your brand?", "So we only show you what fits.", ["Under $1,000", "$1,000 to $2,500 one time", "$2,500 to $5,000 one time", "$1,000 to $2,500 a month", "$2,500+ a month"], "Budget"],
+   ["start", "If it makes sense, when would you want to start?", "", ["Right away", "Within 30 days", "In 1 to 3 months", "Just exploring for now"], "Start"]
+  ]
+ },
+ "sources": [["ContentGrip, LinkedIn influencer pricing 2026", "https://www.contentgrip.com/linkedin-influencer-pricing/"]]
+}

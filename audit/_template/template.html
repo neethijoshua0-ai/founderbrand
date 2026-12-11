@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{{META}}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>{{CSS}}</style>
+</head>
+<body>
+<canvas id="bg"></canvas><div class="grain"></div>
+<div id="cur"><span></span></div>
+<nav class="nav" id="nav"><div class="wrap">
+ <a class="logo" href="#top"><svg class="nib" viewBox="0 0 62.7 100" aria-hidden="true">{{NIB}}</svg>Founder Pen <span id="navfor"></span></a>
+ <div class="right" id="navr"></div>
+</div></nav>
+<main id="main"></main>
+<footer><div class="wrap"><p id="foot"></p><p class="src" id="srcs"></p></div></footer>
+<div class="float" id="float"><span>Want us to walk you through this?</span><a class="btn sun" href="#book">Book your call</a></div>
+<div class="mod" id="mod"><div class="bx"><button class="x" id="mx">×</button><div id="mbody"></div></div></div>
+<script>window.AUDIT={{DATA}};const NIB=`{{NIB}}`;</script>
+<script>
+{
+const A=window.AUDIT,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const fine=matchMedia('(pointer:fine)').matches,sleep=ms=>new Promise(r=>setTimeout(r,ms)),fmt=n=>Number(n).toLocaleString('en-US');
+const P=A.profile,first=A.first;
+let n=0;const tag=t=>`<div class="tag"><i></i>${String(++n).padStart(2,'0')} · ${t}</div>`;
+const head=(t,h,l)=>`<div class="sec-head"><div>${tag(t)}<h2 class="split">${h}</h2></div><p class="lede rv">${l}</p></div>`;
+const ini=A.initials;
+const hlSegs=P.headline.split(' | ');
+const mock=(id,opts={})=>{const z=opts.z,x=opts.x;
+ const hl=opts.segs?hlSegs.map((h,i)=>`<span data-z="h${i}">${h}</span>`).join(' | '):P.headline;
+ return `<div class="li${opts.blur?' blur':''}" id="${id}">${opts.inner||''}<div class="ban" data-word="${A.bannerWord||''}"></div><div class="av">${ini}</div>
+ <div class="bd" ${x?'data-x="hl"':''} id="${id}-hl"><div class="nm">${A.full}</div><div class="hl">${hl}</div><div class="sub" ${opts.segs?'data-z="sub"':''}>${P.sub}</div>${opts.short?'':`<div class="stats" ${opts.segs?'data-z="stats"':''}>${fmt(P.followers)} followers · ${P.connections}</div><div class="acts">${P.buttons.map(b=>`<span>${b}</span>`).join('')}</div>`}</div>
+ <div class="blk" ${x?'data-x="ab"':''} ${opts.segs?'data-z="ab"':''} id="${id}-ab"><h5>About</h5><p>${P.about}</p></div>
+ <div class="blk" ${x?'data-x="ft"':''} id="${id}-ft"><h5>Featured</h5><div class="feat">${P.featured.slice(0,3).map((f,i)=>`<div ${opts.segs?`data-z="f${i}"`:''}><b>${f[0]}</b>${f[1]}</div>`).join('')}</div></div>
+ ${opts.noSv?'':`<div class="blk" ${x?'data-x="sv"':''} id="${id}-sv"><h5>Services</h5><div class="svc">${(P.services.length?P.services:['None listed']).map(s=>`<span>${s}</span>`).join('')}</div></div>`}
+ <div class="blk" ${x?'data-x="ac"':''} ${opts.segs?'data-z="ac"':''} id="${id}-ac"><h5>Activity</h5><p>${P.activity}</p></div>
+ ${x?`<div class="blk" data-x="bn"><h5>Banner and photo</h5><p>${A.xray.bn?A.xray.bn.r:''}</p></div>`:''}
+ ${opts.flags?A.flags.map((f,i)=>`<div class="flag" id="fl${i}" style="left:${30+i*25}px;top:0">${f.html}</div>`).join(''):''}
+ </div>`};
+let H='';
+/* HERO */
+H+=`<header class="hero" id="top"><div class="wrap hero-grid"><div>
+ <div class="tag"><i></i>Your free LinkedIn audit, as promised</div>
+ <h1 class="split">${first}, here's what a stranger sees in <em>10 seconds.</em></h1>
+ <p class="lede rv">${A.hero.lede}</p>
+ <div class="rv" style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn sun mag" id="run" data-c="Run">Run my audit</button><a class="btn ghost mag" href="#fixes">Skip to the fixes</a></div>
+ <div class="meta rv">${A.hero.stats.map(s=>`<div><b data-cnt="${s[0]}">0</b><small>${s[1]}</small></div>`).join('')}</div>
+</div><div class="hero-mock rv">${mock('mock1',{flags:1,inner:'<div class="scanline" id="scan"></div>'})}<div class="runbar"><div class="prog"><i id="prog"></i></div><span class="mono" id="runtxt">Ready when you are</span></div></div></div></header>`;
+H+=`<div class="marq"><div>${('<span>'+A.marquee.map(m=>m+' <i>✶</i> ').join('').repeat(2)+'</span>').repeat(2)}</div></div>`;
+/* TEN */
+H+=`<section id="test"><div class="wrap">${head('The 10 second test','Most people decide in <em>10 seconds.</em>',A.ten.intro)}
+ <div class="ten"><div class="hero-mock rv">${mock('mock2',{short:0,noSv:1,inner:'<div class="trail"><svg id="trail" width="100%" height="100%"></svg></div><div class="eye" id="eye"></div>'})}</div>
+ <div class="rv"><div class="timer"><span id="tsec">10</span><small>.0s</small></div><div class="log" id="tlog"></div><button class="btn mag" id="tstart">Start the clock</button>
+ <div class="lights" style="margin-top:24px"><div class="light" id="L1"><i></i><b>Who is ${A.pron||'she'}?</b><small>Clear in one read</small></div><div class="light" id="L2"><i></i><b>Why trust ${A.obj||'her'}?</b><small>Proof you can see</small></div><div class="light" id="L3"><i></i><b>What do I do next?</b><small>One obvious step</small></div></div></div></div></div></section>`;
+/* VISITORS */
+const V=A.visitors;
+H+=`<section id="buyer"><div class="wrap">${head('Be the visitor',`Your page has <em>${Object.keys(V.list).length} different visitors.</em>`,V.intro)}
+ <div class="chips rv" id="bchips">${Object.entries(V.list).map(([k,b])=>`<button class="chip" data-b="${k}">${b.n}</button>`).join('')}</div>
+ <div class="buyer"><div class="rv">${mock('mock3',{blur:1,segs:1,noSv:1})}</div><div class="rv"><div class="verdict" id="bverd">Pick a visitor above.<small>We'll tell you what they see, what they're looking for, and whether your page gives it to them.</small></div><div class="meter"><div class="mono">How much of your page speaks to them</div><div class="bar"><i id="bmeter"></i></div></div></div></div></div></section>`;
+/* SCORE */
+H+=`<section id="score"><div class="wrap">${head('Your score','Your profile, <em>scored.</em>',`We scored 5 things a stranger judges in their first visit. This is our read from your public profile on ${A.date}, not a LinkedIn number.`)}
+ <div class="panel spot score"><div class="ring rv"><svg viewBox="0 0 200 200"><circle class="bgc" cx="100" cy="100" r="86"/><circle class="gh" id="rgh" cx="100" cy="100" r="86"/><circle class="fg" id="rfg" cx="100" cy="100" r="86"/></svg><div class="c"><b id="snum">0</b><small>out of 100</small></div></div>
+ <div class="dials">${A.score.dials.map(d=>`<div class="dial rv"><span class="lb">${d[0]}</span><div class="bar"><i data-w="${d[1]}"></i></div><span class="n">${d[1]}</span><div class="why">${d[2]}</div></div>`).join('')}</div></div></div></section>`;
+/* XRAY */
+H+=`<section id="xray"><div class="wrap">${head('Profile X ray','Tap any part of <em>your profile.</em>','Each section shows what a stranger reads, what it\'s costing you, and the version we\'d put live instead.')}
+ <div class="xray"><div class="rv">${mock('mock4',{x:1,short:1})}<p class="hint">Tap a section on the profile.</p></div><div class="xp panel" id="xp"></div></div>
+ <div class="ba rv" id="ba" data-c="Drag"><div class="side bef"><span class="mono">Today</span><div class="hd">${A.ba.beforeHead}</div><p>${A.ba.beforeBody}</p></div><div class="side aft"><span class="mono" style="color:var(--sun)">After our rewrite</span><div class="hd">${A.ba.afterHead}</div><p>${A.ba.afterBody}</p></div><div class="knob" id="knob"><span>⇆</span></div></div></div></section>`;
+/* POSTS */
+const PO=A.posts,TY=PO.types;
+H+=`<section id="posts"><div class="wrap">${head('Post autopsy',`Your last ${PO.list.length} posts, <em>taken apart.</em>`,'Every dot is a real reaction, every square a real comment. Filter by type and watch where the conversation actually happens. Tap a post for our note.')}
+ <div class="filters rv" id="pfil"><button class="chip on" data-f="all">All ${PO.list.length}</button>${Object.entries(TY).map(([k,v])=>`<button class="chip" data-f="${k}">${v[1]}</button>`).join('')}</div>
+ <div class="wall" id="wall"></div><div class="legend"><span><i></i>1 reaction</span><span><i class="c"></i>1 comment</span><span>Counts as shown on ${A.date}</span></div><div class="avg" id="avg"></div>
+ <div class="panel spot rv" style="margin-top:40px"><div class="tag"><i></i>How that compares</div><h3 style="font-size:36px;max-width:720px">${PO.benchTitle}</h3>
+ <div class="bench" id="bench"><div class="col"><div class="stack"><div data-h="34" style="background:var(--li)"><span>34</span></div><div data-h="8.4" style="background:var(--sun)"><span>8.4</span></div></div><p class="mono" style="margin-top:12px">Average LinkedIn post, Feb 2026</p></div>
+ <div class="col"><div class="stack"><div data-h="${PO.median[0]}" style="background:var(--li)"><span>${PO.median[0]}</span></div><div data-h="${PO.median[1]}" style="background:var(--sun)"><span>${PO.median[1]}</span></div></div><p class="mono" style="margin-top:12px">Your median post, ${fmt(P.followers)} followers</p></div></div>
+ <p class="tiny">Blue is reactions, orange is comments. Benchmark: Taplio's analysis of 203,087 posts in February 2026. Your numbers: median of your last ${PO.list.length} posts.</p></div></div></section>`;
+/* HOOK */
+H+=`<section id="hooks"><div class="wrap">${head('The hook test','Which one would <em>you</em> stop for?',A.hook.intro)}
+ <div class="hooks rv"><button class="hook" data-h="a"><span class="mono">Option A</span>${A.hook.a}<div class="cut">see more</div></button><button class="hook" data-h="b"><span class="mono">Option B</span>${A.hook.b}<div class="cut">see more</div></button></div>
+ <div class="reveal" id="hrev"><div class="panel" style="margin-top:6px"><p>${A.hook.why}</p></div></div></div></section>`;
+/* REWRITE */
+const RW=A.rewrite;
+H+=`<section id="rewrite"><div class="wrap">${head('One post, rewritten',RW.title,RW.intro)}
+ <div class="rw rv"><div class="side old"><span class="mono">${RW.oldLabel}</span>${RW.old}</div><div class="side newp"><span class="mono">Ours · same idea, written to land</span><span id="rwtxt"></span><span class="caret"></span></div></div><p class="tiny">${RW.why}</p></div></section>`;
+/* LINKS (optional) */
+if(A.links)H+=`<section id="links"><div class="wrap"><div class="panel spot">${tag(A.links.label)}<h2 class="split" style="font-size:clamp(34px,4.6vw,60px)">${A.links.title}</h2><p class="lede rv" style="margin-top:14px">${A.links.intro}</p><div class="links" id="lkbox">${A.links.list.map(l=>`<div class="lk"><b>${l[0]}</b><small>${l[1]}</small></div>`).join('')}</div><p class="tiny">${A.links.fix}</p></div></div></section>`;
+/* FIXES */
+const base=A.score.total;
+H+=`<section id="fixes"><div class="wrap">${head('Fix these 3 first','Everything you need to <em>fix it yourself.</em>','No gatekeeping. Each fix has the full steps. Tap "I\'ll do it" and watch what it does to your score.')}
+ <div class="live"><span class="mono">Your score</span><b id="lnum">${base}</b><span class="pill" id="lpill">3 fixes to go</span></div>
+ <div class="fixes">${A.fixes.map((f,i)=>`<div class="fx rv" id="fx${i}"><div class="no">0${i+1}</div><div><h3>${f[1]}</h3><div class="ie"><span>Time: ${f[2]}</span><span>${f[3]}</span><span>+${f[0]} points</span></div><ol>${f[4].map(s=>`<li>${s}</li>`).join('')}</ol></div><div class="btns"><button class="btn mag" data-fx="${i}">I'll do it</button><a class="btn ghost" href="#plans">Do it for me</a></div></div>`).join('')}</div></div></section>`;
+/* ENGINE */
+const E=A.engine;
+H+=`<section id="launch"><div class="wrap">${head(E.label,E.title,E.intro)}
+ <div class="engine"><div class="ep rv" id="ep" data-c="Tap"><svg class="lines" id="eplines"></svg><button class="core" id="core"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><b>${E.core}</b><small>${E.coreSub}</small></button></div>
+ <div class="rv"><div class="calc panel"><div class="mono">${E.unit} a month</div><input type="range" id="epr" min="1" max="8" value="4"><div style="display:flex;justify-content:space-between" class="mono"><span>1</span><span id="epv"></span><span>8</span></div>
+ <div class="out"><div><b id="o1">0</b><small>pieces of content a year</small></div><div><b id="o2">0</b><small>short clips across LinkedIn, Shorts and X</small></div><div><b id="o3">0</b><small>${E.thirdLabel}</small></div></div><p class="tiny">Based on ${E.basis}</p></div></div></div>
+ ${E.countdown?`<div style="margin-top:70px"><div class="tag"><i></i>${E.countdown.label}</div><div class="cd" id="cd"></div><div class="tl rv" id="tl"></div><div class="wkd panel" id="wkd"></div></div>`:''}
+ ${E.ideas?`<div class="tag" style="margin-top:60px"><i></i>${E.ideas.label}</div><div class="eps">${E.ideas.list.map(e=>`<div class="epc rv"><span class="mono">${e[0]}</span><h4>${e[1]}</h4><p>${e[2]}</p></div>`).join('')}</div>`:''}</div></section>`;
+/* BRAND (optional) */
+if(A.brand)H+=`<section id="brand"><div class="wrap">${head(A.brand.label,A.brand.title,A.brand.intro)}
+ <div class="brand"><div class="rv"><div class="kit"><div class="mono" style="margin-bottom:6px">${A.brand.kitTitle}</div>${A.brand.kit.map(k=>`<div class="row"><span>${k[0]}</span><b class="${k[2]?'ok':'bad'}">${k[1]}</b></div>`).join('')}</div><p class="tiny">${A.brand.note}</p></div>
+ <div class="rv panel rate"><div class="mono">${A.brand.calcTitle}</div><p style="color:var(--soft);font-size:15.5px;margin-top:6px">${A.brand.calcIntro}</p>
+ <label>${A.brand.l1} <b id="rv1"></b><input type="range" id="r1" min="${A.brand.r1[0]}" max="${A.brand.r1[1]}" step="${A.brand.r1[2]}" value="${A.brand.r1[3]}"></label><label>${A.brand.l2} <b id="rv2"></b><input type="range" id="r2" min="1" max="12" value="${A.brand.r2}"></label>
+ <div class="mono" style="margin-top:22px">${A.brand.totLabel}</div><div class="big" id="rtot"></div><p style="font-size:15px;color:var(--soft)">${A.brand.upLine}</p></div></div></div></section>`;
+/* OFFER */
+const O=A.offer;
+H+=`<section id="offer"><div class="wrap">${head('Or hand it to us',O.title,O.lede)}
+ <div class="panel spot veq"><div><div class="tog" id="vtog"><button class="on" data-v="diy">Doing it yourself</button><button data-v="fp">With Founder Pen</button></div><div class="vm" id="vm"></div></div><div style="text-align:center"><div class="vbig" id="vbig"></div><p class="mono">value you get for the time you put in</p></div></div>
+ <div class="plans rv" id="plans" ${O.plans.length===1?'style="grid-template-columns:1fr;max-width:640px;margin-left:auto;margin-right:auto"':''}>${O.plans.map((p,i)=>`<div class="plan${p.rec?' rec':''}">${p.rec?'<span class="pbadge">Start here</span>':''}<span class="mono">${p.kind}</span><h3>${p.name}</h3><p class="pl">${p.pitch}</p><ul>${p.items.map(x=>`<li>${x}</li>`).join('')}</ul>${p.guarantees.map(g=>`<div class="grt"><b>${g[0]}</b>${g[1]}</div>`).join('')}<button class="btn ${p.rec?'sun':'ghost'} mag" data-pick="${p.pick}">${p.cta}</button></div>`).join('')}</div>
+ <p class="tiny" style="text-align:center;margin-top:14px">${O.priceNote}</p>
+ <div style="margin-top:50px" class="rv"><div class="rcpt" id="rcpt"><h4>${O.receipt.title}</h4><div class="c">FOUNDER PEN · PREPARED FOR ${A.full.toUpperCase()} · ${A.dateShort}</div>
+ <div class="sub">EVERY WEEK</div>${O.receipt.lines.map(l=>`<div class="ln"><span>${l[0]}</span><span>${l[1]}</span></div>`).join('')}
+ <div class="sub">BONUSES</div>${O.receipt.bonuses.map((b,i)=>`<div class="ln"><span><button data-pv="${i}">${b[0]}</button></span><span>included</span></div>`).join('')}
+ ${O.receipt.totals.map((t,i)=>`<div class="tot" ${i?'':'style="border-top:2px solid #222;margin-top:14px"'}><span>${t[0]}</span><span>${t[1]}</span></div>`).join('')}</div></div>
+ <div class="proof"><div class="rv"><b data-cnt="57" data-suf="k+">0</b><small>followers on Lyzr AI's company page. We took over their LinkedIn and built a system where we posted for the founder, the leaders and 70+ employees.</small></div><div class="rv"><b data-cnt="250" data-pre="$" data-suf="M">0</b><small>the valuation Lyzr AI has since raised at, with a flood of weekly demos coming from LinkedIn.</small></div><div class="rv"><b data-cnt="13" data-suf="x">0</b><small>more LinkedIn engagement for Multimodal during their Series A push.</small></div></div></div></section>`;
+/* BOOK */
+H+=`<section id="book"><div class="wrap book"><div>${tag('Let\'s walk through it')}<h2 class="split">30 minutes. Your audit, <em>live, with us.</em></h2><p class="lede rv" style="margin-top:18px">${A.book.lede}</p>
+ <div class="badge rv"><svg viewBox="0 0 130 130"><defs><path id="cp" d="M65,65 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text><textPath href="#cp" textLength="306" lengthAdjust="spacing">Book your free call ✶ Book your free call ✶</textPath></text></svg><div class="nb"><div><svg viewBox="0 0 62.7 100">${NIB}</svg></div></div></div></div>
+ <div><div class="qz panel rv" id="qz"><div class="qtop"><span class="mono" id="qstep"></span></div><div class="qbar"><i id="qbar"></i></div><div id="qbody"></div></div>
+ <div class="cal" id="calbox" style="display:none"><iframe id="calf" title="Book a call with Founder Pen" loading="lazy"></iframe></div><a class="btn sun mag" id="calnew" style="margin-top:16px;display:none" target="_blank" rel="noopener">Open the calendar in a new tab</a></div></div></section>`;
+$('#main').innerHTML=H;
+$('#navfor').textContent='for '+first;
+$('#navr').innerHTML=`<a class="l" href="#test">The audit</a><a class="l" href="#posts">Your posts</a><a class="l" href="#launch">${E.navLabel}</a><a class="l" href="#fixes">Fix list</a><a class="btn sun mag" href="#book" style="min-height:40px;padding:0 18px">Book a walkthrough</a>`;
+$('#foot').innerHTML=`A free LinkedIn audit by Founder Pen, made for ${A.full}. Not affiliated with or endorsed by ${A.footBrands} or any brand named. Profile and post numbers are from your public LinkedIn on ${A.date}. Scores, projections and rewrites are our estimates and suggestions.`;
+$('#srcs').innerHTML='Sources: '+[['Taplio LinkedIn Benchmark, Feb 2026','https://taplio.com/linkedin-benchmarks/feb-26']].concat(A.sources||[]).map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join(' · ');
+document.querySelectorAll('.ban').forEach(b=>b.style.setProperty('--w',`"${A.bannerWord||''}"`));
+
+/* split words, reveal, counters */
+$$('.split').forEach(el=>{const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t)){f.appendChild(document.createTextNode(t));return}const w=document.createElement('span');w.className='w';const i=document.createElement('span');i.textContent=t;w.appendChild(i);f.appendChild(w)});c.replaceWith(f)}else if(c.nodeType===1)walk(c)})};walk(el);el.querySelectorAll('.w>span').forEach((s,i)=>s.style.transitionDelay=(i*0.04)+'s')});
+function count(el){if(el.dataset.done)return;el.dataset.done=1;const t=+el.dataset.cnt,pre=el.dataset.pre||'',suf=el.dataset.suf||'';const s=performance.now();(function f(now){const p=Math.min(1,(now-s)/1600),e=1-Math.pow(1-p,3);el.textContent=pre+fmt(Math.round(t*e))+suf;if(p<1)requestAnimationFrame(f)})(s)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-cnt]').forEach(count);if(e.target.dataset.cnt)count(e.target);if(e.target.onIn)e.target.onIn();io.unobserve(e.target)}}),{threshold:.15});
+addEventListener('scroll',()=>{$('#nav').classList.toggle('s',scrollY>20);const b=$('#book').getBoundingClientRect();$('#float').classList.toggle('on',scrollY>700&&b.top>innerHeight*.6)},{passive:true});
+if(fine){document.body.classList.add('cur');const c=$('#cur');c.style.display='block';let x=0,y=0,cx=0,cy=0;addEventListener('mousemove',e=>{x=e.clientX;y=e.clientY});(function l(){cx+=(x-cx)*.22;cy+=(y-cy)*.22;c.style.transform=`translate(${cx}px,${cy}px) translate(-50%,-50%)`;requestAnimationFrame(l)})();document.addEventListener('mouseover',e=>{const t=e.target.closest('a,button,[data-c],.pc,[data-x]');c.classList.toggle('big',!!t);c.querySelector('span').textContent=t?(t.dataset.c||(t.matches('[data-x]')?'Inspect':t.matches('.pc')?'Open':'')):''})}
+if(fine)$$('.mag').forEach(b=>{b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});b.addEventListener('mouseleave',()=>b.style.transform='')});
+$$('.panel.spot').forEach(p=>p.addEventListener('mousemove',e=>{const r=p.getBoundingClientRect();p.style.setProperty('--mx',(e.clientX-r.left)+'px');p.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+
+/* hero scan */
+let ran=false;const SEC={hl:'mock1-hl',ab:'mock1-ab',ft:'mock1-ft',sv:'mock1-sv',ac:'mock1-ac'};
+$('#run').onclick=async()=>{if(ran)return;ran=true;const scan=$('#scan'),m=$('#mock1'),Hh=m.offsetHeight,mob=innerWidth<900,prog=$('#prog');const follow=el=>{if(!mob)return;const r=el.getBoundingClientRect();scrollTo({top:scrollY+r.top-innerHeight*.28,behavior:'smooth'})};if(mob){m.scrollIntoView({behavior:'smooth',block:'start'});await sleep(650)}scan.style.opacity=1;
+ for(let i=0;i<A.flags.length;i++){const f=A.flags[i],s=document.getElementById(SEC[f.sec]);const fe=document.getElementById('fl'+i);fe.style.top=(s.offsetTop+Math.min(s.offsetHeight-10,f.sec==='hl'?140:40))+'px';$('#runtxt').textContent=f.step;follow(s);scan.style.transition='top .9s cubic-bezier(.5,0,.3,1)';scan.style.top=(s.offsetTop+s.offsetHeight-60)+'px';prog.style.transition='width .9s';prog.style.width=((i+1)/A.flags.length*100)+'%';await sleep(950);fe.classList.add('on');await sleep(500)}
+ scan.style.top=Hh+'px';await sleep(700);scan.style.opacity=0;follow($('.runbar'));$('#runtxt').textContent=A.flags.length+' issues found';$('#run').textContent='Scroll for the full audit ↓';$('#run').onclick=()=>document.getElementById('test').scrollIntoView()};
+
+/* 10 second test */
+let trun=false;
+$('#tstart').onclick=async()=>{if(trun)return;trun=true;const m=$('#mock2'),eye=$('#eye'),log=$('#tlog'),svg=$('#trail'),mob=innerWidth<900;const goY=y=>{if(mob)scrollTo({top:y,behavior:'smooth'})};if(mob){goY(scrollY+m.getBoundingClientRect().top-80);await sleep(700)}
+ log.innerHTML='';svg.innerHTML='';['L1','L2','L3'].forEach(i=>document.getElementById(i).className='light');eye.style.opacity=1;let pts=[];const st=performance.now();const tick=()=>{const t=Math.max(0,10-(performance.now()-st)/1000);$('#tsec').textContent=Math.floor(t);if(t>0)requestAnimationFrame(tick)};tick();
+ for(const [at,sec,fx,fy,txt,ok] of A.ten.steps){while((performance.now()-st)/1000<at)await sleep(40);const s=document.getElementById('mock2-'+sec);const x=s.offsetLeft+s.offsetWidth*fx,y=s.offsetTop+s.offsetHeight*fy;eye.style.left=x+'px';eye.style.top=y+'px';goY(scrollY+m.getBoundingClientRect().top+y-innerHeight*.4);pts.push([x,y]);svg.innerHTML=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#FF5B1F" stroke-width="1.5" stroke-dasharray="4 4" opacity=".7"/>`+pts.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="4" fill="#FF5B1F" opacity=".5"/>`).join('');const d=document.createElement('div');d.innerHTML=`<span class="t">${at.toFixed(1)}s</span><span class="${ok?'ok':'no'}">${ok?'✓':'✕'}</span><span>${txt}</span>`;log.appendChild(d);requestAnimationFrame(()=>d.classList.add('on'))}
+ while((performance.now()-st)/1000<10)await sleep(50);eye.style.opacity=0;if(mob)goY(scrollY+$('.lights').getBoundingClientRect().top-innerHeight*.45);
+ for(let i=0;i<3;i++){document.getElementById('L'+(i+1)).classList.add(A.ten.lights[i]);await sleep(450)}$('#tstart').textContent='Run it again';trun=false};
+
+/* visitors */
+$$('#bchips .chip').forEach(c=>c.onclick=()=>{$$('#bchips .chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');const b=V.list[c.dataset.b];$$('#mock3 [data-z]').forEach(z=>z.classList.toggle('lit',b.lit.includes(z.dataset.z)));$('#bverd').innerHTML=`${b.v}<small>${b.s}</small>`;$('#bmeter').style.width=b.m+'%'});
+
+/* score */
+const C=2*Math.PI*86;['#rfg','#rgh'].forEach(s=>{$(s).style.strokeDasharray=C;$(s).style.strokeDashoffset=C});
+function setScore(v,ghost){$('#rfg').style.strokeDashoffset=C*(1-v/100);if(ghost!=null)$('#rgh').style.strokeDashoffset=C*(1-ghost/100);const el=$('#snum');const from=+el.textContent||0,s=performance.now();(function f(n){const p=Math.min(1,(n-s)/1400);el.textContent=Math.round(from+(v-from)*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(s)}
+$('#score .panel').onIn=()=>{setScore(base,base);$$('.dial .bar i').forEach(i=>i.style.width=i.dataset.w+'%')};io.observe($('#score .panel'));
+
+/* xray */
+function showX(k){const x=A.xray[k];if(!x)return;$$('#mock4 [data-x]').forEach(e=>e.classList.toggle('sel',e.dataset.x===k));$('#xp').innerHTML=`<div class="k">${x.k.map(s=>`<span>${s}</span>`).join('')}</div><h3>${x.t}</h3><div class="row"><span class="mono">What they read</span><p>${x.r}</p></div><div class="row"><span class="mono">What it's costing you</span><p>${x.c}</p></div><div class="new"><span class="mono">Our version</span>${x.n.replace(/</g,'&lt;')}</div>`}
+$$('#mock4 [data-x]').forEach(e=>e.onclick=()=>showX(e.dataset.x));showX('hl');
+(()=>{const ba=$('#ba'),aft=ba.querySelector('.aft'),k=$('#knob');let drag=false;const set=x=>{const r=ba.getBoundingClientRect();let p=Math.max(4,Math.min(96,(x-r.left)/r.width*100));aft.style.clipPath=`inset(0 0 0 ${p}%)`;k.style.left=p+'%'};ba.addEventListener('pointerdown',e=>{drag=true;set(e.clientX)});addEventListener('pointermove',e=>{if(drag)set(e.clientX)});addEventListener('pointerup',()=>drag=false);ba.onIn=async()=>{for(let p=50;p>=18;p-=2){const r=ba.getBoundingClientRect();set(r.left+r.width*p/100);await sleep(16)}};io.observe(ba)})();
+
+/* posts */
+$('#wall').innerHTML=PO.list.map(p=>`<div class="pc rv" data-t="${p[0]}"><span class="ty ${TY[p[0]][0]}">${TY[p[0]][1]}</span><p>${p[1]}</p><div class="dots">${'<i></i>'.repeat(Math.min(p[2],120))}${'<i class="c"></i>'.repeat(Math.min(p[3],60))}</div><div class="nums">${p[2]} reactions · ${p[3]} comments</div><div class="note">${p[4]}</div></div>`).join('');
+$$('.pc').forEach(c=>c.onclick=()=>c.classList.toggle('open'));
+const grp=t=>PO.list.filter(p=>p[0]===t),av=(a,i)=>a.length?a.reduce((s,p)=>s+p[i],0)/a.length:0;
+const cols={0:'var(--sun)',1:'var(--li)',2:'var(--mute)'};const groups=Object.keys(TY).filter(t=>grp(t).length);const maxc=Math.max(...groups.map(t=>av(grp(t),3)),1);
+$('#avg').innerHTML=groups.map((t,i)=>{const g=grp(t),cm=av(g,3);return `<div class="a rv"><span class="mono">${TY[t][1]} · ${g.length} post${g.length>1?'s':''}</span><div style="margin-top:8px"><b>${cm.toFixed(1)}</b> <span style="color:var(--soft)">comments a post</span></div><div class="bar"><i data-w="${cm/maxc*100}" style="background:${cols[i%3]}"></i></div><small style="color:var(--mute)">${av(g,2).toFixed(1)} reactions a post</small></div>`}).join('');
+$$('#avg .a').forEach(a=>a.onIn=()=>a.querySelector('.bar i').style.width=a.querySelector('.bar i').dataset.w+'%');
+$$('#pfil .chip').forEach(c=>c.onclick=()=>{$$('#pfil .chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');const f=c.dataset.f;$$('.pc').forEach(p=>p.classList.toggle('off',f!=='all'&&p.dataset.t!==f))});
+const bmax=Math.max(34,PO.median[0]);$('#bench').onIn=()=>$$('#bench .stack div').forEach(d=>d.style.height=(d.dataset.h/bmax*190)+'px');io.observe($('#bench'));
+
+/* hook, rewrite, links */
+$$('.hook').forEach(h=>h.onclick=()=>{$$('.hook').forEach(x=>{x.classList.toggle('win',x.dataset.h==='b');x.classList.toggle('lose',x.dataset.h!=='b')});$('#hrev').classList.add('on')});
+$('#rewrite .rw').onIn=async()=>{const el=$('#rwtxt'),T=RW.new;for(let i=0;i<=T.length;i+=3){el.textContent=T.slice(0,i);await sleep(14)}el.textContent=T};io.observe($('#rewrite .rw'));
+if(A.links){$('#lkbox').onIn=async()=>{for(const l of $$('.lk')){l.classList.add('on');await sleep(160)}};io.observe($('#lkbox'))}
+
+/* fixes */
+let fixed=0;$$('[data-fx]').forEach(b=>b.onclick=()=>{const i=+b.dataset.fx,el=$('#fx'+i);const on=!el.classList.contains('done');el.classList.toggle('done',on);b.textContent=on?'Done ✓':"I'll do it";fixed+=on?1:-1;const sc=base+A.fixes.reduce((s,f,j)=>s+($('#fx'+j).classList.contains('done')?f[0]:0),0);const ln=$('#lnum'),from=+ln.textContent,st=performance.now();(function f(n){const p=Math.min(1,(n-st)/700);ln.textContent=Math.round(from+(sc-from)*p);if(p<1)requestAnimationFrame(f)})(st);$('#lpill').textContent=fixed===3?'Now the hard part: doing it every week':`${3-fixed} fix${3-fixed===1?'':'es'} to go`;setScore(sc)});
+
+/* engine */
+(()=>{const ep=$('#ep');E.assets.forEach(a=>{const d=document.createElement('div');d.className='as';d.innerHTML=`<small>${a[1]}</small><b>${a[0]}</b>`;ep.appendChild(d)});let boom=false;const go=()=>{boom=!boom;ep.classList.toggle('boom',boom);const W=ep.offsetWidth,Hh=ep.offsetHeight,R=Math.min(W,Hh)*(W<500?.36:.40),els=$$('#ep .as');let paths='';els.forEach((e,i)=>{const a=-Math.PI/2+i/els.length*Math.PI*2;const Rx=W<500?W*.36:R*1.05,Ry=W<500?Hh*.42:R;const x=W/2+Math.cos(a)*Rx,y=Hh/2+Math.sin(a)*Ry;if(boom){e.style.left=x+'px';e.style.top=y+'px';e.style.transform='translate(-50%,-50%) scale(1)';e.style.opacity=1;e.style.transitionDelay=(i*.06)+'s';paths+=`<path d="M${W/2} ${Hh/2} L${x} ${y}"/>`}else{e.style.left='50%';e.style.top='50%';e.style.transform='translate(-50%,-50%) scale(.3)';e.style.opacity=0}});$('#eplines').innerHTML=paths};$('#core').onclick=go;ep.onIn=()=>setTimeout(()=>{if(!boom)go()},500);io.observe(ep)})();
+const epu=()=>{const e=+$('#epr').value;$('#epv').textContent=e+' '+E.unit.toLowerCase().replace(/s$/,'')+(e>1?'s':'');const y=e*12;$('#o1').textContent=fmt(y*E.perUnit[0]);$('#o2').textContent=fmt(y*E.perUnit[1]);$('#o3').textContent=Math.min(52,y*E.perUnit[2])};$('#epr').oninput=epu;epu();
+if(E.countdown){const LD=new Date(E.countdown.date);const cdu=()=>{let s=Math.max(0,(LD-new Date())/1000);const d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),sc=Math.floor(s%60);$('#cd').innerHTML=[[d,'days'],[h,'hours'],[m,'minutes'],[sc,'seconds']].map(x=>`<div><b>${x[0]}</b><small>${x[1]}</small></div>`).join('')};cdu();setInterval(cdu,1000);
+ const WK=E.countdown.weeks;$('#tl').innerHTML=WK.map((w,i)=>`<button class="wk${i===WK.length-1?' last':''}" data-w="${i}"><small>${w[0]}</small><b>${w[1]}</b></button>`).join('');let wkAuto=true,wkI=0;const showW=i=>{wkI=i;$$('.wk').forEach((w,j)=>w.classList.toggle('on',j===i));const w=WK[i];$('#wkd').innerHTML=`<span class="mono">${w[0]}</span><h3>${w[1]}</h3><ul>${w[2].map(t=>`<li><span class="${t[0]==='you'?'u':''}">${t[0]==='you'?'You':'Us'}</span>${t[1]}</li>`).join('')}</ul>`};$$('.wk').forEach(w=>w.onclick=()=>{wkAuto=false;showW(+w.dataset.w)});showW(0);setInterval(()=>{if(wkAuto)showW((wkI+1)%WK.length)},4200)}
+
+/* brand calc */
+if(A.brand){const rc=()=>{const r=+$('#r1').value,k=+$('#r2').value,mult=A.brand.r1[4]||12;$('#rv1').textContent=A.brand.money?'$'+fmt(r):fmt(r);$('#rv2').textContent=k;$('#rtot').textContent=(A.brand.money?'$':'')+fmt(r*k*mult);$$('[data-lo]').forEach(e=>e.textContent='$'+fmt(r));$$('[data-hi]').forEach(e=>e.textContent='$'+fmt(r*2));$$('[data-diff]').forEach(e=>e.textContent='$'+fmt(r*k*mult))};$('#r1').oninput=rc;$('#r2').oninput=rc;rc()}
+
+/* value equation */
+const VQ=A.offer.value||{diy:[['Dream outcome',55],['Likelihood it happens',35],['Your time each week',90],['Effort and stress',85]],fp:[['Dream outcome',90],['Likelihood it happens',88],['Your time each week',15],['Effort and stress',20]]};
+const vset=k=>{$$('#vtog button').forEach(b=>b.classList.toggle('on',b.dataset.v===k));$('#vm').innerHTML=VQ[k].map((r,i)=>`<div class="r"><div class="lb"><span>${r[0]}</span><span class="mono">${r[1]>50?'high':'low'}</span></div><div class="bar"><i style="width:0;background:${i>1?(r[1]>50?'var(--bad)':'var(--good)'):(r[1]>50?'var(--good)':'var(--amb)')}"></i></div></div>`).join('');requestAnimationFrame(()=>requestAnimationFrame(()=>$$('#vm .bar i').forEach((b,i)=>b.style.width=VQ[k][i][1]+'%')));const v=VQ[k],val=(v[0][1]*v[1][1])/(v[2][1]*v[3][1]);$('#vbig').textContent=(val<1?val.toFixed(1):Math.round(val))+'x'};
+$$('#vtog button').forEach(b=>b.onclick=()=>vset(b.dataset.v));vset('diy');
+$('#rcpt').onIn=async()=>{for(const l of $$('#rcpt .ln')){l.classList.add('on');await sleep(140)}};io.observe($('#rcpt'));
+$$('[data-pv]').forEach(b=>b.onclick=()=>{$('#mbody').innerHTML=O.receipt.bonuses[+b.dataset.pv][1];$('#mod').classList.add('on')});
+$('#mx').onclick=()=>$('#mod').classList.remove('on');$('#mod').onclick=e=>{if(e.target.id==='mod')$('#mod').classList.remove('on')};
+
+/* qualifier then calendar (no skip) */
+const CAL='https://cal.com/founderbrand/'+(A.book.cal||'creator-strategy-call');const QS=A.book.questions;const ans={};let qi=0;
+const showCal=()=>{const notes=['From the audit page: thefounderpen.com/audit/'+A.slug].concat(QS.filter(q=>ans[q[0]]).map(q=>q[4]+': '+ans[q[0]])).join('\n');const q='name='+encodeURIComponent(A.full)+'&notes='+encodeURIComponent(notes);$('#calf').src=CAL+'?embed=true&layout=month_view&theme=light&'+q;$('#calnew').href=CAL+'?'+q;$('#calbox').style.display='block';$('#calnew').style.display='inline-flex'};
+const renderQ=()=>{if(qi>=QS.length){$('#qbar').style.width='100%';$('#qstep').textContent='All done';$('#qz').classList.add('dn');$('#qbody').innerHTML=`<div class="qdone qq"><span class="mono">Thank you, ${first}</span><h3>Pick a time below.</h3><p style="color:var(--soft)">Your answers come with the booking, so we can show up with the right plan already built.</p></div>`;showCal();setTimeout(()=>$('#calbox').scrollIntoView({behavior:'smooth',block:'center'}),400);return}
+ const [k,t,sub,opts]=QS[qi];$('#qstep').textContent=`Question ${qi+1} of ${QS.length}`;$('#qbar').style.width=(qi/QS.length*100)+'%';
+ $('#qbody').innerHTML=`<div class="qq"><h3>${t}</h3><p>${sub||''}</p>${opts?`<div class="qo">${opts.map(o=>`<button class="${ans[k]===o?'on':''}">${o}</button>`).join('')}</div>`:`<textarea id="qta" placeholder="Type a sentence or two">${ans[k]||''}</textarea>`}<div class="qnav"><button class="back" ${qi?'':'style="visibility:hidden"'}>← Back</button>${opts?'':'<button class="btn" id="qnext" style="min-height:44px">Next</button>'}</div></div>`;
+ $$('#qbody .qo button').forEach(b=>b.onclick=()=>{ans[k]=b.textContent;qi++;setTimeout(renderQ,180)});const nx=$('#qnext');if(nx)nx.onclick=()=>{const v=$('#qta').value.trim();if(!v){$('#qta').focus();return}ans[k]=v;qi++;renderQ()};$('#qbody .back').onclick=()=>{qi=Math.max(0,qi-1);renderQ()}};
+renderQ();
+$$('[data-pick]').forEach(b=>b.onclick=()=>{ans[QS[0][0]]=b.dataset.pick;qi=1;renderQ();$('#book').scrollIntoView({behavior:'smooth'})});
+
+$$('.rv:not(.in),.split,[data-cnt]').forEach(el=>io.observe(el));
+/* particles */
+(()=>{const cv=$('#bg'),ctx=cv.getContext('2d');let W,Hh,dpr=Math.min(2,devicePixelRatio||1);const N=innerWidth<700?700:1500;const Pp=[];const shapes=[];
+ const words=A.particles||['10s',String(base),String(PO.list.length),'▶','$','FP'];const secs=['#top','#score','#posts','#launch',A.brand?'#brand':'#launch','#offer'];
+ function sample(txt){const c=document.createElement('canvas');c.width=420;c.height=240;const x=c.getContext('2d');x.font=`italic 500 ${txt.length>3?110:190}px Newsreader, Georgia, serif`;x.textAlign='center';x.textBaseline='middle';x.lineWidth=5;x.strokeText(txt,210,124);const d=x.getImageData(0,0,420,240).data;const pts=[];for(let y=0;y<240;y+=2)for(let X=0;X<420;X+=2)if(d[(y*420+X)*4+3]>128)pts.push([X/420-.5,y/240-.5]);const out=[];for(let i=0;i<N;i++){const p=pts[Math.floor(Math.random()*pts.length)]||[0,0];out.push([p[0]+(Math.random()-.5)*.006,p[1]*0.57+(Math.random()-.5)*.006])}return out}
+ function size(){W=cv.width=innerWidth*dpr;Hh=cv.height=innerHeight*dpr;cv.style.width=innerWidth+'px';cv.style.height=innerHeight+'px'}size();addEventListener('resize',size);
+ (document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{words.forEach(w=>shapes.push(sample(w)));for(let i=0;i<N;i++)Pp.push({x:Math.random()*W,y:Math.random()*Hh,vx:0,vy:0});loop()});
+ let mx=-999,my=-999;addEventListener('mousemove',e=>{mx=e.clientX*dpr;my=e.clientY*dpr});addEventListener('click',e=>{const cx=e.clientX*dpr,cy=e.clientY*dpr;Pp.forEach(p=>{const dx=p.x-cx,dy=p.y-cy,d=Math.hypot(dx,dy)+1;if(d<260*dpr){p.vx+=dx/d*18;p.vy+=dy/d*18}})});
+ let rot=0;function loop(){ctx.clearRect(0,0,W,Hh);let idx=0;secs.forEach((s,i)=>{const el=$(s);if(el&&el.getBoundingClientRect().top<innerHeight*.5)idx=i});const sh=shapes[idx];const mob=innerWidth<900;const S=(mob?.62:.42)*Math.min(W,Hh*1.6);const cx=mob?W*.72:W*.80,cy=mob?Hh*.16:Hh*.5;rot+=.004;const cr=Math.cos(Math.sin(rot)*.35);
+  ctx.fillStyle=idx%2?`rgba(22,19,15,${mob?.12:.22})`:`rgba(255,91,31,${mob?.18:.30})`;for(let i=0;i<N;i++){const p=Pp[i],t=sh[i];const tx=cx+t[0]*S*cr,ty=cy+t[1]*S;p.vx+=(tx-p.x)*.012;p.vy+=(ty-p.y)*.012;const dx=p.x-mx,dy=p.y-my,d2=dx*dx+dy*dy;if(d2<(90*dpr)**2){const d=Math.sqrt(d2)+1;p.vx+=dx/d*2.2;p.vy+=dy/d*2.2}p.vx*=.86;p.vy*=.86;p.x+=p.vx;p.y+=p.vy;ctx.fillRect(p.x,p.y,1.6*dpr,1.6*dpr)}requestAnimationFrame(loop)}})();
+}
+</script>
+</body>
+</html>
