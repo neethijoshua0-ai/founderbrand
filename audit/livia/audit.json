@@ -7,7 +7,7 @@
  "date": "December 11, 2026",
  "dateShort": "DEC 11 2026",
  "bannerWord": "FLIVRO",
- "footBrands": "Flivro, Perplexity, Fusion42, Tegus, GLG, Pionyr, Harvard University, Claude, Notion, Jira, Slack, Google Workspace, Microsoft 365",
+ "footBrands": "Forbes, Flivro, Perplexity, Fusion42, Tegus, GLG, Pionyr, Harvard University, Claude, Notion, Jira, Slack, Google Workspace, Microsoft 365",
  "particles": [
   "5,961",
   "8",
@@ -65,7 +65,7 @@
   {
    "sec": "hl",
    "step": "Reading your headline",
-   "html": "Investors and awards come first. <b>What Flivro does</b> sits in slot 4."
+   "html": "\"HR & Tech\" says nothing. <b>What Flivro does</b> sits in slot 4."
   },
   {
    "sec": "ab",
@@ -96,8 +96,8 @@
     "hl",
     0.3,
     0.42,
-    "Lands on your headline. Sees CEO, then 30u30 Nominee.",
-    false
+    "Lands on your headline. Sees CEO and a Forbes 30u30 nomination. Good start.",
+    true
    ],
    [
     1.6,
@@ -218,7 +218,7 @@
   }
  },
  "score": {
-  "total": 51,
+  "total": 52,
   "dials": [
    [
     "Clarity",
@@ -227,8 +227,8 @@
    ],
    [
     "Proof",
-    38,
-    "No customer, logo or number on your profile or on flivro.com. Featured is certificates."
+    45,
+    "The Forbes 30u30 nomination is strong. Past that, no customer, logo or number on your profile or on flivro.com."
    ],
    [
     "Next step",
@@ -255,8 +255,8 @@
     "Shows in every comment"
    ],
    "r": "Co-Founder & CEO @ Flivro | 30u30 Nominee | HR & Tech | Onboarding that gets new hires productive from day one | Raising SEIS/EIS",
-   "c": "Your headline follows you into every comment, so it's doing a lot of selling. Right now it sells the round and the nomination first. A Head of People reading it in a comment thread can't tell what Flivro does until the 4th part.",
-   "n": "Co-Founder & CEO @ Flivro | Onboarding that runs itself, from offer to year one | For startups tired of new hires asking \"who do I ask?\" | 30u30 Nominee"
+   "c": "Your headline follows you into every comment, so it's doing a lot of selling. The Forbes nomination is your strongest proof, but \"HR & Tech\" says nothing, and a Head of People has to reach the 4th part to find out what Flivro does for them.",
+   "n": "Co-Founder & CEO @ Flivro | Forbes 30u30 Nominee | New hires productive from day one, without HR answering the same questions twice | Raising SEIS/EIS"
   },
   "ab": {
    "t": "About",
@@ -299,7 +299,7 @@
  "ba": {
   "beforeHead": "Co-Founder & CEO @ Flivro | 30u30 Nominee | HR & Tech | Onboarding that gets new hires productive from day one | Raising SEIS/EIS",
   "beforeBody": "As Co-Founder and CEO of Flivro, I lead a smart AI platform that revolutionizes HR and team management by integrating AI and ML to streamline onboarding, task management, and collaboration…",
-  "afterHead": "Co-Founder & CEO @ Flivro | Onboarding that runs itself, from offer to year one | For startups tired of new hires asking \"who do I ask?\" | 30u30 Nominee",
+  "afterHead": "Co-Founder & CEO @ Flivro | Forbes 30u30 Nominee | New hires productive from day one, without HR answering the same questions twice | Raising SEIS/EIS",
   "afterBody": "I've started 2 jobs where HR quit in my first week, and one where the onboarding lived in a paper notebook.…"
  },
  "posts": {
@@ -416,8 +416,8 @@
    "30 minutes",
    "Biggest jump in Clarity",
    [
-    "Move onboarding to the front of your headline.",
-    "Keep 30u30, move the round into About.",
+    "Keep Forbes 30u30 Nominee right after your title.",
+    "Swap \"HR & Tech\" for what a new hire gets from Flivro.",
     "Rewrite the first 3 lines of About in your post voice.",
     "Add one line to your banner on what Flivro does."
    ]
