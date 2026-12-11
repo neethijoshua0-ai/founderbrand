@@ -774,7 +774,7 @@ Help me launch BUILT Every Day, my new YouTube series, by the end of January 202
  </div>
  <div>
   <div class="qz panel rv" id="qz">
-   <div class="qtop"><span class="mono" id="qstep">Question 1 of 7</span><button class="skip" id="qskip">Skip to the calendar</button></div>
+   <div class="qtop"><span class="mono" id="qstep">Question 1 of 7</span></div>
    <div class="qbar"><i id="qbar"></i></div>
    <div id="qbody"></div>
   </div>
@@ -978,7 +978,6 @@ const renderQ=()=>{if(qi>=QS.length){$('#qbar').style.width='100%';$('#qstep').t
  const nx=$('#qnext');if(nx)nx.onclick=()=>{ans[k]=$('#qta').value.trim();qi++;renderQ()};
  $('#qbody .back').onclick=()=>{qi=Math.max(0,qi-1);renderQ()}};
 renderQ();
-$('#qskip').onclick=()=>{qi=QS.length;renderQ()};
 $$('[data-pick]').forEach(b=>b.onclick=()=>{ans.interest=b.dataset.pick;qi=1;renderQ();$('#book').scrollIntoView({behavior:'smooth'})});
 
 /* BACKGROUND PARTICLES morphing per section */
