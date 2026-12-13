@@ -919,6 +919,15 @@ let done=false;new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&
 .gt .bk{background:var(--red);color:#fff;transform:rotateY(180deg);font-size:14.5px}
 .gt .bk b{font:700 22px var(--disp)}
 @media(max-width:900px){.gts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.js .gts .gt,.js .gts .gt.rv.in,.js .gts .gt.flip{transform:none}
+.js .gts .gt.rv.in:not(.flip):hover{transform:translateY(-6px)}
+.gts .gt .f,.gts .gt .bk{transform:none;transition:opacity .45s ease}
+.gts .gt .bk{opacity:0;pointer-events:none}
+.gts .gt.flip .bk{opacity:1}
+.gts .gt.flip .f{opacity:0}
+.gts .gt .f::after{content:"Read the fine print +";font:500 12.5px var(--ui);color:var(--red)}
+.gts .gt .bk::after{content:"Tap to close";font:500 12.5px var(--ui);color:#F1E4FF}
+.gts .gt{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .faq{margin-top:34px;border-top:1px solid var(--ink)}
 .faq details{border-bottom:1px solid var(--line)}
 .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font:700 clamp(20px,2vw,26px) var(--disp)}
@@ -928,7 +937,7 @@ let done=false;new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&
 .faq p{padding:0 0 20px;color:var(--soft);max-width:68ch}
 </style>
 <section class="sec" id="faq"><div class="wrap">
-  <span class="tick"></span><h2 class="h2">We take the risk.</h2><p class="lede">Tap a card to read the fine print.</p>
+  <span class="tick"></span><h2 class="h2">We take the risk.</h2><p class="lede">Tap any card to read the fine print.</p>
   <div class="gts">
     <button class="gt rv" type="button"><span class="f"><small>Guarantee 1</small><b>Live in 10 days, or you don't pay.</b></span><span class="bk"><b>Day 10</b>If Manvitha's first posts and clips aren't live by day 10, you don't pay until they are.</span></button>
     <button class="gt rv" type="button"><span class="f"><small>Guarantee 2</small><b>Sounds like Manvitha, or you pay nothing.</b></span><span class="bk"><b>One round</b>If posts don't sound like her after one round of edits, you pay nothing for that month.</span></button>
@@ -1151,7 +1160,7 @@ deck.addEventListener('pointermove',e=>{if(!dr)return;dx=e.clientX-sx;dr.style.t
 const up=()=>{if(!dr)return;dr.style.transition='';const d=dx;dr=null;if(Math.abs(d)>100)next(Math.sign(d));else lay()};deck.addEventListener('pointerup',up);deck.addEventListener('pointercancel',up)}
 
 /* guarantees flip */
-$$('.gt').forEach(g=>g.addEventListener('click',()=>g.classList.toggle('flip')));
+$$('.gt').forEach(g=>{g.setAttribute('aria-pressed','false');g.addEventListener('click',()=>{const on=g.classList.toggle('flip');g.setAttribute('aria-pressed',on)})});
 }
 </script>
 
