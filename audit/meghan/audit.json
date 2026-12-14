@@ -554,7 +554,27 @@
      "one fixed fee, shown on the call"
     ]
    ]
-  }
+  },
+  "proof": [
+   [
+    57,
+    "k+",
+    "",
+    "followers on Lyzr AI's company page, grown on a LinkedIn system we built there. In the Sprint you learn to run your own."
+   ],
+   [
+    250,
+    "M",
+    "$",
+    "the valuation Lyzr AI has since raised at, with a flood of weekly demos coming from LinkedIn."
+   ],
+   [
+    13,
+    "x",
+    "",
+    "more LinkedIn engagement for Multimodal during their Series A push."
+   ]
+  ]
  },
  "book": {
   "cal": "creator-strategy-call",
@@ -607,12 +627,10 @@
     "How much can you invest in this right now?",
     "So we can suggest what fits.",
     [
-     "Nothing right now",
-     "Under $250",
-     "$250 to $500",
-     "$500 to $1,000",
      "$1,000 to $1,500",
-     "More than $1,500"
+     "$1,500 to $2,500",
+     "$2,500 to $5,000",
+     "More than $5,000"
     ],
     "Can invest"
    ],

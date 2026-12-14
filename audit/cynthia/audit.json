@@ -530,15 +530,15 @@
   "value": {
    "diy": [
     [
-     "Dream outcome: clients coming from your LinkedIn",
+     "Dream outcome: founders and coaches asking about your setting",
      45
     ],
     [
-     "Likelihood you finish it",
-     40
+     "Likelihood you get there",
+     35
     ],
     [
-     "Your time spent guessing",
+     "How long before it's working",
      85
     ],
     [
@@ -548,20 +548,20 @@
    ],
    "fp": [
     [
-     "Dream outcome: clients coming from your LinkedIn",
-     82
+     "Dream outcome: founders and coaches asking about your setting",
+     85
     ],
     [
-     "Likelihood you finish it",
-     82
+     "Likelihood you get there",
+     85
     ],
     [
-     "Your time spent guessing",
-     25
+     "How long before it's working",
+     30
     ],
     [
      "Effort and stress",
-     40
+     35
     ]
    ]
   },
@@ -570,15 +570,21 @@
     "rec": true,
     "kind": "Done with you · 4 weeks",
     "name": "The Client Sprint",
-    "pitch": "4 weeks of working side by side to build your LinkedIn and help you go after clients for your appointment setting.",
+    "pitch": "4 weeks, side by side, to turn your LinkedIn into the place your next appointment setting client comes from.",
     "items": [
-     "A working call with us every week",
-     "Profile, banner and Featured rebuilt with you",
-     "Templates for hooks, posts, DMs and follow ups",
-     "Feedback on what you write",
-     "A list building and outreach routine you can keep"
+     "A working call every week, so you're never stuck guessing for long",
+     "Your profile rebuilt with you, so a founder knows what you do in one read",
+     "A one page result, so your proof does the convincing",
+     "Hook, post, DM and follow up templates, so the blank page is gone",
+     "Feedback on what you write, so it sounds like you and asks for something",
+     "A list and a daily routine, so you start conversations instead of waiting for them"
     ],
-    "guarantees": [],
+    "guarantees": [
+     [
+      "The finish guarantee",
+      "Join the weekly calls and do your tasks. If everything in the Sprint isn't built by the end of week 4, we keep working with you at no extra cost until it is."
+     ]
+    ],
     "pick": "A 4 week sprint, done with you",
     "cta": "I want the Sprint"
    }
@@ -629,7 +635,47 @@
      "every template and script"
     ]
    ]
-  }
+  },
+  "proof": [
+   [
+    57,
+    "k+",
+    "",
+    "followers on Lyzr AI's company page, grown on a LinkedIn system we built there. In the Sprint you learn to run your own."
+   ],
+   [
+    250,
+    "M",
+    "$",
+    "the valuation Lyzr AI has since raised at, with a flood of weekly demos coming from LinkedIn."
+   ],
+   [
+    13,
+    "x",
+    "",
+    "more LinkedIn engagement for Multimodal during their Series A push."
+   ]
+  ],
+  "faqTitle": "Before you book",
+  "faq": [
+   [
+    "I already post. What would change?",
+    "You post often and your advice is specific. The Sprint works on the parts around it: who you're talking to, the proof they can see and the one thing you ask them to do."
+   ],
+   [
+    "I only have 1,710 followers. Is that enough?",
+    "It's enough to start. You won't be waiting on reach, because week 3 builds a list of people you go to directly."
+   ],
+   [
+    "Who does the writing?",
+    "You do, with our templates and our feedback. That's why you can keep it going after the 4 weeks."
+   ],
+   [
+    "Will I get a client in 4 weeks?",
+    "We can't promise a number of clients. We stand behind what gets built, and you'll know how to use every piece of it."
+   ]
+  ],
+  "faqCta": "Book a call and ask us anything"
  },
  "book": {
   "cal": "creator-strategy-call",
