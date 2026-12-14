@@ -425,20 +425,20 @@
  "offer": {
   "eyebrow": "Or do it with us",
   "fixCta": "Do it with me",
-  "title": "You've got the fixes. Here's <em>how we'd do them with you.</em>",
-  "lede": "You do the work you're good at. We show you how to make it visible, week by week.",
+  "title": "You've got the fixes. Here's the <em>4 week shortcut.</em>",
+  "lede": "In 4 weeks you leave with a profile that says who you help, 12 posts in your voice and a routine that fits your 30 minutes. You do the work. We sit next to you.",
   "value": {
    "diy": [
     [
      "Dream outcome: a bigger audience that turns into clients",
-     45
+     50
     ],
     [
-     "Likelihood you finish it",
+     "Likelihood it works",
      40
     ],
     [
-     "Your time spent guessing",
+     "Time until it works",
      85
     ],
     [
@@ -449,41 +449,54 @@
    "fp": [
     [
      "Dream outcome: a bigger audience that turns into clients",
-     82
+     90
     ],
     [
-     "Likelihood you finish it",
-     82
+     "Likelihood it works",
+     88
     ],
     [
-     "Your time spent guessing",
+     "Time until it works",
      25
     ],
     [
      "Effort and stress",
-     40
+     20
     ]
    ]
   },
   "plans": [
    {
     "rec": true,
-    "kind": "Done with you · 4 weeks",
+    "kind": "Done with you · 4 weeks · one fixed fee",
     "name": "The Client Sprint",
-    "pitch": "4 weeks of working side by side to build your LinkedIn audience and turn it into clients for your studio.",
+    "pitch": "Stop guessing what to post. In 4 weeks you'll have a clear profile, 12 posts in your voice and a routine that fits your 30 minutes.",
     "items": [
-     "A working call with us every week",
-     "Headline, About, Featured and skills rebuilt with you",
-     "Your business cards post rewritten, plus a 12 post calendar at 3 a week",
-     "Templates for hooks, posts, DMs and follow ups",
-     "A weekly routine that fits your 30 minutes"
+     "4 weekly working calls with us, one for each part of the system",
+     "Headline, About, Featured and skills rebuilt with you, live by day 10",
+     "A 12 post calendar at 3 a week, with the hooks already written",
+     "Your business cards post, rewritten and ready to publish",
+     "Comment and DM scripts that turn new followers into client conversations"
     ],
-    "guarantees": [],
+    "guarantees": [
+     [
+      "Live in 10 days",
+      "If your new headline, About, Featured and skills aren't live within 10 days of your first call, the Sprint is free."
+     ],
+     [
+      "Finish the 4 weeks, finish the work",
+      "Show up to the calls and if your 12 posts aren't written by day 28, we keep working with you until they are."
+     ],
+     [
+      "Keep everything",
+      "Every template, script and prompt is yours, even if you stop after week 1."
+     ]
+    ],
     "pick": "A 4 week sprint, done with you",
     "cta": "I want the Sprint"
    }
   ],
-  "priceNote": "Book a call and we'll see together if it's a fit.",
+  "priceNote": "Exact price on the call. It's one fixed fee, and if it isn't a fit you keep everything on this page.",
   "receipt": {
    "title": "The Client Sprint, what's inside",
    "every": "ACROSS 4 WEEKS",
@@ -493,15 +506,15 @@
      "1 a week"
     ],
     [
-     "Profile rebuild",
-     "week 1"
+     "Profile rebuild, live",
+     "by day 10"
     ],
     [
-     "Post calendar and templates",
-     "week 2"
+     "Posts written with you",
+     "12"
     ],
     [
-     "Comment and DM routine",
+     "Comment and DM scripts",
      "week 3"
     ],
     [
@@ -511,12 +524,20 @@
    ],
    "bonuses": [
     [
-     "Story post templates",
-     "<h3>Story post templates</h3><p>Your Starbucks story format, turned into templates you can fill in each week.</p>"
+     "Your NotebookLM voice prompt",
+     "<h3>Your NotebookLM voice prompt</h3><p>A prompt built from your best posts, so your drafts sound like you on the first try and less of your 30 minutes goes on tweaking.</p>"
     ],
     [
-     "Follow up script bank",
-     "<h3>Follow up script bank</h3><p>Messages for the owner who went quiet, the one who said later and the one who missed the call.</p>"
+     "Story post templates",
+     "<h3>Story post templates</h3><p>Your Starbucks story format, turned into fill in templates so you always know how to open and close a post.</p>"
+    ],
+    [
+     "Past client proof message",
+     "<h3>Past client proof message</h3><p>The exact note to send J&amp;M Granite and Quiet Lil Moments for 2 lines each, plus how to post them so strangers trust you in 10 seconds.</p>"
+    ],
+    [
+     "Between call feedback",
+     "<h3>Between call feedback</h3><p>Send us a draft any day and get notes back before you post, so nothing goes out that you're unsure about.</p>"
     ]
    ],
    "totals": [
@@ -526,7 +547,11 @@
     ],
     [
      "You keep",
-     "every template and script"
+     "every template, script and prompt"
+    ],
+    [
+     "Investment",
+     "one fixed fee, shown on the call"
     ]
    ]
   }
