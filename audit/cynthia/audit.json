@@ -460,60 +460,6 @@
    ]
   ]
  ],
- "engine": {
-  "label": "The weekly interview",
-  "navLabel": "Weekly interview",
-  "title": "One conversation should become <em>a whole week.</em>",
-  "intro": "You already have the stories: the client who came back, the buyer with nowhere to go. Give us 45 minutes a week and this is what comes out. Tap the interview.",
-  "core": "Your weekly interview",
-  "coreSub": "45 minutes",
-  "unit": "Interviews",
-  "assets": [
-   [
-    "Full interview",
-    "45 minutes"
-   ],
-   [
-    "Clip 1",
-    "LinkedIn video"
-   ],
-   [
-    "Clip 2",
-    "LinkedIn video"
-   ],
-   [
-    "Clip 3",
-    "LinkedIn video"
-   ],
-   [
-    "Post",
-    "A before and after message"
-   ],
-   [
-    "Post",
-    "A client story"
-   ],
-   [
-    "Post",
-    "A number that surprises"
-   ],
-   [
-    "Post",
-    "Your offer, told as a story"
-   ],
-   [
-    "Report",
-    "Who it brought in"
-   ]
-  ],
-  "perUnit": [
-   9,
-   3,
-   1
-  ],
-  "thirdLabel": "weekly reports on the conversations it started",
-  "basis": "1 interview, 3 clips, 4 posts and 1 report per week."
- },
  "gtm": {
   "label": "Beyond LinkedIn",
   "navLabel": "Where to grow",
@@ -577,130 +523,124 @@
   "note": "Our read from your public profile on December 15, not from your own numbers. Fit scores are our estimate."
  },
  "offer": {
-  "title": "You've got the fixes. Here's <em>how we can help.</em>",
-  "lede": "If you'd rather spend your week booking calls than writing posts.",
+  "eyebrow": "Or do it with us",
+  "fixCta": "Do it with me",
+  "title": "You've got the fixes. Here's <em>how we'd do them with you.</em>",
+  "lede": "You do the work you're good at. We show you how to make it visible, week by week.",
   "value": {
    "diy": [
     [
-     "Dream outcome: founders and coaches messaging you",
+     "Dream outcome: clients coming from your LinkedIn",
      45
     ],
     [
-     "Likelihood you keep it up every week",
-     55
+     "Likelihood you finish it",
+     40
     ],
     [
-     "Your time each week",
-     80
+     "Your time spent guessing",
+     85
     ],
     [
      "Effort and stress",
-     75
+     80
     ]
    ],
    "fp": [
     [
-     "Dream outcome: founders and coaches messaging you",
-     85
+     "Dream outcome: clients coming from your LinkedIn",
+     82
     ],
     [
-     "Likelihood you keep it up every week",
-     90
+     "Likelihood you finish it",
+     82
     ],
     [
-     "Your time each week",
-     15
+     "Your time spent guessing",
+     25
     ],
     [
      "Effort and stress",
-     20
+     40
     ]
    ]
   },
   "plans": [
    {
     "rec": true,
-    "kind": "Done for you · monthly",
-    "name": "Founder Authority",
-    "pitch": "You talk to us for one hour a week. We turn it into a LinkedIn that brings buyers to you.",
+    "kind": "Done with you · 4 weeks",
+    "name": "The Client Sprint",
+    "pitch": "4 weeks of working side by side to build your LinkedIn and help you go after clients for your appointment setting.",
     "items": [
-     "Profile rewrite, live in week 1",
-     "A weekly podcast style interview: 45 minutes, plus 15 of approvals",
-     "4 posts and 3 short clips a week, in your voice",
-     "Daily comment engine on 20 to 25 founders and coaches",
-     "A weekly report on the conversations it started"
+     "A working call with us every week",
+     "Profile, banner and Featured rebuilt with you",
+     "Templates for hooks, posts, DMs and follow ups",
+     "Feedback on what you write",
+     "A list building and outreach routine you can keep"
     ],
-    "guarantees": [
-     [
-      "Voice guarantee",
-      "If the first batch doesn't sound like you after one round of edits, you walk away and owe nothing for month one."
-     ]
-    ],
-    "pick": "Done for you: one hour a week, we run the rest",
-    "cta": "I want it done for me"
+    "guarantees": [],
+    "pick": "A 4 week sprint, done with you",
+    "cta": "I want the Sprint"
    }
   ],
-  "priceNote": "Exact pricing on the call, once we've seen your numbers. It starts with one hour of your week.",
+  "priceNote": "Book a call and we'll see together if it's a fit.",
   "receipt": {
-   "title": "Founder Authority, line by line",
+   "title": "The Client Sprint, what's inside",
+   "every": "ACROSS 4 WEEKS",
    "lines": [
     [
-     "Podcast style interview with you",
+     "Working calls with us",
      "1 a week"
     ],
     [
-     "Posts written in your voice, approved by you",
-     "4 a week"
+     "Profile rebuild",
+     "week 1"
     ],
     [
-     "Short video clips from the interview",
-     "3 a week"
+     "Proof page and post templates",
+     "week 2"
     ],
     [
-     "Comments drafted on founders' and coaches' posts",
-     "every day"
+     "Outreach list and DM scripts",
+     "week 3"
     ],
     [
-     "Report on the conversations it started",
-     "every Friday"
+     "First call plan and tracker",
+     "week 4"
     ]
    ],
    "bonuses": [
     [
-     "Profile rewrite, live in week 1",
-     "<h3>Profile rewrite, live in week 1</h3><p>Headline, About, Featured and Services from the X ray, written and put live after you approve them.</p>"
+     "Before and after post templates",
+     "<h3>Before and after post templates</h3><p>Your best format, turned into templates you can fill in each week.</p>"
     ],
     [
-     "Daily comment engine",
-     "<h3>Daily comment engine</h3><p>Every day, a list of 20 to 25 founders and coaches to comment on, with the comments already drafted.</p>"
+     "Follow up script bank",
+     "<h3>Follow up script bank</h3><p>Messages for the lead who went quiet, the one who said later and the one who missed the call.</p>"
     ]
    ],
    "totals": [
     [
-     "Your time",
-     "1 hour a week"
+     "You bring",
+     "your stories and your effort"
     ],
     [
-     "Approvals",
-     "nothing goes live without you"
-    ],
-    [
-     "Investment",
-     "one monthly fee"
+     "You keep",
+     "every template and script"
     ]
    ]
   }
  },
  "book": {
   "cal": "creator-strategy-call",
-  "lede": "6 quick questions, then pick a time. We'll go through every fix with you and whether working together makes sense. If it doesn't, you keep everything on this page.",
+  "lede": "6 quick questions, then pick a time. We'll go through your audit and see if the sprint fits. If it doesn't, you keep everything on this page.",
   "questions": [
    [
     "interest",
     "Which sounds closest to what you want?",
     "No wrong answer. It just helps us prep.",
     [
-     "Done for you: one hour a week, we run the rest",
+     "A 4 week sprint, done with you",
      "I'd rather make the fixes myself first",
      "Not sure yet, show me"
     ],
@@ -739,30 +679,116 @@
    ],
    [
     "budget",
-    "What monthly budget have you set aside for growing on LinkedIn?",
-    "So we only show you what fits.",
+    "How much can you invest in this right now?",
+    "So we can suggest what fits.",
     [
-     "Nothing yet",
-     "Under $500",
+     "Nothing right now",
+     "Under $250",
+     "$250 to $500",
      "$500 to $1,000",
-     "$1,000 to $2,500",
-     "$2,500+"
+     "$1,000 to $1,500",
+     "More than $1,500"
     ],
-    "Budget"
+    "Can invest"
    ],
    [
-    "start",
-    "If it makes sense, when would you want to start?",
+    "speed",
+    "If this is a good fit, how fast will you take action?",
     "",
     [
-     "Right away",
-     "Within 30 days",
-     "In 1 to 3 months",
-     "Just exploring for now"
+     "Right away, this week",
+     "Within 2 weeks",
+     "Within a month",
+     "Not for a few months"
     ],
-    "Start"
+    "Speed to act"
    ]
   ]
  },
- "sources": []
+ "sources": [],
+ "journey": {
+  "label": "The next 4 weeks",
+  "navLabel": "4 week sprint",
+  "title": "From a profile people skim to <em>one that starts conversations.</em>",
+  "intro": "Here's how we'd work on it with you: a call every week, the templates to use between calls, and your LinkedIn built step by step.",
+  "from": [
+   "Where you are today",
+   [
+    "3 jobs in one headline",
+    "Your best numbers sit in Experience",
+    "1 post in Featured, explaining how you work",
+    "A median of 4 reactions a post",
+    "A DM ask that changes from post to post"
+   ]
+  ],
+  "to": [
+   "Where we want you in 4 weeks",
+   [
+    "One job, said to one kind of buyer",
+    "Your proof on show in Headline, About and Featured",
+    "A posting rhythm built on your before and after format",
+    "A list of founders and coaches you're talking to, with follow ups ready",
+    "One simple way to track each conversation to a yes or no"
+   ]
+  ],
+  "weeks": [
+   [
+    "Week 1",
+    "Fix the profile",
+    [
+     "Headline, About and banner rewritten with you",
+     "Featured and Services cleaned up",
+     "Your buyer and your offer agreed"
+    ]
+   ],
+   [
+    "Week 2",
+    "Build the proof",
+    [
+     "A one page result, pinned",
+     "Hook and before and after templates",
+     "Your first posts, reviewed together"
+    ]
+   ],
+   [
+    "Week 3",
+    "Start conversations",
+    [
+     "A list of founders and coaches to reach",
+     "A daily comment routine",
+     "DM and follow up scripts in your voice"
+    ]
+   ],
+   [
+    "Week 4",
+    "Turn talks into clients",
+    [
+     "How to run the first call",
+     "How to package and present your offer",
+     "A follow up tracker and your plan for the next 30 days"
+    ]
+   ]
+  ],
+  "after": [
+   "What this sets you up for",
+   [
+    [
+     "In the weeks after",
+     "People know what to message you for",
+     "Your profile says one thing, so the right person can act on it."
+    ],
+    [
+     "In the months after",
+     "Fewer warm leads slip away",
+     "The follow up routine you use for clients now works for your own pipeline."
+    ],
+    [
+     "Long after",
+     "A system that's yours",
+     "You keep the templates and the habits, and you can run it without us."
+    ]
+   ]
+  ],
+  "cta": "Sounds like you? Book a call"
+ }
 }

@@ -454,3 +454,15 @@ footer a{color:var(--soft)}
 .mtags span{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:#F0EBE1;color:var(--soft);white-space:nowrap}
 .mtags .pay{background:#E7F5EC;color:var(--good)}
 @media (max-width:640px){.mv{grid-template-columns:1fr;gap:10px}.mtags{flex-direction:row;flex-wrap:wrap;align-items:flex-start}.gm h3{font-size:24px}}
+
+.jab{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+.jc{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:30px}
+.jc.to{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.jc.to .mono{color:var(--sun2)}
+.jc ul,.jwk ul{margin:14px 0 0;padding-left:18px}
+.jc li,.jwk li{margin:8px 0;line-height:1.5}
+.jwk li{font-size:15px;color:var(--paper);opacity:.82}
+.eps.jwk{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1000px){.eps.jwk{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.eps.jwk{grid-template-columns:1fr}}
+@media(max-width:760px){.jab{grid-template-columns:1fr}}
