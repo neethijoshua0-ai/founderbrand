@@ -713,5 +713,90 @@
    ]
   ],
   "note": "Our read from public data on December 15, 2026, not from your own numbers. Fit scores are our estimate."
+ },
+ "journey": {
+  "label": "The next 4 weeks",
+  "navLabel": "4 week sprint",
+  "title": "From a new profile people skim to <em>one that builds an audience.</em>",
+  "intro": "Here's how we'd work on it with you: a call every week, the templates to use between calls, and your LinkedIn built step by step in 30 minutes at a time.",
+  "from": [
+   "Where you are today",
+   [
+    "A headline with a typo and no named buyer",
+    "About opens on a job title and a city",
+    "Featured slot 1 is a skill",
+    "5 posts in 8 days, a median of 3 reactions",
+    "Posts that are hard to space out with limited material"
+   ]
+  ],
+  "to": [
+   "Where we want you in 4 weeks",
+   [
+    "One sentence that says who you help",
+    "Your best stories in Featured, with proof from clients",
+    "A 12 post calendar at 3 a week, in your voice",
+    "A daily comment routine aimed at first time owners",
+    "Every post and DM aimed at a booked conversation"
+   ]
+  ],
+  "weeks": [
+   [
+    "Week 1",
+    "Fix the profile",
+    [
+     "Headline, About and skills rewritten with you",
+     "Featured rebuilt around Quiet Lil Moments and J&M Granite",
+     "Your buyer and your offer agreed"
+    ]
+   ],
+   [
+    "Week 2",
+    "Build the calendar",
+    [
+     "Your 12 post calendar at 3 a week",
+     "Hook and story templates, plus your NotebookLM voice prompt",
+     "Your business cards post rewritten and posted"
+    ]
+   ],
+   [
+    "Week 3",
+    "Start conversations",
+    [
+     "A list of first time owners and trade owners to comment on",
+     "A daily 10 minute comment routine",
+     "DM and follow up scripts in your voice"
+    ]
+   ],
+   [
+    "Week 4",
+    "Turn followers into clients",
+    [
+     "How to run the first call",
+     "How to package your idea to launch work as one offer",
+     "A follow up tracker and your plan for the next 30 days"
+    ]
+   ]
+  ],
+  "after": [
+   "What this sets you up for",
+   [
+    [
+     "In the weeks after",
+     "People know what to message you for",
+     "Your profile says one thing, so the right owner can act on it."
+    ],
+    [
+     "In the months after",
+     "Trust that turns into clients",
+     "Your stories bring in owners from beyond the people you meet in person."
+    ],
+    [
+     "Long after",
+     "A system that's yours",
+     "You keep the templates and the habits, and you can run it in 30 minutes without us."
+    ]
+   ]
+  ],
+  "cta": "Sounds like you? Book a call"
  }
 }
