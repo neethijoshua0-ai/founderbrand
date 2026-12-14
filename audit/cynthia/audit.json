@@ -682,12 +682,10 @@
     "How much can you invest in this right now?",
     "So we can suggest what fits.",
     [
-     "Nothing right now",
-     "Under $250",
-     "$250 to $500",
-     "$500 to $1,000",
      "$1,000 to $1,500",
-     "More than $1,500"
+     "$1,500 to $2,500",
+     "$2,500 to $5,000",
+     "More than $5,000"
     ],
     "Can invest"
    ],
