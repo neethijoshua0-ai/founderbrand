@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Founder Pen for Kashmir Blue: the setup</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#04071a;--bg2:#091233;--card:rgba(13,22,58,.62);--ink:#e8edf8;--mute:#9ba7c7;--dim:#6c7799;--sap:#2c58ff;--corn:#6e93ff;--ice:#bcd0ff;--gold:#c9ab6c;--line:rgba(188,208,255,.14);--serif:'Cormorant Garamond',Georgia,serif;--sans:Manrope,system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:radial-gradient(120% 80% at 80% 0%,#0d1c52 0%,var(--bg) 55%) fixed,var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;margin:0;letter-spacing:-.01em}h2{font-size:clamp(34px,5vw,56px)}h3{font-size:26px}
+h2 em,h1 em{font-style:italic;color:var(--ice)}p{margin:0 0 14px}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}section{position:relative;padding:clamp(80px,11vw,140px) 0;z-index:2}
+.lede{color:var(--mute);font-size:18px;max-width:640px;margin-top:18px}.k{font-size:13px;color:var(--corn);letter-spacing:.02em;margin-bottom:16px;display:flex;gap:10px;align-items:center}.k::before{content:"";width:22px;height:1px;background:var(--corn)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);position:relative;overflow:hidden}
+.panel::after{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(110,147,255,.13),transparent 60%);opacity:0;transition:opacity .4s;pointer-events:none}.panel:hover::after{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:99px;font:500 15px var(--sans);text-decoration:none;border:1px solid var(--line);color:var(--ink);background:rgba(255,255,255,.03);cursor:pointer;transition:background .3s,transform .3s}
+.btn.pri{background:linear-gradient(135deg,#3a63ff,#1b3bc4);border-color:transparent;box-shadow:0 10px 40px -10px rgba(44,88,255,.7)}.btn:hover{background:rgba(110,147,255,.15)}.btn.pri:hover{background:linear-gradient(135deg,#4c72ff,#2449d8)}
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.w{display:inline-block;overflow:hidden;vertical-align:top}.w>span{display:inline-block;transform:translateY(105%);transition:transform .9s cubic-bezier(.2,.7,.2,1)}.in .w>span,.w.in>span{transform:none}
+.mono{font-family:var(--mono);font-size:12px;color:var(--dim)}.note{font-size:13px;color:var(--dim);margin-top:14px}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.cur{position:fixed;left:0;top:0;width:34px;height:34px;border:1px solid rgba(188,208,255,.6);border-radius:50%;pointer-events:none;z-index:99;transform:translate(-50%,-50%);transition:width .25s,height .25s,background .25s;mix-blend-mode:screen;display:none}.cur.big{width:70px;height:70px;background:rgba(110,147,255,.12)}
+@media(pointer:fine){.cur{display:block}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.w>span{transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="nib" viewBox="0 0 62.7 100"><path fill-rule="evenodd" d="M53.08 41.09 L43.08 41.09 L39.94 41.54 L38.33 42.05 L36.15 43.14 L34.49 44.42 L32.76 46.54 L31.60 48.78 L30.83 51.73 L30.71 53.27 L30.83 53.53 L41.60 53.53 L41.67 53.65 L41.41 53.85 L40.19 54.23 L38.21 55.26 L36.22 56.73 L35.00 57.88 L33.72 59.55 L32.76 61.09 L31.92 62.95 L31.35 64.81 L31.03 66.47 L30.83 68.53 L30.83 83.33 L30.96 85.58 L30.90 88.14 L31.03 97.95 L31.22 97.50 L31.28 96.41 L32.69 90.32 L34.74 83.59 L35.71 81.03 L37.63 76.54 L39.42 72.95 L41.35 69.49 L45.19 63.72 L47.69 60.51 L50.06 57.82 L52.95 54.94 L54.81 53.27 L57.82 50.90 L60.64 48.97 L57.24 45.71ZM31.99 1.99 L31.35 5.00 L30.58 7.50 L28.21 13.40 L25.13 19.55 L21.73 25.32 L17.50 31.47 L12.50 37.88 L7.31 43.72 L1.92 49.04 L5.19 51.09 L7.95 53.27 L12.37 57.56 L15.90 61.99 L17.31 64.04 L19.36 67.37 L22.12 72.82 L23.40 75.90 L24.81 79.74 L26.35 84.94 L27.12 88.27 L27.31 89.87 L27.69 91.47 L27.69 92.12 L28.14 94.94 L27.95 91.73 L27.95 89.55 L27.82 88.72 L27.82 86.35 L27.24 76.67 L27.24 74.36 L27.05 71.73 L26.41 52.69 L26.47 48.14 L26.86 45.77 L27.24 44.36 L28.40 41.73 L29.36 40.38 L30.45 39.29 L31.67 38.40 L33.46 37.56 L34.94 37.18 L36.86 36.92 L49.68 36.92 L49.68 36.73 L46.92 33.08 L43.72 28.33 L40.96 23.78 L37.88 18.14 L36.28 14.94 L34.36 10.51 L32.82 5.96 L32.24 3.65Z"/></symbol></svg>
+<canvas id="gl"></canvas><div class="cur" id="cur"></div>
+
+<style>
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}.nav.s{background:rgba(4,7,26,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:500 16px var(--sans);white-space:nowrap}.logo svg{width:15px;height:24px;fill:var(--ice)}.logo span{color:var(--mute)}
+.nav .r{display:flex;gap:26px;align-items:center}.nav .r a.l{font-size:14px;color:var(--mute);text-decoration:none}.nav .r a.l:hover{color:var(--ink)}@media(max-width:900px){.nav .r a.l{display:none}.logo span{display:none}}
+</style>
+<style>
+:root{--k-setup:#8aa4ff;--k-film:#2c58ff;--k-edit:#a98bff;--k-publish:#c9ab6c;--k-outreach:#3fd0c0;--k-show:#f08a6a;--k-review:#dfe8ff;--k-rest:#3a4466;--wJ:#6e93ff;--wE:#c9ab6c}
+section.s{padding:clamp(64px,9vw,110px) 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:34px}.sh p{max-width:520px;color:var(--mute);margin:0}
+.chip{display:inline-flex;align-items:center;gap:7px;font:500 11px var(--mono);letter-spacing:.04em;padding:5px 11px;border-radius:99px;border:1px solid var(--line);color:var(--mute);background:rgba(255,255,255,.03);white-space:nowrap}
+.chip i{width:8px;height:8px;border-radius:50%;display:inline-block;background:var(--c,#6e93ff)}
+.who{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;font:600 10px var(--mono);color:#04071a;flex:none}.who.J{background:var(--wJ)}.who.E{background:var(--wE)}.who.B{background:linear-gradient(135deg,var(--wJ) 50%,var(--wE) 50%)}
+.legend{display:flex;gap:8px;flex-wrap:wrap}
+/* hero */
+.sh1{min-height:92vh;display:flex;align-items:center;padding-top:110px}
+.sh1 h1{font-size:clamp(46px,7.4vw,98px);line-height:.98}
+.today{margin-top:34px;display:flex;gap:12px;flex-wrap:wrap}
+.hstats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:54px;border-top:1px solid var(--line);padding-top:22px}.hstats b{display:block;font:500 40px var(--serif);color:var(--ice)}.hstats span{font-size:12.5px;color:var(--dim)}
+@media(max-width:800px){.hstats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rhythm{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-top:40px}
+.rhythm div{border:1px solid var(--line);border-radius:16px;padding:12px 10px 14px;background:rgba(13,22,58,.5);position:relative;overflow:hidden;min-height:120px}
+.rhythm div::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--c)}
+.rhythm b{display:block;font:500 12px var(--mono);color:var(--ink)}.rhythm span{display:block;font-size:12.5px;color:var(--mute);margin-top:6px;line-height:1.35}.rhythm em{font:500 11px var(--mono);color:var(--dim);font-style:normal;display:block;margin-top:8px}
+@media(max-width:800px){.rhythm{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* board */
+.fbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.fbar button{cursor:pointer;font:inherit}
+.fbar .chip{cursor:pointer}.fbar .chip.on{border-color:var(--c,#6e93ff);color:var(--ink);background:rgba(110,147,255,.12)}
+.board{display:grid;grid-template-columns:minmax(0,92px) repeat(7,minmax(0,1fr));gap:6px}
+.board .h{font:500 11px var(--mono);color:var(--dim);text-align:center;padding-bottom:6px}
+.wl{display:flex;flex-direction:column;justify-content:center;font:500 11px var(--mono);color:var(--dim);padding-right:6px}.wl b{color:var(--ice);font:500 18px var(--serif);display:block}.wl span{font-size:10.5px;line-height:1.25;color:var(--dim)}
+.cell{all:unset;box-sizing:border-box;cursor:pointer;position:relative;border-radius:12px;min-height:84px;padding:8px 9px 9px;border:1px solid var(--line);background:rgba(13,22,58,.55);overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;transition:transform .25s,border-color .25s,opacity .3s}
+.cell::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--c)}
+.cell::after{content:"";position:absolute;inset:0;background:var(--c);opacity:.07;pointer-events:none}
+.cell:hover,.cell:focus-visible{transform:translateY(-3px);border-color:var(--c)}
+.cell small{font:500 10px var(--mono);color:var(--dim);display:flex;justify-content:space-between}.cell b{font:500 12.5px/1.25 var(--sans);color:var(--ink);display:block;margin-top:4px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}
+.cell.dim{opacity:.18}.cell.now{box-shadow:0 0 0 2px var(--gold),0 0 30px -4px rgba(201,171,108,.7)}.cell.done::after{opacity:.22}
+.cell .pp{display:flex;gap:3px;margin-top:5px}.cell .pp i{width:6px;height:6px;border-radius:50%;background:var(--ice);opacity:.8}
+@media(max-width:800px){.board{grid-template-columns:34px repeat(7,minmax(0,1fr));gap:3px}.cell{min-height:50px;padding:5px 4px 4px;border-radius:8px}.cell b{display:none}.cell small{font-size:9px}.wl span{display:none}.wl b{font-size:13px}.cell::before{width:3px}.board .h{font-size:9px}}
+/* drawer */
+.ov{position:fixed;inset:0;background:rgba(2,4,14,.62);backdrop-filter:blur(5px);z-index:80;opacity:0;pointer-events:none;transition:opacity .35s}.ov.on{opacity:1;pointer-events:auto}
+.dr{position:fixed;top:0;right:0;bottom:0;width:min(640px,100vw);z-index:81;background:linear-gradient(180deg,#0a1440,#050a24);border-left:1px solid var(--line);transform:translateX(102%);transition:transform .5s cubic-bezier(.2,.7,.2,1);overflow-y:auto;overscroll-behavior:contain}
+.dr.on{transform:none}.dr .in{padding:26px clamp(18px,3vw,34px) 60px}
+.dtop{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(18px,3vw,34px);background:rgba(5,10,36,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.dtop button{cursor:pointer;font:500 13px var(--sans);color:var(--ink);background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:99px;padding:8px 16px}.dtop button:hover{background:rgba(110,147,255,.18)}
+.dr h3{font-size:clamp(28px,4vw,38px);margin:12px 0 8px}.dr .one{color:var(--ice);font:italic 500 20px/1.3 var(--serif);margin:0 0 20px}
+.dclock{position:relative;height:34px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid var(--line);margin:6px 0 4px;overflow:hidden}
+.dclock i{position:absolute;top:5px;bottom:5px;border-radius:6px;background:var(--wJ);opacity:.9;min-width:4px}.dclock i.E{background:var(--wE)}.dclock i.B{background:linear-gradient(90deg,var(--wJ),var(--wE))}
+.dclock .tk{position:absolute;top:0;bottom:0;width:1px;background:var(--line)}
+.dscale{display:flex;justify-content:space-between;font:400 10px var(--mono);color:var(--dim);margin-bottom:22px}
+.dh{font:500 11px var(--mono);letter-spacing:.1em;color:var(--corn);margin:30px 0 12px;display:flex;align-items:center;gap:10px}.dh::after{content:"";flex:1;height:1px;background:var(--line)}
+.rail{position:relative;margin:0;padding:0 0 0 22px;list-style:none}.rail::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:1px;background:linear-gradient(var(--corn),transparent)}
+.rail li{position:relative;padding:0 0 22px}.rail li::before{content:"";position:absolute;left:-22px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--c,var(--corn))}
+.rail .tm{font:500 12px var(--mono);color:var(--ice);display:flex;gap:10px;align-items:center;flex-wrap:wrap}.rail .tm em{font-style:normal;color:var(--dim)}
+.rail h4{margin:6px 0 4px;font:600 15px var(--sans)}.rail p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.55}
+.rail .bar{height:5px;border-radius:3px;margin-top:10px;background:linear-gradient(90deg,var(--c,var(--corn)),transparent);opacity:.75}
+.fcard{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;border:1px solid var(--line);border-radius:18px;padding:16px;background:rgba(255,255,255,.03)}
+.fcard svg{width:100%;height:auto;display:block;border-radius:12px;background:#02051a}.fcard h5{margin:0 0 4px;font:500 20px var(--serif)}.fcard ul{margin:8px 0 0;padding:0 0 0 16px;color:var(--mute);font-size:14px}.fcard li{margin-bottom:4px}
+@media(max-width:560px){.fcard{grid-template-columns:1fr}}
+.shs{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.shs button{all:unset;cursor:pointer;display:flex;gap:6px;align-items:center;padding:5px 11px 5px 6px;border-radius:99px;border:1px solid var(--line);font:500 12px var(--sans);color:var(--ice)}.shs button:hover{background:rgba(110,147,255,.18)}.shs button svg{width:22px;height:22px;border-radius:50%;background:#02051a}
+.pst{display:grid;gap:8px}.pst div{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:14px;padding:11px 14px;background:rgba(255,255,255,.03)}.pst b{font:500 15px var(--sans)}.pst .t{font:500 13px var(--mono);color:var(--gold);margin-left:auto;white-space:nowrap}.pst span{color:var(--mute);font-size:13px}
+.ico{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--c);color:#04071a;font:700 12px var(--mono);flex:none}
+.out{display:flex;gap:8px;flex-wrap:wrap}.out span{font-size:13px;border:1px dashed rgba(188,208,255,.35);border-radius:10px;padding:6px 11px;color:var(--ice)}
+.chk label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:14.5px;color:var(--mute)}.chk input{appearance:none;width:20px;height:20px;border:1.5px solid var(--corn);border-radius:6px;flex:none;margin-top:1px;display:grid;place-items:center;cursor:pointer}.chk input:checked{background:var(--sap)}.chk input:checked::after{content:"";width:9px;height:5px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}.chk input:checked+span{color:var(--dim);text-decoration:line-through}
+.afc{border:1px solid rgba(201,171,108,.4);border-radius:16px;padding:14px 16px;background:rgba(201,171,108,.07);font-size:14px;color:var(--ice)}
+/* studio */
+.studio{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px}
+@media(max-width:900px){.studio{grid-template-columns:1fr}}
+.studio .panel{padding:18px}.studio svg{width:100%;height:auto;display:block}
+.gear{display:grid;gap:8px;margin:0;padding:0;list-style:none}.gear li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:center;padding:9px 6px;border-bottom:1px solid var(--line)}.gear b{display:block;font:500 14.5px var(--sans)}.gear span{font-size:13px;color:var(--mute)}
+.gear .n{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font:500 12px var(--mono);color:var(--ice)}
+/* shots */
+.shg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.shc{all:unset;cursor:pointer;display:block;border:1px solid var(--line);border-radius:20px;background:var(--card);overflow:hidden;transition:transform .3s,border-color .3s}.shc:hover{transform:translateY(-4px);border-color:var(--corn)}
+.shc svg{width:100%;display:block;aspect-ratio:16/10;background:#02051a}.shc div{padding:12px 14px 14px}.shc b{display:block;font:500 20px var(--serif)}.shc span{font:500 11px var(--mono);color:var(--dim)}
+.shd{border:1px solid var(--line);border-radius:22px;padding:22px;margin-top:16px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;background:rgba(13,22,58,.5)}@media(max-width:800px){.shd{grid-template-columns:1fr}}
+.shd svg{width:100%;border-radius:14px;background:#02051a}.shd h3{margin-bottom:8px}.shd p{color:var(--mute)}
+/* run of show */
+.ros{position:relative;overflow-x:auto;padding-bottom:6px}.ros .row{display:grid;grid-template-columns:70px minmax(0,1fr);gap:12px;margin-bottom:8px;align-items:center;min-width:560px}.ros .row>b{font:500 12px var(--mono);color:var(--dim)}
+.ros .trk{position:relative;height:50px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.ros .seg{position:absolute;top:4px;bottom:4px;border-radius:9px;padding:4px 9px;font:500 11.5px/1.2 var(--sans);color:#04071a;overflow:hidden;background:var(--c)}
+.ros .hrs{display:flex;justify-content:space-between;margin-left:82px;font:400 10px var(--mono);color:var(--dim);margin-bottom:6px;min-width:478px}
+/* videos */
+.vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.vc{all:unset;cursor:pointer;display:block;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--card);transition:transform .3s,border-color .3s}.vc:hover{transform:translateY(-4px);border-color:var(--corn)}
+.th{position:relative;aspect-ratio:16/9;display:flex;align-items:flex-end;padding:12px 14px;overflow:hidden}.th::before{content:"";position:absolute;right:-14%;top:-30%;width:70%;aspect-ratio:1;background:conic-gradient(from 30deg,#bcd0ff22,#6e93ff88,#bcd0ff22,#2c58ff99,#bcd0ff22);clip-path:polygon(50% 0,100% 38%,82% 100%,18% 100%,0 38%);opacity:.8;transform:rotate(12deg)}
+.th b{position:relative;font:800 clamp(17px,2vw,22px)/1 var(--sans);letter-spacing:-.01em;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.6);text-transform:uppercase;max-width:78%}
+.th em{position:absolute;right:10px;bottom:8px;font:500 10px var(--mono);background:rgba(0,0,0,.7);padding:2px 6px;border-radius:5px;font-style:normal}.th small{position:absolute;left:12px;top:10px;font:500 10px var(--mono);background:rgba(255,255,255,.15);padding:3px 8px;border-radius:99px;backdrop-filter:blur(6px)}
+.vc>div:last-child{padding:12px 14px 16px}.vc h4{margin:0 0 6px;font:600 14.5px/1.35 var(--sans)}.vc span{font:500 11px var(--mono);color:var(--dim)}
+.vd{margin-top:18px;display:none}.vd.on{display:block}
+.beats{position:relative;height:84px;margin:20px 0 6px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.beats i{position:absolute;top:0;bottom:0;border-left:1px solid rgba(188,208,255,.5);padding:6px 6px 0 7px;font:500 10px/1.25 var(--sans);color:var(--ice);overflow:hidden;background:linear-gradient(90deg,rgba(110,147,255,.18),transparent)}
+.beats i b{display:block;font:500 10px var(--mono);color:var(--gold)}
+.blist{display:grid;gap:8px;margin:0;padding:0;list-style:none}.blist li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:10px;font-size:14px;color:var(--mute)}.blist b{font:500 12px var(--mono);color:var(--gold)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}@media(max-width:800px){.two{grid-template-columns:1fr}}
+.two ul{margin:0;padding:0 0 0 18px;color:var(--mute);font-size:14.5px}.two li{margin-bottom:6px}
+.vd .panel{padding:22px}
+/* reel anatomy */
+.reel{display:grid;grid-template-columns:260px minmax(0,1fr);gap:26px;align-items:start}@media(max-width:860px){.reel{grid-template-columns:1fr}}
+.phone{width:240px;margin:0 auto;aspect-ratio:9/16;border-radius:34px;border:6px solid #1a2554;background:linear-gradient(160deg,#0c1d63,#02051a 70%);position:relative;overflow:hidden;box-shadow:0 30px 80px -20px #000}
+.phone .z{position:absolute;left:0;right:0;border:1px dashed rgba(255,255,255,.28);font:500 9.5px var(--mono);color:rgba(255,255,255,.65);display:grid;place-items:center;text-align:center;padding:4px}
+.phone .gem{position:absolute;left:50%;top:40%;width:84px;height:84px;transform:translate(-50%,-50%);background:conic-gradient(from 20deg,#bcd0ff,#2c58ff,#6e93ff,#0b1a6f,#bcd0ff);clip-path:polygon(50% 0,100% 38%,82% 100%,18% 100%,0 38%);animation:spin 8s linear infinite}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.cap{position:absolute;left:12px;right:12px;top:58%;text-align:center;font:800 17px/1.1 var(--sans);color:#fff;text-transform:uppercase;text-shadow:0 2px 10px #000}.cap span{color:var(--gold)}
+.tl{display:grid;gap:7px}.tl .tr{display:grid;grid-template-columns:78px minmax(0,1fr);gap:10px;align-items:center}.tl .tr>b{font:500 11px var(--mono);color:var(--dim)}.tl .bar{position:relative;height:32px;border-radius:8px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.tl .bar i{position:absolute;top:3px;bottom:3px;border-radius:6px;background:var(--c,#2c58ff);font:500 10.5px/1 var(--sans);color:#04071a;padding:0 7px;display:flex;align-items:center;overflow:hidden;white-space:nowrap}
+.tl .sc{display:flex;justify-content:space-between;margin-left:88px;font:400 10px var(--mono);color:var(--dim)}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:24px}.rules div{border:1px solid var(--line);border-radius:16px;padding:14px;background:rgba(255,255,255,.03);font-size:14px;color:var(--mute)}.rules b{display:block;font:500 12px var(--mono);color:var(--gold);margin-bottom:4px}
+/* post */
+.ptabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.ptabs button{all:unset;cursor:pointer;padding:9px 18px;border-radius:99px;border:1px solid var(--line);font:500 14px var(--sans);color:var(--mute)}.ptabs button.on{background:var(--sap);color:#fff;border-color:transparent}
+.pp2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}@media(max-width:860px){.pp2{grid-template-columns:1fr}}
+.pp2 .panel{padding:24px}.spec{display:grid;grid-template-columns:110px minmax(0,1fr);gap:8px 14px;margin:0;font-size:14.5px}.spec dt{font:500 11px var(--mono);color:var(--dim);padding-top:3px;text-transform:uppercase;letter-spacing:.05em}.spec dd{margin:0;color:var(--ink)}
+.mock{background:#0b1433;border:1px solid var(--line);border-radius:18px;padding:16px;font-size:14px;color:#dfe8ff;line-height:1.5;white-space:pre-line}.mock .hd{font:500 11px var(--mono);color:var(--corn);margin-bottom:8px;display:block;white-space:normal}
+.tz{margin-top:18px;padding:26px}.tzs{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.tzs input{flex:1;min-width:220px;accent-color:#6e93ff}.tzs b{font:500 34px var(--serif);color:var(--ice);min-width:120px}
+.tzg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:18px}.tzg div{border:1px solid var(--line);border-radius:16px;padding:12px 14px;background:rgba(255,255,255,.03);position:relative;overflow:hidden}.tzg b{font:500 26px var(--serif);display:block}.tzg span{font-size:12px;color:var(--dim)}.tzg em{font:500 10.5px var(--mono);font-style:normal;display:block;margin-top:6px}
+.tzg .good{border-color:rgba(63,208,192,.6);background:rgba(63,208,192,.08)}.tzg .good em{color:#3fd0c0}.tzg .ok em{color:var(--gold)}.tzg .no{opacity:.55}
+.tzbar{height:6px;border-radius:3px;background:rgba(255,255,255,.08);margin-top:8px;position:relative}.tzbar i{position:absolute;top:-3px;width:3px;height:12px;background:var(--gold);border-radius:2px}
+/* after */
+.aft{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px;align-items:start}@media(max-width:860px){.aft{grid-template-columns:1fr}}
+.ring{position:relative;width:min(300px,80%);aspect-ratio:1;margin:0 auto}.ring svg{width:100%;height:100%;transform:rotate(-90deg)}.ring .c{position:absolute;inset:0;display:grid;place-content:center;text-align:center}.ring .c b{font:500 54px var(--serif);color:var(--ice)}.ring .c span{font:500 11px var(--mono);color:var(--dim)}
+.steps{display:grid;gap:10px}.steps div{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;border:1px solid var(--line);border-radius:16px;padding:14px;background:rgba(13,22,58,.5);transition:border-color .3s,background .3s}.steps div.cur{border-color:var(--gold);background:rgba(201,171,108,.09)}.steps div.past{opacity:.5}
+.steps b.m{font:500 13px var(--mono);color:var(--gold)}.steps h4{margin:0 0 3px;font:600 15px var(--sans)}.steps p{margin:0;color:var(--mute);font-size:14px}
+/* leads */
+.pipe{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}@media(max-width:860px){.pipe{grid-template-columns:1fr}}
+.pipe div{position:relative;padding:18px 16px 18px;border-radius:18px;border:1px solid var(--line);background:rgba(13,22,58,.55);clip-path:polygon(0 0,92% 0,100% 50%,92% 100%,0 100%)}@media(max-width:860px){.pipe div{clip-path:none}}
+.pipe small{font:500 10.5px var(--mono);color:var(--gold)}.pipe b{display:block;font:500 22px var(--serif);margin:4px 0}.pipe span{font-size:13px;color:var(--mute)}
+.lg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:18px}@media(max-width:860px){.lg{grid-template-columns:1fr}}.lg .panel{padding:22px}
+.form{display:grid;gap:10px}.form div{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:rgba(255,255,255,.03)}.form small{font:500 10.5px var(--mono);color:var(--dim);display:block}.form b{font:500 14px var(--sans)}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}.tbl th{font:500 10.5px var(--mono);color:var(--dim);text-align:left;padding:8px;border-bottom:1px solid var(--line);text-transform:uppercase}.tbl td{padding:9px 8px;border-bottom:1px solid var(--line);color:var(--mute);vertical-align:top}.tbl td:first-child{color:var(--ink)}
+.tblw{overflow-x:auto}
+/* system */
+.sys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}@media(max-width:860px){.sys{grid-template-columns:1fr}}.sys .panel{padding:24px}
+.tree{font:400 13px/1.9 var(--mono);color:var(--mute);margin:0;white-space:pre;overflow-x:auto}.tree b{color:var(--ice);font-weight:500}.tree i{color:var(--dim);font-style:normal}
+.flow{display:flex;gap:8px;align-items:stretch;flex-wrap:wrap}.flow div{flex:1;min-width:110px;border:1px solid var(--line);border-radius:14px;padding:12px;background:rgba(255,255,255,.03);font-size:13px;color:var(--mute);position:relative}.flow b{display:block;font:500 10.5px var(--mono);color:var(--gold);margin-bottom:4px}
+.flow div+div::before{content:"";position:absolute;left:-9px;top:50%;border:5px solid transparent;border-left:7px solid var(--corn);transform:translateY(-50%)}
+.rules2{margin:0;padding:0;list-style:none;display:grid;gap:8px}.rules2 li{display:flex;gap:10px;color:var(--mute);font-size:14.5px}.rules2 li::before{content:"";width:7px;height:7px;margin-top:8px;border-radius:50%;background:var(--gold);flex:none}
+.rep2{background:rgba(232,237,248,.96);color:#0b1433;border-radius:16px;padding:18px;font-size:13px}.rep2 .h{display:flex;justify-content:space-between;font:500 11px var(--mono);color:#4a5680;border-bottom:1px solid #c8d0e4;padding-bottom:8px;margin-bottom:10px}.rep2 dl{display:grid;grid-template-columns:1fr auto;gap:5px 14px;margin:0}.rep2 dt{color:#3b4670}.rep2 dd{margin:0;font:500 13px var(--mono);color:#1b3bc4}
+/* stories */
+.sb{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}.sb .panel{padding:22px}.sb h4{margin:0 0 4px;font:500 24px var(--serif)}.sb>div>small{font:500 11px var(--mono);color:var(--dim);display:block;margin-bottom:12px}
+.sb label{display:flex;gap:10px;font-size:14px;color:var(--mute);padding:6px 0;cursor:pointer;line-height:1.4}.sb input{accent-color:#6e93ff;margin-top:3px;flex:none}
+.pgs{height:6px;border-radius:3px;background:rgba(255,255,255,.08);overflow:hidden;margin-top:10px}.pgs i{display:block;height:100%;width:0;background:linear-gradient(90deg,#2c58ff,#bcd0ff);transition:width .5s}
+.fin{text-align:center;color:var(--dim);font-size:13px;padding:50px 0 80px;max-width:760px;margin:0 auto}
+</style>
+<nav class="nav" id="nav"><div class="wrap"><a class="logo" href="index.html"><svg><use href="#nib"/></svg>Founder Pen <span>for Kashmir Blue</span></a><div class="r"><a class="l" href="#board">Board</a><a class="l" href="#studio">Studio</a><a class="l" href="#shots">Shots</a><a class="l" href="#videos">Videos</a><a class="l" href="#post">Post</a><a class="l" href="#system">System</a><a class="btn mag" href="index.html#plan" style="min-height:40px;padding:0 18px">Back to the plan</a></div></div></nav>
+
+<header class="sh1" id="top"><div class="wrap">
+ <div class="k rv">The setup. Your working reference</div>
+ <h1 class="split">Every day of the 90, <em>laid out</em> so you can just press record.</h1>
+ <p class="lede rv">Where to stand, what to film, how to cut it, where it goes and what to do the hour after. Tap any day on the board. It opens a full brief with the clock, the shots, the posts and the checklist.</p>
+ <div class="today rv"><a class="btn pri mag" href="#board" id="goToday">Open today</a><a class="btn mag" href="#studio">Build the studio first</a></div>
+ <div class="hstats rv"><div><b data-n="91">0</b><span>days laid out</span></div><div><b data-n="12">0</b><span>long videos briefed</span></div><div><b data-n="14">0</b><span>shots in the library</span></div><div><b data-n="60">0</b><span>minute routine after every post</span></div><div><b data-n="2">0</b><span>hours a week of Edward at most</span></div></div>
+ <div class="rhythm rv" id="rhythm"></div>
+ <div class="legend" style="margin-top:18px"><span class="chip"><span class="who J">J</span>You</span><span class="chip"><span class="who E">E</span>Edward</span><span class="chip"><span class="who B">B</span>Both together</span><span class="chip">All times are Bangkok time</span></div>
+</div></header>
+
+<section class="s" id="board"><div class="wrap">
+ <div class="sh"><div><div class="k rv">Part 1. The 90 day board</div><h2 class="split">Monday 14 December to Sunday 14 March, <em>one tap per day.</em></h2></div><p class="rv">The colour is the kind of day. Gold ring is today. Filters dim everything else. Ticks you make inside a day are saved on this device.</p></div>
+ <div class="fbar rv" id="fbar"></div>
+ <div class="board rv" id="board2"></div>
+</div></section>
+
+<section class="s" id="studio"><div class="wrap">
+ <div class="sh"><div><div class="k rv">Part 2. The studio</div><h2 class="split">One bench, <em>one light recipe</em>, built the same way every time.</h2></div><p class="rv">Build it on day 4 and photograph it. Every filming day you rebuild from that photo in 20 minutes. Gear is a suggested kit. Check what Edward already owns first.</p></div>
+ <div class="studio">
+  <div class="panel rv"><svg viewBox="0 0 640 460" id="studioSvg" role="img" aria-label="Top down studio diagram"></svg></div>
+  <div class="panel rv"><ul class="gear" id="gear"></ul></div>
+ </div>
+</div></section>
+
+<section class="s" id="shots"><div class="wrap">
+ <div class="sh"><div><div class="k rv">Part 3. The shot library</div><h2 class="split">14 shots. <em>Learn these</em> and you can film anything.</h2></div><p class="rv">Every brief in the board points to these by number. Tap a card for the frame, the distance and the exact way to film it.</p></div>
+ <div class="shg rv" id="shg"></div>
+ <div class="shd rv" id="shd"></div>
+</div></section>
+
+<section class="s" id="runshow"><div class="wrap">
+ <div class="sh"><div><div class="k rv">Part 4. A filming day, hour by hour</div><h2 class="split">Tuesday at the bench, <em>from first light to backup.</em></h2></div><p class="rv">The standard filming day. Morning has the best light and Edward's best energy, so interviews go first and b roll goes after lunch.</p></div>
+ <div class="panel rv" style="padding:24px"><div class="ros" id="ros"></div></div>
+</div></section>
+
+<section class="s" id="videos"><div class="wrap">
+ <div class="sh"><div><div class="k rv">Part 5. The 12 long videos</div><h2 class="split">Each one cut into <em>reels, posts and a Letter.</em></h2></div><p class="rv">Tap a video for the beat map, the shots, the b roll, 3 title options, the thumbnail and the content it breaks into.</p></div>
+ <div class="vg rv" id="vg"></div>
+ <div class="vd panel" id="vd"></div>
+</div></section>
+
+<section class="s" id="reel"><div class="wrap">
+ <div class="sh"><div><div class="k rv">Part 6. How to cut</div><h2 class="split">The reel anatomy, <em>second by second.</em></h2></div><p class="rv">Every reel follows the same skeleton. A hook in the first second, a macro of the stone by second 5, one idea, and an end line that points somewhere.</p></div>
+ <div class="reel">
+  <div class="phone rv"><div class="gem"></div><div class="z" style="top:0;height:10%">Safe zone: app UI covers this</div><div class="cap">THIS IS <span>SILK</span><br>IT IS HOW WE KNOW</div><div class="z" style="bottom:0;height:20%">Safe zone: caption, buttons</div></div>
+  <div class="panel rv" style="padding:24px"><div class="tl" id="rtl"></div></div>
+ </div>
+ <div class="rules rv" id="rrules"></div>
+ <div class="panel rv" style="padding:24px;margin-top:18px"><h3 style="margin-bottom:14px">The edit timeline for a long video</h3><div class="tl" id="ltl"></div></div>
+</div></section>
+
+<section class="s" id="post"><div class="wrap">
+ <div class="sh"><div><div class="k rv">Part 7. Posting playbook</div><h2 class="split">Where it goes, <em>how it is dressed,</em> and when.</h2></div><p class="rv">Pick a platform. The right side is a real post you can copy the shape of. The clock below shows what 20:00 in Bangkok is for every audience.</p></div>
+ <div class="ptabs rv" id="ptabs"></div>
+ <div class="pp2 rv" id="pp2"></div>
+ <div class="panel tz rv"><h3 style="margin-bottom:6px">The time zone clock</h3><p class="mono" style="margin-bottom:14px">Drag to pick a posting time in Bangkok. Green means the audience is awake and browsing.</p><div class="tzs"><b id="tzb">20:00</b><input type="range" min="0" max="23" step="1" value="20" id="tzr" aria-label="Posting hour in Bangkok"></div><div class="tzg" id="tzg"></div></div>
+</div></section>
+
+<section class="s" id="after"><div class="wrap">
+ <div class="sh"><div><div class="k rv">Part 8. After you post</div><h2 class="split">The 60 minutes <em>that decide the reach.</em></h2></div><p class="rv">The first hour tells the platform if people care. Start the timer the second a post goes live and work down the list.</p></div>
+ <div class="aft">
+  <div class="panel rv" style="padding:26px;text-align:center"><div class="ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="none" stroke="rgba(188,208,255,.12)" stroke-width="3"/><circle id="rg" cx="50" cy="50" r="44" fill="none" stroke="url(#rgr)" stroke-width="3" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="276.46"/><defs><linearGradient id="rgr"><stop offset="0" stop-color="#2c58ff"/><stop offset="1" stop-color="#c9ab6c"/></linearGradient></defs></svg><div class="c"><b id="rt">60:00</b><span id="rs">READY</span></div></div><div style="display:flex;gap:10px;justify-content:center;margin-top:20px"><button class="btn pri" id="rgo">Start the hour</button><button class="btn" id="rrs">Reset</button></div></div>
+  <div class="steps rv" id="steps"></div>
+ </div>
+</div></section>
+
+<section class="s" id="leads"><div class="wrap">
+ <div class="sh"><div><div class="k rv">Part 9. From viewer to client</div><h2 class="split">What you do when <em>someone raises a hand.</em></h2></div><p class="rv">Content only works if every signal has a next step. This is the pipeline, the form, the Multiplier list and the words to use.</p></div>
+ <div class="pipe rv" id="pipe"></div>
+ <div class="lg">
+  <div class="panel rv"><h3 style="margin-bottom:6px">The private client form</h3><p class="mono" style="margin-bottom:14px">Short on purpose. 6 questions. Lives on the Private Client page.</p><div class="form" id="form"></div></div>
+  <div class="panel rv"><h3 style="margin-bottom:6px">The Multiplier list</h3><p class="mono" style="margin-bottom:14px">Sample rows, marked as sample. Your tracker has the real ones.</p><div class="tblw"><table class="tbl" id="mult"></table></div></div>
+ </div>
+ <div class="panel rv" style="padding:24px;margin-top:18px"><div class="ptabs" id="dmt"></div><div class="mock" id="dmm"></div><p class="note">Every message is sent from Edward's name only after he has read it. Never paste a template unchanged. Change one line so it is about them.</p></div>
+</div></section>
+
+<section class="s" id="system"><div class="wrap">
+ <div class="sh"><div><div class="k rv">Part 10. The system behind it</div><h2 class="split">Folders, tracker, approvals <em>and the weekly report.</em></h2></div><p class="rv">So nothing is lost, nothing goes out unapproved, and Edward sees progress without having to ask.</p></div>
+ <div class="sys">
+  <div class="panel rv"><h3 style="margin-bottom:12px">The Drive folder tree</h3><pre class="tree" id="tree"></pre></div>
+  <div class="panel rv"><h3 style="margin-bottom:12px">The tracker sheet tabs</h3><div class="tblw"><table class="tbl" id="trk"></table></div></div>
+  <div class="panel rv"><h3 style="margin-bottom:12px">The approval rule</h3><div class="flow" id="flow"></div><p class="note">Edward signs off any claim about price, treatment or origin. Everything else you run.</p></div>
+  <div class="panel rv"><h3 style="margin-bottom:12px">Access and safety</h3><ul class="rules2" id="safe"></ul></div>
+  <div class="panel rv" style="grid-column:1/-1"><h3 style="margin-bottom:12px">The weekly report Edward gets every Sunday</h3><div class="two"><div class="rep2"><div class="h"><span>WEEK 5 REPORT</span><i style="font-style:normal">SAMPLE NUMBERS</i></div><dl><dt>Videos published</dt><dd>1</dd><dt>Reels posted</dt><dd>5</dd><dt>LinkedIn posts</dt><dd>3</dd><dt>Profile visits</dt><dd>000</dd><dt>New private enquiries</dt><dd>0</dd><dt>Multiplier notes sent</dt><dd>20</dd><dt>Replies</dt><dd>0</dd></dl></div><ul class="rules2" id="rep"></ul></div></div>
+ </div>
+</div></section>
+
+<section class="s" id="stories"><div class="wrap">
+ <div class="sh"><div><div class="k rv">Part 11. The Story Bank</div><h2 class="split">40 questions <em>that become 90 days of content.</em></h2></div><p class="rv">Day 2 is the interview. Record on a phone with permission. Let him wander. Tick the ones you have covered.</p></div>
+ <div class="sb rv" id="sb"></div>
+</div></section>
+
+<div class="fin">A proposal and working document prepared by Founder Pen for Edward Cleveland. Not affiliated with or endorsed by Kashmir Blue. Targets are proposed and confirmed against your baseline on day 1. Gear and tool names are suggestions to check against what you already own.</div>
+
+<div class="ov" id="ov"></div>
+<aside class="dr" id="dr" aria-hidden="true"><div class="dtop"><button id="dprev">Previous day</button><button id="dclose">Close</button><button id="dnext">Next day</button></div><div class="in" id="dbody"></div></aside>
+
+<script src="setup-data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const KB=window.KB,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KC={setup:'#8aa4ff',film:'#2c58ff',edit:'#a98bff',publish:'#c9ab6c',outreach:'#3fd0c0',show:'#f08a6a',review:'#dfe8ff',rest:'#3a4466'};
+const KN={setup:'Setup',film:'Filming',edit:'Editing',publish:'Publish',outreach:'Outreach',show:'Trade show',review:'Review',rest:'Light or rest'};
+const PC={YouTube:'#ff5a5a',Instagram:'#e060b0','Instagram Live':'#e060b0',LinkedIn:'#3b82f6',Letter:'#c9ab6c',Zoom:'#3fd0c0'};
+const DN=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const dt=d=>new Date(Date.UTC(KB.START[0],KB.START[1],KB.START[2]+d));
+const dl=d=>{const x=dt(d);return DN[(x.getUTCDay()+6)%7]+' '+x.getUTCDate()+' '+MN[x.getUTCMonth()]};
+const hm=m=>String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+const tm=s=>{const p=s.split(':');return +p[0]*60+ +p[1]};
+let store={};try{store=JSON.parse(localStorage.getItem('kb_setup')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('kb_setup',JSON.stringify(store))}catch(e){}};
+
+/* locations */
+const LOC={
+ bench:{n:'Edward\'s bench',t:['Black velvet on the bench, studio rebuilt from the day 4 reference photo','Window light off or blocked. Only your lights','AC and fans off while rolling. Phones on airplane mode']},
+ tucson:{n:'AGTA Tucson, the booth and the aisle',t:['Edward films nothing himself except a 1 minute walk and talk, once a day','Shoot the stone on a dark cloth on the table, window light off, small LED only','Ask the neighbours before filming near their cases']},
+ fair:{n:'Bangkok Gems and Jewelry Fair',t:['You are there in person. Film the booth, the hands, the packets, never faces without consent','Stone close ups on a velvet pad with the small LED','Photograph every stone Edward shows a buyer, with its report number']},
+ street:{n:'Bangkok trade streets',t:['Best light 07:00 to 08:30. Go early','Doors, hands, parcels, motorbikes, envelopes. From behind, no shop signs','Edward walks ahead, or does not appear at all']},
+ archive:{n:'Edward\'s stock room and archive',t:['Shelf and drawer shots S9, slow push, soft light','Photograph every report and note, flat, from above','Anything with a client name stays out of frame']}
+};
+function locSvg(k){const bg='<rect width="150" height="100" fill="#02051a"/>';const st='stroke="#6e93ff" fill="none" stroke-width="1.4"';
+ const m={bench:'<rect x="30" y="30" width="90" height="40" rx="4" fill="#0a1030" '+st+'/><polygon points="75,42 82,50 75,60 68,50" fill="#bcd0ff"/><circle cx="75" cy="85" r="6" fill="#c9ab6c"/><rect x="8" y="64" width="14" height="22" '+st+'/><rect x="128" y="10" width="14" height="22" '+st+'/>',
+ tucson:'<rect x="15" y="20" width="120" height="14" '+st+'/><rect x="15" y="66" width="120" height="14" '+st+'/><path d="M10 50 H140" stroke="#3a4466" stroke-dasharray="3 4"/><circle cx="75" cy="50" r="5" fill="#c9ab6c"/><polygon points="52,22 56,27 52,32 48,27" fill="#bcd0ff"/>',
+ fair:'<rect x="12" y="18" width="40" height="64" '+st+'/><rect x="98" y="18" width="40" height="64" '+st+'/><path d="M75 12 V88" stroke="#3a4466" stroke-dasharray="3 4"/><circle cx="75" cy="50" r="5" fill="#c9ab6c"/>',
+ street:'<rect x="10" y="10" width="40" height="80" '+st+'/><rect x="100" y="10" width="40" height="80" '+st+'/><path d="M75 90 V16" stroke="#6e93ff" stroke-dasharray="3 4"/><circle cx="75" cy="40" r="5" fill="#c9ab6c"/>',
+ archive:'<rect x="20" y="14" width="110" height="14" '+st+'/><rect x="20" y="40" width="110" height="14" '+st+'/><rect x="20" y="66" width="110" height="14" '+st+'/><path d="M75 94 V30" stroke="#c9ab6c" stroke-dasharray="3 3"/>'};
+ return '<svg viewBox="0 0 150 100">'+bg+(m[k]||m.bench)+'</svg>'}
+
+/* shot glyphs, viewBox 160 100 */
+function glyph(k,big){const s='stroke="#bcd0ff" fill="none" stroke-width="1.6" stroke-linejoin="round"',g='<g stroke="rgba(188,208,255,.14)" stroke-width=".7"><path d="M53 0V100M107 0V100M0 33H160M0 67H160"/></g>';
+ const gemP='<polygon points="0,-14 14,-5 9,14 -9,14 -14,-5" fill="#2c58ff" fill-opacity=".55" stroke="#bcd0ff" stroke-width="1.4"/><path d="M-14 -5H14M0 -14L-4 -5L0 14L4 -5Z" stroke="#bcd0ff" stroke-width=".8" fill="none"/>';
+ const M={
+ wide:'<rect x="14" y="52" width="90" height="26" rx="3" '+s+'/><circle cx="46" cy="40" r="7" fill="#c9ab6c"/><path d="M36 52V46H56V52" '+s+'/><path d="M118 20L148 20L148 70L118 70" '+s+' stroke-dasharray="3 3"/>',
+ head:'<circle cx="100" cy="38" r="15" fill="#c9ab6c" fill-opacity=".9"/><path d="M68 98C70 70 130 70 132 98Z" fill="#2c58ff" fill-opacity=".6"/><path d="M0 33H160" stroke="#c9ab6c" stroke-dasharray="3 3"/>',
+ hands:'<rect x="18" y="38" width="46" height="22" rx="10" '+s+'/><rect x="96" y="38" width="46" height="22" rx="10" '+s+'/><g transform="translate(80 49) scale(.8)">'+gemP+'</g><path d="M60 40L78 49" '+s+'/>',
+ gem:'<g transform="translate(80 50) scale(2.3)">'+gemP+'</g><circle cx="80" cy="50" r="40" '+s+' stroke-dasharray="4 4"/><path d="M122 50 l-6 -4 m6 4 l-6 4" '+s+'/>',
+ loupe:'<circle cx="80" cy="50" r="38" fill="#000" stroke="#bcd0ff" stroke-width="2.5"/><g transform="translate(80 50) scale(1.9)">'+gemP+'</g>',
+ scope:'<circle cx="80" cy="50" r="38" fill="#050a24" '+s+'/><path d="M58 48L74 52L90 44M70 62L86 58L104 64M64 38L82 40" stroke="#c9ab6c" stroke-width="1.2" fill="none"/><circle cx="96" cy="40" r="2" fill="#bcd0ff"/>',
+ two:'<g transform="translate(46 50) scale(1.5)">'+gemP+'</g><g transform="translate(114 50) scale(1.5)">'+gemP.replace(/#2c58ff/,'#6e93ff')+'</g><path d="M80 8V92" stroke="#c9ab6c" stroke-dasharray="3 3"/>',
+ wheel:'<circle cx="80" cy="56" r="34" '+s+'/><circle cx="80" cy="56" r="4" fill="#bcd0ff"/><g transform="translate(106 40) scale(.8)">'+gemP+'</g><path d="M122 30L136 22M124 38L140 36M120 46L134 52" stroke="#c9ab6c" stroke-width="1.5"/>',
+ photo:'<rect x="40" y="16" width="80" height="62" rx="3" '+s+'/><g transform="translate(80 47) scale(1.2)">'+gemP+'</g><path d="M20 90H140" stroke="#3a4466"/><path d="M80 98L80 84M74 90L80 84L86 90" '+s+'/>',
+ street:'<rect x="8" y="14" width="34" height="76" '+s+'/><rect x="118" y="14" width="34" height="76" '+s+'/><circle cx="80" cy="52" r="6" fill="#c9ab6c"/><path d="M72 76C72 62 88 62 88 76Z" fill="#c9ab6c" fill-opacity=".8"/><path d="M80 98V84" '+s+'/>',
+ eye:'<path d="M20 50C50 14 110 14 140 50C110 86 50 86 20 50Z" '+s+'/><circle cx="80" cy="50" r="17" fill="#2c58ff" fill-opacity=".6" stroke="#bcd0ff" stroke-width="1.6"/><circle cx="80" cy="50" r="7" fill="#02051a"/>',
+ doc:'<rect x="42" y="10" width="76" height="82" rx="3" '+s+'/><path d="M52 24H108M52 34H108M52 54H108M52 64H96M52 74H100" stroke="#6c7799"/><rect x="50" y="42" width="60" height="8" fill="#c9ab6c" fill-opacity=".85"/>',
+ palm:'<path d="M40 82C32 60 40 40 52 38L56 26C62 24 64 28 64 32L66 22C72 20 74 24 74 28L76 22C82 20 84 24 84 30L88 26C94 26 94 32 92 38C108 40 118 56 114 82Z" '+s+'/><g transform="translate(78 54) scale(.9)">'+gemP+'</g><path d="M20 94H140" stroke="#c9ab6c"/><path d="M30 90V98M50 90V98M70 90V98M90 90V98M110 90V98" stroke="#c9ab6c"/>',
+ selfie:'<rect x="56" y="8" width="48" height="84" rx="9" '+s+'/><circle cx="80" cy="38" r="9" fill="#c9ab6c"/><path d="M64 70C66 54 94 54 96 70Z" fill="#2c58ff" fill-opacity=".6"/><path d="M104 60L142 72" '+s+'/><circle cx="144" cy="73" r="5" fill="#c9ab6c"/>'};
+ return '<svg viewBox="0 0 160 100" '+(big?'':'')+'>'+g+(M[k]||M.wide)+'</svg>'}
+const tiny=k=>'<svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice">'+glyph(k).replace(/<\/?svg[^>]*>/g,'')+'</svg>';
+
+/* day resolution: custom days or generated from the weekly rhythm */
+const SOLO=KB.SOLO,LIB=KB.LI;
+function tpl(d){const wk=d/7|0,dw=d%7,W=KB.W[wk];
+ if(!W)return{t:'Working day',k:'review',one:'Catch up and look ahead.',b:[['10:00',120,'J','Catch up','Clear the comments, the edit queue and the Leads tab.']],done:['Queue is clear']};
+ const v=KB.V[W.v],v2=W.v2?KB.V[W.v2]:null;
+ const rn=i=>typeof i==='number'?(v.reels[i]||v.t):(SOLO[+String(i).slice(1)]||'A standalone reel');
+ const R=W.reels.map(rn),L=W.li.map(i=>LIB[i]);const out=W.out;
+ const nm=v.th.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());
+ const A=KB.AFTER;
+ if(dw===0)return{t:'Final cut of '+nm,k:'edit',one:'The week\'s video is cut and the outreach is sent.',
+  b:[['09:00',20,'J','Open the weekly report','Read last week\'s numbers. Write 3 goals for this week on the Calendar tab.'],
+  ['09:30',240,'J','Edit: '+v.t,'Assemble to the beat map. Cut to the shot list. No music yet. See Part 6 for the long edit timeline.'],
+  out?['14:00',60,'J','Outreach: '+out+' personal notes','From the Multiplier list and First Look list. One line in each that is about them. Log every send.']:['14:00',60,'J','Comments and replies','Reply to every comment from the weekend. Move any enquiry to the Leads tab.'],
+  ['16:00',20,'E','Edward reads the week\'s claims','Send him every script line about price, treatment or origin. He approves in one message.']],
+  post:[['LinkedIn','20:00',L[0]]],after:true,out:['Rough cut of '+v.th],done:['Weekly report read','Claims sent to Edward',out?out+' notes sent':'Replies cleared']};
+ if(dw===1)return{t:'Filming day at the bench',k:'film',one:'Everything for the next 10 days on camera before 14:30.',
+  b:[['07:30',60,'J','Build the set','Rebuild from the day 4 reference photo, tape marks first. Grey card, white balance 5600K, exposure locked. Fresh batteries, cards formatted, mic tested.'],
+  ['08:30',15,'B','Light and sound check','10 seconds each camera. Watch it back on the laptop, not the phone.'],
+  ['08:45',150,'B','Film the list','Interview parts first, then bench work. Order below.'],
+  ['11:30',60,'B','Lunch and review','Edward watches 2 minutes of the morning. It relaxes the afternoon.'],
+  ['12:30',90,'B','Reel hooks and extras','Each reel hook alone, 20 to 40 seconds, clean. Room tone for 30 seconds.'],
+  ['14:00',30,'J','Offload and back up','2 copies before you leave: SSD and Drive.']],
+  film:W.film,post:R[0]?[['Instagram','20:30',R[0]]]:null,after:!!R[0],out:['Raw footage','Reel hooks','Room tone'],done:['Every item on the film list has a tick','2 backups exist']};
+ if(dw===2)return{t:'Finish and approve '+nm,k:'edit',one:'The video is finished, approved and ready to upload.',
+  b:[['09:00',180,'J','Finish the edit','Music under, sound effects on the cuts, colour, captions file.'],
+  ['12:30',90,'J','Thumbnail','Build the concept from Part 5: '+v.thumb],
+  ['14:30',60,'J','Titles and description','3 title options from Part 5. Description with chapters from the beat map.'],
+  ['16:00',30,'E','Edward approves the video','Unlisted link on WhatsApp. He watches on his phone. Only price, treatment or origin corrections count.']],
+  post:[['LinkedIn','20:00',L[1]]],after:true,out:['Final video','Thumbnail','Description'],done:['Edward said yes','Thumbnail exported']};
+ if(dw===3)return{t:'Publish: '+nm,k:'publish',one:'The video is live at 20:00 and the hour after is worked.',
+  b:[['09:00',60,'J','Final export','1080p master, captions file, thumbnail 1280 by 720.'],
+  ['15:00',45,'J','Upload and schedule','Title, description, chapters, end screen, cards. Set to Public at 20:00.'],
+  ['19:30',30,'J','Pre flight','Link works. Thumbnail reads on a phone. First comment written. Reel for 20:30 ready.'],
+  ['20:00',10,'J','Live. Post the teaser reel at 20:30','See Part 7 for the exact caption shape.'],A],
+  post:[['YouTube','20:00',v.t],['Instagram','20:30',R[1]||'Teaser reel']].concat(v2?[]:[]),after:true,out:['Published video','Teaser reel'],done:['Video public at 20:00','Posts log row added']};
+ if(dw===4)return{t:'Reels and outreach',k:'outreach',one:'Reels out, a LinkedIn post out and '+(out||'a few')+' personal notes sent.',
+  b:[['09:00',90,'J','Reel day','Schedule today\'s reels. Add captions, cover frame and hashtags from Part 7.'],
+  ['11:00',120,'J',out?'Outreach: '+out+' notes':'Engage as Edward','Comment on 10 posts by collectors, designers and labs. Real comments of 2 sentences.'],
+  ['16:00',30,'J','Prepare the weekend','Pick the Saturday reel. Queue the stories.'],A],
+  post:[['LinkedIn','20:00',L[2]],['Instagram','20:30',R[2]||'Reel']],after:true,out:['Reels scheduled','LinkedIn post'],done:['Reels live','LinkedIn post live']};
+ if(dw===5)return{t:'Light day: comments and stories',k:'rest',one:'Answer people. Stay out of the edit.',
+  b:[['10:00',60,'J','Comments and DMs','Reply to every comment from the week. Anything with a buying signal moves to the Leads tab.'],
+  ['14:00',30,'J','Stories','3 stories from the week\'s footage. No new filming.']],
+  post:R[3]?[['Instagram','21:00',R[3]]]:null,after:!!R[3],out:['3 stories'],done:['Every comment answered']};
+ const b=[['10:00',120,'J','Script next week','Cold open written in full. The rest as beats. Check against the Story Bank.'],
+  ['14:00',30,'J','Weekly report','Fill the Sunday report, send to Edward on WhatsApp as one image.'],
+  ['15:00',30,'J','Plan Tuesday','Shot list from the film sheet. Message Edward the time, plain dark clothes, no logos.']];
+ const p=[];if(R[4])p.push(['Instagram','21:00',R[4]]);
+ if(W.letter){b.push(['17:00',90,'J','Write and send the Letter','4 short sections from the week\'s best story, 1 stone, 1 question. Edward approves before 19:00.']);p.push(['Letter','20:00','The Kashmir Letter'])}
+ return{t:W.letter?'Scripts, report and the Letter':'Scripts and the weekly report',k:'review',one:'Next week is written and Edward knows how the week went.',b,post:p.length?p:null,after:!!p.length,out:['Next week\'s scripts','Weekly report'],done:['Report sent','Scripts written']}}
+const cache={};
+const DAY=d=>cache[d]||(cache[d]=KB.C[d]||tpl(d));
+const WEEKS=Math.ceil(91/7);
+
+/* board */
+const flt={};let active=null;
+function board(){const h=['','Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(x=>'<div class="h">'+x+'</div>').join('');let o=h;
+ for(let w=0;w<WEEKS;w++){o+='<div class="wl"><b>W'+(w+1)+'</b><span>'+dl(w*7).replace(/^\w+ /,'')+'</span></div>';
+  for(let i=0;i<7;i++){const d=w*7+i;if(d>90){o+='<div></div>';continue}const x=DAY(d),dd=dt(d).getUTCDate(),pc=(x.post||[]).length;
+   o+='<button class="cell" data-d="'+d+'" data-k="'+x.k+'" style="--c:'+KC[x.k]+'" aria-label="Day '+(d+1)+', '+esc(dl(d))+', '+esc(x.t)+'"><small><span>'+dd+(dd===1||d===0?' '+MN[dt(d).getUTCMonth()]:'')+'</span><span>D'+(d+1)+'</span></small><b>'+esc(x.t)+'</b>'+(pc?'<span class="pp">'+'<i></i>'.repeat(Math.min(pc,4))+'</span>':'')+'</button>'}}
+ $('#board2').innerHTML=o;
+ $('#fbar').innerHTML=Object.keys(KN).map(k=>'<button class="chip on" data-k="'+k+'" style="--c:'+KC[k]+'"><i></i>'+KN[k]+'</button>').join('');
+ $('#fbar').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;flt[k]=!flt[k];b.classList.toggle('on',!flt[k]);paint()};
+ $('#board2').onclick=e=>{const c=e.target.closest('.cell');if(c)openDay(+c.dataset.d)};paint()}
+function paint(){const n=today();$$('.cell').forEach(c=>{const d=+c.dataset.d;c.classList.toggle('dim',!!flt[c.dataset.k]);c.classList.toggle('now',d===n);const x=DAY(d),s=store[d]||[];c.classList.toggle('done',!!(x.done&&x.done.length&&x.done.every((_,i)=>s[i])))})}
+function today(){const n=new Date(),a=Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()),b=Date.UTC(KB.START[0],KB.START[1],KB.START[2]);return Math.round((a-b)/864e5)}
+
+/* drawer */
+function fcard(f){if(!f)return'';const L=LOC[f.loc]||LOC.bench;return'<div class="dh">WHERE AND WHAT TO FILM</div><div class="fcard"><div>'+locSvg(f.loc)+'</div><div><h5>'+esc(L.n)+'</h5><ul>'+L.t.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div></div><ul class="rail" style="margin-top:18px">'+f.what.map(x=>'<li style="--c:#2c58ff"><p style="color:var(--ink)">'+esc(x)+'</p></li>').join('')+'</ul>'+shotsFor(f.what.join(' '))}
+function shotsFor(t){const ids=[...new Set((t.match(/S\d{1,2}\b/g)||[]))];if(!ids.length)return'';return'<div class="shs">'+ids.filter(i=>KB.SHOTS[i]).map(i=>'<button data-s="'+i+'">'+tiny(KB.SHOTS[i][1])+i+' '+esc(KB.SHOTS[i][0])+'</button>').join('')+'</div>'}
+function openDay(d){if(d<0||d>90)return;active=d;const x=DAY(d),s=store[d]||[];
+ const bl=x.b||[],t0=360,t1=1440,sc=m=>((m-t0)/(t1-t0)*100);
+ const clock='<div class="dclock">'+[8,10,12,14,16,18,20,22].map(h=>'<span class="tk" style="left:'+sc(h*60)+'%"></span>').join('')+bl.map(b=>{const a=tm(b[0]),w=Math.max(b[1],8);return'<i class="'+b[2]+'" style="left:'+sc(a)+'%;width:'+(w/(t1-t0)*100)+'%" title="'+esc(b[3])+'"></i>'}).join('')+'</div><div class="dscale"><span>06</span><span>08</span><span>10</span><span>12</span><span>14</span><span>16</span><span>18</span><span>20</span><span>22</span><span>24</span></div>';
+ const rail='<ol class="rail">'+bl.map(b=>'<li style="--c:'+({J:'#6e93ff',E:'#c9ab6c',B:'#bcd0ff'})[b[2]]+'"><div class="tm"><span>'+b[0]+' to '+hm(tm(b[0])+b[1])+'</span><em>'+b[1]+' min</em><span class="who '+b[2]+'">'+b[2]+'</span></div><h4>'+esc(b[3])+'</h4><p>'+esc(b[4])+'</p><div class="bar" style="width:'+Math.min(100,Math.max(8,b[1]/3))+'%"></div></li>').join('')+'</ol>';
+ const posts=x.post?'<div class="dh">WHERE IT GOES AND WHEN</div><div class="pst">'+x.post.map(p=>'<div><span class="ico" style="--c:'+(PC[p[0]]||'#6e93ff')+'">'+p[0].slice(0,2).toUpperCase()+'</span><div style="display:block;border:0;padding:0;background:none"><b>'+esc(p[0])+'</b><br><span>'+esc(p[2]||'')+'</span></div><span class="t">'+p[1]+'</span></div>').join('')+'</div>':'';
+ const af=x.after?'<div class="dh">AFTER YOU POST</div><div class="afc">Run the 60 minute routine in Part 8 the second each post goes live. Reply, share privately, comment on 5 posts, cross post, log. <a href="#after" data-close style="color:var(--gold)">Open the routine</a></div>':'';
+ const outs=x.out?'<div class="dh">WHAT COMES OUT OF TODAY</div><div class="out">'+x.out.map(o=>'<span>'+esc(o)+'</span>').join('')+'</div>':'';
+ const dn=x.done?'<div class="dh">DONE WHEN</div><div class="chk">'+x.done.map((o,i)=>'<label><input type="checkbox" data-i="'+i+'"'+(s[i]?' checked':'')+'><span>'+esc(o)+'</span></label>').join('')+'</div>':'';
+ $('#dbody').innerHTML='<div style="display:flex;gap:8px;flex-wrap:wrap"><span class="chip" style="--c:'+KC[x.k]+'"><i></i>'+KN[x.k]+'</span><span class="chip">Day '+(d+1)+' of 91</span><span class="chip">'+esc(dl(d))+'</span><span class="chip">Week '+((d/7|0)+1)+'</span></div><h3>'+esc(x.t)+'</h3><p class="one">'+esc(x.one)+'</p>'+clock+'<div class="dh">THE DAY, HOUR BY HOUR</div>'+rail+fcard(x.film)+posts+af+outs+dn;
+ $('#dr').classList.add('on');$('#ov').classList.add('on');$('#dr').setAttribute('aria-hidden','false');$('#dr').scrollTop=0;try{history.replaceState(null,'','#day='+(d+1))}catch(e){}
+ $('#dprev').disabled=d<1;$('#dnext').disabled=d>89}
+function close(){$('#dr').classList.remove('on');$('#ov').classList.remove('on');$('#dr').setAttribute('aria-hidden','true');try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
+$('#dclose').onclick=close;$('#ov').onclick=close;$('#dprev').onclick=()=>openDay(active-1);$('#dnext').onclick=()=>openDay(active+1);
+addEventListener('keydown',e=>{if(!$('#dr').classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')openDay(active+1);if(e.key==='ArrowLeft')openDay(active-1)});
+$('#dbody').addEventListener('change',e=>{const i=e.target.dataset.i;if(i==null)return;const a=store[active]||[];a[+i]=e.target.checked;store[active]=a;save();paint()});
+$('#dbody').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b){close();setTimeout(()=>{showShot(b.dataset.s);$('#shots').scrollIntoView({behavior:'smooth'})},300)}if(e.target.closest('[data-close]'))close()});
+$('#goToday').addEventListener('click',e=>{const n=today();e.preventDefault();$('#board').scrollIntoView({behavior:'smooth'});setTimeout(()=>openDay(n>=0&&n<=90?n:0),500)});
+
+/* rhythm */
+const RH=[['Mon','Cut and reach out','edit','Final cut. Outreach notes. Edward reads the claims.'],['Tue','Film','film','One block at the bench. About 2 hours of Edward.'],['Wed','Finish and approve','edit','Music, thumbnail, titles. Edward says yes.'],['Thu','Publish at 20:00','publish','YouTube live. Teaser reel 20:30. Then the hour.'],['Fri','Reels and reach','outreach','Reels, a LinkedIn post, personal notes.'],['Sat','Light','rest','Comments, stories, rest.'],['Sun','Script and report','review','Next week written. Report to Edward. The Letter.']];
+$('#rhythm').innerHTML=RH.map(r=>'<div style="--c:'+KC[r[2]]+'"><b>'+r[0].toUpperCase()+'</b><span>'+r[1]+'</span><em>'+r[3]+'</em></div>').join('');
+
+/* studio */
+(function(){const n=(x,y,i)=>'<g><circle cx="'+x+'" cy="'+y+'" r="11" fill="#c9ab6c"/><text x="'+x+'" y="'+(y+4)+'" text-anchor="middle" font-family="JetBrains Mono" font-size="12" font-weight="600" fill="#04071a">'+i+'</text></g>';
+ $('#studioSvg').innerHTML='<defs><radialGradient id="kg" cx="0" cy="0" r="1"><stop offset="0" stop-color="#bcd0ff" stop-opacity=".55"/><stop offset="1" stop-color="#bcd0ff" stop-opacity="0"/></radialGradient><radialGradient id="rg2" cx="0" cy="0" r="1"><stop offset="0" stop-color="#6e93ff" stop-opacity=".6"/><stop offset="1" stop-color="#6e93ff" stop-opacity="0"/></radialGradient></defs><rect width="640" height="460" fill="#03061a"/><g stroke="rgba(188,208,255,.06)"><path d="M0 60H640M0 120H640M0 180H640M0 240H640M0 300H640M0 360H640M0 420H640M80 0V460M160 0V460M240 0V460M320 0V460M400 0V460M480 0V460M560 0V460"/></g>'
+ +'<polygon points="118,330 320,220 300,190" fill="url(#kg)"/><polygon points="540,92 330,200 345,225" fill="url(#rg2)"/>'
+ +'<rect x="170" y="140" width="300" height="150" rx="8" fill="#050816" stroke="#2c58ff" stroke-width="1.5"/><path d="M180 150H460M180 280H460" stroke="#0b1433"/>'
+ +'<circle cx="320" cy="215" r="34" fill="#0b1433" stroke="#6e93ff" stroke-dasharray="4 4"/><polygon points="320,200 332,210 326,230 314,230 308,210" fill="#2c58ff" stroke="#bcd0ff"/>'
+ +'<g stroke="#c9ab6c" stroke-width="2"><path d="M178 148l8 0M178 148l0 8M462 148l-8 0M462 148l0 8M178 282l8 0M178 282l0 -8M462 282l-8 0M462 282l0 -8"/></g>'
+ +'<g transform="rotate(-35 118 330)"><rect x="82" y="316" width="72" height="28" rx="3" fill="#dfe8ff" stroke="#bcd0ff"/></g>'
+ +'<g transform="rotate(35 540 92)"><rect x="512" y="80" width="56" height="24" rx="3" fill="#6e93ff"/></g>'
+ +'<rect x="238" y="96" width="30" height="16" rx="3" fill="#ffd9a0"/>'
+ +'<circle cx="500" cy="372" r="16" fill="#0b1433" stroke="#bcd0ff" stroke-width="2"/><path d="M500 356L330 232" stroke="#2c58ff" stroke-dasharray="5 5"/><path d="M500 388L486 424M500 388L514 424M500 388L500 428" stroke="#6e93ff"/>'
+ +'<path d="M596 330V220H320" stroke="#a98bff" stroke-width="3" fill="none"/><circle cx="320" cy="215" r="9" fill="none" stroke="#a98bff" stroke-width="2.5" stroke-dasharray="3 2"/>'
+ +'<circle cx="320" cy="350" r="15" fill="#c9ab6c"/><text x="320" y="355" text-anchor="middle" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#04071a">E</text><circle cx="214" cy="372" r="12" fill="#6e93ff"/><text x="214" y="377" text-anchor="middle" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#04071a">J</text>'
+ +'<rect x="396" y="324" width="26" height="16" rx="3" fill="#0b1433" stroke="#6e93ff"/>'
+ +'<text x="20" y="440" font-family="JetBrains Mono" font-size="11" fill="#6c7799">TOP VIEW, NOT TO SCALE. FRONT OF THE BENCH IS AT THE BOTTOM</text>'
+ +n(118,300,2)+n(558,60,3)+n(253,80,4)+n(596,205,5)+n(500,340,6)+n(320,150,1)+n(410,350,7)+n(214,150,8)+n(470,200,9)}());
+const GEAR=[['Bench and black velvet','Matt black velvet over the whole bench, taped flat. Wipe lint before every shoot.'],['Key light, front left, 45 degrees','60 cm softbox, about 1.2 m from the stone, 20 cm above it. This is the main light for faces and for stones.'],['Rim light, back right','A second panel behind, aimed at the stone, not at the lens. Gives the edge glow.'],['Small LED for sparkle','A hand sized LED on a small arm. Move it 5 degrees to make the stone flash on camera.'],['Overhead arm','A boom arm over the bench holds Camera B for S3 and S4. Lock every knob.'],['Camera A, tripod, front right','3/4 angle to Edward and to the stone. Eye level. Clean HDMI free of overlays.'],['Audio','Lavalier on Edward, recorder in his pocket. A backup phone voice memo running as well.'],['Turntable','Motorised, slow, 1 turn per 40 seconds. Tape the starting point.'],['Grey card, tape marks, power','Grey card for white balance, tape on the floor for the tripod feet and the chair. One extension lead with surge protection.']];
+$('#gear').innerHTML=GEAR.map((g,i)=>'<li><span class="n">'+(i+1)+'</span><div><b>'+g[0]+'</b><span>'+g[1]+'</span></div></li>').join('')+'<li><span class="n">+</span><div><b>Backup kit</b><span>SSD, 2 spare cards, 3 spare batteries, a power bank, lens cloth, blower, gloves, tweezers, small tape measure.</span></div></li>';
+
+/* shots */
+$('#shg').innerHTML=Object.keys(KB.SHOTS).map(k=>{const s=KB.SHOTS[k];return'<button class="shc" data-s="'+k+'">'+glyph(s[1])+'<div><span>'+k+'</span><b>'+esc(s[0])+'</b></div></button>'}).join('');
+function showShot(k){const s=KB.SHOTS[k];if(!s)return;$('#shd').innerHTML='<div>'+glyph(s[1])+'</div><div><span class="chip">'+k+'</span><h3 style="margin-top:12px">'+esc(s[0])+'</h3><p>'+esc(s[2])+'</p><p class="mono">USE IT FOR</p><p style="color:var(--ink)">'+esc(s[3])+'</p></div>'}
+$('#shg').onclick=e=>{const b=e.target.closest('.shc');if(b){showShot(b.dataset.s)}};showShot('S1');
+
+/* run of show */
+(function(){const t0=420,t1=960,p=m=>(m-t0)/(t1-t0)*100;const seg=(a,b,l,c)=>'<div class="seg" style="left:'+p(a)+'%;width:'+(p(b)-p(a))+'%;--c:'+c+'">'+l+'</div>';
+ const E=(a,b,l)=>seg(a,b,l,'#c9ab6c'),J=(a,b,l)=>seg(a,b,l,'#6e93ff'),B=(a,b,l)=>seg(a,b,l,'#bcd0ff');
+ let h='<div class="hrs">'+['07','08','09','10','11','12','13','14','15','16'].map(x=>'<span>'+x+':00</span>').join('')+'</div>';
+ h+='<div class="row"><b>YOU</b><div class="trk">'+J(450,510,'Build set')+J(510,525,'Check')+B(525,675,'Film with Edward: interviews, then bench')+J(675,690,'Break')+J(690,750,'Review')+B(750,840,'Reel hooks')+J(840,870,'Backup')+J(870,900,'Reset')+'</div></div>';
+ h+='<div class="row"><b>EDWARD</b><div class="trk">'+E(525,675,'On camera: S2, S11, S8, S4')+E(750,840,'Hooks to camera')+'</div></div>';
+ h+='<div class="row"><b>CAM A</b><div class="trk">'+seg(540,600,'S2 interview','#2c58ff')+seg(600,660,'S11 lean in','#2c58ff')+seg(750,840,'S14 hooks','#2c58ff')+'</div></div>';
+ h+='<div class="row"><b>CAM B</b><div class="trk">'+seg(615,660,'S3 hands','#a98bff')+seg(660,675,'S4','#a98bff')+seg(870,900,'S12 docs','#a98bff')+'</div></div>';
+ $('#ros').innerHTML=h}());
+
+/* videos */
+$('#vg').innerHTML=Object.keys(KB.V).map(k=>{const v=KB.V[k];return'<button class="vc" data-v="'+k+'"><div class="th" style="background:'+v.g+'"><small>'+k+' '+esc(v.p).toUpperCase()+'</small><b>'+esc(v.th)+'</b><em>'+esc(v.len)+'</em></div><div><h4>'+esc(v.t)+'</h4><span>'+v.beats.length+' beats, '+v.shots.length+' shots</span></div></button>'}).join('');
+function showV(k){const v=KB.V[k],mx=parseFloat(v.len)||15;const pos=b=>{const p=b[0].split(':');return(+p[0]+ +p[1]/60)/mx*100};
+ $('#vd').innerHTML='<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px"><span class="chip">'+k+'</span><span class="chip">'+esc(v.p)+'</span><span class="chip">'+esc(v.len)+'</span></div><h3 style="margin-bottom:8px">'+esc(v.t)+'</h3><p style="color:var(--mute)">'+esc(v.log)+'</p><div class="beats">'+v.beats.map((b,i)=>'<i style="left:'+pos(b)+'%;width:'+(((v.beats[i+1]?pos(v.beats[i+1]):100)-pos(b)))+'%"><b>'+b[0]+'</b>'+(((v.beats[i+1]?pos(v.beats[i+1]):100)-pos(b))>9?esc(b[1].split(':')[0].slice(0,34)):'')+'</i>').join('')+'</div><ul class="blist" style="margin-top:16px">'+v.beats.map(b=>'<li><b>'+b[0]+'</b><span>'+esc(b[1])+'</span></li>').join('')+'</ul><div class="dh">SHOTS TO FILM</div>'+shotsFor(v.shots.join(' '))+'<div class="two" style="margin-top:22px"><div><div class="dh" style="margin-top:0">B ROLL</div><ul>'+v.broll.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div><div><div class="dh" style="margin-top:0">3 TITLES TO TEST</div><ul>'+v.titles.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div></div><div class="dh">THUMBNAIL</div><p style="color:var(--mute)">'+esc(v.thumb)+'</p><div class="two"><div><div class="dh" style="margin-top:0">3 REELS FROM IT</div><ul>'+v.reels.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div><div><div class="dh" style="margin-top:0">LINKEDIN ANGLE</div><p style="color:var(--mute)">'+esc(v.li)+'</p></div></div>';
+ $('#vd').classList.add('on');$$('.vc').forEach(c=>c.style.borderColor=c.dataset.v===k?'var(--corn)':'');$('#vd').scrollIntoView({behavior:'smooth',block:'nearest'})}
+$('#vg').onclick=e=>{const b=e.target.closest('.vc');if(b)showV(b.dataset.v)};
+
+/* reel anatomy */
+(function(){const bar=(arr,sc)=>'<div class="bar">'+arr.map(a=>'<i style="left:'+a[0]/sc*100+'%;width:'+(a[1]-a[0])/sc*100+'%;--c:'+a[3]+'">'+a[2]+'</i>').join('')+'</div>';
+ const row=(l,a,sc)=>'<div class="tr"><b>'+l+'</b>'+bar(a,sc)+'</div>';
+ $('#rtl').innerHTML='<div class="sc"><span>0s</span><span>5</span><span>15</span><span>30</span><span>40</span><span>45s</span></div>'
+ +row('PICTURE',[[0,1,'H','#c9ab6c'],[1,5,'Macro S4','#2c58ff'],[5,30,'Edward explains, inserts','#6e93ff'],[30,40,'Proof S6 S12','#a98bff'],[40,45,'End','#c9ab6c']],45)
+ +row('TEXT',[[0,3,'Hook text','#c9ab6c'],[3,40,'Keyword captions, 1 to 3 words at a time','#bcd0ff'],[40,45,'End card','#c9ab6c']],45)
+ +row('VOICE',[[0,45,'Edward, close mic, no gaps over 0.3s','#3fd0c0']],45)
+ +row('MUSIC',[[0,45,'Low bed, minus 22 dB under voice','#3a4466']],45)
+ +row('SFX',[[0,1,'Hit','#f08a6a'],[4,6,'Whoosh','#f08a6a'],[39,41,'Chime','#f08a6a']],45);
+ $('#rrules').innerHTML=[['HOOK, SECOND 0 TO 1','The most interesting line first. Never "hi, I am Edward". Say the claim, then who you are.'],['MACRO BY SECOND 5','The stone must be on screen early. A sapphire doing its thing keeps thumbs still.'],['ONE IDEA','A reel answers one question. Cut every sentence that does not answer it.'],['END LINE','Point to one thing: the full video, the Letter, or a private look. Never 3.'],['CAPTIONS','Always on. White with a thin dark edge, bottom third is off limits, 2 lines max.'],['LENGTH','20 to 40 seconds. If it is under 25 it can loop.']].map(r=>'<div><b>'+r[0]+'</b>'+r[1]+'</div>').join('');
+ $('#ltl').innerHTML='<div class="sc"><span>0</span><span>3</span><span>6</span><span>9</span><span>12</span><span>15</span><span>18 min</span></div>'
+ +row('A ROLL',[[0,.7,'Cold open','#c9ab6c'],[.7,2,'Intro','#6e93ff'],[2,16,'Beats, trimmed to the sheet','#6e93ff'],[16,18,'Offer','#c9ab6c']],18)
+ +row('B ROLL',[[1,3,'S1','#a98bff'],[4,7,'S4 S6','#a98bff'],[8,10,'S12','#a98bff'],[11,14,'S8 S3','#a98bff']],18)
+ +row('GRAPHICS',[[.2,.7,'Title','#2c58ff'],[2,2.6,'Chapter','#2c58ff'],[6,6.6,'Chapter','#2c58ff'],[10,10.6,'Chapter','#2c58ff'],[16,17,'Offer card','#2c58ff']],18)
+ +row('MUSIC',[[0,18,'Same cue, fades down under speech','#3a4466']],18)
+ +row('SFX',[[0,.2,'Hit','#f08a6a'],[2,2.2,'Whoosh','#f08a6a'],[6,6.2,'Whoosh','#f08a6a'],[10,10.2,'Whoosh','#f08a6a']],18)}());
+
+/* playbook */
+const LB=KB.V.V1;
+const PB=[
+ {n:'YouTube',spec:[['Format','16:9, 1080p or better, 10 to 20 minutes'],['Day and time','Thursday 20:00 Bangkok. That is 08:00 New York, 13:00 London'],['Title','Claim or fear first, under 60 characters, one number'],['Thumbnail','Edward\'s face and a stone, 3 words max, high contrast, tested on a phone'],['Description','2 lines of value, chapters, the private look link, the Letter link'],['First comment','Pin one question for viewers to answer'],['After','End screen to the next video, 3 cards, reply to every comment in the first hour']],
+  mock:'TITLE\nHeated vs unheated Kashmir: I heat sapphires for a living, here is the truth\n\nDESCRIPTION\nThe single biggest fear buyers have, answered by someone who has run the furnace.\n\nCHAPTERS\n0:00 The same stone, before and after\n2:00 What heating does inside corundum\n6:00 The price gap\n8:30 How a lab can tell\n\nPRIVATE LOOK: link\nTHE KASHMIR LETTER: link\n\nSample copy shape, check every claim with Edward.'},
+ {n:'Instagram',spec:[['Format','Reel 9:16, 1080 by 1920, 20 to 40 seconds'],['Day and time','Reels 20:30 to 21:00 Bangkok, Stories after each reel'],['Cover frame','A macro of the stone with the hook in 3 words'],['Caption','Line 1 repeats the hook. 2 lines of context. One end line. No long paragraphs'],['Hashtags','5 to 8 at the end: #kashmirsapphire #sapphire #gemstones #colouredgemstones #highjewelry #gemology #unheatedsapphire'],['Stories','3 to 6 a day on show days, 1 poll per week'],['After','Reply to every comment in the first hour. Share the reel to Stories with a sticker']],
+  mock:'THIS IS SILK. IT IS HOW WE KNOW\n\nThat soft cloud inside a blue sapphire is not a flaw. It is a fingerprint. In Kashmir stones it is fine, even and unheated.\n\nFull video on the channel. Link in bio.\n\n#kashmirsapphire #sapphire #gemstones #gemology\n\nSample caption shape.'},
+ {n:'LinkedIn',spec:[['Format','Text post, 900 to 1300 characters, or a 6 to 8 page document'],['Day and time','Mon, Wed, Fri 20:00 Bangkok. That is 08:00 New York'],['Hook','First 2 lines are all anyone sees. Make them a story or a claim'],['Body','Short paragraphs, one idea, no jargon, a number or a name'],['Links','Never in the post. Put it in the first comment'],['Tagging','Never tag a client, auction house or dealer without their OK'],['After','Reply to every comment in the first hour. Comment on 5 posts by buyers, designers and labs']],
+  mock:'A shepherd once offered me 3 Kashmir sapphires for a winter coat.\n\nI was 27. I said no, because I thought he had them wrong.\n\nHe had them right. I had it wrong.\n\n25 years later I still think about that coat.\n\nHere is what I learned about how a stone finds its owner:\n\n1. The mine is not the story. The person is.\n2. A report proves a stone. A relationship proves a dealer.\n3. The best stone is the one you can explain.\n\nWhat is the best stone story you have been told?\n\nSample draft shape built from the plan, not a real story. Edward replaces it with his own.'},
+ {n:'The Letter',spec:[['Format','Email, 500 to 700 words, a single idea, a stone photo at the top'],['Day and time','Every 2 weeks, Sunday 20:00 Bangkok. That is 08:00 Sunday in New York'],['Tool','A simple email tool such as Substack or Beehiiv. Joshua and Edward pick one on day 14'],['Structure','Story, the stone of the fortnight, one buyer lesson, one question'],['Subject','Plain and personal, under 45 characters'],['Reply rule','Every reply gets a real answer from Edward within 24 hours'],['After','Add replies to the Leads tab. Add the best question to the Story Bank']],
+  mock:'SUBJECT\nA stone I almost sold too soon\n\nBODY\n1. A story from the bench, 150 words\n2. The stone of the fortnight with its report line\n3. One thing buyers get wrong\n4. A question: reply and I will answer\n\nSample structure only.'},
+ {n:'Shorts and TikTok',spec:[['Format','The same reels, exported clean with no watermark'],['Day and time','Same day as Instagram, 30 minutes later'],['Title and tags','Plain title, 3 hashtags at most'],['Why','It costs 5 minutes and widens the net to people who search, not follow'],['After','Do not spend extra time here. Check numbers on Sunday only']],
+  mock:'TITLE\nThis is silk, and it is how we know\n\nTAGS\n#sapphire #gemstone #kashmir\n\nSample.'},
+ {n:'WhatsApp',spec:[['Who','Only people who have asked, one at a time, and a private broadcast list of opted in clients'],['How','Edward sends. You draft. He approves'],['Never','No mass sending, no group adds without consent, no price lists'],['Use for','Sending a private look, scheduling calls, the weekly report, Edward\'s approvals'],['After','Log every conversation in the Leads tab the same day']],
+  mock:'PRIVATE LOOK\nHi {Name}, here are the 3 stones I mentioned, photographed in daylight with their report numbers. Take your time. Edward\n\nSample.'}];
+let pi=0;function pb(){$('#ptabs').innerHTML=PB.map((p,i)=>'<button data-i="'+i+'" class="'+(i===pi?'on':'')+'">'+p.n+'</button>').join('');const p=PB[pi];$('#pp2').innerHTML='<div class="panel"><dl class="spec">'+p.spec.map(s=>'<dt>'+s[0]+'</dt><dd>'+esc(s[1])+'</dd>').join('')+'</dl></div><div class="panel"><span class="mono">SAMPLE DRAFT SHAPE</span><div class="mock" style="margin-top:10px">'+esc(p.mock)+'</div></div>'}
+$('#ptabs').onclick=e=>{const b=e.target.closest('button');if(b){pi=+b.dataset.i;pb()}};pb();
+const TZ=[['Bangkok',7],['Tucson',-7],['New York',-5],['Geneva',1],['London',0],['Dubai',4],['Hong Kong',8]];
+function tz(){const h=+$('#tzr').value;$('#tzb').textContent=String(h).padStart(2,'0')+':00';$('#tzg').innerHTML=TZ.map(z=>{const l=((h-7+z[1])%24+24)%24,c=(l>=7&&l<=9)||(l>=12&&l<=13)||(l>=18&&l<=22)?'good':(l>=6&&l<23)?'ok':'no';const txt=c==='good'?'Browsing now':c==='ok'?'Awake':'Asleep';return'<div class="'+c+'"><span>'+z[0]+'</span><b>'+String(l).padStart(2,'0')+':00</b><em>'+txt.toUpperCase()+'</em><div class="tzbar"><i style="left:'+l/24*100+'%"></i></div></div>'}).join('')}
+$('#tzr').oninput=tz;tz();
+
+/* after posting routine */
+const ST=[[0,5,'Reply to everyone','Answer every comment in Edward\'s voice. Ask a question back so the thread grows. Do not paste the same line twice.'],[5,10,'Send it privately','Send the link to 5 people who will care, with one line on why. Edward\'s trade friends, a designer, a Multiplier from the list.'],[10,20,'Seed the conversation','Leave 5 real comments of 2 sentences on posts by collectors, jewelers, labs and auction houses. As Edward, never as an ad.'],[20,30,'Cross post','LinkedIn link goes in the first comment. Instagram story with the sticker. Upload the Short. A line to the private WhatsApp list, opted in only.'],[30,45,'Watch the first 30 minutes','Views, hold over the first 30 seconds, click rate on YouTube. Do not touch the thumbnail for 24 hours unless the click rate is under 2 percent.'],[45,60,'Log it','Posts log row: link, time, hook, first numbers. Move any buying signal to Leads. Screenshot comments for the Story Bank. Write tomorrow\'s first line.']];
+$('#steps').innerHTML=ST.map((s,i)=>'<div data-i="'+i+'"><b class="m">'+String(s[0]).padStart(2,'0')+' to '+String(s[1]).padStart(2,'0')+'</b><span><h4>'+s[2]+'</h4><p>'+s[3]+'</p></span></div>').join('');
+let t0=0,tid=0;
+function tick(){const el=Math.min(3600,(Date.now()-t0)/1000),rem=3600-el,m=Math.floor(rem/60),s=Math.floor(rem%60);$('#rt').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');$('#rg').style.strokeDashoffset=276.46*(1-el/3600);const mi=el/60;$$('#steps div').forEach((d,i)=>{d.classList.toggle('cur',mi>=ST[i][0]&&mi<ST[i][1]);d.classList.toggle('past',mi>=ST[i][1])});$('#rs').textContent=rem<=0?'DONE':'KEEP GOING';if(rem<=0)clearInterval(tid)}
+$('#rgo').onclick=()=>{clearInterval(tid);t0=Date.now();tick();tid=setInterval(tick,500)};
+$('#rrs').onclick=()=>{clearInterval(tid);$('#rt').textContent='60:00';$('#rs').textContent='READY';$('#rg').style.strokeDashoffset=276.46;$$('#steps div').forEach(d=>d.className='')};
+
+/* leads */
+$('#pipe').innerHTML=[['STAGE 1','Seen','Watched, liked, followed. No action needed beyond making the next post good.'],['STAGE 2','Raised a hand','A comment with a question, a DM, a form. Reply in 12 hours. Log it the same day.'],['STAGE 3','Private call','20 minutes, Edward only. You book it, send the reminder, take the notes.'],['STAGE 4','The brief','A written want list: stone, size, budget, timing. Edward signs off.'],['STAGE 5','First sourcing','2 to 3 stones with reports sent privately. This is the start of the mandate.']].map(p=>'<div><small>'+p[0]+'</small><b>'+p[1]+'</b><span>'+p[2]+'</span></div>').join('');
+$('#form').innerHTML=[['1. NAME AND HOW TO REACH YOU','Name, email, WhatsApp'],['2. WHAT ARE YOU LOOKING FOR','A stone, a piece of jewelry, advice, to sell, or not sure'],['3. WHERE ARE YOU','City and country, for the time zone'],['4. ROUGH RANGE','Under 25k, 25 to 100k, 100k to 500k, above that, prefer not to say'],['5. WHEN','This month, this season, no rush'],['6. ANYTHING ELSE EDWARD SHOULD KNOW','Free text']].map(f=>'<div><small>'+f[0]+'</small><b>'+f[1]+'</b></div>').join('');
+$('#mult').innerHTML='<tr><th>Name</th><th>Role</th><th>City</th><th>Step</th></tr>'+[['Sample A','Bespoke jeweler','Geneva','Note sent'],['Sample B','Private jewelry advisor','New York','Replied'],['Sample C','Auction house specialist','Hong Kong','Seen the video'],['Sample D','Family office collectibles lead','London','To research'],['Sample E','High jewelry designer','Dubai','Note sent']].map(r=>'<tr><td>'+r.join('</td><td>')+'</td></tr>').join('');
+const DM=[['New Multiplier note','Hi {Name}, I am Edward Cleveland. I source Kashmir sapphire and cut it myself in Bangkok. I saw your work on {piece}. If you ever have a client asking for Kashmir, I can send rough or cut material with a lab report, and I will tell you honestly if a stone is not right for them. Would a short private look at 3 stones be useful? No list to join, no pressure. Edward'],['Reply to a comment','Good question. The short answer is {answer}. The longer answer is at {mm:ss} in the video. If you are weighing a stone right now, send me the report number and I will tell you what I see.'],['The form arrives','Thank you {Name}, I read your form. Three quick questions so I do not waste your time: what size are you thinking, is it for a piece or to hold, and have you seen any stones yet? Could we do 20 minutes on {day} at {time} your time?'],['Follow up on day 3','Hi {Name}, no pressure at all. I put the photos you asked about in a private link here: {link}. If the timing is not right, tell me and I will check back in March.'],['A quiet seller','I am sorry for your loss. There is nothing to decide today. If you send 3 clear photos and any paperwork, I will tell you honestly what the stone appears to be and what the next steps could be. Edward'],['After the call','Thank you for your time {Name}. What we agreed: 1. {want list}. 2. I will send 2 stones with reports by {date}. 3. Tell me if anything changes. Edward']];
+let di=0;function dm(){$('#dmt').innerHTML=DM.map((d,i)=>'<button data-i="'+i+'" class="'+(i===di?'on':'')+'">'+d[0]+'</button>').join('');$('#dmm').innerHTML='<span class="hd">DRAFT FOR EDWARD TO APPROVE. NEVER SENT UNCHANGED</span>'+esc(DM[di][1])}
+$('#dmt').onclick=e=>{const b=e.target.closest('button');if(b){di=+b.dataset.i;dm()}};dm();
+
+/* system */
+$('#tree').innerHTML='<b>KashmirBlue_Content/</b>\n  <b>00_Admin/</b>            <i>access list, approvals, contracts</i>\n  <b>01_Raw/</b>\n    2027_01_05_Tuesday/ <i>one folder per filming day</i>\n      CamA/  CamB/  Audio/  Photos/\n  <b>02_Scripts/</b>          <i>one doc per video</i>\n  <b>03_Edits/</b>            <i>project files by video</i>\n  <b>04_Exports/</b>\n    YouTube/  Reels/  LinkedIn/  Letter/\n  <b>05_Thumbnails/</b>\n  <b>06_StoryBank/</b>        <i>interviews and transcripts</i>\n  <b>06_Archive/</b>          <i>old stock photos and reports</i>\n  <b>07_Tracker/</b>          <i>the sheet below</i>';
+$('#trk').innerHTML='<tr><th>Tab</th><th>What it holds</th></tr>'+[['Calendar','The 91 days. Status per day'],['Posts log','Date, platform, link, hook, views at 24 hours, comments, saves'],['Leads','Name, source, stage, next step, date, notes'],['Multipliers','The list of 20 to 30, one row each'],['Story Bank','Question, answer, used in, date'],['Claims','Every price, treatment or origin line Edward approved, with date'],['Weekly','One row per week, source of the Sunday report']].map(r=>'<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>').join('');
+$('#flow').innerHTML=[['1','Flag','You mark every line about price, treatment or origin in the script.'],['2','Send','One WhatsApp message, one claim at a time, with the video timestamp.'],['3','Approve','Edward replies yes or fixes it in writing.'],['4','Log','You add it to the Claims tab with the date, then it enters the edit.']].map(f=>'<div><b>STEP '+f[0]+'</b>'+f[1]+'. '+f[2]+'</div>').join('');
+$('#safe').innerHTML=['Use staff or partner access, never Edward\'s own login.','Passwords live in one shared vault. Never in WhatsApp or email.','Two factor codes go to Edward\'s phone. He reads one to you only when you ask on a call.','No readable shop signs, no other dealers\' parcels, no client faces without written consent.','Never post a claim about price, treatment or origin that Edward has not approved in writing.','Back up every filming day twice before you leave the room.','Keep raw files for 12 months.','Do not tag clients, dealers or auction houses without their OK.'].map(x=>'<li>'+x+'</li>').join('');
+$('#rep').innerHTML=['Send it Sunday 15:00 on WhatsApp as one image.','One line on what worked, one on what did not, one decision Edward needs to make.','Numbers come from the Posts log, never rounded up.','Enquiries are counted by name, not guessed.','The numbers above are sample, not results.'].map(x=>'<li>'+x+'</li>').join('');
+
+/* story bank */
+const SB=[['Where it began',['What did you do as a Ranger that you still use at the bench?','What pulled you from a science degree to gemstones?','Who was Ron Pingenot and what did he teach you?','What was the first stone you ever cut that you were proud of?','What was your biggest early mistake with a stone?','Why Denver, and why leave?','What did you think Kashmir would be, and what was it?','What does your family think of what you do?']],['Kashmir',['How did you first get to the mines?','Describe a day in a Kashmiri village. What did you eat, where did you sleep?','Tell the story of the shepherd and the 3 stones.','Who found the best stone you have ever held?','What did you build near Dal Lake and why?','What do people outside Kashmir get wrong about the place?','What is the hardest thing about buying rough there?','What would you want a collector to know about the people?']],['The craft',['What does a cutter see in rough that others miss?','What have you recut, and what did it teach you?','How do you know a stone is unheated?','What did you learn at GRS SwissLab?','What is silk, in your words?','What does a perfect cornflower blue look like in different light?','What is the worst treatment you have caught?','What stone do you wish you had cut differently?']],['The market',['What do buyers get wrong about price?','Tell a story of a deal that fell apart and why.','How does the Bangkok trade really work?','What scams do you see most often?','What does a $200,000 stone have that a $20,000 one does not?','Who are your best buyers?','What do the auction records mean for a private buyer?','What would you tell someone buying their first stone?']],['What you believe',['What does a stone mean to the person who owns it?','What is your rule for saying no to a stone?','What would you change about the trade?','Who do you most want to teach?','What is a story from 25 years that you have never told?','What would you do with one more year at the mines?','What do you want your name to mean to a collector?','If a stranger asked why they should trust you, what would you say?']]];
+$('#sb').innerHTML=SB.map((s,i)=>'<div class="panel"><h4>'+s[0]+'</h4><small>8 QUESTIONS</small>'+s[1].map((q,j)=>'<label><input type="checkbox" data-k="sb'+i+'_'+j+'"'+(store['sb'+i+'_'+j]?' checked':'')+'><span>'+q+'</span></label>').join('')+'<div class="pgs"><i></i></div></div>').join('');
+function sbp(){$$('#sb .panel').forEach(p=>{const a=p.querySelectorAll('input'),n=[...a].filter(x=>x.checked).length;p.querySelector('.pgs i').style.width=n/a.length*100+'%'})}
+$('#sb').onchange=e=>{const k=e.target.dataset.k;if(k){store[k]=e.target.checked;save();sbp()}};sbp();
+
+/* effects */
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,FINE=matchMedia('(pointer:fine)').matches;
+const cnt=el=>{const n=+el.dataset.n,s=el.dataset.s||'',t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-p,3);el.textContent=Math.round(n*e)+s;if(p<1)requestAnimationFrame(f)})(t0)};
+$$('h1.split,h2.split').forEach(h=>{const walk=(n)=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach((w,i)=>{if(!w)return;if(/^\s+$/.test(w)){f.appendChild(document.createTextNode(' '));return}const o=document.createElement('span');o.className='w';const q=document.createElement('span');q.textContent=w;q.style.transitionDelay=(i*.025)+'s';o.appendChild(q);f.appendChild(o)});c.replaceWith(f)}else if(c.nodeType===1)walk(c)})};walk(h)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(c=>{if(!c.dataset.done){c.dataset.done=1;cnt(c)}});if(e.target.dataset.n&&!e.target.dataset.done){e.target.dataset.done=1;cnt(e.target)}io.unobserve(e.target)}}),{threshold:.12});
+$$('.rv,.split,[data-n]').forEach(el=>io.observe(el));
+addEventListener('scroll',()=>$('#nav').classList.toggle('s',scrollY>40),{passive:true});
+document.addEventListener('pointermove',e=>{const p=e.target.closest&&e.target.closest('.panel');if(p){const r=p.getBoundingClientRect();p.style.setProperty('--mx',e.clientX-r.left+'px');p.style.setProperty('--my',e.clientY-r.top+'px')}},{passive:true});
+const lerp=(a,b,t)=>a+(b-a)*t;
+if(FINE&&!RM){$$('.mag').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform='translate('+(e.clientX-r.left-r.width/2)*.25+'px,'+(e.clientY-r.top-r.height/2)*.35+'px)'});b.addEventListener('pointerleave',()=>b.style.transform='')});
+ const cu=$('#cur');let cx=0,cy=0,tx=0,ty=0;addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY;cu.classList.toggle('big',!!e.target.closest('a,button,label,input,.cell'))},{passive:true});(function f(){cx=lerp(cx,tx,.2);cy=lerp(cy,ty,.2);cu.style.transform='translate('+(cx-17)+'px,'+(cy-17)+'px)';requestAnimationFrame(f)})()}
+
+/* 3D particle field */
+try{if(window.THREE){
+const T=THREE,cv=$('#gl'),R=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,1.75));
+let W=innerWidth,H=innerHeight;R.setSize(W,H);const S=new T.Scene(),C=new T.OrthographicCamera(0,W,0,H,-1000,1000);
+const N=innerWidth<700?2600:5200,MX=new Float32Array(N*3),TG=new Float32Array(N*3),VE=new Float32Array(N*2);
+const mk=(draw)=>{const c=document.createElement('canvas');c.width=c.height=300;const x=c.getContext('2d');x.strokeStyle='#fff';x.fillStyle='#fff';x.lineWidth=3;x.lineJoin='round';draw(x);const d=x.getImageData(0,0,300,300).data,pts=[];for(let i=0;i<d.length;i+=4)if(d[i+3]>100){const p=i/4;pts.push([p%300-150,Math.floor(p/300)-150])}for(let i=pts.length-1;i>0;i--){const j=Math.random()*(i+1)|0,t=pts[i];pts[i]=pts[j];pts[j]=t}return pts};
+const SH={
+ gem:mk(x=>{x.beginPath();x.moveTo(150,40);x.lineTo(240,100);x.lineTo(205,250);x.lineTo(95,250);x.lineTo(60,100);x.closePath();x.stroke();x.beginPath();x.moveTo(60,100);x.lineTo(240,100);x.moveTo(150,40);x.lineTo(115,100);x.lineTo(150,250);x.lineTo(185,100);x.lineTo(150,40);x.moveTo(115,100);x.lineTo(95,250);x.moveTo(185,100);x.lineTo(205,250);x.stroke()}),
+ grid:mk(x=>{for(let r=0;r<5;r++)for(let c=0;c<7;c++)x.strokeRect(30+c*34,50+r*40,28,34)}),
+ lens:mk(x=>{x.beginPath();x.arc(150,150,100,0,7);x.stroke();x.beginPath();x.arc(150,150,60,0,7);x.stroke();x.beginPath();x.arc(150,150,20,0,7);x.fill();x.strokeRect(20,110,24,80)}),
+ play:mk(x=>{x.strokeRect(30,60,240,170);x.beginPath();x.moveTo(125,110);x.lineTo(125,180);x.lineTo(185,145);x.closePath();x.fill()}),
+ clock:mk(x=>{x.beginPath();x.arc(150,150,110,0,7);x.stroke();for(let i=0;i<12;i++){const a=i/12*6.283;x.beginPath();x.moveTo(150+Math.cos(a)*92,150+Math.sin(a)*92);x.lineTo(150+Math.cos(a)*108,150+Math.sin(a)*108);x.stroke()}x.beginPath();x.moveTo(150,150);x.lineTo(150,80);x.moveTo(150,150);x.lineTo(200,170);x.stroke()}),
+ key:mk(x=>{x.beginPath();x.arc(95,150,60,0,7);x.stroke();x.beginPath();x.moveTo(155,150);x.lineTo(270,150);x.moveTo(230,150);x.lineTo(230,190);x.moveTo(255,150);x.lineTo(255,180);x.stroke()})};
+const SEC=[['.sh1','gem',0,'#6e93ff'],['#board','grid',1,'#8aa4ff'],['#studio','lens',1,'#6e93ff'],['#shots','lens',1,'#bcd0ff'],['#runshow','clock',1,'#6e93ff'],['#videos','play',1,'#a98bff'],['#reel','play',1,'#6e93ff'],['#post','clock',1,'#c9ab6c'],['#after','clock',1,'#c9ab6c'],['#leads','key',1,'#3fd0c0'],['#system','key',1,'#6e93ff'],['#stories','gem',1,'#bcd0ff']];
+let cur=SEC[0],shape='gem',want=SH.gem,tint=new T.Color('#6e93ff'),tw=new T.Color('#6e93ff'),zs=1;
+const pos=new Float32Array(N*3);for(let i=0;i<N;i++){pos[i*3]=Math.random()*W;pos[i*3+1]=Math.random()*H;pos[i*3+2]=0}
+const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(pos,3));
+const m=new T.PointsMaterial({size:2.2*Math.min(devicePixelRatio,1.75),color:'#6e93ff',transparent:true,opacity:.85,depthWrite:false,blending:T.AdditiveBlending,sizeAttenuation:false});
+const P=new T.Points(g,m);S.add(P);let mx=-999,my=-999,burst=0,ang=0;
+addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY},{passive:true});addEventListener('click',e=>{mx=e.clientX;my=e.clientY;burst=1});
+addEventListener('resize',()=>{W=innerWidth;H=innerHeight;R.setSize(W,H);C.right=W;C.bottom=H;C.updateProjectionMatrix()});
+function which(){const mid=innerHeight*.5;let best=SEC[0],bd=1e9;for(const s of SEC){const el=$(s[0]);if(!el)continue;const r=el.getBoundingClientRect();if(r.top<mid&&r.bottom>mid){best=s;break}const d=Math.abs((r.top+r.bottom)/2-mid);if(d<bd){bd=d;best=s}}return best}
+let fr=0;function loop(){requestAnimationFrame(loop);if(!(fr++%20)){const s=which();if(s!==cur){cur=s;want=SH[s[1]];tw.set(s[3])}}
+ const small=cur[2]===1,sc=small?(W<700?.5:.6):(W<900?1.1:1.6),cxp=small?(W<900?W-60:W-90):(W<900?W*.5:W*.74),cyp=small?(W<900?70:110):(W<900?H*.28:H*.5);
+ ang+=.004;tint.lerp(tw,.03);m.color.copy(tint);m.opacity=small?.4:.9;
+ const ca=Math.cos(ang*.7),sa=Math.sin(ang*.7);
+ for(let i=0;i<N;i++){const p=want[i%want.length];let X=p[0],Y=p[1];const xr=X*ca,zr=X*sa;const tx=cxp+xr*sc,ty=cyp+Y*sc;
+  let x=pos[i*3],y=pos[i*3+1],vx=VE[i*2],vy=VE[i*2+1];vx+=(tx-x)*.012;vy+=(ty-y)*.012;
+  const dx=x-mx,dy=y-my,d2=dx*dx+dy*dy;if(d2<14000){const f=(1-d2/14000)*(burst?9:1.4);const d=Math.sqrt(d2)+.1;vx+=dx/d*f;vy+=dy/d*f}
+  vx*=.88;vy*=.88;pos[i*3]=x+vx;pos[i*3+1]=y+vy;VE[i*2]=vx;VE[i*2+1]=vy}
+ if(burst)burst-=.08;if(burst<0)burst=0;g.attributes.position.needsUpdate=true;R.render(S,C)}
+loop()}}catch(e){}
+
+/* deep link and today highlight */
+const hh=location.hash.match(/day=(\d+)/);board();if(hh)setTimeout(()=>openDay(+hh[1]-1),400);
+}
+</script>
+</body>
+</html>
