@@ -4,22 +4,22 @@
  "initials": "RT",
  "pron": "he",
  "obj": "him",
- "date": "December 11, 2026",
- "dateShort": "DEC 11 2026",
+ "date": "December 15, 2026",
+ "dateShort": "DEC 15 2026",
  "bannerWord": "STORIES",
- "footBrands": "UCLA, New York Eye and Ear Infirmary, Veritas Health Partners, PanOptix",
+ "footBrands": "UCLA, New York Eye and Ear Infirmary, Veritas Health Partners, PanOptix, Reddit",
  "particles": [
-  "1,362",
-  "523",
+  "1,409",
+  "1,085",
   "250",
-  "1",
-  "$",
+  "10",
+  "3",
   "20/20"
  ],
  "profile": {
-  "headline": "Ophthalmologist | Interested in the questions patients ask, the experiences they have and the stories that shape medical decisions.",
+  "headline": "Ophthalmologist | Interested in the questions patients ask, the experiences they have and the stories that shape medical decisions | Author | Father",
   "sub": "David Geffen School of Medicine at UCLA · Los Angeles",
-  "followers": 1362,
+  "followers": 1409,
   "connections": "500+ connections",
   "buttons": [
    "Follow",
@@ -44,18 +44,18 @@
   "services": [
    "Healthcare Consulting"
   ],
-  "activity": "8 posts in 8 days · then 4 months of silence before that · newsletter: The Refractive Engine"
+  "activity": "Posting most days since early December · 4 months of silence before that · newsletter: The Refractive Engine"
  },
  "hero": {
-  "lede": "You asked for an honest audit. We went through your profile, your last 11 posts, your Featured section and your newsletter. Then we turned it into something you can click through instead of read.",
+  "lede": "Thanks for answering our questions. We went through your profile, your last 11 posts, your Featured section and your newsletter, with one goal from you in mind: more practices reaching out. Then we turned it into something you can click through instead of read.",
   "stats": [
    [
-    1362,
+    1409,
     "followers"
    ],
    [
-    523,
-    "newsletter readers"
+    1085,
+    "patient posts you analyzed"
    ],
    [
     1,
@@ -67,38 +67,38 @@
   {
    "sec": "hl",
    "step": "Reading your headline",
-   "html": "Your headline says <b>Ophthalmologist</b> and a curiosity. Nothing about the videos you sell."
+   "html": "Your headline has <b>4 parts</b>. None of them says you make patient videos."
+  },
+  {
+   "sec": "ab",
+   "step": "Looking for your offer",
+   "html": "Your <b>3 free videos</b> offer is the best thing you have. It's nowhere on your profile."
   },
   {
    "sec": "ft",
    "step": "Checking Featured",
-   "html": "Your <b>Featured</b> posts got 250 and 227 reactions. Your last 10 posts got 0 to 4."
-  },
-  {
-   "sec": "sv",
-   "step": "Reading services",
-   "html": "<b>Services</b> says Healthcare Consulting. Your About sells patient videos."
+   "html": "Your <b>Featured</b> posts got 250 and 227 reactions. Your last 11 got 0 to 9."
   },
   {
    "sec": "ac",
    "step": "Scanning activity",
-   "html": "<b>4 months</b> of silence, then 8 posts in 8 days."
+   "html": "Your <b>1,085 patient posts</b> research got 0 reactions. It was in paragraph 4."
   }
  ],
  "marquee": [
-  "1,362 people follow you",
+  "1,409 people follow you",
   "about 1 reacts to each post",
   "let's fix that"
  ],
  "ten": {
-  "intro": "A cataract practice owner, a surgeon you'd love to film for, a practice manager with a marketing budget. Press start and watch where their eyes actually go on your profile.",
+  "intro": "One of the 10 surgeons who said yes to your free videos clicks your name before replying. Press start and watch where their eyes actually go.",
   "steps": [
    [
     0,
     "hl",
     0.3,
     0.45,
-    "Lands on your headline. Sees an ophthalmologist who's curious.",
+    "Lands on your headline. Ophthalmologist, Author, Father.",
     false
    ],
    [
@@ -106,7 +106,7 @@
     "hl",
     0.75,
     0.5,
-    "Looks for what you do for practices. Can't find it.",
+    "Looks for the video offer from your message. It isn't here.",
     false
    ],
    [
@@ -122,7 +122,7 @@
     "ab",
     0.5,
     0.7,
-    "Finds the patient video idea in paragraph 4.",
+    "Finds the videos in paragraph 4. No mention of the 3 free ones.",
     false
    ],
    [
@@ -146,7 +146,7 @@
     "ac",
     0.4,
     0.5,
-    "Recent posts get about 1 reaction each. Moves on.",
+    "Recent posts get 0 to 9 reactions. Decides to reply later.",
     false
    ]
   ],
@@ -160,15 +160,15 @@
   "intro": "Pick one. The parts of your profile they care about stay lit and everything else fades, so you can see exactly what each one gets from you.",
   "list": {
    "owner": {
-    "n": "Practice owner",
+    "n": "Surgeon who owns the practice",
     "lit": [
      "h0",
      "ab",
      "f0"
     ],
-    "m": 28,
-    "v": "\"Interesting doctor. What does he actually do for my practice?\"",
-    "s": "This is your buyer, and your headline never speaks to them. The offer only shows up in paragraph 4 of About, and the first thing in Featured sends them to a book on another site instead of a video they could picture on their own website."
+    "m": 30,
+    "v": "\"Ron's offer sounded good. Is this a real service?\"",
+    "s": "This is your buyer, and you told us they sometimes sign off themselves. Your headline never mentions videos, About gets there in paragraph 4, and the first thing in Featured is a book on another site. There's no video they can watch and no sign of the 3 free ones."
    },
    "surgeon": {
     "n": "Cataract surgeon",
@@ -181,7 +181,7 @@
     ],
     "m": 64,
     "v": "\"He gets the premium IOL conversation. I'd read his stuff.\"",
-    "s": "Your page serves this visitor best. Your 2 Featured posts were written for them and they showed up: 250 and 227 reactions, 52 and 79 comments. The recent posts cover the same ground but don't open as sharply."
+    "s": "Your page serves this visitor best. Your 2 Featured posts got 250 and 227 reactions, and your five stars post got 9 this week. They read you. Nothing tells them they could also hire you."
    },
    "manager": {
     "n": "Practice manager",
@@ -190,8 +190,8 @@
      "f0"
     ],
     "m": 22,
-    "v": "\"How much work is this for my team?\"",
-    "s": "Your About answers it well (\"without adding work for the practice\"), but it's buried near the end. Services says Healthcare Consulting with no pricing hint and no sample, so there's nothing to forward to the owner."
+    "v": "\"How much work is this for my team, and what does it cost?\"",
+    "s": "Your About answers the first part (\"without adding work for the practice\"), but it's near the end. Services says Healthcare Consulting, so there's nothing to forward to the owner that explains ongoing videos, editing, posting and the shared library."
    },
    "industry": {
     "n": "Lens company or partner",
@@ -203,7 +203,7 @@
     ],
     "m": 45,
     "v": "\"Good voice on premium lenses. Small, quiet audience though.\"",
-    "s": "Your newsletter has 523 subscribers, which is 38% of your followers, a strong ratio. But a partner checking your recent posts sees 0 to 4 reactions and wonders whether the audience is still there."
+    "s": "Your newsletter has 523 subscribers, a strong share of your followers. But a partner checking your recent posts sees mostly 0 to 2 reactions and wonders whether the audience is still there."
    },
    "patient": {
     "n": "Patient or family",
@@ -219,32 +219,32 @@
   }
  },
  "score": {
-  "total": 38,
+  "total": 42,
   "dials": [
    [
     "Clarity",
     30,
-    "Your headline says what you're curious about, not what you sell or who it's for."
+    "Your headline says what you're curious about, plus Author and Father. Not what you sell or who it's for."
    ],
    [
     "Proof",
     45,
-    "UCLA, NYEE and 2 posts over 200 reactions. No patient video or practice result anywhere yet."
+    "UCLA, NYEE, your 1,085 post research and 2 posts over 200 reactions. Not one patient video on show yet."
    ],
    [
     "Next step",
     28,
-    "About ends with \"I'd love to connect\", Featured sends people to a book, Services says consulting."
+    "Your best offer, 3 free videos, lives in your DMs. About ends with \"I'd love to connect\"."
    ],
    [
     "Content fit",
-    50,
-    "Right topics for surgeons. The recent posts read polished and templated, and get about 1 reaction."
+    55,
+    "Right topics for surgeons, and getting closer: 9 and 5 reactions this week. Polished, templated style holds it back."
    ],
    [
     "Consistency",
-    38,
-    "4 months quiet, then 8 posts in 8 days. LinkedIn rewards steady weeks."
+    50,
+    "Posting most days now. Before that, 4 months of silence. Keep this rhythm and this dial climbs fast."
    ]
   ]
  },
@@ -255,9 +255,9 @@
     "Seen first",
     "Shows in every comment"
    ],
-   "r": "Ophthalmologist | Interested in the questions patients ask, the experiences they have and the stories that shape medical decisions.",
-   "c": "It tells a practice owner you're thoughtful. It doesn't tell them you make patient videos, or that it's for their practice. Your headline sits next to every comment you leave, so each comment is a missed introduction.",
-   "n": "Ophthalmologist trained at UCLA and NYEE | I make short patient story videos for cataract and refractive practices, so new patients hear from people who've already had the surgery"
+   "r": "Ophthalmologist | Interested in the questions patients ask, the experiences they have and the stories that shape medical decisions | Author | Father",
+   "c": "It tells a surgeon you're thoughtful. It doesn't tell them you make patient videos for practices like theirs. Your headline sits next to every comment and every DM you send, so each one is a missed introduction.",
+   "n": "Ophthalmologist (UCLA, NYEE) | I help cataract and refractive practices share real patient stories on video, so the next patient hears from someone like them | Author | Father"
   },
   "ab": {
    "t": "About",
@@ -265,8 +265,8 @@
     "Read by practice owners"
    ],
    "r": "I'm an ophthalmologist trained at New York Eye and Ear Infirmary and UCLA… (around 2,300 characters, with the patient video offer in paragraph 4 and \"I'd love to connect\" at the end)",
-   "c": "The first 3 lines are all most people see, and yours are your training. The thing you sell starts in paragraph 4.",
-   "n": "Most patients weighing a premium lens want to hear from someone who's already had one. Very few practices can show them that.\n\nI'm an ophthalmologist, trained at UCLA and New York Eye and Ear Infirmary, and I practised in Orange County for almost 5 years. I kept seeing the same thing: a patient reads 20/20 on the chart and still feels let down, because what they pictured never matched what they got.\n\nSo now I film it. Short documentary style videos where your patients tell it in their own words: what worried them, how they decided, what surprised them and what life looks like now.\n\nWe run the whole thing, from asking patients to take part to the finished video, and your team doesn't pick up a single extra task.\n\nYou get videos for your website, your socials and your consult room, and new patients walk in already understanding the trade offs.\n\nIf you run a cataract or refractive practice, send me a message and I'll walk you through what your first video would look like."
+   "c": "The first 3 lines are all most people see, and yours are your training. The thing you sell starts in paragraph 4, and your strongest line, the Reddit horror stories, is only in your DMs.",
+   "n": "Patients researching premium lenses online find page after page of horror stories on Reddit. The happy patients, the ones we see in clinic every week, almost never share theirs.\n\nI'm an ophthalmologist, trained at UCLA and New York Eye and Ear Infirmary, and I'm working with fellow ophthalmologists to change that.\n\nWe film your patients telling their story in their own words: what worried them before surgery, how it went, and what life looks like now, trade offs included. Then we edit the videos and post them for you, on an ongoing basis.\n\nYou also get access to our library of patient videos from other practices, so your patients can hear from people like them from day one.\n\nMy team handles all of it, so there's no work for you or your staff.\n\nWant to see it first? I'll make your first 3 videos free, with no obligation afterwards. Send me a message and tell me about a patient or two who might want to share their story."
   },
   "ft": {
    "t": "Featured",
@@ -275,7 +275,7 @@
    ],
    "r": "1. Book link to trulyyou.net  2. IOL post (250 reactions)  3. Mattress post (227 reactions)  4. A reshare  5. Newsletter",
    "c": "Slot 1 sends your buyer off LinkedIn to a book about something other than the videos. Your proof posts are good, they just don't lead to the offer.",
-   "n": "1. One patient story video, even a short one\n2. Your 250 reaction IOL post\n3. The newsletter (523 readers)\n4. A one page \"how it works\" for practices"
+   "n": "1. One finished patient story video, with the patient's permission\n2. A short post with your 3 free videos offer\n3. Your 250 reaction IOL post\n4. The newsletter (523 readers)"
   },
   "sv": {
    "t": "Services",
@@ -284,51 +284,79 @@
    ],
    "r": "Healthcare Consulting · Contact for pricing",
    "c": "A practice manager searching for patient video production won't find you, and one who lands here sees consulting.",
-   "n": "Patient story videos · Video production · Healthcare consulting. Add 3 lines on how it works."
+   "n": "Patient story videos · Video editing · Healthcare consulting. Add 3 lines: ongoing videos, edited and posted for you, plus the shared library."
   },
   "ac": {
    "t": "Activity",
    "k": [
     "Checked before they message you"
    ],
-   "r": "8 posts in 8 days, after 4 months of nothing. Older clip posts with the same caption: \"Exact source clip from the longer video\".",
+   "r": "Posting most days since early December, after 4 months of nothing. Your 1,085 patient posts research sits in paragraph 4 of a post with 0 reactions.",
    "c": "A visitor who clicks Show all sees bursts and gaps, and video posts that read like they were posted by a tool.",
-   "n": "3 posts a week, every week, plus 10 minutes of comments a day."
+   "n": "Keep posting most days. Lead with your own numbers, and spend 10 minutes a day commenting on surgeons' posts."
   }
  },
  "ba": {
-  "beforeHead": "Ophthalmologist | Interested in the questions patients ask, the experiences they have and the stories that shape medical decisions.",
-  "beforeBody": "I'm an ophthalmologist trained at New York Eye and Ear Infirmary and UCLA, with a background in computer science and a longstanding interest in how technology can improve the patient experience…",
-  "afterHead": "Ophthalmologist trained at UCLA and NYEE | I make short patient story videos for cataract and refractive practices, so new patients hear from people who've already had the surgery",
-  "afterBody": "Most patients weighing a premium lens want to hear from someone who's already had one. Very few practices can show them that."
+  "beforeHead": "Ophthalmologist | Interested in the questions patients ask, the experiences they have and the stories that shape medical decisions | Author | Father",
+  "beforeBody": "I'm an ophthalmologist trained at New York Eye and Ear Infirmary and UCLA… (around 2,300 characters, with the patient video offer in paragraph 4 and \"I'd love to connect\" at the end)",
+  "afterHead": "Ophthalmologist (UCLA, NYEE) | I help cataract and refractive practices share real patient stories on video, so the next patient hears from someone like them | Author | Father",
+  "afterBody": "Patients researching premium lenses online find page after page of horror stories on Reddit. The happy patients, the ones we see in clinic every week, almost never share theirs."
  },
  "posts": {
   "types": {
    "pe": [
     "pe",
-    "Your posts"
+    "Story and opinion posts"
    ],
    "pa": [
     "pa",
-    "Newsletter issues"
+    "Posts built on your research"
    ],
    "jo": [
     "jo",
-    "Video clips"
+    "Short posts"
    ]
   },
   "median": [
    1,
    1
   ],
-  "benchTitle": "Your 2 Featured posts prove this audience shows up. The last 10 haven't given it a reason to.",
+  "benchTitle": "Your 2 Featured posts prove this audience shows up. Your five stars post shows the way back.",
   "list": [
+   [
+    "pa",
+    "\"The hardest premium patient is not the one with a complication.\" 1,085 patient posts",
+    0,
+    1,
+    "Your best data of the year, hidden in paragraph 4. We rewrote the hook below."
+   ],
+   [
+    "pa",
+    "\"Same IOL. Same halos. Completely opposite reactions.\"",
+    5,
+    3,
+    "Real comparison plus a number. The bracketed note reads like a disclaimer."
+   ],
+   [
+    "pe",
+    "\"She gave five stars. She still felt completely lost.\"",
+    9,
+    3,
+    "Your best post since the 2 Featured ones. A moment every practice knows, sitting right on your offer."
+   ],
+   [
+    "pe",
+    "\"We sell the highlight reel.\" Neuroadaptation",
+    1,
+    1,
+    "The idea behind your whole business, lost under a jargon word. Rewritten below."
+   ],
    [
     "pe",
     "\"20/20 on the chart. Grey in the real world.\" PanOptix patient",
     1,
     1,
-    "Great story. The opening hid it. We rewrote the hook below."
+    "Great story. The opening hid it."
    ],
    [
     "pe",
@@ -342,115 +370,87 @@
     "\"The patient did not find you. Her daughter did.\"",
     2,
     1,
-    "Your best hook this month, and it points right at your offer. Rewritten below."
+    "Points straight at your videos. Never says so."
    ],
    [
     "pe",
     "AI will make lawsuits more likely (the divorce aside)",
     1,
     1,
-    "The only post that sounds like you talking. More of this voice."
+    "The post that sounds most like you talking. More of this voice."
    ],
    [
     "pe",
     "Premium lens blind spots, with Dr. Sina Elahi",
     4,
     2,
-    "Your best recent post. Another surgeon in the post brings their audience."
+    "Another surgeon in the post brings their audience with them."
    ],
    [
     "pe",
     "\"20/20 on the chart. Disappointed in the car.\"",
     1,
     0,
-    "Same opening as 4 days later. Repeats split the attention."
+    "Same opening as a later post. Repeats split the attention."
    ],
    [
-    "pe",
+    "jo",
     "\"More information does not scare suitable patients away.\"",
     0,
     0,
     "3 lines and 4 hashtags. Too short to say anything."
-   ],
-   [
-    "pe",
-    "\"Tell a patient about the trade offs, and watch what happens.\"",
-    0,
-    0,
-    "A general point with no patient, number or story in it."
-   ],
-   [
-    "pa",
-    "Newsletter: The Information Gap in Premium IOL Decisions",
-    2,
-    2,
-    "523 subscribers, 2 reactions. The share post needs a hook of its own."
-   ],
-   [
-    "pe",
-    "\"The field manual version is not complicated.\"",
-    0,
-    1,
-    "Starts mid thought. Nobody knows which manual."
-   ],
-   [
-    "jo",
-    "Short clip: A Masterpiece, Then a Lawsuit",
-    0,
-    1,
-    "A tool caption on a video. LinkedIn and readers both scroll past."
    ]
   ]
  },
  "hook": {
-  "intro": "Same post, same idea. One is how you opened it yesterday. The other is how we'd open it. Everything above the dashed line is all people see before \"see more\".",
-  "a": "20/20 on the chart. Grey in the real world. A patient can read every line, yet still feel something is fundamentally wrong.",
-  "b": "A PanOptix patient can read every line on the chart and still say white paper looks grey. The surgery went fine. What went wrong happened weeks before it, in a conversation most practices rush through:",
-  "why": "B is ours. A opens on 2 fragments, then tells the reader what to feel. B puts the patient's own words first, says the surgery wasn't the problem, and stops on a promise, so the click comes."
+  "intro": "Same post, same idea. One is how you opened it this week. The other is how we'd open it. Everything above the dashed line is all people see before \"see more\".",
+  "a": "Cataract surgeons: the hardest premium patient is not the one with a complication. It is the one who is 20/20, sees halos at night, and says, \"Nobody told me it would be like this.\"",
+  "b": "I read 1,085 posts by patients after premium lens surgery. In 795 unhappy or mixed ones, 190 said they were never told. In 290 happy ones, 5 did. That gap opens in one place, and it isn't the OR:",
+  "why": "B is ours. A makes the reader guess, and your 1,085 posts research doesn't show up until paragraph 4. B leads with it. Your own numbers are the strongest thing you have, so they go first, and it stops on a promise, so the click comes."
  },
  "rewrite": {
-  "title": "Your best idea can <em>sell without selling.</em>",
-  "intro": "Your daughter at 11pm post got 2 reactions. Here's the same idea, same facts, written plainly and pointed at the people who'd hire you.",
-  "oldLabel": "Yours · 2 reactions · 1 comment",
-  "old": "The patient did not find you. Her daughter did.\nAt 11pm.\nOn her phone.\nThat is the new front door.\nSurgeons tell me the daughter compares surgeons.\nShe reads reviews.\nShe watches videos…",
-  "new": "The patient in your chair didn't pick you. Her daughter did, on her phone, at 11pm.\n\nSurgeons tell me this all the time. The daughter reads the reviews, watches the videos and sends links to her mom. By the time her mom walks in, half the decision is already made.\n\nYour consult lasts 20 minutes. Her research took hours, at home, with nobody from your practice in the room.\n\nAnd what does she usually find? A procedure page and some star ratings.\n\nWhat she's actually looking for is someone her mom's age telling her how it went. What scared them, what recovery felt like, whether they'd do it again.\n\nPractice owners, be honest: if a worried daughter looked you up tonight, what would she find?",
-  "why": "The opening is one moment anyone can picture, the middle is plain talk, and the close asks practice owners a question only they can answer. It points straight at what you sell, without a pitch."
+  "title": "Your business idea, <em>as a post that sells it.</em>",
+  "intro": "Your highlight reel post is the whole reason your service exists, and it got 1 reaction. Here's the same idea, same facts, in plain words and pointed at the people who'd hire you.",
+  "oldLabel": "Yours · 1 reaction · 1 comment",
+  "old": "We sell the highlight reel. The patient lives the neuroadaptation.\nA frictionless video sets up an emotional cliff when normal adaptation hits.\n\nImagine a patient watching a video of perfect vision. Bright light. No glasses. No mention of night…",
+  "new": "Picture a patient watching a premium lens video the night before her consult. Bright light, no glasses, a big smile. Nobody mentions night driving.\n\nThen she goes on Reddit and finds everything the video left out. Halos, glare, the strange first few weeks.\n\nNow she doesn't trust either of them.\n\nThe video wasn't wrong. It just wasn't the whole story, and she found the rest somewhere you don't control.\n\nThe fix most practices skip is simple: let a real patient tell her. Someone who had the same lens, saw the same rings around lights, and can say what it was really like.\n\nHearing that from a patient lands differently than hearing it from us.\n\nSurgeons, be honest: if a patient searched your lens tonight, whose story would she find first?",
+  "why": "No jargon in the first line, a moment any surgeon can picture, Reddit named out loud, and a close only practice owners can answer. It makes the case for your videos without one line of pitch."
  },
  "fixes": [
   [
-   15,
-   "Say what you sell in your headline",
-   "20 minutes",
-   "Biggest jump in Clarity",
-   [
-    "Use ours from the X ray, or write your own under 220 characters.",
-    "Name the buyer: cataract and refractive practices.",
-    "Name the thing: short patient story videos.",
-    "Rewrite the first 3 lines of About the same day."
-   ]
-  ],
-  [
    14,
-   "Point Featured and Services at the videos",
+   "Put the videos and the 3 free ones on your profile",
    "30 minutes",
-   "Fixes Next step and Proof",
+   "Biggest jump in Clarity and Next step",
    [
-    "Pin one patient story video first, even a short one.",
-    "Keep your 250 reaction IOL post second.",
-    "Move the book lower until the videos have their own page.",
-    "Rename Services to patient story videos and video production."
+    "Use our headline from the X ray, or write your own under 220 characters.",
+    "Open About with the Reddit horror stories line from your DMs.",
+    "End About with the 3 free videos offer, in one sentence.",
+    "Rename Services to patient story videos and video editing."
    ]
   ],
   [
    13,
-   "Post 3 times a week, in your own voice",
-   "Every week",
-   "Lifts Consistency and Content fit",
+   "Show one video",
+   "As soon as you have one",
+   "Fixes Proof",
    [
-    "Write like your AI lawsuits post: plain, opinionated, a bit of you in it.",
-    "Open with a number or a money frame, like your 2 Featured posts.",
-    "Drop the stacked one line fragments and the special bold letters.",
-    "Once a month, bring in another surgeon, like your Sina Elahi post."
+    "Pick the first finished video a patient is happy to share.",
+    "Pin it first in Featured.",
+    "Post it with 3 lines on what the patient was worried about.",
+    "Move the book lower until the videos have their own page."
+   ]
+  ],
+  [
+   11,
+   "Lead every post with your own numbers",
+   "Every post",
+   "Lifts Content fit",
+   [
+    "Your 1,085 patient posts research goes in the first line, not paragraph 4.",
+    "Write like your five stars post: one patient, one moment.",
+    "Drop the special bold letters and jargon words in the opening.",
+    "Once a week, close by inviting practices to message you."
    ]
   ]
  ],
@@ -458,7 +458,7 @@
   "label": "The weekly interview",
   "navLabel": "Weekly interview",
   "title": "One conversation should become <em>a whole week.</em>",
-  "intro": "You already think in patient stories. Give us 45 minutes a week talking about them and this is what comes out. Tap the interview.",
+  "intro": "You already think in patient stories. Give us 45 minutes a week talking about them, and about the videos you're making, and this is what comes out. Tap the interview.",
   "core": "Your weekly interview",
   "coreSub": "45 minutes",
   "unit": "Interviews",
@@ -509,12 +509,12 @@
   "basis": "1 interview, 3 clips, 4 posts and 1 report per week."
  },
  "offer": {
-  "title": "You've got the fixes. Here's <em>how we can help.</em>",
-  "lede": "If you'd rather spend your time filming patients than writing posts.",
+  "title": "You've got the fixes. Here are <em>2 ways we can help.</em>",
+  "lede": "You've just finished building and 10 practices said yes. Pick how much of the launch you want off your plate.",
   "value": {
    "diy": [
     [
-     "Dream outcome: practice owners reaching out to you",
+     "Dream outcome: practices reaching out to you",
      45
     ],
     [
@@ -532,7 +532,7 @@
    ],
    "fp": [
     [
-     "Dream outcome: practice owners reaching out to you",
+     "Dream outcome: practices reaching out to you",
      88
     ],
     [
@@ -552,9 +552,34 @@
   "plans": [
    {
     "rec": true,
+    "kind": "Done with you · 6 weeks · one fixed fee",
+    "name": "The Patient Stories Launch Sprint",
+    "pitch": "We launch your patient video service on LinkedIn with you. You leave with a profile that sells it and a system you can keep running.",
+    "items": [
+     "Profile rewrite, banner, Featured and Services, live in week 1",
+     "Your 3 free videos offer turned into a pinned post and a DM flow",
+     "Follow up messages for every practice that says yes",
+     "Your first 12 posts written in your voice, from your research and cases",
+     "A weekly 30 minute working session with us"
+    ],
+    "guarantees": [
+     [
+      "Launch guarantee",
+      "If everything above isn't live by the end of week 6, we keep working for free until it is."
+     ],
+     [
+      "Nothing wasted",
+      "Move to Founder Authority within 30 days of the Sprint and the full Sprint fee comes off your first months."
+     ]
+    ],
+    "pick": "A done with you launch sprint",
+    "cta": "I want the Sprint"
+   },
+   {
+    "rec": false,
     "kind": "Done for you · monthly",
     "name": "Founder Authority",
-    "pitch": "You talk to us for one hour a week. We turn it into a LinkedIn that brings practice owners to you.",
+    "pitch": "You talk to us for one hour a week. We run your LinkedIn so practices keep coming to you.",
     "items": [
      "Profile rewrite, live in week 1",
      "A weekly podcast style interview: 45 minutes, plus 15 of approvals",
@@ -572,7 +597,7 @@
     "cta": "I want it done for me"
    }
   ],
-  "priceNote": "Exact pricing on the call, once we've seen your numbers. It starts with one hour of your week.",
+  "priceNote": "Exact pricing on the call, once we've seen your numbers. Both start with an hour or less of your week.",
   "receipt": {
    "title": "Founder Authority, line by line",
    "lines": [
@@ -625,30 +650,30 @@
  },
  "book": {
   "cal": "creator-strategy-call",
-  "lede": "6 quick questions, then pick a time. We'll go through every fix with you and whether working together makes sense. If it doesn't, you keep everything on this page.",
+  "lede": "6 quick questions, then pick a time. We'll go through every fix with you and which option fits. If neither does, you keep everything on this page.",
   "questions": [
    [
     "interest",
     "Which sounds closest to what you want?",
-    "No wrong answer. It just helps us prep.",
+    "No wrong answer. It just helps us prep the right plan.",
     [
+     "A done with you launch sprint",
      "Done for you: one hour a week, we run the rest",
-     "I'd rather make the fixes myself first",
-     "Not sure yet, show me"
+     "Not sure yet, show me both"
     ],
     "Interested in"
    ],
    [
     "pipeline",
-    "How many practices are you talking to about patient videos right now?",
+    "How many practices have taken you up on the 3 free videos so far?",
     "",
     [
      "None yet",
-     "1 to 3",
-     "4 to 10",
+     "1 to 5",
+     "6 to 10",
      "More than 10"
     ],
-    "Practices in conversation"
+    "Practices on free videos"
    ],
    [
     "hours",
@@ -671,13 +696,14 @@
    ],
    [
     "budget",
-    "What monthly budget have you set aside for growing on LinkedIn?",
+    "What budget have you set aside for growing on LinkedIn?",
     "So we only show you what fits.",
     [
      "Under $1,000",
-     "$1,000 to $2,500",
-     "$2,500 to $5,000",
-     "$5,000+"
+     "$1,000 to $2,500 one time",
+     "$2,500 to $5,000 one time",
+     "$1,000 to $2,500 a month",
+     "$2,500+ a month"
     ],
     "Budget"
    ],
@@ -697,7 +723,7 @@
  },
  "sources": [
   [
-   "Ron Tongbai's public LinkedIn profile and activity, December 11, 2026",
+   "Ron Tongbai's public LinkedIn profile and activity, December 15, 2026",
    "https://www.linkedin.com/in/ron-tongbai-md-mph-35569197/"
   ]
  ]
