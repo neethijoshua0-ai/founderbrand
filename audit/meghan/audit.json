@@ -422,212 +422,127 @@
    ]
   ]
  ],
- "engine": {
-  "label": "The weekly conversation",
-  "navLabel": "Weekly conversation",
-  "title": "One conversation should become <em>a whole week.</em>",
-  "intro": "You write your posts raw, run them through NotebookLM and tweak again. That's a lot of steps for 30 minutes. Give us 45 minutes talking and this is what comes out. Tap the interview.",
-  "core": "Your weekly interview",
-  "coreSub": "45 minutes",
-  "unit": "Interviews",
-  "assets": [
-   [
-    "Full interview",
-    "45 minutes"
-   ],
-   [
-    "Clip 1",
-    "LinkedIn video"
-   ],
-   [
-    "Clip 2",
-    "LinkedIn video"
-   ],
-   [
-    "Clip 3",
-    "LinkedIn video"
-   ],
-   [
-    "Post",
-    "Your strongest opinion"
-   ],
-   [
-    "Post",
-    "A client story"
-   ],
-   [
-    "Post",
-    "One small detail"
-   ],
-   [
-    "Post",
-    "Your offer, told as a story"
-   ],
-   [
-    "Report",
-    "Who it brought in"
-   ]
-  ],
-  "perUnit": [
-   9,
-   3,
-   1
-  ],
-  "thirdLabel": "weekly reports on the owners it brought in",
-  "basis": "1 interview, 3 clips, 4 posts and 1 report per week."
- },
  "offer": {
-  "title": "You've got the fixes. Here are <em>2 ways we can help.</em>",
-  "lede": "Pick how much of LinkedIn you want off your plate.",
+  "eyebrow": "Or do it with us",
+  "fixCta": "Do it with me",
+  "title": "You've got the fixes. Here's <em>how we'd do them with you.</em>",
+  "lede": "You do the work you're good at. We show you how to make it visible, week by week.",
   "value": {
    "diy": [
     [
      "Dream outcome: a bigger audience that turns into clients",
-     50
+     45
     ],
     [
-     "Likelihood you keep it up every week",
+     "Likelihood you finish it",
      40
     ],
     [
-     "Your time each week",
-     80
+     "Your time spent guessing",
+     85
     ],
     [
      "Effort and stress",
-     75
+     80
     ]
    ],
    "fp": [
     [
      "Dream outcome: a bigger audience that turns into clients",
-     88
+     82
     ],
     [
-     "Likelihood you keep it up every week",
-     90
+     "Likelihood you finish it",
+     82
     ],
     [
-     "Your time each week",
-     20
+     "Your time spent guessing",
+     25
     ],
     [
      "Effort and stress",
-     20
+     40
     ]
    ]
   },
   "plans": [
    {
     "rec": true,
-    "kind": "Done with you · 10 days · one fixed fee",
-    "name": "The LinkedIn Launch Sprint",
-    "pitch": "We rebuild the profile and your first posts with you, in your voice. You leave with a system you can run in 30 minutes.",
+    "kind": "Done with you · 4 weeks",
+    "name": "The Client Sprint",
+    "pitch": "4 weeks of working side by side to build your LinkedIn audience and turn it into clients for your studio.",
     "items": [
-     "Headline, About, Featured and skills live in week 1",
-     "Your business cards post rewritten, plus your next 11 posts, written in your voice",
-     "A 12 post calendar spaced at 3 a week",
-     "Your list of owners to comment on each day",
-     "A weekly 30 minute working session with us"
+     "A working call with us every week",
+     "Headline, About, Featured and skills rebuilt with you",
+     "Your business cards post rewritten, plus a 12 post calendar at 3 a week",
+     "Templates for hooks, posts, DMs and follow ups",
+     "A weekly routine that fits your 30 minutes"
     ],
-    "guarantees": [
-     [
-      "Live in 10 days",
-      "If everything above isn't live within 10 days of your yes, the Sprint is free."
-     ],
-     [
-      "Nothing wasted",
-      "Move to Founder Authority within 30 days and the full Sprint fee comes off your first months."
-     ]
-    ],
-    "pick": "A done with you launch sprint",
+    "guarantees": [],
+    "pick": "A 4 week sprint, done with you",
     "cta": "I want the Sprint"
-   },
-   {
-    "rec": false,
-    "kind": "Done for you · monthly",
-    "name": "Founder Authority",
-    "pitch": "You talk to us for one hour a week. We turn it into a LinkedIn that brings first time owners to you.",
-    "items": [
-     "Profile rewrite, live in week 1",
-     "A weekly podcast style interview: 45 minutes, plus 15 of approvals",
-     "4 posts and 3 short clips a week, in your voice",
-     "Daily comment engine on 20 to 25 owners",
-     "A weekly report on the conversations it started"
-    ],
-    "guarantees": [
-     [
-      "Voice guarantee",
-      "If the first batch doesn't sound like you after one round of edits, you walk away and owe nothing for month one."
-     ]
-    ],
-    "pick": "Done for you: one hour a week, we run the rest",
-    "cta": "I want it done for me"
    }
   ],
-  "priceNote": "Exact pricing on the call, once we've seen your numbers. Both start with one hour of your week.",
+  "priceNote": "Book a call and we'll see together if it's a fit.",
   "receipt": {
-   "title": "Founder Authority, line by line",
+   "title": "The Client Sprint, what's inside",
+   "every": "ACROSS 4 WEEKS",
    "lines": [
     [
-     "Podcast style interview with you",
+     "Working calls with us",
      "1 a week"
     ],
     [
-     "Posts written in your voice, approved by you",
-     "4 a week"
+     "Profile rebuild",
+     "week 1"
     ],
     [
-     "Short video clips from the interview",
-     "3 a week"
+     "Post calendar and templates",
+     "week 2"
     ],
     [
-     "Comments drafted on owners' posts",
-     "every day"
+     "Comment and DM routine",
+     "week 3"
     ],
     [
-     "Report on the conversations it started",
-     "every Friday"
+     "Your next 30 days plan",
+     "week 4"
     ]
    ],
    "bonuses": [
     [
-     "Profile rewrite, live in week 1",
-     "<h3>Profile rewrite, live in week 1</h3><p>Headline, About, Featured and skills from the X ray, written and put live after you approve them.</p>"
+     "Story post templates",
+     "<h3>Story post templates</h3><p>Your Starbucks story format, turned into templates you can fill in each week.</p>"
     ],
     [
-     "Daily comment engine",
-     "<h3>Daily comment engine</h3><p>Every day, a list of 20 to 25 owners to comment on, with the comments already drafted.</p>"
+     "Follow up script bank",
+     "<h3>Follow up script bank</h3><p>Messages for the owner who went quiet, the one who said later and the one who missed the call.</p>"
     ]
    ],
    "totals": [
     [
-     "Your time",
-     "1 hour a week"
+     "You bring",
+     "your stories and your 30 minutes"
     ],
     [
-     "Approvals",
-     "nothing goes live without you"
-    ],
-    [
-     "Investment",
-     "one monthly fee"
+     "You keep",
+     "every template and script"
     ]
    ]
   }
  },
  "book": {
   "cal": "creator-strategy-call",
-  "lede": "7 quick questions, then pick a time. We'll go through every fix with you and which option fits. If neither does, you keep everything on this page.",
+  "lede": "6 quick questions, then pick a time. We'll go through your audit and see if the sprint fits. If it doesn't, you keep everything on this page.",
   "questions": [
    [
     "interest",
     "Which sounds closest to what you want?",
-    "No wrong answer. It just helps us prep the right plan.",
+    "No wrong answer. It just helps us prep.",
     [
-     "A done with you launch sprint",
-     "Done for you: one hour a week, we run the rest",
-     "Not sure yet, show me both"
+     "A 4 week sprint, done with you",
+     "I'd rather make the fixes myself first",
+     "Not sure yet, show me"
     ],
     "Interested in"
    ],
@@ -642,18 +557,6 @@
      "4 or more"
     ],
     "Clients from LinkedIn, 90 days"
-   ],
-   [
-    "value",
-    "What does a typical project with you bring in?",
-    "",
-    [
-     "Under $500",
-     "$500 to $1,500",
-     "$1,500 to $5,000",
-     "$5,000+"
-    ],
-    "Typical project value"
    ],
    [
     "hours",
@@ -676,28 +579,29 @@
    ],
    [
     "budget",
-    "What budget have you set aside for growing on LinkedIn?",
-    "So we only show you what fits.",
+    "How much can you invest in this right now?",
+    "So we can suggest what fits.",
     [
-     "Under $1,000",
-     "$1,000 to $2,500 one time",
-     "$2,500 to $5,000 one time",
-     "$1,000 to $2,500 a month",
-     "$2,500+ a month"
+     "Nothing right now",
+     "Under $250",
+     "$250 to $500",
+     "$500 to $1,000",
+     "$1,000 to $1,500",
+     "More than $1,500"
     ],
-    "Budget"
+    "Can invest"
    ],
    [
-    "start",
-    "If it makes sense, when would you want to start?",
+    "speed",
+    "If this is a good fit, how fast will you take action?",
     "",
     [
-     "Right away",
-     "Within 30 days",
-     "In 1 to 3 months",
-     "Just exploring for now"
+     "Right away, this week",
+     "Within 2 weeks",
+     "Within a month",
+     "Not for a few months"
     ],
-    "Start"
+    "Speed to act"
    ]
   ]
  },
