@@ -1,0 +1,768 @@
+{
+ "first": "Cynthia",
+ "full": "Cynthia Emechebe",
+ "initials": "CE",
+ "pron": "she",
+ "obj": "her",
+ "date": "December 15, 2026",
+ "dateShort": "DEC 15 2026",
+ "bannerWord": "BOOKED",
+ "footBrands": "Brand Clamp, Somahorse.ai, Connect Pro Support Services, TeleReach Communications, Swift Cart Online Services, Remote Latinos, Apollo, LinkedIn Sales Navigator, HubSpot, Salesforce",
+ "particles": [
+  "1,710",
+  "40%+",
+  "95%",
+  "13",
+  "DM",
+  "YES"
+ ],
+ "profile": {
+  "headline": "Appointment setter | Customer support specialist | Helping Founders Book Qualified Conversations, Win Clients & Scale Operations",
+  "sub": "Lagos State, Nigeria",
+  "followers": 1710,
+  "connections": "500+ connections",
+  "buttons": [
+   "Follow",
+   "Message",
+   "More"
+  ],
+  "about": "Most businesses don't lose deals because of a bad product they lose them because no one is consistently calling, following up, booking conversations and closing deals…",
+  "featured": [
+   [
+    "Post",
+    "How I Work: From Lead to Qualified Call · 7 reactions"
+   ]
+  ],
+  "services": [
+   "Appointment Scheduling",
+   "Performance Marketing",
+   "Customer Support",
+   "Virtual Assistance",
+   "Lead Generation",
+   "Growth Marketing"
+  ],
+  "activity": "13 posts of her own and 7 reposts in about 4 weeks"
+ },
+ "hero": {
+  "lede": "Here's your honest audit. We went through your profile, your last 11 posts, your Featured section and your Experience. Then we turned it into something you can click through instead of read.",
+  "stats": [
+   [
+    1710,
+    "followers"
+   ],
+   [
+    13,
+    "posts in about 4 weeks"
+   ],
+   [
+    4,
+    "median reactions a post"
+   ]
+  ]
+ },
+ "flags": [
+  {
+   "sec": "hl",
+   "step": "Reading your headline",
+   "html": "<b>3 jobs</b> in one headline. A founder has to pick which one you are."
+  },
+  {
+   "sec": "ab",
+   "step": "Reading About",
+   "html": "<b>40%+ of leads to sales</b> is in your Experience. About never says it."
+  },
+  {
+   "sec": "sv",
+   "step": "Checking services",
+   "html": "<b>Growth Marketing</b> and <b>Performance Marketing</b> are listed. Your posts are about follow up."
+  },
+  {
+   "sec": "ac",
+   "step": "Scanning activity",
+   "html": "<b>7 reposts</b> in about 4 weeks, one of them offering another company's appointment setters."
+  }
+ ],
+ "marquee": [
+  "1,710 people follow you",
+  "about 4 react to each post",
+  "let's fix that"
+ ],
+ "ten": {
+  "intro": "A founder with a CRM full of cold leads, a coach whose DMs go quiet, a hiring manager. Press start and watch where their eyes go on your profile.",
+  "steps": [
+   [
+    0,
+    "hl",
+    0.25,
+    0.45,
+    "Lands on your headline. Appointment setter. Good start.",
+    true
+   ],
+   [
+    1.6,
+    "hl",
+    0.75,
+    0.5,
+    "Then support, founders, clients, operations. Which is it?",
+    false
+   ],
+   [
+    3.2,
+    "ab",
+    0.5,
+    0.25,
+    "Opens About. The problem is named well.",
+    true
+   ],
+   [
+    4.6,
+    "ab",
+    0.5,
+    0.75,
+    "Looks for a number or a result. None here.",
+    false
+   ],
+   [
+    6.2,
+    "ft",
+    0.25,
+    0.5,
+    "Finds your 8 step process. Useful, but it's how, not proof.",
+    false
+   ],
+   [
+    7.6,
+    "ac",
+    0.5,
+    0.4,
+    "Sees your January post. Sharp.",
+    true
+   ],
+   [
+    9,
+    "ac",
+    0.4,
+    0.7,
+    "Then reposts from other sellers. Loses the thread.",
+    false
+   ]
+  ],
+  "lights": [
+   "a",
+   "r",
+   "a"
+  ]
+ },
+ "visitors": {
+  "intro": "Pick one. The parts of your profile they care about stay lit and everything else fades, so you can see exactly what each one gets from you.",
+  "list": {
+   "founder": {
+    "n": "Founder with cold leads",
+    "lit": [
+     "h0",
+     "h2",
+     "ab",
+     "f0"
+    ],
+    "m": 52,
+    "v": "\"She gets my problem. Has she fixed it for anyone?\"",
+    "s": "Your About names the leak clearly and your Featured process shows how you work. Neither shows a result, so there's nothing to take to a decision yet."
+   },
+   "coach": {
+    "n": "Coach or program owner",
+    "lit": [
+     "ab",
+     "ac"
+    ],
+    "m": 44,
+    "v": "\"These DM examples are me. Does she work with coaches?\"",
+    "s": "Your recent posts are full of coaching and enrolment examples, and you wrote that you shifted to founders and coaches. Your headline and About never say coaches."
+   },
+   "hiring": {
+    "n": "Hiring manager",
+    "lit": [
+     "h0",
+     "h1",
+     "stats",
+     "ac"
+    ],
+    "m": 60,
+    "v": "\"Solid history. What is she doing now?\"",
+    "s": "Your Experience has real numbers, but the latest role there ended in September 2026 and nothing shows your current client work."
+   },
+   "agency": {
+    "n": "Sales agency owner",
+    "lit": [
+     "h0",
+     "ab",
+     "ac"
+    ],
+    "m": 48,
+    "v": "\"Could she set for our clients?\"",
+    "s": "Cold calling, CRM and appointment setting all show. They would want to see booked meetings per week, and that number isn't on the page."
+   },
+   "referrer": {
+    "n": "Someone who'd refer you",
+    "lit": [
+     "h0",
+     "h1",
+     "h2"
+    ],
+    "m": 38,
+    "v": "\"She does sales and support, I think.\"",
+    "s": "People refer what they can repeat in one sentence. Today your headline gives them three."
+   }
+  }
+ },
+ "score": {
+  "total": 55,
+  "dials": [
+   [
+    "Clarity",
+    52,
+    "Appointment setter leads, then support, operations and marketing services pull it apart."
+   ],
+   [
+    "Proof",
+    34,
+    "40%+ and 95% sit in Experience. No result in the headline, About or Featured."
+   ],
+   [
+    "Next step",
+    50,
+    "Your posts say DM me, which is good. The DM is for a different thing each time."
+   ],
+   [
+    "Content fit",
+    68,
+    "Your how to posts are specific and useful. Reposts dilute them."
+   ],
+   [
+    "Consistency",
+    82,
+    "13 posts of your own in about 4 weeks. Most people never get there."
+   ]
+  ]
+ },
+ "xray": {
+  "hl": {
+   "t": "Headline",
+   "k": [
+    "Seen first",
+    "Shows in every comment"
+   ],
+   "r": "Appointment setter | Customer support specialist | Helping Founders Book Qualified Conversations, Win Clients & Scale Operations",
+   "c": "3 roles and 3 outcomes. It's the line next to every comment you leave, so it needs one job, one buyer and one reason to believe you.",
+   "n": "I book qualified calls for coaches and founders from the leads they already have | Appointment setter: calls, DMs and CRM follow up | 40%+ of leads to sales in a past role"
+  },
+  "ab": {
+   "t": "About",
+   "k": [
+    "Read by buyers",
+    "Read by hiring managers"
+   ],
+   "r": "Most businesses don't lose deals because of a bad product they lose them because no one is consistently calling, following up… (a problem, 2 lists and \"Let's connect.\")",
+   "c": "The problem is well named. Then come lists of duties, and no number. It ends on \"Let's connect\" instead of telling them what to send you.",
+   "n": "You already paid to get those leads. Then someone said \"I'll start in January\" and nobody wrote the date down.\n\nI'm the person who writes it down. I call, follow up and book the meeting until you have a clear yes, no or next step.\n\nIn a past role I converted 40%+ of leads to sales and resolved 95% of support enquiries without escalation.\n\nSitting on leads nobody owns? Send me the word CALLS."
+  },
+  "ft": {
+   "t": "Featured",
+   "k": [
+    "Your shop window"
+   ],
+   "r": "1 item: How I Work: From Lead to Qualified Call (7 reactions)",
+   "c": "It explains your process well. A buyer still has no proof that it worked for someone.",
+   "n": "1. A one page result: the situation, what you did, what happened\n2. Your 8 step process\n3. Your before and after follow up message\n4. A short note or screenshot from a client, with permission"
+  },
+  "sv": {
+   "t": "Services",
+   "k": [
+    "Shows in search"
+   ],
+   "r": "Appointment Scheduling, Performance Marketing, Customer Support, Virtual Assistance, Lead Generation, Growth Marketing",
+   "c": "2 marketing services sit next to your sales work, and none of your recent posts offer them.",
+   "n": "Keep 3: Appointment Scheduling, Lead Generation, Customer Support."
+  },
+  "ac": {
+   "t": "Activity",
+   "k": [
+    "Checked by buyers"
+   ],
+   "r": "Your lessons, mixed with 7 reposts in about 4 weeks",
+   "c": "One repost offers pre vetted appointment setters from another company. A buyer on your page is being shown someone else to hire.",
+   "n": "Repost less, and only with your own 3 lines on top. Never repost a company that sells what you sell."
+  },
+  "bn": {
+   "t": "Banner and photo",
+   "k": [
+    "Free billboard"
+   ],
+   "r": "Customer support specialist · Helping SMEs book conversions, with contact details in small type",
+   "c": "Your banner leads with support and talks to SMEs. Your headline leads with appointment setting and talks to founders. Your photo is warm and clear, so keep it.",
+   "n": "I book qualified calls from the leads you already have · DM me CALLS"
+  }
+ },
+ "ba": {
+  "beforeHead": "Appointment setter | Customer support specialist | Helping Founders Book Qualified Conversations, Win Clients & Scale Operations",
+  "beforeBody": "Most businesses don't lose deals because of a bad product they lose them because no one is consistently calling, following up, booking conversations and closing deals…",
+  "afterHead": "I book qualified calls for coaches and founders from the leads they already have | Appointment setter: calls, DMs and CRM follow up | 40%+ of leads to sales in a past role",
+  "afterBody": "You already paid to get those leads. Then someone said \"I'll start in January\" and nobody wrote the date down. I'm the person who writes it down…"
+ },
+ "posts": {
+  "types": {
+   "pe": [
+    "pe",
+    "Client stories"
+   ],
+   "pa": [
+    "pa",
+    "How to posts"
+   ],
+   "jo": [
+    "jo",
+    "Quick and opinion"
+   ]
+  },
+  "median": [
+   4,
+   3
+  ],
+  "benchTitle": "Your advice is specific and useful. Very few people are seeing it yet.",
+  "list": [
+   [
+    "pe",
+    "\"Cynthia, have you given up on me?\" A client comes back",
+    6,
+    4,
+    "Funny and human. It got your second best response. Add one line on what brought them back."
+   ],
+   [
+    "jo",
+    "Founders, are you creating demand, or relying on sales to find it?",
+    4,
+    3,
+    "A fair point that many accounts could have written. Your own story would carry it."
+   ],
+   [
+    "pa",
+    "The 20 minutes before I message a founder",
+    2,
+    0,
+    "Really useful steps. The opening doesn't say what skipping them costs."
+   ],
+   [
+    "pa",
+    "The first message should educate, not just say hello",
+    5,
+    3,
+    "The made up example does the work. Lead with it."
+   ],
+   [
+    "pa",
+    "This weekend, try being your own customer",
+    3,
+    3,
+    "Your most fun idea: a test anyone can run. It deserves to be a regular series."
+   ],
+   [
+    "pe",
+    "A business owner went quiet for weeks, then wrote: let's start",
+    1,
+    3,
+    "A real win, told simply. Open on her message, not on the silence."
+   ],
+   [
+    "pe",
+    "\"November taught me that sometimes the problem isn't your content\"",
+    4,
+    1,
+    "Strong story, soft opening. We rewrote the hook below."
+   ],
+   [
+    "jo",
+    "\"Happy Friday!\" What made you celebrate or question everything?",
+    2,
+    0,
+    "Open questions to everyone rarely get answers. Ask one specific person type."
+   ],
+   [
+    "pa",
+    "A founder asked me early on: how would you charge?",
+    4,
+    0,
+    "Good before and after. It starts two lessons at once."
+   ],
+   [
+    "pa",
+    "Before and after: the \"just checking in\" message",
+    10,
+    4,
+    "Your best post. Before and after is your format."
+   ],
+   [
+    "pe",
+    "A prospect from last year wants the demo. The startup has closed.",
+    2,
+    1,
+    "The best story you have. The ending was hidden. Rewritten below."
+   ]
+  ]
+ },
+ "hook": {
+  "intro": "Same post, same idea. One is how you opened it. The other is how we'd open it. Everything above the dashed line is all people see before \"see more\".",
+  "a": "November taught me that sometimes the problem isn't your content. It's who you're talking to.",
+  "b": "An old prospect I messaged last year came back ready to buy. It happened in November, the month I started talking to founders and coaches about their problems. Here's what I changed:",
+  "why": "B is ours. A gives the lesson away in 2 sentences, so there's no reason to click. B opens on the result, gives the month and stops on a promise."
+ },
+ "rewrite": {
+  "title": "Your best story was <em>hiding its ending.</em>",
+  "intro": "Your post about the closed startup got 2 reactions. Here's the same story, same facts, with the strange part first.",
+  "oldLabel": "Yours · 2 reactions · 1 comment",
+  "old": "A prospect I messaged last year just wrote back. He's ready now. He wants the demo.\n\nI did that outreach from my own account for a founder I was working with. He wasn't ready then, so I moved on. Then the startup closed…",
+  "new": "A buyer just asked me for a demo from a startup that has closed.\n\nI messaged him last year, from my own account, for its founder. He wasn't ready, so I moved on.\n\nNow he is, and I have nowhere to send him.\n\nFounders, be honest: if someone from last year's outreach said yes tomorrow, who would see it?",
+  "why": "The first line is a problem nobody expects, the story takes 3 short lines, and the close asks founders something only they can answer."
+ },
+ "fixes": [
+  [
+   12,
+   "Say one job, to one buyer",
+   "30 minutes",
+   "Biggest jump in Clarity",
+   [
+    "Use our headline from the X ray, or write your own under 220 characters.",
+    "Check the 40%+ is a figure you're happy to stand behind.",
+    "Change the banner to the same sentence.",
+    "Cut Services down to 3."
+   ]
+  ],
+  [
+   9,
+   "Put proof where buyers look",
+   "45 minutes",
+   "Lifts Proof",
+   [
+    "Add your numbers to About.",
+    "Write one page on a real result and pin it first in Featured.",
+    "Add your current client work to Experience.",
+    "Ask one past client for a 2 line note."
+   ]
+  ],
+  [
+   5,
+   "One ask, and your own posts only",
+   "Every week",
+   "Fixes Next step and Content fit",
+   [
+    "End most posts on the same ask: DM me CALLS.",
+    "Run your before and after format once a week.",
+    "Repost only with your own lines on top.",
+    "Stop reposting companies that sell what you sell."
+   ]
+  ]
+ ],
+ "engine": {
+  "label": "The weekly interview",
+  "navLabel": "Weekly interview",
+  "title": "One conversation should become <em>a whole week.</em>",
+  "intro": "You already have the stories: the client who came back, the buyer with nowhere to go. Give us 45 minutes a week and this is what comes out. Tap the interview.",
+  "core": "Your weekly interview",
+  "coreSub": "45 minutes",
+  "unit": "Interviews",
+  "assets": [
+   [
+    "Full interview",
+    "45 minutes"
+   ],
+   [
+    "Clip 1",
+    "LinkedIn video"
+   ],
+   [
+    "Clip 2",
+    "LinkedIn video"
+   ],
+   [
+    "Clip 3",
+    "LinkedIn video"
+   ],
+   [
+    "Post",
+    "A before and after message"
+   ],
+   [
+    "Post",
+    "A client story"
+   ],
+   [
+    "Post",
+    "A number that surprises"
+   ],
+   [
+    "Post",
+    "Your offer, told as a story"
+   ],
+   [
+    "Report",
+    "Who it brought in"
+   ]
+  ],
+  "perUnit": [
+   9,
+   3,
+   1
+  ],
+  "thirdLabel": "weekly reports on the conversations it started",
+  "basis": "1 interview, 3 clips, 4 posts and 1 report per week."
+ },
+ "gtm": {
+  "label": "Beyond LinkedIn",
+  "navLabel": "Where to grow",
+  "title": "Where your bookings should <em>come from next.</em>",
+  "intro": "Built from what your own profile shows. Tap a market for the move.",
+  "markets": [
+   [
+    "now",
+    "Coaches and program owners",
+    82,
+    "You wrote that you shifted to founders and coaches, and an old prospect then came back.",
+    "Offer a first reply and follow up clean up for one enrolment window.",
+    "Name coaches in your headline and use their examples."
+   ],
+   [
+    "now",
+    "Founders with leads and no owner",
+    78,
+    "Your Featured post is written for exactly this person.",
+    "Offer a 2 week sweep of their old leads.",
+    "Pin one result from that sweep."
+   ],
+   [
+    "next",
+    "EdTech and FinTech startups",
+    64,
+    "Your Experience says you prospected across both.",
+    "Pitch yourself as the first outbound hire before they can afford a team.",
+    "Post what you learned booking meetings in each."
+   ],
+   [
+    "watch",
+    "Commission only offers",
+    25,
+    "You pay the risk: no budget often means no process. A post you reposted makes the same case.",
+    "Ask for a paid starter before any commission deal.",
+    "Keep your posts aimed at people with leads already."
+   ]
+  ],
+  "movesTitle": "3 more ways to grow, <em>beyond LinkedIn.</em>",
+  "moves": [
+   [
+    "A paid first reply rewrite",
+    "You already offer to rewrite replies in your posts. Make it a small fixed starter.",
+    "Low",
+    "An easy first yes"
+   ],
+   [
+    "The Saturday DM test",
+    "Run your own customer test for a business and hand them what you found.",
+    "Low",
+    "A reason to open a conversation"
+   ],
+   [
+    "Old lead rescue",
+    "Go through a CRM for people who said later, and book the ones who are ready.",
+    "Medium",
+    "Results you can show the next buyer"
+   ]
+  ],
+  "note": "Our read from your public profile on December 15, not from your own numbers. Fit scores are our estimate."
+ },
+ "offer": {
+  "title": "You've got the fixes. Here's <em>how we can help.</em>",
+  "lede": "If you'd rather spend your week booking calls than writing posts.",
+  "value": {
+   "diy": [
+    [
+     "Dream outcome: founders and coaches messaging you",
+     45
+    ],
+    [
+     "Likelihood you keep it up every week",
+     55
+    ],
+    [
+     "Your time each week",
+     80
+    ],
+    [
+     "Effort and stress",
+     75
+    ]
+   ],
+   "fp": [
+    [
+     "Dream outcome: founders and coaches messaging you",
+     85
+    ],
+    [
+     "Likelihood you keep it up every week",
+     90
+    ],
+    [
+     "Your time each week",
+     15
+    ],
+    [
+     "Effort and stress",
+     20
+    ]
+   ]
+  },
+  "plans": [
+   {
+    "rec": true,
+    "kind": "Done for you · monthly",
+    "name": "Founder Authority",
+    "pitch": "You talk to us for one hour a week. We turn it into a LinkedIn that brings buyers to you.",
+    "items": [
+     "Profile rewrite, live in week 1",
+     "A weekly podcast style interview: 45 minutes, plus 15 of approvals",
+     "4 posts and 3 short clips a week, in your voice",
+     "Daily comment engine on 20 to 25 founders and coaches",
+     "A weekly report on the conversations it started"
+    ],
+    "guarantees": [
+     [
+      "Voice guarantee",
+      "If the first batch doesn't sound like you after one round of edits, you walk away and owe nothing for month one."
+     ]
+    ],
+    "pick": "Done for you: one hour a week, we run the rest",
+    "cta": "I want it done for me"
+   }
+  ],
+  "priceNote": "Exact pricing on the call, once we've seen your numbers. It starts with one hour of your week.",
+  "receipt": {
+   "title": "Founder Authority, line by line",
+   "lines": [
+    [
+     "Podcast style interview with you",
+     "1 a week"
+    ],
+    [
+     "Posts written in your voice, approved by you",
+     "4 a week"
+    ],
+    [
+     "Short video clips from the interview",
+     "3 a week"
+    ],
+    [
+     "Comments drafted on founders' and coaches' posts",
+     "every day"
+    ],
+    [
+     "Report on the conversations it started",
+     "every Friday"
+    ]
+   ],
+   "bonuses": [
+    [
+     "Profile rewrite, live in week 1",
+     "<h3>Profile rewrite, live in week 1</h3><p>Headline, About, Featured and Services from the X ray, written and put live after you approve them.</p>"
+    ],
+    [
+     "Daily comment engine",
+     "<h3>Daily comment engine</h3><p>Every day, a list of 20 to 25 founders and coaches to comment on, with the comments already drafted.</p>"
+    ]
+   ],
+   "totals": [
+    [
+     "Your time",
+     "1 hour a week"
+    ],
+    [
+     "Approvals",
+     "nothing goes live without you"
+    ],
+    [
+     "Investment",
+     "one monthly fee"
+    ]
+   ]
+  }
+ },
+ "book": {
+  "cal": "creator-strategy-call",
+  "lede": "6 quick questions, then pick a time. We'll go through every fix with you and whether working together makes sense. If it doesn't, you keep everything on this page.",
+  "questions": [
+   [
+    "interest",
+    "Which sounds closest to what you want?",
+    "No wrong answer. It just helps us prep.",
+    [
+     "Done for you: one hour a week, we run the rest",
+     "I'd rather make the fixes myself first",
+     "Not sure yet, show me"
+    ],
+    "Interested in"
+   ],
+   [
+    "pipeline",
+    "How many businesses are you talking to about booking calls right now?",
+    "",
+    [
+     "None yet",
+     "1 to 3",
+     "4 to 10",
+     "More than 10"
+    ],
+    "Businesses in conversation"
+   ],
+   [
+    "hours",
+    "How many hours a week go into LinkedIn right now?",
+    "",
+    [
+     "Under 2",
+     "2 to 5",
+     "5 to 10",
+     "10+"
+    ],
+    "Hours a week on LinkedIn"
+   ],
+   [
+    "win",
+    "If the next 90 days went perfectly, what would you be seeing?",
+    "Clients signed, calls booked, a full week, time back. Anything.",
+    null,
+    "90 day win"
+   ],
+   [
+    "budget",
+    "What monthly budget have you set aside for growing on LinkedIn?",
+    "So we only show you what fits.",
+    [
+     "Nothing yet",
+     "Under $500",
+     "$500 to $1,000",
+     "$1,000 to $2,500",
+     "$2,500+"
+    ],
+    "Budget"
+   ],
+   [
+    "start",
+    "If it makes sense, when would you want to start?",
+    "",
+    [
+     "Right away",
+     "Within 30 days",
+     "In 1 to 3 months",
+     "Just exploring for now"
+    ],
+    "Start"
+   ]
+  ]
+ },
+ "sources": []
+}
