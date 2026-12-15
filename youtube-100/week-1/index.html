@@ -1,0 +1,670 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Week 1: scripts, run sheet and audit page | Founder Pen</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%230A0A09%22/%3E%3Cg%20transform%3D%22translate%2831.5%2010%29%20scale%28.8%29%22%3E%3Cpath%20fill%3D%22%23F3EADB%22%20fill-rule%3D%22evenodd%22%20d%3D%22M53.08%2041.09%20L43.08%2041.09%20L39.94%2041.54%20L38.33%2042.05%20L36.15%2043.14%20L34.49%2044.42%20L32.76%2046.54%20L31.60%2048.78%20L30.83%2051.73%20L30.71%2053.27%20L30.83%2053.53%20L41.60%2053.53%20L41.67%2053.65%20L41.41%2053.85%20L40.19%2054.23%20L38.21%2055.26%20L36.22%2056.73%20L35.00%2057.88%20L33.72%2059.55%20L32.76%2061.09%20L31.92%2062.95%20L31.35%2064.81%20L31.03%2066.47%20L30.83%2068.53%20L30.83%2083.33%20L30.96%2085.58%20L30.90%2088.14%20L31.03%2097.95%20L31.22%2097.50%20L31.28%2096.41%20L32.69%2090.32%20L34.74%2083.59%20L35.71%2081.03%20L37.63%2076.54%20L39.42%2072.95%20L41.35%2069.49%20L45.19%2063.72%20L47.69%2060.51%20L50.06%2057.82%20L52.95%2054.94%20L54.81%2053.27%20L57.82%2050.90%20L60.64%2048.97%20L57.24%2045.71ZM31.99%201.99%20L31.35%205.00%20L30.58%207.50%20L28.21%2013.40%20L25.13%2019.55%20L21.73%2025.32%20L17.50%2031.47%20L12.50%2037.88%20L7.31%2043.72%20L1.92%2049.04%20L5.19%2051.09%20L7.95%2053.27%20L12.37%2057.56%20L15.90%2061.99%20L17.31%2064.04%20L19.36%2067.37%20L22.12%2072.82%20L23.40%2075.90%20L24.81%2079.74%20L26.35%2084.94%20L27.12%2088.27%20L27.31%2089.87%20L27.69%2091.47%20L27.69%2092.12%20L28.14%2094.94%20L27.95%2091.73%20L27.95%2089.55%20L27.82%2088.72%20L27.82%2086.35%20L27.24%2076.67%20L27.24%2074.36%20L27.05%2071.73%20L26.41%2052.69%20L26.47%2048.14%20L26.86%2045.77%20L27.24%2044.36%20L28.40%2041.73%20L29.36%2040.38%20L30.45%2039.29%20L31.67%2038.40%20L33.46%2037.56%20L34.94%2037.18%20L36.86%2036.92%20L49.68%2036.92%20L49.68%2036.73%20L46.92%2033.08%20L43.72%2028.33%20L40.96%2023.78%20L37.88%2018.14%20L36.28%2014.94%20L34.36%2010.51%20L32.82%205.96%20L32.24%203.65Z%22/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050505;--panel:#0d0d0c;--line:#1f1e1b;--ink:#F2EBDD;--mute:#8F897E;--lime:#C8F560;--body:#d8d1c3;--fs:17px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{background:var(--bg);color:var(--body);font:400 16px/1.6 Inter,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.eyebrow,th,nav{font-family:"Space Grotesk",Inter,sans-serif}
+nav.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:22px;padding:14px 24px;background:rgba(5,5,5,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav.top .lg{display:flex;align-items:center;gap:10px;font:600 15px "Space Grotesk";color:var(--ink);text-decoration:none;margin-right:auto}
+nav.top a.l{color:var(--mute);text-decoration:none;font-size:14px}nav.top a.l:hover{color:var(--lime)}
+.tp{background:none;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 16px;font:500 14px "Space Grotesk";cursor:pointer}.tp.on{background:var(--lime);color:#0a0a09;border-color:var(--lime)}
+.days{position:sticky;top:61px;z-index:4;display:flex;gap:8px;overflow-x:auto;padding:10px 24px;background:rgba(5,5,5,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.days a{flex:none;font-size:13px;color:var(--mute);text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:6px 14px}.days a:hover,.days a.on{color:#0a0a09;background:var(--lime);border-color:var(--lime)}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+.hero{padding:72px 0 24px}.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);font-weight:600}
+h1{font-size:clamp(34px,6vw,60px);line-height:1.04;letter-spacing:-.03em;margin:14px 0 16px;color:var(--ink);font-weight:600}
+.hero p{color:var(--mute);font-size:18px;max-width:60ch}
+.sec{border-top:1px solid var(--line);padding:56px 0 24px}
+h2{font-size:clamp(26px,4vw,40px);letter-spacing:-.02em;line-height:1.1;margin:0 0 18px;color:var(--ink);font-weight:600}
+h3{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--lime);margin:36px 0 12px;font-weight:600}
+.sec p{margin:0 0 12px;font-size:var(--fs);color:var(--ink)}
+.sec.script p{max-width:60ch}
+.sec p.meta{font-size:14.5px;color:var(--mute);background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.sec p.cue{font-size:14px;color:#a9c96a;font-style:italic}
+.sec.ref p{color:var(--body);font-size:16px}
+a{color:#9EC5FF}
+table{width:100%;border-collapse:collapse;font-size:14.5px;background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:12px 0 18px;display:block;overflow-x:auto}
+th{text-align:left;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);padding:12px 14px;border-bottom:1px solid var(--line);background:#0a0a09;font-weight:600}
+td{padding:11px 14px;border-bottom:1px solid #151412;vertical-align:top;color:var(--body)}tr:last-child td{border-bottom:0}
+ul,ol{margin:6px 0 16px 22px;display:grid;gap:6px}li{color:var(--body)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:14px;margin-top:40px}
+body.tele{--fs:clamp(26px,3.2vw,38px)}body.tele .sec.script p{max-width:none;line-height:1.45;margin-bottom:22px}body.tele .sec.ref,body.tele p.meta,body.tele p.cue,body.tele .hero{display:none}body.tele .wrap{max-width:1100px}
+@media print{nav.top,.days{display:none}body{background:#fff;color:#222}.sec p,h1,h2{color:#111}}
+</style></head><body>
+<nav class="top"><a class="lg" href="../"><svg height="32" viewBox="0 0 62.7 100" aria-hidden="true" style="flex:none"><path fill="#F2EBDD" fill-rule="evenodd" d="M53.08 41.09 L43.08 41.09 L39.94 41.54 L38.33 42.05 L36.15 43.14 L34.49 44.42 L32.76 46.54 L31.60 48.78 L30.83 51.73 L30.71 53.27 L30.83 53.53 L41.60 53.53 L41.67 53.65 L41.41 53.85 L40.19 54.23 L38.21 55.26 L36.22 56.73 L35.00 57.88 L33.72 59.55 L32.76 61.09 L31.92 62.95 L31.35 64.81 L31.03 66.47 L30.83 68.53 L30.83 83.33 L30.96 85.58 L30.90 88.14 L31.03 97.95 L31.22 97.50 L31.28 96.41 L32.69 90.32 L34.74 83.59 L35.71 81.03 L37.63 76.54 L39.42 72.95 L41.35 69.49 L45.19 63.72 L47.69 60.51 L50.06 57.82 L52.95 54.94 L54.81 53.27 L57.82 50.90 L60.64 48.97 L57.24 45.71ZM31.99 1.99 L31.35 5.00 L30.58 7.50 L28.21 13.40 L25.13 19.55 L21.73 25.32 L17.50 31.47 L12.50 37.88 L7.31 43.72 L1.92 49.04 L5.19 51.09 L7.95 53.27 L12.37 57.56 L15.90 61.99 L17.31 64.04 L19.36 67.37 L22.12 72.82 L23.40 75.90 L24.81 79.74 L26.35 84.94 L27.12 88.27 L27.31 89.87 L27.69 91.47 L27.69 92.12 L28.14 94.94 L27.95 91.73 L27.95 89.55 L27.82 88.72 L27.82 86.35 L27.24 76.67 L27.24 74.36 L27.05 71.73 L26.41 52.69 L26.47 48.14 L26.86 45.77 L27.24 44.36 L28.40 41.73 L29.36 40.38 L30.45 39.29 L31.67 38.40 L33.46 37.56 L34.94 37.18 L36.86 36.92 L49.68 36.92 L49.68 36.73 L46.92 33.08 L43.72 28.33 L40.96 23.78 L37.88 18.14 L36.28 14.94 L34.36 10.51 L32.82 5.96 L32.24 3.65Z"/></svg>Founder Pen <span style="color:var(--mute);font-weight:400">&middot; 100 day plan</span></a><a class="l" href="../">Full plan</a><a class="l" href="https://thefounderpen.com/free-audit/">Audit page</a><button class="tp" id="tp" type="button">Teleprompter mode</button></nav>
+<div class="days"><a href="#week-1-at-a-glance">Overview</a><a href="#day-1-im-starting-linkedin-from-0-for-100-days">Day 1</a><a href="#day-2-how-ramp-turned-attention-into-a-60b-company">Day 2</a><a href="#day-3-the-1-hour-a-week-linkedin-system-for-founders">Day 3</a><a href="#day-4-1-voice-note-5-linkedin-posts-with-claude">Day 4</a><a href="#day-5-i-started-at-16-heres-why-im-doing-this-now">Day 5</a><a href="#day-6-you-dont-need-followers-to-get-inbound-short">Day 6</a><a href="#day-7-how-linkedin-decides-who-sees-your-post">Day 7</a><a href="#daily-filming-run-sheet">Run sheet</a><a href="#free-linkedin-audit-apply-page">Audit page</a></div>
+<header class="hero wrap"><div class="eyebrow">Week 1 &middot; 15 to 21 Dec 2026</div><h1>Week 1: scripts, run sheet and audit page</h1>
+<p>All 7 teleprompter scripts, the nightly filming run sheet and the free audit page copy. Plain lines are spoken. Lines in brackets are cues and are never read out. Teleprompter mode hides the cues and the reference sections and makes the text big.</p></header>
+<main class="wrap"><section class="sec ref" id="week-1-at-a-glance"><h2>Week 1 at a glance</h2>
+<p>Week 1 runs Tuesday 15 Dec to Monday 21 Dec 2026: 7 videos, one per day, all ending on the same call to action, the free LinkedIn audit linked in the description.</p>
+<table><thead><tr><th>Day</th><th>Date</th><th>Slot</th><th>Working title</th><th>Length</th></tr></thead><tbody><tr><td>1</td><td>Tue 15 Dec</td><td>Challenge ep 1</td><td>I&#39;m starting LinkedIn from 0 for 100 days</td><td>8 to 12 min</td></tr><tr><td>2</td><td>Wed 16 Dec</td><td>Deep teardown</td><td>How Ramp turned attention into a $60B company</td><td>25 to 35 min</td></tr><tr><td>3</td><td>Thu 17 Dec</td><td>Playbook</td><td>The 1 hour a week LinkedIn system for founders</td><td>10 to 15 min</td></tr><tr><td>4</td><td>Fri 18 Dec</td><td>AI workflow</td><td>1 voice note, 5 LinkedIn posts: my Claude workflow</td><td>6 to 10 min</td></tr><tr><td>5</td><td>Sat 19 Dec</td><td>Founder story</td><td>I started at 16. Here&#39;s why I&#39;m doing this now</td><td>3 to 6 min</td></tr><tr><td>6</td><td>Sun 20 Dec</td><td>Myth / Short</td><td>You don&#39;t need followers to get inbound</td><td>under 60 sec</td></tr><tr><td>7</td><td>Mon 21 Dec</td><td>Algorithm explainer</td><td>How LinkedIn decides who sees your post</td><td>8 to 12 min</td></tr></tbody></table>
+<p>How to read the scripts: plain lines are what you say, one thought per line, ready for the teleprompter. Lines in square brackets are cues for you or the edit and are never read out. [CHECK] marks a fact to confirm on screen before you film.</p>
+<p>House rules applied everywhere: no client names on camera (clients are described, never named), no pricing, no emoji, no hashtags, no promises of results, digits for numbers, and nothing from Build Your Ecomm.</p>
+<p>The Ramp numbers come from public reporting checked on 15 Dec 2026: <a href="https://www.channelinsider.com/channel-business/news-ramp-60-billion-valuation-ai-spending-management/">$60B valuation, $2B+ annualized revenue, 85,000+ businesses</a> (Oct 2026), <a href="https://www.thestateofbrand.com/news/ramp-b2b-saas-brand-strategy">the CFO glass box stunt and 112M views</a>, <a href="https://www.favikon.com/blog/who-is-eric-glyman">Eric Glyman&#39;s LinkedIn stats</a>.</p>
+</section><section class="sec script" id="day-1-im-starting-linkedin-from-0-for-100-days"><h2>Day 1: I&#39;m starting LinkedIn from 0 for 100 days</h2>
+<p class="meta">Title options: I&#39;m starting LinkedIn from 0 for 100 days (Day 1) · Can a brand new LinkedIn account get founder leads in 100 days? · Day 1 of 100: rebuilding my LinkedIn from nothing</p>
+<p class="meta">Thumbnail text: DAY 1 OF 100 · Visual: you, half lit, next to a LinkedIn profile showing a big 0</p>
+<p class="meta">Emotion: curiosity. Promise: watch a real account go from nothing, with every number shown.</p>
+<h3 id="hook-000-to-045">Hook (0:00 to 0:45)</h3>
+<p class="cue">[Cold open. Tight on you. Screen recording of the empty profile behind or cut in.]</p>
+<p>This LinkedIn account has nothing.</p>
+<p>No audience. No posts that worked. No reason for anyone to follow it.</p>
+<p>For the next 100 days I&#39;m going to post on it every single day.</p>
+<p>And I&#39;m going to show you every number. The good ones and the embarrassing ones.</p>
+<p>Because the question I get from founders all the time is this.</p>
+<p>If I start from zero today, can LinkedIn actually bring me customers, partners or investors?</p>
+<p>Not followers. Customers.</p>
+<p>I don&#39;t know the answer for this account yet.</p>
+<p>That&#39;s the point. Let&#39;s find out together.</p>
+<p class="cue">[Title card: THE 100 DAY LINKEDIN CHALLENGE · Day 1]</p>
+<h3 id="who-i-am-and-why-this-matters-045-to-200">Who I am and why this matters (0:45 to 2:00)</h3>
+<p>Quick context so you know who&#39;s running this.</p>
+<p>My name is Joshua. I&#39;ve been an entrepreneur since I was 16.</p>
+<p>Today we run Founder Pen. We help AI and tech founders turn LinkedIn into inbound pipeline.</p>
+<p>We&#39;ve grown company pages past 57,000 followers. We&#39;ve grown a co founder&#39;s personal profile past 33,000.</p>
+<p class="cue">[CHECK: anonymous wording only, no company names, no logos on screen]</p>
+<p>But here&#39;s the thing nobody says out loud.</p>
+<p>Those accounts had help. Budgets. Teams. Years of history.</p>
+<p>Most founders watching this have none of that.</p>
+<p>You have a product, a quiet profile, and maybe 1 hour a week.</p>
+<p>So instead of telling you what worked for someone else, I&#39;m going to run it on an account that has nothing.</p>
+<p>The same position you&#39;re in.</p>
+<h3 id="the-100-day-rules-200-to-400">The 100 day rules (2:00 to 4:00)</h3>
+<p class="cue">[On screen: the 4 rules appear one at a time]</p>
+<p>These are the rules. I&#39;m setting them on camera so you can hold me to them.</p>
+<p>Rule 1. I post every day for 100 days. No skipping, no catching up with 3 posts on a Sunday.</p>
+<p>Rule 2. Every week I show the real dashboard. Even when it&#39;s ugly.</p>
+<p>Rule 3. Every 2 weeks I run a new experiment. A new format, a new hook style, a new way of commenting. One change at a time, so we know what actually moved the numbers.</p>
+<p>Rule 4. I track 6 numbers.</p>
+<p class="cue">[On screen: the 6 numbers as a scoreboard, all reading 0 or the real Day 0 value]</p>
+<p>Followers. Impressions. Profile views.</p>
+<p>Comments from actual founders, the people I&#39;d want as customers.</p>
+<p>Inbound DMs.</p>
+<p>And calls booked.</p>
+<p>Notice the order.</p>
+<p>Followers are first because they&#39;re the easiest to see. Calls booked are last because they&#39;re the only one that pays the bills.</p>
+<p>If this account ends with 10,000 followers and zero calls, the challenge failed.</p>
+<p>If it ends with 400 followers and 5 real conversations with founders, it worked.</p>
+<p>I&#39;m not going to promise you a number. I&#39;m promising you the experiment, and that I&#39;ll be honest about it.</p>
+<h3 id="day-0-where-the-account-starts-400-to-530">Day 0: where the account starts (4:00 to 5:30)</h3>
+<p class="cue">[Screen recording of the current profile. Read your real numbers off the screen.]</p>
+<p>So here&#39;s the starting line.</p>
+<p>I made this account back in May and barely touched it.</p>
+<p>Followers: [read the real number].</p>
+<p>Connections: [read the real number].</p>
+<p>Posts that did anything: none.</p>
+<p>The headline says [read it]. Which tells a founder absolutely nothing about why they should care.</p>
+<p>The banner is [describe it].</p>
+<p>If a founder landed here today, they&#39;d leave in 3 seconds. And honestly, they should.</p>
+<p>So before I post anything, I&#39;m fixing the profile. Because posting with a broken profile is like running ads to a broken landing page.</p>
+<h3 id="the-profile-rebuild-530-to-900">The profile rebuild (5:30 to 9:00)</h3>
+<p class="cue">[Screen recording. Do each change live, then show before and after side by side.]</p>
+<p>Here&#39;s what I&#39;m changing, and why.</p>
+<p>First, the headline.</p>
+<p>The headline is the only part of your profile that follows you everywhere. Every comment you leave, every post, every search result.</p>
+<p>So it has one job. Tell the right person what you do for them.</p>
+<p>Old headline: [read it].</p>
+<p>New headline: [read the new one].</p>
+<p>Who it&#39;s for, what they get. That&#39;s it.</p>
+<p>Second, the banner.</p>
+<p>The banner is free billboard space and almost every founder wastes it.</p>
+<p>Mine now says one line: what this account is about and who it&#39;s for.</p>
+<p>Third, the About section.</p>
+<p>Most About sections read like a CV. Nobody reads a CV for fun.</p>
+<p>I&#39;m writing mine like a short letter to one founder. What&#39;s wrong with how most founders use LinkedIn. What I&#39;m doing about it. Where to go next.</p>
+<p>Fourth, Featured.</p>
+<p>This is where people click when they&#39;re curious. So I&#39;m pinning one thing. The free audit page. One link, not 5.</p>
+<p>Fifth, the photo.</p>
+<p>Face, good light, looking at the camera. Not a logo, not a sunset.</p>
+<p>That&#39;s the whole rebuild. Took me about 40 minutes.</p>
+<p class="cue">[CHECK: say the real time it took]</p>
+<h3 id="todays-first-post-900-to-1015">Today&#39;s first post (9:00 to 10:15)</h3>
+<p class="cue">[Show the post draft on screen]</p>
+<p>And here&#39;s post number 1.</p>
+<p>I&#39;m keeping it simple. I&#39;m telling people exactly what I&#39;m doing. A 100 day public experiment, every number shared.</p>
+<p>No clever hook. No viral formula.</p>
+<p>On Day 8, I&#39;ll come back and show you exactly what this post and the next 6 did on a brand new account.</p>
+<p>My honest guess? Very little. And that&#39;s fine. That&#39;s the real starting line most founders face.</p>
+<h3 id="outro-1015-to-end">Outro (10:15 to end)</h3>
+<p>So here&#39;s where we stand.</p>
+<p>The account is rebuilt. The rules are set. Post 1 is live.</p>
+<p>Every Tuesday you&#39;ll get a challenge episode with the real dashboard.</p>
+<p>Tomorrow, I&#39;m going to show you the opposite end of the scale. How Ramp, a company now valued at 60 billion dollars, built so much attention that founders talk about them like a cult.</p>
+<p>And what a founder with zero budget can steal from them.</p>
+<p>One more thing.</p>
+<p>If you&#39;re a founder and you want to know what&#39;s holding your own LinkedIn back, we do free LinkedIn audits. The link is in the description. Apply, and if it&#39;s a fit, we&#39;ll record one for your profile.</p>
+<p>See you on Day 2.</p>
+<p class="cue">[End screen: Day 2 Ramp teardown]</p>
+<p class="meta">Description line: Free LinkedIn audit for founders: https://thefounderpen.com/free-audit/</p>
+</section><section class="sec script" id="day-2-how-ramp-turned-attention-into-a-60b-company"><h2>Day 2: How Ramp turned attention into a $60B company</h2>
+<p class="meta">Title options: How Ramp built a $60B company on attention (and what you can steal) · Ramp&#39;s CEO has under 20K LinkedIn followers. Here&#39;s why that matters · The Ramp playbook, torn down for founders with no budget</p>
+<p class="meta">Thumbnail text: $60B ON ATTENTION · Visual: Ramp logo on the left, a small founder profile on the right, lime arrow between</p>
+<p class="meta">Emotion: surprise. Promise: 5 things Ramp does that a seed stage founder can copy this week, with no budget.</p>
+<p class="meta">Structure: case study. Second best lesson first, best lesson second, then the rest. Each lesson runs: what Ramp did, why it works, the version you can run on LinkedIn.</p>
+<p class="cue">[Research rule: before filming, open each source in the description and screenshot it. Every number on screen gets a source caption.]</p>
+<h3 id="hook-000-to-100">Hook (0:00 to 1:00)</h3>
+<p class="cue">[Cold open on the number. $60,000,000,000 animates up.]</p>
+<p>In October, Ramp was valued at 60 billion dollars.</p>
+<p>They were founded in 2019.</p>
+<p>They sell corporate cards and expense software. Possibly the most boring product in all of B2B.</p>
+<p>And yet founders talk about Ramp the way people talk about Apple.</p>
+<p>They got 112 million views by putting an actor from The Office in a glass box doing expense reports.</p>
+<p>Their economist gets quoted in the Wall Street Journal.</p>
+<p>And here&#39;s the part that surprised me most.</p>
+<p>The CEO of this 60 billion dollar company has fewer than 20,000 followers on LinkedIn.</p>
+<p class="cue">[On screen: 18.8K, source caption]</p>
+<p>So today I&#39;m tearing down how Ramp builds attention. Piece by piece.</p>
+<p>And for every piece, I&#39;ll show you the version a founder with no team and no budget can run on LinkedIn this week.</p>
+<h3 id="why-ramp-and-why-you-should-care-100-to-330">Why Ramp, and why you should care (1:00 to 3:30)</h3>
+<p>Quick numbers so you understand the scale.</p>
+<p class="cue">[On screen: a simple scoreboard, each number with its source]</p>
+<p>Valued at 60 billion dollars in October 2026. Up from 44 billion just 4 months before.</p>
+<p>More than 2 billion dollars in annualized revenue.</p>
+<p>More than 85,000 businesses using the product.</p>
+<p>Around 1,900 people.</p>
+<p class="cue">[CHECK: numbers as of the Oct 2026 round; update if a newer round is public on filming day]</p>
+<p>Now, I want to be really clear about something.</p>
+<p>I&#39;m not saying Ramp is worth 60 billion because of their marketing.</p>
+<p>They built a product people love. They sell it well. They raised a lot of money.</p>
+<p>But the attention is what makes everything else cheaper.</p>
+<p>It makes hiring easier. It makes fundraising easier. It makes sales calls shorter, because the buyer already trusts them before the call.</p>
+<p>That&#39;s the bit that applies to you.</p>
+<p>Because you don&#39;t need 60 billion dollars to build trust before the call.</p>
+<p>You need a system that puts your thinking in front of the right 500 people, over and over.</p>
+<p>Let&#39;s look at how Ramp does it.</p>
+<h3 id="lesson-1-they-turn-their-own-data-into-news-330-to-900">Lesson 1: They turn their own data into news (3:30 to 9:00)</h3>
+<p class="cue">[On screen: Ramp AI Index chart, screenshotted from the source]</p>
+<p>Ramp has an economist. His name is Ara Kharazian.</p>
+<p>He publishes something called the Ramp AI Index. Plus an advertising index, plus a newsletter.</p>
+<p>The data comes from what businesses actually spend through Ramp.</p>
+<p>And journalists love it. It has been cited by the New York Times, the Wall Street Journal, the Financial Times, Bloomberg, and NPR.</p>
+<p class="cue">[On screen: the logos of the outlets, with the source caption]</p>
+<p>Here&#39;s one example.</p>
+<p>In March 2026, Ramp&#39;s data showed Anthropic winning about 70 percent of head to head matchups against OpenAI, among businesses buying AI for the first time.</p>
+<p class="cue">[CHECK: confirm exact wording on the source page before filming]</p>
+<p>Think about what that does.</p>
+<p>Every founder and every investor in AI wants that number.</p>
+<p>The only place to get it is Ramp.</p>
+<p>So Ramp&#39;s name ends up in the article, in the investor deck, in the group chat.</p>
+<p>And not once did they have to say buy our card.</p>
+<p class="cue">[Rehook]</p>
+<p>Now you&#39;re thinking, sure, but I don&#39;t have 85,000 customers.</p>
+<p>You don&#39;t need them.</p>
+<p>Here&#39;s the founder version.</p>
+<p>You have something nobody else has. Your own data, your own customer calls, your own product usage.</p>
+<p>Even at seed stage.</p>
+<p class="cue">[On screen: 3 example post formats appear]</p>
+<p>If you run an AI support tool, how many tickets did your customers close without a human last month?</p>
+<p>If you sell to finance teams, what&#39;s the most common question you got on sales calls this quarter?</p>
+<p>If you&#39;re pre revenue, what did 20 discovery calls tell you that surprised you?</p>
+<p>One number. One chart. One sentence on what it means.</p>
+<p>Post it once a month.</p>
+<p>That&#39;s a Ramp AI Index for a company of 5 people.</p>
+<p>And here&#39;s why this matters on LinkedIn specifically.</p>
+<p>Posts with original data get saved and shared. People forward them to their boss. That&#39;s exactly the behaviour that keeps a post alive.</p>
+<p>Your opinion is one of millions. Your data is one of one.</p>
+<h3 id="lesson-2-the-founder-is-the-narrator-not-the-billboard-900-to-1500">Lesson 2: The founder is the narrator, not the billboard (9:00 to 15:00)</h3>
+<p class="cue">[On screen: Eric Glyman&#39;s LinkedIn profile, follower count visible]</p>
+<p>This is Eric Glyman. Co founder and CEO of Ramp.</p>
+<p>At the time of filming he has around 18,800 followers on LinkedIn.</p>
+<p class="cue">[CHECK: read the live count]</p>
+<p>For a CEO of a company this size, that is small.</p>
+<p>But look at what those posts do.</p>
+<p>According to Favikon, his posts average around 1,400 engagements each. An engagement rate around 7 percent.</p>
+<p class="cue">[On screen: source caption]</p>
+<p>Most big company CEOs post press releases and get 40 likes, mostly from their own staff.</p>
+<p>So what is he doing differently?</p>
+<p>Three things.</p>
+<p>First, he posts the story behind the milestone, not just the milestone.</p>
+<p>When Ramp raises, he doesn&#39;t post we&#39;re thrilled to announce. He posts what they learned getting there.</p>
+<p>Second, he has a signature habit.</p>
+<p>Ramp tracks the company&#39;s age in days. When he was interviewed after the 22.5 billion round, he said Ramp was 2,367 days old.</p>
+<p class="cue">[On screen: 2,367 DAYS]</p>
+<p>That&#39;s a tiny detail. But it makes every update feel like a chapter in one long story. You want to know what happens on day 3,000.</p>
+<p>Third, he doesn&#39;t post a lot.</p>
+<p>Around once a week, sometimes less.</p>
+<p class="cue">[Rehook]</p>
+<p>And this is the best lesson in the whole video, so stay with me.</p>
+<p>Most founders think they need a big audience before LinkedIn works.</p>
+<p>Ramp&#39;s CEO proves the opposite.</p>
+<p>It&#39;s not about how many people follow you. It&#39;s about who follows you and whether they care when you post.</p>
+<p>18,000 of the right people beats 180,000 random ones.</p>
+<p>Investors. Customers. People you want to hire.</p>
+<p>That&#39;s exactly what we see with the founders we work with.</p>
+<p>The accounts that bring in real conversations are rarely the biggest ones. They&#39;re the ones where the right people read every post.</p>
+<p>Here&#39;s the founder version.</p>
+<p class="cue">[On screen: the 3 step checklist]</p>
+<p>One. Pick your signature thread. A day count, a build log, a monthly number. Something that turns your posts into a series.</p>
+<p>Two. When something happens, post the story, not the announcement. What did it cost you? What almost went wrong?</p>
+<p>Three. Post less if you have to, but post the real thing. One honest post a week beats 5 generic ones.</p>
+<p>This challenge, by the way, is me running that exact idea. Day 1 of 100 is a signature thread.</p>
+<h3 id="lesson-3-stunts-with-a-business-point-1500-to-2100">Lesson 3: Stunts with a business point (15:00 to 21:00)</h3>
+<p class="cue">[On screen: photos or clips of the glass box stunt, with source caption]</p>
+<p>Okay. The glass box.</p>
+<p>In 2025, Ramp hired Brian Baumgartner, Kevin from The Office, as their CFO for a day.</p>
+<p>They put him in a glass box in the middle of Manhattan.</p>
+<p>For more than 6 hours he did expense reports. Live. On a stream.</p>
+<p>And a live tracker compared his speed against Ramp&#39;s software.</p>
+<p class="cue">[Pause for effect]</p>
+<p>Ramp says the campaign pulled in over 112 million views across platforms.</p>
+<p>Before that, they had already run a Super Bowl ad with Saquon Barkley.</p>
+<p>So why does this work, when most brand stunts are just expensive noise?</p>
+<p>Because the stunt is the product demo.</p>
+<p>Kevin from The Office is famously bad with numbers. Expense reports are famously painful. Ramp&#39;s product makes them fast.</p>
+<p>The joke and the pitch are the same thing.</p>
+<p>And look at the speed.</p>
+<p>Another actor from the show, Andy Buckley, sent a joking video about Kevin taking his job.</p>
+<p>Ramp filmed a reply with him, edited it, and posted it in about a day.</p>
+<p>It became their most engaged organic video on TikTok.</p>
+<p>They didn&#39;t wait for a perfect plan. They moved while people were still watching.</p>
+<p class="cue">[Rehook]</p>
+<p>You can&#39;t put a celebrity in a glass box. Neither can I.</p>
+<p>But you can run the same play at founder scale.</p>
+<p class="cue">[On screen: 3 founder stunts]</p>
+<p>Build something live for 48 hours and post updates.</p>
+<p>Publicly race your product against the old way of doing the task, with a timer on screen.</p>
+<p>Run a 30 day or 100 day public challenge.</p>
+<p>The rule is the same as Ramp&#39;s. The stunt has to show what your product does. If you could swap your logo for anyone else&#39;s, it&#39;s not a stunt, it&#39;s a gimmick.</p>
+<p>And steal the speed. When something happens in your market today, post about it today. Not next Thursday after 3 rounds of edits.</p>
+<h3 id="lesson-4-they-sell-a-belief-not-a-feature-2100-to-2530">Lesson 4: They sell a belief, not a feature (21:00 to 25:30)</h3>
+<p class="cue">[On screen: the quote, with source caption]</p>
+<p>Here&#39;s a line from Eric Glyman in an interview with Fortune.</p>
+<p>What if actually we wanted the same things as our customers, and what if our goal was actually just help them spend less?</p>
+<p>That&#39;s the whole company in one sentence.</p>
+<p>Most card companies make more money when you spend more.</p>
+<p>Ramp says we win when you spend less.</p>
+<p>Every piece of content, the index, the stunt, the CEO&#39;s posts, points back at that belief.</p>
+<p>This is why their content doesn&#39;t feel random. It all argues the same thing.</p>
+<p>Here&#39;s the founder version.</p>
+<p>Finish this sentence.</p>
+<p>Most companies in my space believe blank. We believe blank.</p>
+<p class="cue">[On screen: the fill in the blank sentence]</p>
+<p>If you can finish that sentence, you have a content strategy. Every post either proves your belief, shows the cost of the old belief, or tells the story of a customer who switched.</p>
+<p>If you can&#39;t finish it, no amount of posting will fix that. Start there.</p>
+<h3 id="lesson-5-they-pick-the-room-where-their-people-are-2530-to-2800">Lesson 5: They pick the room where their people are (25:30 to 28:00)</h3>
+<p>One honest note before we wrap up.</p>
+<p>Ramp&#39;s social team has said X is their main channel for reaching investors, founders and talent.</p>
+<p>So why is this a LinkedIn channel?</p>
+<p>Because the lesson isn&#39;t use X.</p>
+<p>The lesson is go where your buyers already spend time, and go all in there.</p>
+<p>For Ramp, the startup and investor crowd lives on X.</p>
+<p>For most B2B AI founders selling to companies, the buyers are on LinkedIn. The heads of ops, the CFOs, the VPs of engineering.</p>
+<p>Pick the one room. Show up every day. Don&#39;t spread yourself across 6 platforms with nothing left for any of them.</p>
+<h3 id="the-scorecard-2800-to-3000">The scorecard (28:00 to 30:00)</h3>
+<p class="cue">[On screen: scorecard graphic, each row scored 1 to 5]</p>
+<p>So here&#39;s how I&#39;d score Ramp on the 5 things.</p>
+<p>Original data: 5 out of 5.</p>
+<p>Founder as narrator: 4 out of 5. Great posts, and room to post more.</p>
+<p>Stunts with a point: 5 out of 5.</p>
+<p>One clear belief: 5 out of 5.</p>
+<p>Channel focus: 4 out of 5 for LinkedIn specifically, because their energy goes to X first.</p>
+<p class="cue">[CHECK: these are your scores; adjust after doing the research]</p>
+<p>And here&#39;s your steal list for this week.</p>
+<p class="cue">[On screen: the steal list]</p>
+<p>Write your belief sentence.</p>
+<p>Find one number from your own business and post it.</p>
+<p>Pick a signature thread.</p>
+<p>Post one story behind a milestone, not an announcement.</p>
+<p>That&#39;s it. 4 posts. No budget.</p>
+<h3 id="outro-3000-to-end">Outro (30:00 to end)</h3>
+<p>Ramp is the end state. A company where the attention does half the selling.</p>
+<p>But every one of these lessons started small. One index. One CEO post. One weird idea in a brainstorm.</p>
+<p>Tomorrow I&#39;m going to show you the system we use with founders who only have 1 hour a week. The exact weekly loop, step by step.</p>
+<p>And if you want to know how your own LinkedIn stacks up, we do free LinkedIn audits for founders. Link in the description. Apply, and if it&#39;s a fit, we&#39;ll record one for your profile.</p>
+<p>See you tomorrow.</p>
+<p class="cue">[End screen: Day 3 playbook]</p>
+<p class="meta">Description sources: <a href="https://www.channelinsider.com/channel-business/news-ramp-60-billion-valuation-ai-spending-management/">Channel Insider, Oct 2026</a> · <a href="https://www.thestateofbrand.com/news/ramp-b2b-saas-brand-strategy">The State of Brand</a> · <a href="https://www.favikon.com/blog/who-is-eric-glyman">Favikon on Eric Glyman</a> · <a href="https://otpp.com/en-ca/about-us/news-and-insights/2026/ramp-raises-series-f-at-44-billion-valuation/">Ramp Series F at $44B</a></p>
+</section><section class="sec script" id="day-3-the-1-hour-a-week-linkedin-system-for-founders"><h2>Day 3: The 1 hour a week LinkedIn system for founders</h2>
+<p class="meta">Title options: The 1 hour a week LinkedIn system for busy founders · How founders post every week without writing a single post · Stop writing LinkedIn posts. Do this instead</p>
+<p class="meta">Thumbnail text: 1 HOUR A WEEK · Visual: a clock with 1 lime segment, 4 posts fanning out of it</p>
+<p class="meta">Emotion: relief. Promise: a weekly loop that gets a founder&#39;s real thinking onto LinkedIn without them sitting down to write.</p>
+<p class="meta">Structure: tutorial. 4 steps, each with what to do, a real example, and why it matters.</p>
+<h3 id="hook-000-to-045-1">Hook (0:00 to 0:45)</h3>
+<p>Most founders don&#39;t fail at LinkedIn because they&#39;re bad writers.</p>
+<p>They fail because they try to write.</p>
+<p>They block out Sunday night, open a blank page, stare at it for 40 minutes, and post something they&#39;d never say out loud.</p>
+<p>Then they do it twice more and quit.</p>
+<p>Today I&#39;m going to show you the system we use with founders who give us exactly 1 hour a week.</p>
+<p>No blank page. No writing. Just talking.</p>
+<p>And I&#39;ll show you how to run it yourself, even if you never work with us.</p>
+<h3 id="why-writing-is-the-wrong-starting-point-045-to-230">Why writing is the wrong starting point (0:45 to 2:30)</h3>
+<p>Here&#39;s what I&#39;ve noticed after working with founders on this.</p>
+<p>When you ask a founder to write a post, you get this.</p>
+<p class="cue">[On screen: a stiff, generic post. We&#39;re excited to announce. Thrilled to share.]</p>
+<p>When you ask the same founder on a call, why did you start this company, you get this.</p>
+<p class="cue">[On screen: a real, messy, specific answer, with a story and a number in it]</p>
+<p>Same person. Completely different energy.</p>
+<p>Founders are great at talking about their work. They pitch every day. They do sales calls, investor calls, hiring calls.</p>
+<p>The good stuff is already coming out of your mouth. It&#39;s just not being captured.</p>
+<p>So the system starts with talking, not writing.</p>
+<h3 id="step-1-the-45-minute-capture-230-to-530">Step 1: The 45 minute capture (2:30 to 5:30)</h3>
+<p class="cue">[On screen: STEP 1 · CAPTURE · 45 MIN]</p>
+<p>Once a week, someone interviews you for 45 minutes.</p>
+<p>A co founder, someone on your team, a friend, or if you have nobody, you and a phone with a list of questions.</p>
+<p>We frame it as the founder&#39;s own weekly podcast. That one change makes founders relax. They stop performing and start talking.</p>
+<p>Here are 5 questions that work every single week.</p>
+<p class="cue">[On screen: the 5 questions, one at a time]</p>
+<p>One. What did a customer or prospect say this week that stuck with you?</p>
+<p>Two. What&#39;s something most people in your industry believe that you think is wrong?</p>
+<p>Three. What decision did you make this week, and what did you almost do instead?</p>
+<p>Four. What&#39;s a number from the business that changed this week?</p>
+<p>Five. What would you tell a founder who&#39;s 1 year behind you?</p>
+<p>Record it. Video if you can, because the clips are useful later.</p>
+<p>That&#39;s 45 minutes. That&#39;s the hard part done.</p>
+<h3 id="step-2-shape-it-into-posts-530-to-900">Step 2: Shape it into posts (5:30 to 9:00)</h3>
+<p class="cue">[On screen: STEP 2 · SHAPE]</p>
+<p>Now you have a transcript. That&#39;s raw material for a week of posts.</p>
+<p>Here&#39;s how we cut it.</p>
+<p>Every good answer becomes one post. One idea per post, never 3.</p>
+<p>A strong 45 minute interview usually gives you 4 posts and a few short clips.</p>
+<p class="cue">[On screen: transcript on the left, highlighted lines, 4 posts on the right]</p>
+<p>For each post, find 3 things in the transcript.</p>
+<p>The opening line. Usually something the founder said that was a bit surprising or a bit blunt.</p>
+<p>The proof. A story, a number, or a customer moment.</p>
+<p>The point. What should the reader think or do differently?</p>
+<p>Then keep the founder&#39;s actual words wherever you can. That&#39;s what makes it sound like them.</p>
+<p>Who does this step? If you have a teammate or an assistant, them. If you have nobody, AI can get you 80 percent of the way. On Friday I&#39;ll show you the exact workflow I use with Claude for this.</p>
+<p class="cue">[Rehook]</p>
+<p>But here&#39;s where most founders mess it up.</p>
+<p>They post the 4 posts and wait.</p>
+<p>And nothing happens.</p>
+<p>Because posting is only half the system.</p>
+<h3 id="step-3-the-15-minute-approval-900-to-1030">Step 3: The 15 minute approval (9:00 to 10:30)</h3>
+<p class="cue">[On screen: STEP 3 · APPROVE · 15 MIN]</p>
+<p>Once the posts are drafted, the founder gets 15 minutes to approve them.</p>
+<p>Not rewrite. Approve.</p>
+<p>The only question is: would I say this out loud to a customer?</p>
+<p>If yes, it goes. If no, say why in one sentence and it gets fixed.</p>
+<p>This is the rule that keeps the whole thing at 1 hour. The moment a founder starts rewriting every comma, it becomes 4 hours, and they quit by week 3.</p>
+<h3 id="step-4-distribution-the-part-everyone-skips-1030-to-1330">Step 4: Distribution, the part everyone skips (10:30 to 13:30)</h3>
+<p class="cue">[On screen: STEP 4 · DISTRIBUTE]</p>
+<p>This is the step that turns posts into conversations.</p>
+<p>Three things happen every week.</p>
+<p>First. Before and after posting, comment on posts from the people you want to reach. Your buyers, your investors, people in your space.</p>
+<p>Not great post. A real comment that adds something. A good comment puts your name in front of their whole audience.</p>
+<p>Second. Keep a list of the people you actually want to reach. A few hundred names. Those are the people you comment on and connect with, every week, on purpose.</p>
+<p>Third. When someone from that list engages with you, reply and start a conversation. Not a pitch. A conversation.</p>
+<p>That&#39;s how posting turns into a DM, and a DM turns into a call.</p>
+<p class="cue">[On screen: post → comment → connection → conversation → call]</p>
+<p>Now, the honest part.</p>
+<p>This step takes time every day. If the founder does it themselves, the 1 hour becomes more like 3 or 4 hours a week.</p>
+<p>So either you protect 20 minutes a day for it, or someone on your team does it in your name with your approval.</p>
+<p>What you can&#39;t do is skip it.</p>
+<h3 id="the-weekly-loop-1330-to-1430">The weekly loop (13:30 to 14:30)</h3>
+<p class="cue">[On screen: the full weekly loop as a circle]</p>
+<p>So here&#39;s the whole thing.</p>
+<p>Monday, 45 minute interview.</p>
+<p>Tuesday, posts drafted.</p>
+<p>Wednesday, 15 minute approval.</p>
+<p>All week, posts go out and the comments and DMs happen.</p>
+<p>Friday, look at one number: how many real conversations did this start?</p>
+<p>Then repeat.</p>
+<p>Give it 90 days before you judge it. The first few weeks are mostly the system finding your voice.</p>
+<h3 id="outro-1430-to-end">Outro (14:30 to end)</h3>
+<p>The whole idea fits in one line.</p>
+<p>Don&#39;t write posts. Capture what you already say, and make sure the right people see it.</p>
+<p>On Friday I&#39;m going to show you the exact AI workflow that turns one voice note into a week of posts. Prompts included.</p>
+<p>And if you want us to look at your LinkedIn and tell you what&#39;s holding it back, we do free audits for founders. Link in the description. Apply, and if it&#39;s a fit, we&#39;ll record one for your profile.</p>
+<p>See you tomorrow.</p>
+<p class="cue">[End screen: Day 4 AI workflow]</p>
+</section><section class="sec script" id="day-4-1-voice-note-5-linkedin-posts-with-claude"><h2>Day 4: 1 voice note, 5 LinkedIn posts with Claude</h2>
+<p class="meta">Title options: 1 voice note, 5 LinkedIn posts: my exact Claude workflow · How I use Claude to write LinkedIn posts that don&#39;t sound like AI · The AI LinkedIn workflow for founders who hate writing</p>
+<p class="meta">Thumbnail text: 1 NOTE = 5 POSTS · Visual: a voice memo waveform on the left, 5 post cards on the right</p>
+<p class="meta">Emotion: excitement. Promise: copy this workflow and get a week of drafts that still sound like you, in about 20 minutes.</p>
+<p class="meta">Structure: tutorial, filmed mostly as a screen recording with your face in the corner.</p>
+<h3 id="hook-000-to-040">Hook (0:00 to 0:40)</h3>
+<p class="cue">[Screen: a 12 minute voice memo, then 5 finished post drafts]</p>
+<p>This is a 12 minute voice note I recorded walking to get coffee.</p>
+<p>These are 5 LinkedIn posts that came out of it.</p>
+<p>None of them sound like AI wrote them. Because AI didn&#39;t write them. I did, out loud.</p>
+<p>AI just did the boring part.</p>
+<p>I&#39;m going to show you the whole workflow, with the exact prompts, so you can copy it today.</p>
+<p class="cue">[CHECK: record a real voice note for this and use your real drafts]</p>
+<h3 id="why-most-ai-posts-sound-like-ai-040-to-200">Why most AI posts sound like AI (0:40 to 2:00)</h3>
+<p>Quick thing first.</p>
+<p>You&#39;ve seen the AI posts. You can spot them in one line.</p>
+<p>In today&#39;s fast moving landscape. Here&#39;s the thing. Let that sink in.</p>
+<p>That happens because people ask AI for ideas.</p>
+<p>If you ask AI what to post, you get the average of the internet.</p>
+<p>The fix is simple. You bring the ideas. AI brings the structure.</p>
+<p>Every opinion, story and number in these posts comes from my voice note. The AI is only allowed to cut, order and tidy.</p>
+<h3 id="step-1-record-the-voice-note-200-to-300">Step 1: Record the voice note (2:00 to 3:00)</h3>
+<p class="cue">[On screen: STEP 1]</p>
+<p>Use the 5 questions from yesterday&#39;s video. Pick 2 or 3.</p>
+<p>Talk for 10 to 15 minutes. Don&#39;t plan it. Ramble. Tell stories. Say the blunt thing.</p>
+<p>The messier it is, the more raw material you have.</p>
+<p>Then get a transcript. Your phone can do it, or any transcription tool.</p>
+<h3 id="step-2-give-claude-your-rules-first-300-to-500">Step 2: Give Claude your rules first (3:00 to 5:00)</h3>
+<p class="cue">[Screen: Claude project settings with the rules pasted in]</p>
+<p>Before I ever paste a transcript, Claude already knows how I write.</p>
+<p>I keep a short rules file in a Claude project. Here&#39;s what&#39;s in it.</p>
+<p class="cue">[On screen, read the key lines]</p>
+<p>Who I am and who I&#39;m writing for.</p>
+<p>Words I never use.</p>
+<p>No emoji, no hashtags.</p>
+<p>Short sentences. One idea per post.</p>
+<p>Use my exact words from the transcript wherever possible.</p>
+<p>Never invent a story, a number or a result that isn&#39;t in the transcript.</p>
+<p>That last rule is the big one. It&#39;s what stops the AI from making things up.</p>
+<h3 id="step-3-the-extraction-prompt-500-to-630">Step 3: The extraction prompt (5:00 to 6:30)</h3>
+<p class="cue">[Screen: paste the transcript, then the prompt]</p>
+<p>Now I paste the transcript with this prompt.</p>
+<p class="cue">[On screen, full prompt: From this transcript, find the 5 strongest standalone ideas. For each one, quote the exact lines I said, name the story or number that proves it, and write the one sentence point. Do not write posts yet.]</p>
+<p>Notice I&#39;m not asking for posts.</p>
+<p>I&#39;m asking it to find the ideas and show me where they came from.</p>
+<p>This takes 30 seconds to read, and I can see straight away which ideas are strong.</p>
+<p>I pick the best 4 or 5.</p>
+<h3 id="step-4-the-drafting-prompt-630-to-800">Step 4: The drafting prompt (6:30 to 8:00)</h3>
+<p class="cue">[Screen: second prompt, then drafts appearing]</p>
+<p>Then this.</p>
+<p class="cue">[On screen, full prompt: Turn ideas 1, 2, 4 and 5 into LinkedIn posts. Open with a line I actually said. Keep my wording. Under 200 words each. End with one question I&#39;d genuinely want answered.]</p>
+<p>And here&#39;s what comes back.</p>
+<p class="cue">[Read one draft out loud, then show where each line came from in the transcript]</p>
+<p>See how the opening line is literally something I said at minute 4?</p>
+<p>That&#39;s why it sounds like me.</p>
+<h3 id="step-5-the-2-minute-human-pass-800-to-900">Step 5: The 2 minute human pass (8:00 to 9:00)</h3>
+<p class="cue">[On screen: STEP 5]</p>
+<p>Last step. I read every draft out loud.</p>
+<p>Anything I wouldn&#39;t say to a founder over coffee gets cut.</p>
+<p>If a line sounds like a LinkedIn post, it&#39;s wrong. If it sounds like me talking, it&#39;s right.</p>
+<p>Then schedule them across the week.</p>
+<h3 id="outro-900-to-end">Outro (9:00 to end)</h3>
+<p>That&#39;s the workflow. Voice note, rules, extract, draft, read it out loud.</p>
+<p>About 20 minutes for a week of posts.</p>
+<p class="cue">[CHECK: say your real time]</p>
+<p>In this challenge I&#39;m using this exact workflow every day, and on Tuesday you&#39;ll see what those posts actually did on a brand new account.</p>
+<p>If you want the prompts, they&#39;re in the description.</p>
+<p>And if you want us to look at your LinkedIn and tell you what&#39;s holding it back, we do free audits for founders. Link in the description. Apply, and if it&#39;s a fit, we&#39;ll record one for your profile.</p>
+<p class="cue">[End screen: Day 1 challenge episode]</p>
+<p class="meta">Description: paste both prompts in full, plus the apply page link.</p>
+</section><section class="sec script" id="day-5-i-started-at-16-heres-why-im-doing-this-now"><h2>Day 5: I started at 16. Here&#39;s why I&#39;m doing this now</h2>
+<p class="meta">Title options: I started my first business at 16. Here&#39;s what 9 years taught me · Why I&#39;m betting the next 100 days on LinkedIn · The lesson it took me 9 years to learn about trust</p>
+<p class="meta">Thumbnail text: STARTED AT 16 · Visual: a young photo of you (if you have one) next to you today</p>
+<p class="meta">Emotion: empathy. Promise: the one lesson from 9 years of building online that explains this whole channel.</p>
+<p class="meta">Structure: founder story, 3 to 6 minutes, one take if you can, sitting down, no screen recording. Lines marked [YOUR WORDS] are where you tell the real moment in your own words; the script gives the beat, not the memory.</p>
+<h3 id="hook-000-to-030">Hook (0:00 to 0:30)</h3>
+<p>When I was 16, I watched kids my age on YouTube making money from online stores.</p>
+<p>I thought, if they can do it, so can I.</p>
+<p>That was 9 years ago.</p>
+<p>I&#39;ve tried almost every way there is to make money online since.</p>
+<p>And the biggest lesson from all of it has nothing to do with any of those businesses.</p>
+<h3 id="the-early-years-030-to-145">The early years (0:30 to 1:45)</h3>
+<p>I started with a store.</p>
+<p>Then dropshipping. Then email marketing. Then affiliate marketing. Then building websites for other people. Then an agency.</p>
+<p class="cue">[YOUR WORDS: one specific moment from these years. The first sale, the first big mistake, or the first time something actually worked. 3 or 4 sentences.]</p>
+<p>Some of it worked. A lot of it didn&#39;t.</p>
+<p>Over the years we&#39;ve worked with more than 300 brands.</p>
+<p>And after enough of them, you start to see a pattern.</p>
+<h3 id="the-pattern-145-to-315">The pattern (1:45 to 3:15)</h3>
+<p>The businesses that kept winning weren&#39;t always the ones with the best product.</p>
+<p>They weren&#39;t the ones with the biggest budget either.</p>
+<p>They were the ones where people trusted the person behind it.</p>
+<p>Customers bought faster. Partners said yes sooner. Good people wanted to work there.</p>
+<p>And almost every time, that trust came from the founder showing up in public. Sharing what they were building. Saying what they believed.</p>
+<p class="cue">[YOUR WORDS: one example of a founder or business you saw this happen with. No names. Describe what they did and what changed.]</p>
+<p>Meanwhile, I watched brilliant founders with better products lose. Because nobody knew who they were.</p>
+<h3 id="why-linkedin-why-now-315-to-430">Why LinkedIn, why now (3:15 to 4:30)</h3>
+<p>That&#39;s why we started Founder Pen.</p>
+<p>We help AI and tech founders build that trust on LinkedIn, so the right people already know them before the first call.</p>
+<p>And it&#39;s why I&#39;m running this challenge on my own account.</p>
+<p>Because it would be easy to sit here and tell you what works for other people.</p>
+<p>It&#39;s harder to do it in public, from nothing, with every number on screen.</p>
+<p>I moved to Bangkok this month. I&#39;m working through the night. I&#39;m recording every day. [CHECK: drop the Bangkok line if you&#39;d rather not say where you are]</p>
+<p class="cue">[YOUR WORDS: one honest line on why this matters to you personally right now]</p>
+<h3 id="outro-430-to-end">Outro (4:30 to end)</h3>
+<p>So that&#39;s the lesson that took me 9 years.</p>
+<p>People don&#39;t buy from the best company. They buy from the one they trust.</p>
+<p>And trust is built in public, one post at a time.</p>
+<p>If you&#39;re a founder and you want to know how your LinkedIn comes across right now, we do free audits. Link in the description.</p>
+<p>See you tomorrow.</p>
+<p class="cue">[End screen: Day 1 challenge episode]</p>
+</section><section class="sec script" id="day-6-you-dont-need-followers-to-get-inbound-short"><h2>Day 6: You don&#39;t need followers to get inbound (Short)</h2>
+<p class="meta">Format: vertical 9:16, under 60 seconds, about 140 words. Talking head, captions burned in, one cut every 2 to 3 seconds. Also post it on LinkedIn as a native video.</p>
+<p class="meta">Title: You don&#39;t need followers to get leads on LinkedIn</p>
+<p class="meta">On screen text at 0:00: MYTH: YOU NEED FOLLOWERS</p>
+<h3 id="script">Script</h3>
+<p>Here&#39;s the biggest LinkedIn myth for founders.</p>
+<p>That you need a big audience before it works.</p>
+<p>You don&#39;t.</p>
+<p>The CEO of Ramp, a 60 billion dollar company, has under 20,000 followers.</p>
+<p class="cue">[On screen: 18.8K]</p>
+<p>What matters is who sees your posts. Not how many.</p>
+<p>So here&#39;s what to do instead.</p>
+<p>Make a list of 100 people you&#39;d love to work with.</p>
+<p>Every day, leave a real comment on 5 of their posts. Something that adds to the conversation.</p>
+<p>Your comment shows up in front of them, and in front of everyone reading their post.</p>
+<p>Do that for 30 days, and the right people start to recognise your name.</p>
+<p>That&#39;s where inbound starts.</p>
+<p>Not with followers. With the right 100 people.</p>
+<p>I&#39;m testing this on a brand new account for 100 days. Follow along.</p>
+<p class="cue">[CHECK: re read the live follower count before filming]</p>
+</section><section class="sec script" id="day-7-how-linkedin-decides-who-sees-your-post"><h2>Day 7: How LinkedIn decides who sees your post</h2>
+<p class="meta">Title options: How the LinkedIn algorithm actually works in 2026 (from LinkedIn itself) · LinkedIn changed how it picks posts. Here&#39;s what founders should do · Why your LinkedIn posts reach nobody</p>
+<p class="meta">Thumbnail text: HOW LINKEDIN PICKS · Visual: a funnel, millions of posts at the top, 1 post at the bottom in lime</p>
+<p class="meta">Emotion: curiosity. Promise: what LinkedIn has said in public about its feed, and the 4 changes a founder should make because of it.</p>
+<p class="meta">Structure: explainer. Rule for this slot every Monday: say clearly what LinkedIn has said, then say clearly what we think it means. Never blur the two.</p>
+<p class="meta">Sources to show on screen: <a href="https://news.linkedin.com/2026/ImprovingTheFeed">LinkedIn, 12 Mar 2026</a> · <a href="https://searchengineland.com/linkedin-updates-feed-algorithm-llm-ranking-retrieval-471708">Search Engine Land, 16 Mar 2026</a></p>
+<h3 id="hook-000-to-045-2">Hook (0:00 to 0:45)</h3>
+<p>Most advice about the LinkedIn algorithm is guessing.</p>
+<p>Post at 8 AM. Never use links. Use 3 hashtags. Reply in the first hour.</p>
+<p>But in March this year, LinkedIn did something unusual.</p>
+<p>They told us, in public, how the feed now picks what you see.</p>
+<p>So today I&#39;m going to walk you through what they actually said.</p>
+<p>Then what I think it means for founders.</p>
+<p>And 4 things I&#39;m changing on my challenge account because of it.</p>
+<h3 id="what-linkedin-said-045-to-330">What LinkedIn said (0:45 to 3:30)</h3>
+<p class="cue">[On screen: the LinkedIn post, highlighted quotes]</p>
+<p>In March, LinkedIn published a post about improving the feed.</p>
+<p>The short version: they rebuilt how the feed works using large language models. The same kind of AI that&#39;s behind tools like Claude and ChatGPT.</p>
+<p>It works in 2 steps.</p>
+<p class="cue">[On screen: 2 step diagram. Step 1: FIND. Step 2: RANK.]</p>
+<p>Step 1. Find the posts that could be relevant to you.</p>
+<p>LinkedIn says they replaced several separate systems with one AI model that matches posts to people by meaning.</p>
+<p>So if you write about cutting cloud costs, it can match your post to someone interested in infrastructure spend, even if you never used their exact words.</p>
+<p>To know what you&#39;re interested in, it uses what you share on your profile. Your industry, skills, experience and location. And how you&#39;ve engaged with posts over time.</p>
+<p>Step 2. Rank those posts for you.</p>
+<p>Here it looks at your history. What kind of posts you&#39;ve liked, commented on, and spent time reading.</p>
+<p>Not just how popular a post is. How well it fits you.</p>
+<p>LinkedIn put it this way.</p>
+<p class="cue">[On screen quote: We want the Feed to be relevant to your interests, not a popularity contest.]</p>
+<h3 id="what-linkedin-is-pushing-down-330-to-500">What LinkedIn is pushing down (3:30 to 5:00)</h3>
+<p class="cue">[On screen: 4 items, each crossed out]</p>
+<p>They were also clear about what they want less of.</p>
+<p>Engagement bait. Posts that ask you to comment yes to agree.</p>
+<p>Videos that don&#39;t match the text of the post.</p>
+<p>Engagement pods, comment automation tools and browser extensions that fake activity.</p>
+<p>And what one write up called recycled thought leadership. Posts that say the same thing everyone else says, with nothing behind it.</p>
+<p class="cue">[Rehook]</p>
+<p>Okay. That&#39;s what LinkedIn said.</p>
+<p>Now here&#39;s what I think it means if you&#39;re a founder trying to get customers, not likes.</p>
+<p>And I want to be clear. From here on, this is my reading, not LinkedIn&#39;s words.</p>
+<h3 id="what-it-means-for-founders-500-to-930">What it means for founders (5:00 to 9:30)</h3>
+<p class="cue">[On screen: 4 numbered takeaways]</p>
+<p>One. Your profile is now part of your reach.</p>
+<p>If the system uses your profile to understand who you are, a vague profile makes it harder to match your posts to the right people.</p>
+<p>If your headline says entrepreneur and visionary, it doesn&#39;t know who you&#39;re for.</p>
+<p>If it says helping finance teams close the books faster, it does.</p>
+<p>This is exactly why I rebuilt my profile on Day 1 before posting anything.</p>
+<p>Two. Pick one topic and stay on it.</p>
+<p>If the system matches posts by meaning, posting about 6 different things makes you hard to place.</p>
+<p>Pick the one problem your buyers have and talk about it from every angle.</p>
+<p>Three. Write for the reader who stays.</p>
+<p>Time spent reading is one of the signals. So a post your buyer actually reads to the end is worth more than a post that gets a quick like.</p>
+<p>That means specific beats clever. A real number, a real story, a real opinion.</p>
+<p>Four. Comments are where founders win.</p>
+<p>Remember, the system learns from how people engage over time.</p>
+<p>When you leave thoughtful comments on your buyers&#39; posts, you&#39;re showing up in their world, again and again.</p>
+<p>And you&#39;re doing it the way LinkedIn says it wants. Real people, real points of view. Not pods, not automation.</p>
+<h3 id="what-im-changing-on-the-challenge-account-930-to-1100">What I&#39;m changing on the challenge account (9:30 to 11:00)</h3>
+<p class="cue">[Screen: the challenge account]</p>
+<p>So here&#39;s what I&#39;m doing this week on my own account.</p>
+<p>My headline names exactly who I help. Done on Day 1.</p>
+<p>Every post this week stays on one topic: how founders turn LinkedIn into conversations with buyers.</p>
+<p>Every post has one specific thing in it. A number, a story, or a screenshot.</p>
+<p>And every day I comment on posts from founders I&#39;d actually want to talk to. Real comments, written by me.</p>
+<p>Tomorrow is the first weekly challenge update. You&#39;ll see exactly what 7 posts on a brand new account actually did.</p>
+<h3 id="outro-1100-to-end">Outro (11:00 to end)</h3>
+<p>The big idea is simple.</p>
+<p>LinkedIn has said it wants the feed to be about relevance, not popularity.</p>
+<p>That&#39;s good news for founders. You don&#39;t have to be famous. You have to be clearly useful to a specific group of people.</p>
+<p>If you want to know how your own profile and posts look through that lens, we do free LinkedIn audits for founders. Link in the description. Apply, and if it&#39;s a fit, we&#39;ll record one for your profile.</p>
+<p>See you tomorrow for the Day 8 results.</p>
+<p class="cue">[End screen: Day 8 challenge episode, or Day 1 until it&#39;s live]</p>
+</section><section class="sec ref" id="daily-filming-run-sheet"><h2>Daily filming run sheet</h2>
+<p>One 5 hour session a night, inside your midnight to 5 AM window, records 2 to 3 videos and keeps the LinkedIn challenge running. Times are Bangkok time. Publish every video at 9 PM Bangkok, which is 9 AM in New York and 2 PM in London.</p>
+<h3 id="the-nightly-session">The nightly session</h3>
+<table><thead><tr><th>Time</th><th>Block</th><th>What happens</th><th>Done when</th></tr></thead><tbody><tr><td>0:00</td><td>LinkedIn first</td><td>Post today&#39;s challenge post. Leave 10 real comments on posts from founders on your list</td><td>Post live, 10 comments left</td></tr><tr><td>0:30</td><td>Prep</td><td>Read tonight&#39;s scripts out loud once. Clear every [CHECK]. Open the screenshots and sources you need</td><td>No [CHECK] left open</td></tr><tr><td>0:50</td><td>Set check</td><td>Battery, storage, audio test of 10 seconds, framing, light. Clap at the start of each take for sync</td><td>Test clip played back with clean audio</td></tr><tr><td>1:00</td><td>Video A, talking head</td><td>Record section by section. Redo a section, not the whole video</td><td>Every section has 1 good take</td></tr><tr><td>1:45</td><td>Video A, screen</td><td>Record the screen parts in OBS, matching the cues in the script</td><td>Every screen cue recorded</td></tr><tr><td>2:05</td><td>Break</td><td>Stand up, water, 10 minutes away from the screen</td><td></td></tr><tr><td>2:15</td><td>Video B, talking head</td><td>Same as Video A</td><td>Every section has 1 good take</td></tr><tr><td>3:00</td><td>Video B, screen</td><td>Same as Video A</td><td>Every screen cue recorded</td></tr><tr><td>3:20</td><td>Video C (optional)</td><td>A Short or a founder story. 1 take, under 15 minutes total</td><td>Done or skipped on purpose</td></tr><tr><td>3:35</td><td>Thumbnails</td><td>3 photos per video: neutral, pointing, reacting. Same shirt as the video</td><td>9 frames saved</td></tr><tr><td>3:45</td><td>File and back up</td><td>Name files DAY02_A_cam, DAY02_A_screen. Copy to the MacBook and to the cloud</td><td>2 copies of everything</td></tr><tr><td>3:55</td><td>Edit tomorrow&#39;s video</td><td>Rough cut of the next video to publish, so the edit is never more than 1 day behind</td><td>Rough cut exported</td></tr><tr><td>4:50</td><td>Log</td><td>Write down tomorrow&#39;s scripts and anything to fix next time</td><td>Log updated</td></tr></tbody></table>
+<p>If the night runs short, drop Video C first, then move the edit to the afternoon. Never drop the LinkedIn post: the challenge depends on it.</p>
+<h3 id="week-1-recording-plan">Week 1 recording plan</h3>
+<table><thead><tr><th>Session</th><th>Record</th><th>Publish</th></tr></thead><tbody><tr><td>Tue 15 Dec, today</td><td>Day 1 challenge kickoff</td><td>Day 1 tonight, 9 PM</td></tr><tr><td>Night of 15 to 16 Dec</td><td>Day 2 Ramp teardown, Day 6 Short</td><td>Day 2 Wed 9 PM</td></tr><tr><td>Night of 16 to 17 Dec</td><td>Day 3 playbook, Day 5 founder story</td><td>Day 3 Thu 9 PM</td></tr><tr><td>Night of 17 to 18 Dec</td><td>Day 4 AI workflow, Day 7 algorithm explainer</td><td>Day 4 Fri 9 PM</td></tr><tr><td>Night of 18 to 19 Dec</td><td>Week 2: Days 9 and 10</td><td>Day 5 Sat 9 PM</td></tr><tr><td>Night of 19 to 20 Dec</td><td>Week 2: Days 11 and 12</td><td>Day 6 Sun 9 PM</td></tr><tr><td>Night of 20 to 21 Dec</td><td>Week 2: Days 13 and 14</td><td>Day 7 Mon 9 PM</td></tr><tr><td>Night of 21 to 22 Dec</td><td>Day 8 challenge ep 2, with the real 7 day numbers</td><td>Day 8 Tue 9 PM</td></tr></tbody></table>
+<p>Day 2 is the long one: give it the whole talking head block plus 40 minutes of screen time, and keep the Short as the only other video that night. Each Tuesday challenge episode is filmed the night before it goes out so the numbers are fresh. At 2 to 3 videos a night you&#39;ll be about 6 videos ahead by Day 14, close to the 7 video buffer in the plan. Week 2 scripts are needed by 18 Dec.</p>
+</section><section class="sec ref" id="free-linkedin-audit-apply-page"><h2>Free LinkedIn audit apply page</h2>
+<p>The page every YouTube description links to. Live at <a href="https://thefounderpen.com/free-audit/">thefounderpen.com/free-audit</a>. Founders who fit get a custom recorded audit and the option of a 30 minute call; everyone else gets the free swipe file straight away.</p>
+<h3 id="page-copy">Page copy</h3>
+<p>Page title: Free LinkedIn audit for founders</p>
+<p>Headline: Find out what&#39;s stopping your LinkedIn from bringing in buyers</p>
+<p>Subhead: Send us your profile. If it&#39;s a fit, we&#39;ll record a custom audit of your LinkedIn: what a buyer sees in the first 10 seconds, what your posts are missing, and the 3 changes we&#39;d make first.</p>
+<p>What you get:</p>
+<ul><li><p>A recorded walkthrough of your profile and your last 10 posts, made for you, not a template</p></li><li><p>The 3 changes we&#39;d make first, in order</p></li><li><p>An optional 30 minute call to go through it together</p></li></ul>
+<p>Who it&#39;s for:</p>
+<ul><li><p>Founders and CEOs of B2B AI and tech companies</p></li><li><p>Product live, seed to Series B</p></li><li><p>Your buyers, partners or investors are on LinkedIn, and your profile is quiet or posting into silence</p></li></ul>
+<p>Who it&#39;s not for: companies without a product yet, anyone chasing followers for their own sake, and B2C creators. If that&#39;s you, you&#39;ll still get our free swipe file.</p>
+<p>Why we do this: we take on a small number of founders at a time. The audit is how we find out whether we can help, and how you find out whether you want us to. No pitch in the audit itself.</p>
+<p>Credibility line: We&#39;ve grown company pages past 57,000 followers and a co founder&#39;s profile past 33,000, and we run LinkedIn for AI and tech founders every week.</p>
+<p>Button: Apply for a free audit</p>
+<h3 id="form-fields">Form fields</h3>
+<table><thead><tr><th>Field</th><th>Type</th><th>Options or help text</th><th>Required</th></tr></thead><tbody><tr><td>Your name</td><td>Text</td><td></td><td>Yes</td></tr><tr><td>Work email</td><td>Email</td><td></td><td>Yes</td></tr><tr><td>LinkedIn profile URL</td><td>URL</td><td>Paste the link to your personal profile</td><td>Yes</td></tr><tr><td>Company</td><td>Text</td><td>Company name and website</td><td>Yes</td></tr><tr><td>Stage</td><td>Dropdown</td><td>No product yet · Product live, pre seed · Seed · Series A · Series B · Series C or later · Bootstrapped and profitable</td><td>Yes</td></tr><tr><td>Monthly budget for LinkedIn growth</td><td>Dropdown</td><td>Not ready to invest yet · Under $1,500 · $1,500 to $3,000 · $3,000 to $5,000 · Over $5,000</td><td>Yes</td></tr><tr><td>Timeline</td><td>Dropdown</td><td>This month · In the next 3 months · Later this year · Just exploring</td><td>Yes</td></tr><tr><td>What do you want LinkedIn to bring you?</td><td>Short text</td><td>Customers, partners, investors, hires. One line is fine</td><td>No</td></tr><tr><td>Where did you find us?</td><td>Dropdown</td><td>YouTube · LinkedIn · Referral · Other</td><td>No</td></tr></tbody></table>
+<p>Small print under the button: We review every application by hand. Your details are only used to prepare your audit.</p>
+<h3 id="routing-rule">Routing rule</h3>
+<p>Qualified, if all 3 are true: stage is Product live pre seed, Seed, Series A, Series B or Bootstrapped and profitable; budget is $1,500 or more; timeline is this month or the next 3 months. Qualified applicants see thank you page A and get booked in for an audit. Everyone else sees thank you page B and gets the swipe file. Series C or later goes to A for a manual look.</p>
+<h3 id="thank-you-page-a-qualified">Thank you page A: qualified</h3>
+<p>Headline: Got it. Your audit is next.</p>
+<p>Body: We&#39;ll go through your profile and recent posts and record your audit within 5 working days. You&#39;ll get it by email at the address you gave us.</p>
+<p>If you&#39;d like to go through it live, book a 30 minute call below. We&#39;ll walk through the audit together and answer any questions, including pricing.</p>
+<p>Button: Book your 30 minute call</p>
+<p>P.S. While you wait, the swipe file is yours too. [Download the swipe file]</p>
+<p class="cue">[CHECK: confirm 5 working days is realistic before going live]</p>
+<h3 id="thank-you-page-b-not-a-fit-yet">Thank you page B: not a fit yet</h3>
+<p>Headline: Thanks. Here&#39;s something you can use today.</p>
+<p>Body: Based on your answers, a full audit isn&#39;t the best fit right now. That usually means it&#39;s a little early, not a no.</p>
+<p>So here&#39;s the swipe file we use with our own founders. It&#39;s free, and you can start using it this week.</p>
+<p>Button: Download the founder LinkedIn swipe file</p>
+<p>When things change, apply again. And the 100 day challenge on YouTube is where we share everything we learn, in public.</p>
+<h3 id="the-swipe-file-founder-linkedin-swipe-file">The swipe file: Founder LinkedIn swipe file</h3>
+<p>A short PDF in the Founder Pen style, about 8 pages.</p>
+<ol><li><p>The profile checklist: headline formula, banner, About as a letter, Featured with one link</p></li><li><p>The 5 weekly interview questions from the Day 3 video</p></li><li><p>10 opening lines that work for founders, each with a fill in the blank version</p></li><li><p>5 post templates: the belief post, the number post, the customer moment, the decision post, the milestone story</p></li><li><p>The comment formula: how to leave a comment that adds something, with 3 examples</p></li><li><p>The 2 Claude prompts from the Day 4 video</p></li></ol>
+<h3 id="confirmation-email-both-paths">Confirmation email (both paths)</h3>
+<p>Subject: Your LinkedIn audit application</p>
+<p>Body: Thanks for applying, [first name]. We&#39;ve got your details and we read every application ourselves. [Path A: Your audit will reach this inbox within 5 working days.] [Path B: Your swipe file is attached.] Joshua, Founder Pen</p>
+</section></main>
+<footer><div class="wrap">Built by Founder Pen for Joshua. Private working page, not indexed. The audit page is live at <a href="https://thefounderpen.com/free-audit/">thefounderpen.com/free-audit</a>.</div></footer>
+<script>
+const b=document.getElementById('tp');b.onclick=()=>{document.body.classList.toggle('tele');b.classList.toggle('on');b.textContent=document.body.classList.contains('tele')?'Exit teleprompter':'Teleprompter mode'};
+const L=[...document.querySelectorAll('.days a')],S=L.map(a=>document.querySelector(a.getAttribute('href')));
+addEventListener('scroll',()=>{let i=0;S.forEach((s,j)=>{if(s.offsetParent&&s.getBoundingClientRect().top<160)i=j});L.forEach((a,j)=>a.classList.toggle('on',j==i))},{passive:true});
+</script></body></html>
