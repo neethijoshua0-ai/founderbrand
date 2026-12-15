@@ -67,7 +67,7 @@
   {
    "sec": "hl",
    "step": "Reading your headline",
-   "html": "Your headline has <b>4 parts</b>. None of them says you make patient videos."
+   "html": "Your headline says you're <b>interested</b> in patient stories. It doesn't say what you found."
   },
   {
    "sec": "ab",
@@ -106,7 +106,7 @@
     "hl",
     0.75,
     0.5,
-    "Looks for the video offer from your message. It isn't here.",
+    "Wants a reason to trust you over a vendor. The headline doesn't give one.",
     false
    ],
    [
@@ -168,7 +168,7 @@
     ],
     "m": 30,
     "v": "\"Ron's offer sounded good. Is this a real service?\"",
-    "s": "This is your buyer, and you told us they sometimes sign off themselves. Your headline never mentions videos, About gets there in paragraph 4, and the first thing in Featured is a book on another site. There's no video they can watch and no sign of the 3 free ones."
+    "s": "This is your buyer, and you told us they sometimes sign off themselves. Your headline doesn't give them a reason to trust you over the next vendor, About gets to the videos in paragraph 4, and the first thing in Featured is a book on another site. There's no video they can watch and no sign of the 3 free ones."
    },
    "surgeon": {
     "n": "Cataract surgeon",
@@ -224,7 +224,7 @@
    [
     "Clarity",
     30,
-    "Your headline says what you're curious about, plus Author and Father. Not what you sell or who it's for."
+    "Your headline says what you're curious about, plus Author and Father. Not what you found, and your 1,085 post research is the strongest thing you have."
    ],
    [
     "Proof",
@@ -256,8 +256,8 @@
     "Shows in every comment"
    ],
    "r": "Ophthalmologist | Interested in the questions patients ask, the experiences they have and the stories that shape medical decisions | Author | Father",
-   "c": "It tells a surgeon you're thoughtful. It doesn't tell them you make patient videos for practices like theirs. Your headline sits next to every comment and every DM you send, so each one is a missed introduction.",
-   "n": "Ophthalmologist (UCLA, NYEE) | I help cataract and refractive practices share real patient stories on video, so the next patient hears from someone like them | Author | Father"
+   "c": "It tells a surgeon you're thoughtful. It doesn't tell them what you found. Your headline sits next to every comment and every DM you send, so each one is a missed introduction. We kept the pitch out of the new one on purpose: a headline that reads like a vendor gets tuned out, and your DM already makes the offer.",
+   "n": "Ophthalmologist (UCLA, NYEE) | I read 1,085 patient posts after premium lens surgery to find out why 20/20 patients still feel let down | Author | Father"
   },
   "ab": {
    "t": "About",
@@ -299,7 +299,7 @@
  "ba": {
   "beforeHead": "Ophthalmologist | Interested in the questions patients ask, the experiences they have and the stories that shape medical decisions | Author | Father",
   "beforeBody": "I'm an ophthalmologist trained at New York Eye and Ear Infirmary and UCLA… (around 2,300 characters, with the patient video offer in paragraph 4 and \"I'd love to connect\" at the end)",
-  "afterHead": "Ophthalmologist (UCLA, NYEE) | I help cataract and refractive practices share real patient stories on video, so the next patient hears from someone like them | Author | Father",
+  "afterHead": "Ophthalmologist (UCLA, NYEE) | I read 1,085 patient posts after premium lens surgery to find out why 20/20 patients still feel let down | Author | Father",
   "afterBody": "Patients researching premium lenses online find page after page of horror stories on Reddit. The happy patients, the ones we see in clinic every week, almost never share theirs."
  },
  "posts": {
@@ -419,11 +419,11 @@
  "fixes": [
   [
    14,
-   "Put the videos and the 3 free ones on your profile",
+   "Put your research in the headline, your offer in About",
    "30 minutes",
    "Biggest jump in Clarity and Next step",
    [
-    "Use our headline from the X ray, or write your own under 220 characters.",
+    "Use our headline from the X ray, or write your own under 220 characters. Lead with what you found, not what you sell.",
     "Open About with the Reddit horror stories line from your DMs.",
     "End About with the 3 free videos offer, in one sentence.",
     "Rename Services to patient story videos and video editing."
