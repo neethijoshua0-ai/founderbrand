@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ron, let's work this out together</title>
+<meta name="claude:search" content="An interactive walkthrough page for a call with an ophthalmologist who sells patient story videos to eye practices. It starts with discovery questions, shows his profile today, where he wants to be, what stands in the way, a 4 week plan, a before and after slider, a guarantee, a live payback calculator and a closing offer. Warm paper look with green accents.">
+<style>
+:root{--bg:#f7f5f0;--card:#fff;--ink:#1c1b18;--mute:#6b665e;--line:#e4dfd4;--acc:#0f5c4d;--accbg:#e4f0ec;--amb:#c98a1b;--ambbg:#fbf1dc;--bad:#a4491b;--badbg:#fbeee6}
+@media (prefers-color-scheme:dark){:root{--bg:#14120e;--card:#1d1a15;--ink:#f1ede6;--mute:#a39d92;--line:#34302a;--acc:#6fcdb8;--accbg:#17322c;--amb:#e8b44c;--ambbg:#352a12;--bad:#f0a07a;--badbg:#3a2418}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+h1,h2,h3{font-weight:500;margin:0;letter-spacing:-.01em}
+p{margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.rail{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:8px 12px;scrollbar-width:none}
+.rail a{flex:0 0 auto;text-decoration:none;color:var(--mute);font-size:13px;padding:6px 11px;border-radius:999px;border:1px solid transparent;white-space:nowrap}
+.rail a.on{background:var(--acc);color:var(--bg)}
+.rail a.done{color:var(--acc)}
+.w{max-width:900px;margin:0 auto;padding:0 18px}
+section{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.1}
+h2{font-size:clamp(24px,4.4vw,32px);line-height:1.2;margin-bottom:8px}
+.sub{color:var(--mute);margin:8px 0 22px;max-width:620px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.grid{display:grid;gap:12px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.btn{border:1px solid var(--acc);background:var(--acc);color:var(--bg);border-radius:999px;padding:12px 22px;font:inherit;cursor:pointer}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 16px;font:inherit;font-size:15px;cursor:pointer}
+.chip.on{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.hero{padding:44px 0 30px}
+.hero p{color:var(--mute);margin-top:12px;max-width:560px}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+.reveal.in{opacity:1;transform:none}
+</style>
+<nav class="rail" id="rail">
+ <a href="#s1">1 Questions</a><a href="#s2">2 Today</a><a href="#s3">3 In 90 days</a><a href="#s4">4 In the way</a><a href="#s5">5 The way</a><a href="#s6">6 Before and after</a><a href="#s7">7 Safe to try</a><a href="#s8">8 The math</a><a href="#s9">9 Start</a>
+</nav>
+
+<div class="w">
+<div class="hero">
+ <div class="eyebrow">Ron Tongbai and Founder Pen</div>
+ <h1>Let's work out how your patient stories turn into paying practices.</h1>
+ <p>No deck. We'll answer a few questions together, look at where you are, and build the plan on this page as we talk.</p>
+</div>
+
+<section id="s1">
+<style>
+.q{padding:16px 0;border-bottom:1px solid var(--line)}
+.q:last-child{border:0}
+.q label,.q .ql{display:block;font-size:17px;margin-bottom:10px}
+.val{color:var(--acc);font-variant-numeric:tabular-nums}
+.q input[type=range]{width:100%;accent-color:var(--acc)}
+.q .row{display:flex;gap:8px;flex-wrap:wrap}
+.q input[type=text]{width:100%;font:inherit;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.q .hint{color:var(--mute);font-size:14px;margin-top:6px}
+.step{display:flex;align-items:center;gap:12px}
+.step button{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:22px;cursor:pointer}
+.step .n{font-size:30px;min-width:48px;text-align:center;font-variant-numeric:tabular-nums}
+</style>
+<div class="eyebrow">1. A few questions first</div>
+<h2>Tell us where you are. The page will follow your answers.</h2>
+<p class="sub">Everything below updates as you answer.</p>
+<div class="card">
+ <div class="q"><div class="ql">How many practices have said yes to the 3 free videos?</div>
+  <div class="step"><button type="button" data-k="warm" data-d="-1" aria-label="fewer">−</button><span class="n" id="warmN">8</span><button type="button" data-k="warm" data-d="1" aria-label="more">+</button></div></div>
+ <div class="q"><div class="ql">How many of them have a patient lined up to film?</div>
+  <div class="step"><button type="button" data-k="lined" data-d="-1" aria-label="fewer">−</button><span class="n" id="linedN">0</span><button type="button" data-k="lined" data-d="1" aria-label="more">+</button></div></div>
+ <div class="q"><label for="val">What is one practice worth to you over its stay? <span class="val" id="valV">$300</span></label>
+  <input type="range" id="val" min="100" max="3000" step="50" value="300"><div class="hint">Your number so far: about $300 over 3 months.</div></div>
+ <div class="q"><label for="goal">How many paying practices would make the next 90 days a win? <span class="val" id="goalV">5</span></label>
+  <input type="range" id="goal" min="1" max="20" value="5"></div>
+ <div class="q"><div class="ql">How many hours a week can you give this?</div>
+  <div class="row" id="hrs"><button type="button" class="chip on" data-v="1">1 hour</button><button type="button" class="chip" data-v="2">2 hours</button><button type="button" class="chip" data-v="4">4 hours</button><button type="button" class="chip" data-v="8">More</button></div></div>
+ <div class="q"><label for="concern">What is your main concern about getting this right?</label>
+  <input type="text" id="concern" placeholder="In your own words"></div>
+</div>
+</section>
+
+<section id="s2">
+<style>
+.prof{display:grid;grid-template-columns:1.25fr 1fr;gap:14px}
+@media (max-width:720px){.prof{grid-template-columns:1fr}}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.ban{height:74px;background:linear-gradient(120deg,#2d6a5f,#7aa79c)}
+.pc .in{padding:0 16px 16px}
+.av{width:68px;height:68px;border-radius:50%;background:var(--amb);color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;margin-top:-36px;border:3px solid var(--card)}
+.nm{font-size:20px;margin-top:6px}
+.hl{margin-top:2px}
+.hot{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:transparent;border:1px dashed var(--line);border-radius:10px;padding:8px 10px;margin-top:8px;cursor:pointer;position:relative}
+.hot.on{border-color:var(--acc);background:var(--accbg)}
+.hot .pin{position:absolute;right:8px;top:8px;width:20px;height:20px;border-radius:50%;background:var(--bad);color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center}
+.hot small{display:block;color:var(--mute);font-size:13px}
+.bars{display:flex;align-items:flex-end;gap:5px;height:76px;margin-top:6px;position:relative}
+.bars i{flex:1;background:var(--line);border-radius:3px 3px 0 0;min-height:3px}
+.bars i.hi{background:var(--acc)}
+.med{position:absolute;left:0;right:0;border-top:1px dashed var(--bad);font-size:11px;color:var(--bad)}
+.side{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.side .t{font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
+.side .big{font-size:20px;line-height:1.3}
+.side .ok{color:var(--acc)}
+</style>
+<div class="eyebrow">2. Where you are today</div>
+<h2>Here is your profile the way a practice owner sees it.</h2>
+<p class="sub">Tap each part. Thinking like a busy surgeon with 5 seconds.</p>
+<div class="prof">
+ <div class="pc">
+  <div class="ban"></div>
+  <div class="in">
+   <div class="av">RT</div>
+   <div class="nm">Ron Tongbai, MD, MPH</div>
+   <div class="hl" style="color:var(--mute);font-size:14px">1,409 followers</div>
+   <button type="button" class="hot" data-i="0"><span class="pin">1</span>Ophthalmologist | Interested in the questions patients ask, the experiences they have and the stories that shape medical decisions | Author | Father<small>Headline</small></button>
+   <button type="button" class="hot" data-i="1"><span class="pin">2</span>About: your patient videos show up in paragraph 4<small>About</small></button>
+   <button type="button" class="hot" data-i="2"><span class="pin">3</span>Featured: a book link first, then two posts and a newsletter<small>Featured</small></button>
+   <button type="button" class="hot" data-i="3"><span class="pin">4</span>Services: Healthcare Consulting<small>Services</small></button>
+   <button type="button" class="hot" data-i="4"><span class="pin">5</span>Your last 11 posts, reactions each<small>Posts</small>
+    <div class="bars" id="bars"></div></button>
+  </div>
+ </div>
+ <div class="side" id="side">
+  <div class="t">What the practice owner sees</div>
+  <div class="big" id="sideBig">Tap a part of the profile.</div>
+  <div id="sideSub" style="color:var(--mute)">Start with the headline. It is the first thing anyone reads.</div>
+ </div>
+</div>
+</section>
+
+<section id="s3">
+<style>
+.dots{display:grid;grid-template-columns:repeat(10,1fr);gap:8px;max-width:520px;margin:6px 0 16px}
+.dots i{aspect-ratio:1;border-radius:50%;border:2px dashed var(--line);transition:all .35s}
+.dots i.warm{border:2px solid var(--amb);background:var(--ambbg)}
+.dots i.goal{border:2px solid var(--acc);background:var(--acc)}
+.leg{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
+.leg span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.leg .a::before{background:var(--ambbg);border:2px solid var(--amb)}
+.leg .g::before{background:var(--acc)}
+.big2{font-size:clamp(22px,4vw,30px);margin-top:14px}
+.big2 b{font-weight:500;color:var(--acc)}
+</style>
+<div class="eyebrow">3. Where you want to be</div>
+<h2>90 days from now.</h2>
+<p class="sub">Amber is who said yes. Green is who you want paying. Drag the goal above to move it.</p>
+<div class="dots" id="dots"></div>
+<div class="leg"><span class="a">said yes, not paying yet</span><span class="g">paying practice</span></div>
+<div class="big2" id="goalLine"></div>
+</section>
+
+<section id="s4">
+<style>
+.leak{cursor:pointer;text-align:left;font:inherit;color:inherit}
+.leak .n{width:30px;height:30px;border-radius:50%;background:var(--badbg);color:var(--bad);display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+.leak h3{font-size:18px}
+.leak .more{display:none;margin-top:8px;color:var(--mute);font-size:15px}
+.leak.on{border-color:var(--bad)}
+.leak.on .more{display:block}
+</style>
+<div class="eyebrow">4. What is in the way</div>
+<h2>Between 8 yeses and paying practices, 3 things leak.</h2>
+<p class="sub">Tap each one.</p>
+<div class="grid g2" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">
+ <button type="button" class="card leak"><div class="n">1</div><h3>Nothing to watch</h3><div class="more">A practice owner lands on your profile, and there is no patient video, no proof and no next step. The free offer lives only in your DMs.</div></button>
+ <button type="button" class="card leak"><div class="n">2</div><h3>No follow up after a yes</h3><div class="more">A yes goes cold in days. Someone has to follow up on every one of them, in the same voice, until a patient is lined up.</div></button>
+ <button type="button" class="card leak"><div class="n">3</div><h3>No moment to ask for the paid plan</h3><div class="more">The first free video is your best moment. Today nothing happens after it, so a free video stays a free video.</div></button>
+</div>
+</section>
+
+<section id="s5">
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.wk{display:none}
+.wk.on{display:block}
+.wk h3{font-size:22px;margin-bottom:6px}
+.wk ul{margin:10px 0 0;padding:0;list-style:none}
+.wk li{padding:9px 0 9px 28px;border-top:1px solid var(--line);position:relative}
+.wk li::before{content:"";position:absolute;left:4px;top:15px;width:12px;height:12px;border-radius:50%;background:var(--acc)}
+.leave{margin-top:12px;background:var(--accbg);border-radius:12px;padding:10px 14px;color:var(--acc)}
+.who{display:flex;gap:8px;margin:0 0 12px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+@media (max-width:560px){.cmp{grid-template-columns:1fr}}
+.cmp div{border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px}
+.cmp .k{font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);margin-bottom:4px}
+</style>
+<div class="eyebrow">5. The way there</div>
+<h2>4 weeks. We do the building, you keep the voice.</h2>
+<p class="sub">The Patient Stories Launch Sprint. Tap a week.</p>
+<div class="tabs" id="wtabs"><button type="button" class="chip on" data-w="0">Week 1 Sharpen</button><button type="button" class="chip" data-w="1">Week 2 Convert</button><button type="button" class="chip" data-w="2">Week 3 Attract</button><button type="button" class="chip" data-w="3">Week 4 Review</button></div>
+<div class="card">
+ <div class="wk on"><h3>Sharpen the offer and the profile</h3><ul><li>An offer working session: the result, what is included, price options, a guarantee</li><li>Profile rewritten: headline, About, Featured, Services</li><li>One patient video on the profile, the 3 free videos pinned</li></ul><div class="leave">You leave with: a clear offer and a profile that sells for you.</div></div>
+ <div class="wk"><h3>Convert the practices that said yes</h3><ul><li>4 follow up messages over 10 days for every yes, written for you</li><li>A one page "what happens next" for practice owners</li><li>A script for asking for the paid plan after the first free video</li></ul><div class="leave">You leave with: a system so none of your yeses go cold.</div></div>
+ <div class="wk"><h3>Attract the next practices</h3><ul><li>The first 4 posts, built from your research</li><li>A comment plan and a starter list of 25 practices</li><li>A cold message built on your Reddit stories angle</li></ul><div class="leave">You leave with: new practices finding you, and a way to reach the rest.</div></div>
+ <div class="wk"><h3>Review and plan</h3><ul><li>4 more posts, 8 in total</li><li>Who said yes, who paid, what to fix</li><li>The plan for your next 10 practices</li></ul><div class="leave">You leave with: numbers, and a clear next 90 days.</div></div>
+ <div class="cmp"><div><div class="k">We do</div>The writing, the scripts, the follow up, the posts, the planning</div><div><div class="k">You do</div>About 30 minutes a week, approve what we write, bring the patients and consent</div></div>
+</div>
+</section>
+
+<section id="s6">
+<style>
+.ba{position:relative;display:grid;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card);touch-action:pan-y;user-select:none}
+.ba .sd{grid-area:1/1;padding:16px 18px;min-width:0}
+.ba .af{background:var(--accbg);clip-path:inset(0 0 0 var(--p,50%))}
+.ba .tag{font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.ba .bf .tag{color:var(--bad)}
+.ba .af .tag{color:var(--acc)}
+.ba .rw{padding:10px 0;border-top:1px solid var(--line)}
+.ba .rw small{display:block;color:var(--mute);font-size:12px;margin-bottom:2px}
+.ba .rw div{font-size:15px;line-height:1.4}
+.ba .knob{position:absolute;top:0;bottom:0;left:var(--p,50%);width:2px;background:var(--acc);pointer-events:none}
+.ba .knob span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:var(--acc);color:var(--bg);display:flex;align-items:center;justify-content:center;font-size:15px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+</style>
+<div class="eyebrow">6. Before and after</div>
+<h2>The same profile, after week 1.</h2>
+<p class="sub">Drag to compare. Today on the left of the line, after the Sprint on the right.</p>
+<div class="ba" id="ba">
+ <div class="sd bf"><div class="tag">Today</div>
+  <div class="rw"><small>Headline</small><div>Ophthalmologist | Interested in the questions patients ask, the experiences they have and the stories that shape medical decisions | Author | Father</div></div>
+  <div class="rw"><small>Featured first</small><div>A link to a book. No video to watch.</div></div>
+  <div class="rw"><small>Your research post, first line</small><div>The hardest premium patient is not the one with a complication<br>0 reactions, 1 comment</div></div>
+ </div>
+ <div class="sd af"><div class="tag">After the Sprint</div>
+  <div class="rw"><small>Headline</small><div>Ophthalmologist | Patient videos for eye practices | Trained at UCLA and NYEE | Read 1,085 patient posts: 190 of 795 unhappy ones said nobody told them</div></div>
+  <div class="rw"><small>Featured first</small><div>A patient story video, your research, and "3 free patient videos for your practice".</div></div>
+  <div class="rw"><small>Your research post, first line</small><div>I read 1,085 posts by patients after premium lens surgery. In 795 unhappy or mixed ones, 190 said they were never told. In 290 happy ones, 5 did. That gap opens in one place, and it isn't the OR:</div></div>
+ </div>
+ <div class="knob"><span>&#8596;</span></div>
+ <input type="range" id="baR" min="0" max="100" value="50" aria-label="Compare today and after">
+</div>
+</section>
+
+<section id="s7">
+<style>
+.gar{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.gar .card h3{font-size:18px;margin-bottom:4px}
+.gar .card p{color:var(--mute);font-size:15px}
+.gar .ic{width:34px;height:34px;border-radius:10px;background:var(--accbg);color:var(--acc);display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+</style>
+<div class="eyebrow">7. Why it is safe to try</div>
+<h2>You carry very little of the risk.</h2>
+<p class="sub">Three promises, and how the Sprint lowers your effort.</p>
+<div class="gar">
+ <div class="card"><div class="ic">1</div><h3>Everything live, or we keep going</h3><p>The profile, the follow up flow and the posts are all live by the end of week 4. If not, we keep working at no cost until they are.</p></div>
+ <div class="card"><div class="ic">2</div><h3>Your voice, your approval</h3><p>We start from your words and your research, and nothing goes out without your yes.</p></div>
+ <div class="card"><div class="ic">3</div><h3>Nothing is wasted</h3><p>If you move to our monthly plan within 30 days, the Sprint fee is credited.</p></div>
+</div>
+<div class="grid g2" style="margin-top:12px">
+ <div class="card"><div class="eyebrow" style="margin:0 0 4px">Honest note</div><p style="color:var(--mute);font-size:15px">We guarantee the launch. We can not promise how many practices will pay. That depends on your offer and the practices. We make it as likely as we can.</p></div>
+ <div class="card"><div class="eyebrow" style="margin:0 0 4px">Your effort</div><p style="font-size:15px">About <span class="val" id="hrsE">1 hour</span> a week, as you said. We write, follow up and plan. You approve and bring the patients.</p></div>
+</div>
+</section>
+
+<section id="s8">
+<style>
+.opt{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}
+.rowr{margin:12px 0}
+.rowr label{display:flex;justify-content:space-between;gap:10px}
+.rowr input[type=range]{width:100%;accent-color:var(--acc)}
+.rowr input[type=number]{width:140px;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font-size:18px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:14px}
+.res div{background:var(--accbg);border-radius:12px;padding:12px 14px}
+.res .n{font-size:26px;font-variant-numeric:tabular-nums}
+.res .k{font-size:13px;color:var(--mute)}
+.res .neg{background:var(--badbg)}
+.cmpb{margin-top:14px}
+.cmpb .b{height:26px;border-radius:7px;margin:6px 0;display:flex;align-items:center;padding:0 10px;font-size:13px;color:#fff;transition:width .4s;min-width:70px;white-space:nowrap}
+.cmpb .b1{background:var(--bad)}
+.cmpb .b2{background:var(--acc)}
+.ve{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-top:14px}
+.ve div{border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px}
+.ve .k{font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);margin-bottom:3px}
+</style>
+<div class="eyebrow">8. Does the math work for you</div>
+<h2>Let's test it with your numbers.</h2>
+<p class="sub">Change the sliders. If it does not work, we will see that together.</p>
+<div class="card">
+ <div class="rowr"><label for="conv"><span>Practices that become paying, out of <span id="warmE">8</span></span><span class="val" id="convV">3</span></label><input type="range" id="conv" min="0" max="8" value="3"></div>
+ <div style="font-size:15px;color:var(--mute)">What is one practice worth?</div>
+ <div class="opt" id="plan"><button type="button" class="chip on" data-p="today">Today: <span id="todayV">$300</span></button><button type="button" class="chip" data-p="m3">$500 a month, 3 months</button><button type="button" class="chip" data-p="m6">$500 a month, 6 months</button></div>
+ <div class="rowr"><label for="fee"><span>The Sprint investment</span></label><input type="number" id="fee" inputmode="numeric" placeholder="type it" min="0" step="50"></div>
+ <div class="res">
+  <div><div class="n" id="rRev">$0</div><div class="k">Worth to you from the practices that convert</div></div>
+  <div id="rNeedC"><div class="n" id="rNeed">enter the investment</div><div class="k">Practices that pay it back</div></div>
+  <div id="rNetC"><div class="n" id="rNet">enter the investment</div><div class="k">Left after the investment</div></div>
+ </div>
+ <div class="cmpb"><div class="b b1" id="bFee" style="width:0">Investment</div><div class="b b2" id="bRev" style="width:0">Worth to you</div></div>
+ <p style="margin-top:12px;color:var(--mute);font-size:15px" id="mathMsg"></p>
+</div>
+<div class="ve">
+ <div><div class="k">Result you want</div>More practices reaching out and paying.</div>
+ <div><div class="k">Likelihood</div>Your research, 8 warm practices, a follow up system, a launch guarantee.</div>
+ <div><div class="k">Time</div>4 weeks, and week 1 is already visible.</div>
+ <div><div class="k">Effort</div>We write and follow up. You approve.</div>
+</div>
+</section>
+
+<section id="s9" style="border:0;padding-bottom:70px">
+<style>
+.stk{list-style:none;margin:0;padding:0}
+.stk li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);opacity:.35;transition:opacity .4s}
+.stk li.in{opacity:1}
+.stk li::before{content:"\2713";flex:0 0 24px;height:24px;border-radius:50%;background:var(--acc);color:var(--bg);display:flex;align-items:center;justify-content:center;font-size:13px;margin-top:2px}
+.stk li.bn::before{background:var(--amb)}
+.recap{background:var(--ambbg);border-radius:12px;padding:12px 16px;margin:14px 0;font-size:15px}
+.fin{margin-top:16px}
+.ok{display:none;margin-top:14px;background:var(--accbg);color:var(--acc);border-radius:12px;padding:14px 16px}
+footer{padding:26px 0 40px;color:var(--mute);font-size:13px}
+</style>
+<div class="eyebrow">9. Starting</div>
+<h2>The Patient Stories Launch Sprint.</h2>
+<p class="sub">Everything we just walked through, in one place.</p>
+<div class="card">
+ <ul class="stk" id="stk">
+  <li>An offer working session, so your core service is built around the result practices want</li>
+  <li>Your profile rewritten: headline, About, Featured, Services</li>
+  <li>One patient video on the profile and the 3 free videos pinned</li>
+  <li>A follow up flow for every practice that says yes</li>
+  <li>A "what happens next" page and a script for asking for the paid plan</li>
+  <li>8 posts in your voice, built from your research</li>
+  <li>A comment plan, a starter list of 25 practices and a cold message</li>
+  <li>A 30 minute call every week for 4 weeks, then your plan for the next 10 practices</li>
+  <li class="bn">Start today: we write the follow up message for each of your <span id="warmB">8</span> practices before our first weekly call</li>
+ </ul>
+ <div class="recap" id="recap"></div>
+ <div style="font-size:15px;color:var(--mute)">Investment: <span class="val" id="feeFinal">we agree it together on this call</span></div>
+ <div class="fin"><div style="margin-bottom:8px">When should we start?</div>
+  <div class="opt" id="day"><button type="button" class="chip" data-v="tomorrow">Tomorrow</button><button type="button" class="chip" data-v="Thursday">Thursday</button><button type="button" class="chip" data-v="next week">Next week</button></div>
+  <button type="button" class="btn" id="go">Let's start</button>
+  <div class="ok" id="ok"></div></div>
+</div>
+<footer>Prepared for Ron Tongbai by Founder Pen. Founder Pen is not affiliated with LinkedIn or Reddit.</footer>
+</section>
+</div>
+
+<script>
+(function(){
+var S={warm:8,lined:0,val:300,goal:5,hrs:1,concern:'',conv:3,plan:'today',fee:'',day:''};
+function $(i){return document.getElementById(i)}
+function money(x){return '$'+Math.round(x).toLocaleString('en-US')}
+function qa(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+
+/* rail */
+var secs=qa('section'),links=qa('#rail a');
+function railUpdate(){
+  var y=window.scrollY+140,cur=0;
+  secs.forEach(function(s,i){if(s.offsetTop<=y)cur=i});
+  links.forEach(function(a,i){a.classList.toggle('on',i===cur);a.classList.toggle('done',i<cur)});
+  var on=links[cur];if(on&&on.scrollIntoView){var r=$('rail');r.scrollLeft=on.offsetLeft-20}
+}
+window.addEventListener('scroll',railUpdate,{passive:true});railUpdate();
+
+/* reveals */
+function io(sel,cls,thr){
+  if(!('IntersectionObserver' in window)){qa(sel).forEach(function(e){e.classList.add(cls)});return}
+  var o=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add(cls);o.unobserve(x.target)}})},{threshold:thr||.15});
+  qa(sel).forEach(function(e){o.observe(e)});
+}
+qa('section .card,section .gar>div,.ba,.dots').forEach(function(e){e.classList.add('reveal')});
+io('.reveal','in');
+var stk=qa('#stk li');
+if('IntersectionObserver' in window){
+  var o2=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){stk.forEach(function(li,i){setTimeout(function(){li.classList.add('in')},i*140)});o2.disconnect()}})},{threshold:.2});
+  o2.observe($('stk'));
+}else{stk.forEach(function(li){li.classList.add('in')})}
+
+/* section 1 */
+qa('.step button').forEach(function(b){b.addEventListener('click',function(){
+  var k=b.dataset.k,d=+b.dataset.d;
+  S[k]=Math.max(0,Math.min(20,S[k]+d));
+  if(k==='warm'&&S.lined>S.warm)S.lined=S.warm;
+  if(k==='lined'&&S.lined>S.warm)S.lined=S.warm;
+  if(S.conv>S.warm)S.conv=S.warm;
+  render();
+})});
+$('val').addEventListener('input',function(){S.val=+this.value;render()});
+$('goal').addEventListener('input',function(){S.goal=+this.value;render()});
+$('concern').addEventListener('input',function(){S.concern=this.value;renderRecap()});
+qa('#hrs .chip').forEach(function(c){c.addEventListener('click',function(){
+  S.hrs=+c.dataset.v;qa('#hrs .chip').forEach(function(x){x.classList.toggle('on',x===c)});render()})});
+
+/* section 2 */
+var notes=[
+ ['It reads like a bio. Nothing says you help practices with patient stories.','A busy surgeon decides in 5 seconds whether you are relevant. The headline does not say.'],
+ ['Your patient videos only appear in paragraph 4.','Most visitors never scroll there. Your best offer is hidden.'],
+ ['A book link comes first. There is no video to watch.','Your strongest proof is a patient telling their story. It should be the first thing they see.'],
+ ['One service listed: Healthcare Consulting.','Nothing about patient stories, so a practice searching for exactly this will not find it.'],
+ ['Median 1 reaction and 1 comment on your last 11 posts.','Your best recent post got 9. Your research post got 0. The ideas are strong. They are not reaching practice owners yet.']];
+qa('.hot').forEach(function(h){h.addEventListener('click',function(){
+  var i=+h.dataset.i;qa('.hot').forEach(function(x){x.classList.toggle('on',x===h)});
+  $('sideBig').textContent=notes[i][0];$('sideSub').textContent=notes[i][1];$('sideBig').className='big';
+})});
+var posts=[0,5,9,1,1,0,2,1,4,1,0],mx=9,bh='';
+posts.forEach(function(p){bh+='<i class="'+(p>1?'hi':'')+'" style="height:'+Math.max(4,Math.round(p/mx*100))+'%" title="'+p+' reactions"></i>'});
+$('bars').innerHTML=bh+'<div class="med" style="bottom:'+(1/mx*100)+'%">median 1</div>';
+
+/* section 3 */
+var dh='';for(var i=0;i<20;i++)dh+='<i></i>';$('dots').innerHTML=dh;
+function dots(){
+  qa('#dots i').forEach(function(d,i){d.className=(i<S.goal?'goal':(i<S.warm?'warm':''))});
+  $('goalLine').innerHTML='<b>'+S.goal+' paying practices</b> is worth about <b>'+money(S.goal*S.val)+'</b> to you, from '+S.warm+' warm ones today.';
+}
+
+/* section 4 */
+qa('.leak').forEach(function(l){l.addEventListener('click',function(){l.classList.toggle('on')})});
+
+/* section 5 */
+qa('#wtabs .chip').forEach(function(c){c.addEventListener('click',function(){
+  var w=+c.dataset.w;qa('#wtabs .chip').forEach(function(x){x.classList.toggle('on',x===c)});
+  qa('.wk').forEach(function(e,i){e.classList.toggle('on',i===w)})})});
+
+/* section 6 */
+var ba=$('ba'),bi=$('baR');
+function setP(v){ba.style.setProperty('--p',v+'%')}
+bi.addEventListener('input',function(){setP(this.value)});
+setP(50);
+var played=false;
+if('IntersectionObserver' in window){
+  var o3=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting&&!played){played=true;var v=50,dir=-1,t=0;
+    var iv=setInterval(function(){t++;v+=dir*2;if(v<=22)dir=1;if(v>=50&&dir===1){clearInterval(iv);v=50}bi.value=v;setP(v)},24)}})},{threshold:.5});
+  o3.observe(ba);
+}
+
+/* section 8 */
+qa('#plan .chip').forEach(function(c){c.addEventListener('click',function(){
+  S.plan=c.dataset.p;qa('#plan .chip').forEach(function(x){x.classList.toggle('on',x===c)});render()})});
+$('conv').addEventListener('input',function(){S.conv=+this.value;render()});
+$('fee').addEventListener('input',function(){S.fee=this.value;render()});
+function per(){return S.plan==='today'?S.val:(S.plan==='m3'?1500:3000)}
+function math(){
+  $('conv').max=S.warm;if(S.conv>S.warm)S.conv=S.warm;$('conv').value=S.conv;
+  $('convV').textContent=S.conv;$('warmE').textContent=S.warm;$('todayV').textContent=money(S.val);
+  var p=per(),rev=S.conv*p,fee=parseFloat(S.fee);
+  $('rRev').textContent=money(rev);
+  var has=fee>0;
+  if(has){
+    var need=Math.ceil(fee/p),net=rev-fee;
+    $('rNeed').textContent=need+' of '+S.warm;$('rNet').textContent=(net<0?'-':'')+money(Math.abs(net));
+    $('rNeedC').className=need>S.warm/2?'neg':'';$('rNetC').className=net<0?'neg':'';
+    var m=Math.max(fee,rev,1);
+    $('bFee').style.width=Math.max(18,fee/m*100)+'%';$('bRev').style.width=Math.max(18,rev/m*100)+'%';
+    $('bFee').textContent='Investment '+money(fee);$('bRev').textContent='Worth to you '+money(rev);
+    $('mathMsg').textContent=need>S.warm?'At this value even all '+S.warm+' practices would not pay it back, so we would fix the offer first.':(net>=0?'At these numbers the investment is covered, with '+money(net)+' left over.':'You need '+need+' of your '+S.warm+' practices to pay. If the real value per practice is higher, that number drops fast.');
+  }else{
+    $('rNeed').textContent='enter the investment';$('rNet').textContent='enter the investment';
+    $('rNeedC').className='';$('rNetC').className='';
+    $('bFee').style.width='0';$('bRev').style.width=Math.max(18,rev?100:0)+'%';$('bRev').textContent='Worth to you '+money(rev);
+    $('mathMsg').textContent='';
+  }
+  $('feeFinal').textContent=has?money(fee):'we agree it together on this call';
+}
+
+/* section 9 */
+function renderRecap(){
+  var t='You told us: '+S.warm+' practices said yes'+(S.lined?', '+S.lined+' have a patient lined up':'')+'. A practice is worth about '+money(S.val)+'. You want '+S.goal+' paying in 90 days, with about '+S.hrs+(S.hrs===1?' hour':' hours')+' a week.';
+  if(S.concern.trim())t+=' Your main concern: "'+S.concern.trim().replace(/[<>]/g,'')+'".';
+  $('recap').textContent=t;
+}
+qa('#day .chip').forEach(function(c){c.addEventListener('click',function(){
+  S.day=c.dataset.v;qa('#day .chip').forEach(function(x){x.classList.toggle('on',x===c)})})});
+$('go').addEventListener('click',function(){
+  var d=S.day||'the day we agree';
+  $('ok').style.display='block';
+  $('ok').textContent='We start '+d+'. Next: we send the invoice and a welcome note, and the first thing we do is write the follow up for each of your '+S.warm+' practices.';
+});
+
+function render(){
+  $('warmN').textContent=S.warm;$('linedN').textContent=S.lined;$('valV').textContent=money(S.val);$('goalV').textContent=S.goal;
+  $('hrsE').textContent=S.hrs+(S.hrs===1?' hour':' hours');$('warmB').textContent=S.warm;
+  dots();math();renderRecap();
+}
+render();
+})();
+</script>
+</body>
+</html>
