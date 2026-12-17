@@ -225,7 +225,7 @@ body.lt .pv{color:var(--dk)}
 .duel{display:grid;grid-template-columns:1fr 1fr;gap:14px;height:min(46vh,420px)}
 .duel>div{position:relative;border-radius:18px;background:rgba(13,52,66,.6);border:1px solid var(--line);overflow:hidden}
 .duel canvas{position:absolute;inset:0;width:100%;height:100%}
-.duel .k{position:absolute;left:14px;top:12px;z-index:2}
+.duel .k{position:absolute;left:10px;top:10px;z-index:2;background:rgba(8,42,53,.85);padding:6px 10px;border-radius:12px}
 .duel .k b{display:block;font:700 34px var(--disp);font-variant-numeric:tabular-nums}
 .duel .k small{font-size:12px;color:var(--soft)}
 @media (max-width:900px){.tn{grid-template-columns:1fr}}
@@ -739,7 +739,7 @@ addEventListener('resize',()=>{track.style.transition='none';track.style.transfo
 addEventListener('hashchange',()=>{const m=location.hash.match(/^#s(\d+)$/);if(m)go(+m[1])});
 /* dot duel */
 function dotField(cv,n,color,cols){const r=cv.getBoundingClientRect(),dpr=Math.min(devicePixelRatio,2);cv.width=r.width*dpr;cv.height=r.height*dpr;const g=cv.getContext('2d');g.scale(dpr,dpr);const W=r.width,H=r.height,pad=12,top=70;
- const area=(W-pad*2)*(H-top-pad),cell=Math.max(2.2,Math.sqrt(area/Math.max(n,1))*.98),c=Math.floor((W-pad*2)/cell);const pts=[];for(let i=0;i<n;i++){const x=pad+(i%c)*cell+cell/2,y=H-pad-Math.floor(i/c)*cell-cell/2;pts.push([x,y])}
+ const area=(W-pad*2)*(H-top-pad),cell=Math.min(n<50?40:999,Math.max(2.2,Math.sqrt(area/Math.max(n,1))*.98)),c=Math.floor((W-pad*2)/cell);const pts=[];for(let i=0;i<n;i++){const x=pad+(i%c)*cell+cell/2,y=H-pad-Math.floor(i/c)*cell-cell/2;pts.push([x,y])}
  const s=performance.now(),rad=Math.min(cell*.38,n<50?9:cell*.38);(function f(t){const p=RM?1:clamp((t-s)/1600,0,1);g.clearRect(0,0,W,H);g.fillStyle=color;const k=Math.floor(n*ease(p));for(let i=0;i<k;i++){g.beginPath();g.arc(pts[i][0],pts[i][1],rad,0,7);g.fill()}if(p<1)requestAnimationFrame(f)})(s)}
 hooks.s3=()=>setTimeout(()=>{dotField($('#dA'),4608,'#FFC94A');dotField($('#dB'),13,'#FF6A55')},500);
 /* 146K dots */
