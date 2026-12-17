@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Founder Pen for RemoteStar</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="A growth audit for RemoteStar, from Founder Pen.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="From viral moment to pipeline. A growth audit for RemoteStar.">
+<meta property="og:description" content="Every channel, real numbers, and what it looks like fixed.">
+<meta property="og:url" content="https://thefounderpen.com/remotestar/">
+<meta property="og:image" content="https://thefounderpen.com/remotestar/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="A horizontal slide audit page from Founder Pen for RemoteStar and its founder. Each slide covers one channel or finding with real screenshots, highlight rings, animated counters and a 3D particle backdrop, moved through with a Next button. Sky blue and deep night colours with a gold star motif, like a cinematic pitch deck on the web.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--night:#04161D;--deep:#082A35;--card:#0D3442;--line:rgba(190,230,240,.14);--sky:#CFE6EF;--mist:#EAF5F9;--teal:#2A8BA7;--star:#FFC94A;--bad:#FF6A55;--txt:#EAF4F7;--soft:#9DBDC8;--dk:#06212B;--dks:#3F6170;--disp:'Sora',system-ui,sans-serif;--ser:'Instrument Serif',Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--night);color:var(--txt);font:16px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.grain{position:fixed;inset:-50%;z-index:60;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr 1.2s steps(6) infinite}
+@keyframes gr{0%{transform:translate(0,0)}50%{transform:translate(-4%,3%)}100%{transform:translate(3%,-2%)}}
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:18px clamp(18px,4vw,56px);pointer-events:none}
+.nav>*{pointer-events:auto}
+.logo{display:flex;align-items:center;gap:10px;font:600 17px var(--disp);color:var(--txt);text-decoration:none;transition:color .6s}
+.logo svg{height:26px;width:auto;fill:currentColor;transition:transform .6s cubic-bezier(.2,1.4,.3,1)}.logo:hover svg{transform:rotate(-14deg)}
+.logo span{opacity:.6;font-weight:400}
+.nr{display:flex;align-items:center;gap:18px}
+.cnt{font:500 14px var(--disp);letter-spacing:.04em;opacity:.7;font-variant-numeric:tabular-nums}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 22px;border-radius:999px;border:0;background:var(--star);color:var(--dk);font:600 15px var(--disp);text-decoration:none;cursor:pointer;transition:transform .3s,box-shadow .3s}
+.btn:hover{box-shadow:0 10px 40px rgba(255,201,74,.45)}
+.btn.gh{background:transparent;color:inherit;border:1px solid currentColor}
+body.lt .logo,body.lt .cnt{color:var(--dk)}
+.track{position:relative;z-index:2;display:flex;height:100dvh;transition:transform 1.1s cubic-bezier(.77,0,.18,1);will-change:transform}
+.sl{flex:0 0 100vw;height:100dvh;position:relative;overflow:hidden;padding:92px clamp(20px,5vw,84px) 104px;display:flex;flex-direction:column}
+.sl.lt{background:var(--sky);color:var(--dk)}
+.sl.lt::before,.sl.lt::after{content:"";position:absolute;border-radius:50%;filter:blur(40px);background:radial-gradient(closest-side,#fff,rgba(255,255,255,0));pointer-events:none;animation:cloud 26s ease-in-out infinite alternate}
+.sl.lt::before{width:52vw;height:30vh;left:-12vw;top:-8vh;opacity:.9}
+.sl.lt::after{width:44vw;height:26vh;right:-10vw;bottom:-6vh;opacity:.75;animation-delay:-9s}
+@keyframes cloud{to{transform:translate(6vw,2vh) scale(1.1)}}
+.sl.dk{background:radial-gradient(120% 90% at 80% 10%,rgba(42,139,167,.22),transparent 60%),radial-gradient(90% 80% at 0% 100%,rgba(255,201,74,.06),transparent 60%),transparent}
+.in{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;max-width:1440px;width:100%;margin:0 auto;min-height:0}
+.ey{display:inline-flex;align-items:center;gap:10px;font:600 13px var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--star)}
+.lt .ey{color:#1C6F88}
+.ey::before{content:"";width:22px;height:22px;background:currentColor;-webkit-mask:var(--starsvg) center/contain no-repeat;mask:var(--starsvg) center/contain no-repeat}
+:root{--starsvg:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 0l9 37 37-9-30 24 30 24-37-9-9 37-9-37-37 9 30-24L4 28l37 9z'/%3E%3C/svg%3E")}
+h1,h2{font-family:var(--disp);font-weight:700;letter-spacing:-.03em;line-height:1.02;margin:14px 0 0}
+h1{font-size:clamp(44px,7.4vw,118px)}
+h2{font-size:clamp(32px,4.1vw,64px);max-width:1180px}
+h1 em,h2 em{font-family:var(--ser);font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--star)}
+.lt h2 em{color:#1C6F88}
+h2 em.b,h1 em.b{color:var(--bad)}
+.lt h2 em.b{color:#D9422C}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.w>b{display:inline-block;font-weight:inherit;transform:translateY(105%);transition:transform 1s cubic-bezier(.2,.9,.2,1)}
+.sl.on .w>b{transform:none}
+.lede{font-size:clamp(17px,1.35vw,21px);color:var(--soft);max-width:640px;margin:22px 0 0}
+.lt .lede{color:var(--dks)}
+.a{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d,0) * 1s)}
+.sl.on .a{opacity:1;transform:none}
+.sp{flex:1;min-height:20px}
+.foot{font-size:13px;color:var(--soft);opacity:.85;margin-top:16px}
+.lt .foot{color:var(--dks)}
+.bad{color:var(--bad)}.gold{color:var(--star)}
+.lt .bad{color:#D9422C}
+/* screenshot frames */
+.fr{position:relative;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 2px 0 rgba(255,255,255,.08) inset,0 40px 90px -20px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.08);transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.lt .fr{box-shadow:0 40px 80px -24px rgba(6,40,52,.45),0 0 0 1px rgba(6,40,52,.08)}
+.fr .bar{display:flex;align-items:center;gap:7px;height:30px;padding:0 12px;background:#EEF2F4;border-bottom:1px solid #DCE3E7}
+.fr .bar i{width:10px;height:10px;border-radius:50%;background:#E66A5C}.fr .bar i+i{background:#F2BE4B}.fr .bar i+i+i{background:#5DC26A}
+.fr .bar span{margin-left:10px;flex:1;max-width:320px;height:18px;border-radius:9px;background:#fff;color:#6B7F88;font:500 11px/18px Inter;padding:0 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.im{position:relative}.im img{display:block;width:100%;height:auto}
+.ring{position:absolute;border:3px solid var(--bad);border-radius:12px;opacity:0;transform:scale(1.7);pointer-events:none}
+.ring.g{border-color:var(--star)}
+.sl.on .ring{animation:rin .55s cubic-bezier(.2,1.5,.4,1) forwards,pul 2.2s ease-out infinite;animation-delay:calc(var(--rd,1.1) * 1s),calc(var(--rd,1.1) * 1s + .6s)}
+@keyframes rin{to{opacity:1;transform:none}}
+@keyframes pul{0%{box-shadow:0 0 0 0 rgba(255,106,85,.55)}100%{box-shadow:0 0 0 18px rgba(255,106,85,0)}}
+.tag{position:absolute;z-index:3;white-space:nowrap;background:var(--bad);color:#2A0B05;font:700 15px var(--disp);padding:8px 14px;border-radius:10px;box-shadow:0 14px 30px -8px rgba(255,106,85,.6);opacity:0;transform:translateY(10px) scale(.9);transition:.5s cubic-bezier(.2,1.4,.4,1);transition-delay:calc(var(--td,1.5) * 1s)}
+.tag.g{background:var(--star);color:var(--dk);box-shadow:0 14px 30px -8px rgba(255,201,74,.6)}
+.sl.on .tag{opacity:1;transform:none}
+.cap{font:500 13px var(--disp);letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.lt .cap{color:var(--dks)}
+.cap b{width:8px;height:8px;border-radius:50%;background:var(--bad);box-shadow:0 0 12px var(--bad)}
+.cap b.g{background:var(--star);box-shadow:0 0 12px var(--star)}
+.float{animation:fl 7s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-12px)}}
+.card{background:rgba(13,52,66,.72);border:1px solid var(--line);border-radius:22px;padding:22px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.lt .card{background:rgba(255,255,255,.62);border-color:rgba(6,40,52,.08)}
+.num{font:700 clamp(34px,3.6vw,58px)/1 var(--disp);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.lbl{font-size:14px;color:var(--soft);margin-top:6px}
+.lt .lbl{color:var(--dks)}
+/* bottom controls */
+.ctl{position:fixed;z-index:50;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px clamp(18px,4vw,56px)}
+.dots{display:flex;gap:6px;flex-wrap:wrap;max-width:46vw}
+.dots button{width:26px;height:26px;border:0;padding:0;background:transparent;cursor:pointer;position:relative}
+.dots button::after{content:"";position:absolute;left:3px;right:3px;top:11px;height:4px;border-radius:2px;background:currentColor;opacity:.22;transition:.4s}
+.dots button.on::after{opacity:1;background:var(--star)}
+body.lt .dots button{color:var(--dk)}
+.dots button{color:var(--txt)}
+.nx{display:flex;align-items:center;gap:12px}
+.pv{width:52px;height:52px;border-radius:50%;border:1px solid currentColor;background:transparent;color:var(--txt);cursor:pointer;display:grid;place-items:center;transition:.3s}
+body.lt .pv{color:var(--dk)}
+.pv svg,.nb svg{width:20px;height:20px}
+.nb{min-height:56px;padding:0 10px 0 26px;gap:16px;font-size:16px}
+.nb i{width:38px;height:38px;border-radius:50%;background:var(--dk);color:var(--star);display:grid;place-items:center;font-style:normal;transition:transform .4s}
+.nb:hover i{transform:translateX(4px) rotate(-8deg)}
+.nb small{display:block;font:500 11px var(--disp);opacity:.6;letter-spacing:.08em;text-transform:uppercase;text-align:left}
+.nb span{text-align:left;line-height:1.15}
+.pv:disabled,.nb:disabled{opacity:.3;pointer-events:none}
+/* cursor */
+#cur,#cur2{position:fixed;left:0;top:0;z-index:99;pointer-events:none;border-radius:50%;mix-blend-mode:difference}
+#cur{width:8px;height:8px;margin:-4px 0 0 -4px;background:#fff}
+#cur2{width:40px;height:40px;margin:-20px 0 0 -20px;border:1px solid #fff;transition:width .3s,height .3s,margin .3s}
+#cur2.hot{width:74px;height:74px;margin:-37px 0 0 -37px;background:rgba(255,255,255,.12)}
+@media (pointer:coarse){#cur,#cur2{display:none}}
+@media (max-width:900px){.sl{overflow-y:auto;padding:84px 18px 120px}.dots{display:none}.nb small{display:none}.cnt{display:none}}
+</style>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div id="cur"></div><div id="cur2"></div>
+
+<nav class="nav"><a class="logo" href="#s0"><svg viewBox="0 0 62.7 100" aria-hidden="true"><path fill-rule="evenodd" d="M53.08 41.09 L43.08 41.09 L39.94 41.54 L38.33 42.05 L36.15 43.14 L34.49 44.42 L32.76 46.54 L31.60 48.78 L30.83 51.73 L30.71 53.27 L30.83 53.53 L41.60 53.53 L41.67 53.65 L41.41 53.85 L40.19 54.23 L38.21 55.26 L36.22 56.73 L35.00 57.88 L33.72 59.55 L32.76 61.09 L31.92 62.95 L31.35 64.81 L31.03 66.47 L30.83 68.53 L30.83 83.33 L30.96 85.58 L30.90 88.14 L31.03 97.95 L31.22 97.50 L31.28 96.41 L32.69 90.32 L34.74 83.59 L35.71 81.03 L37.63 76.54 L39.42 72.95 L41.35 69.49 L45.19 63.72 L47.69 60.51 L50.06 57.82 L52.95 54.94 L54.81 53.27 L57.82 50.90 L60.64 48.97 L57.24 45.71ZM31.99 1.99 L31.35 5.00 L30.58 7.50 L28.21 13.40 L25.13 19.55 L21.73 25.32 L17.50 31.47 L12.50 37.88 L7.31 43.72 L1.92 49.04 L5.19 51.09 L7.95 53.27 L12.37 57.56 L15.90 61.99 L17.31 64.04 L19.36 67.37 L22.12 72.82 L23.40 75.90 L24.81 79.74 L26.35 84.94 L27.12 88.27 L27.31 89.87 L27.69 91.47 L27.69 92.12 L28.14 94.94 L27.95 91.73 L27.95 89.55 L27.82 88.72 L27.82 86.35 L27.24 76.67 L27.24 74.36 L27.05 71.73 L26.41 52.69 L26.47 48.14 L26.86 45.77 L27.24 44.36 L28.40 41.73 L29.36 40.38 L30.45 39.29 L31.67 38.40 L33.46 37.56 L34.94 37.18 L36.86 36.92 L49.68 36.92 L49.68 36.73 L46.92 33.08 L43.72 28.33 L40.96 23.78 L37.88 18.14 L36.28 14.94 L34.36 10.51 L32.82 5.96 L32.24 3.65Z"/></svg>Founder Pen <span>for RemoteStar</span></a><div class="nr"><span class="cnt" id="cnt">01 / 17</span><a class="btn" href="https://cal.com/founderbrand/strategy-call" target="_blank" rel="noopener">Book a call</a></div></nav>
+
+<main class="track" id="track">
+
+<!-- 0 HERO -->
+<style>
+.hero .in{flex-direction:row;align-items:center;gap:4vw}
+.hero .tx{flex:1.05;position:relative;z-index:3}
+.hero .col{flex:1;position:relative;height:min(74vh,680px)}
+.hero .col .fr{position:absolute}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font:500 13px var(--disp);color:var(--soft);background:rgba(13,52,66,.5)}
+.h-u{position:relative;display:inline-block}
+.h-u svg{position:absolute;left:-2%;bottom:-.08em;width:104%;height:.3em;overflow:visible}
+.h-u path{fill:none;stroke:var(--star);stroke-width:5;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;transition:stroke-dashoffset 1.4s 1.1s cubic-bezier(.6,0,.2,1)}
+.sl.on .h-u path{stroke-dashoffset:0}
+@media (max-width:900px){.hero .in{flex-direction:column}.hero .col{width:100%;height:520px}}
+</style>
+<section class="sl dk hero" data-t="The audit" id="s0"><div class="in">
+ <div class="tx">
+  <span class="ey a" style="--d:.1">A growth audit for RemoteStar</span>
+  <h1 class="sp1">From viral moment to <span class="h-u"><em>pipeline.</em><svg viewBox="0 0 400 20" preserveAspectRatio="none"><path d="M4 14 C 100 2, 260 2, 396 10"/></svg></span></h1>
+  <p class="lede a" style="--d:.7">We went through every channel you and RemoteStar run, by hand. Here’s what we found, what it’s costing you, and what it looks like fixed.</p>
+  <div class="chips a" style="--d:.9"><span>LinkedIn</span><span>Instagram</span><span>YouTube</span><span>X</span><span>remotestar.io</span><span>17 Dec 2026</span></div>
+ </div>
+ <div class="col">
+  <div class="fr tilt a float" style="--d:.3;width:74%;right:2%;top:0;rotate:-3deg"><div class="bar"><i></i><i></i><i></i><span>linkedin.com/in/nareshharwani</span></div><div class="im"><img src="img/li_profile.jpg" alt="Naresh Harwani on LinkedIn" width="800" height="738"></div></div>
+  <div class="fr tilt a float" style="--d:.55;width:66%;left:0;top:55%;rotate:3deg;animation-delay:-2s"><div class="bar"><i></i><i></i><i></i><span>instagram.com/remotestar_io</span></div><div class="im"><img src="img/ig_profile.jpg" alt="RemoteStar on Instagram" width="720" height="294"></div></div>
+  <div class="fr tilt a float" style="--d:.8;width:62%;right:0;top:84%;rotate:-2deg;animation-delay:-4s"><div class="bar"><i></i><i></i><i></i><span>youtube.com/@nareshharwani</span></div><div class="im"><img src="img/yt_naresh.jpg" alt="Naresh Harwani on YouTube" width="904" height="200"></div></div>
+ </div>
+</div></section>
+
+<!-- 1 SCOREBOARD -->
+<style>
+.sb{display:grid;grid-template-columns:150px repeat(4,minmax(0,1fr));gap:14px;align-items:stretch;margin-top:2vh}
+.sb .card{padding:16px 18px}
+.sb .who{font:700 22px var(--disp);align-self:center}
+.sb .who small{display:block;font:400 13px Inter;color:var(--soft)}
+.tile{position:relative;overflow:hidden}
+.tile .pl{display:flex;align-items:center;gap:8px;font:500 13px var(--disp);color:var(--soft)}
+.tile .pl svg{width:18px;height:18px;fill:currentColor}
+.tile .num{margin:8px 0 10px}
+.tile .st{border-radius:10px;overflow:hidden;background:#fff;max-height:64px}
+.tile .st img{display:block;width:100%}
+.tile.weak{border-color:rgba(255,106,85,.4)}
+.tile.weak::after{content:"";position:absolute;inset:0;background:radial-gradient(80% 60% at 100% 0%,rgba(255,106,85,.16),transparent);pointer-events:none}
+@media (max-width:900px){.sb{grid-template-columns:repeat(2,minmax(0,1fr))}.sb .who{grid-column:1/-1}}
+</style>
+<section class="sl dk" data-t="Every channel" id="s1"><div class="in">
+ <span class="ey a">Where you are today</span>
+ <h2 class="sp1">Every channel, <em>on one screen.</em></h2>
+ <div class="sp"></div>
+ <div class="sb">
+  <div class="who a" style="--d:.2">Naresh<small>Founder</small></div>
+  <div class="card tile a" style="--d:.3"><div class="pl"><svg viewBox="0 0 24 24"><path d="M4 3h16a1 1 0 011 1v16a1 1 0 01-1 1H4a1 1 0 01-1-1V4a1 1 0 011-1zm2.5 7v8h2.6v-8H6.5zm1.3-4a1.5 1.5 0 100 3 1.5 1.5 0 000-3zM11 10v8h2.6v-4.2c0-1.1.4-1.9 1.5-1.9s1.3.8 1.3 2V18H19v-4.8c0-2.5-1.3-3.4-3-3.4-1.4 0-2.1.7-2.4 1.3V10H11z"/></svg>LinkedIn followers</div><div class="num" data-to="26960">0</div><div class="st"><img src="img/sb_n_li.jpg" alt="Naresh LinkedIn, 26,960 followers" width="780" height="164"></div></div>
+  <div class="card tile a" style="--d:.4"><div class="pl"><svg viewBox="0 0 24 24"><path d="M12 7.3A4.7 4.7 0 1012 16.7 4.7 4.7 0 0012 7.3zm0 7.7a3 3 0 110-6 3 3 0 010 6zm5-8.9a1.1 1.1 0 100 2.2 1.1 1.1 0 000-2.2zM12 2c-2.7 0-3 0-4.1.1C4.3 2.3 2.3 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.2 3.6 2.2 5.6 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.2 5.6-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.2-3.6-2.2-5.6-5.8-5.8C15 2 14.7 2 12 2z"/></svg>Instagram followers</div><div class="num" data-to="7813">0</div><div class="st"><img src="img/sb_n_ig.jpg" alt="Naresh Instagram, 7,813 followers" width="690" height="100"></div></div>
+  <div class="card tile weak a" style="--d:.5"><div class="pl"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 00-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 001 7.2 31 31 0 00.6 12 31 31 0 001 16.8a3 3 0 002.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 002.1-2.1 31 31 0 00.4-4.8 31 31 0 00-.4-4.8zM9.7 15.1V8.9L15.5 12l-5.8 3.1z"/></svg>YouTube subscribers</div><div class="num bad" data-to="109">0</div><div class="st"><img src="img/sb_n_yt.jpg" alt="Naresh YouTube, 109 subscribers" width="640" height="80"></div></div>
+  <div class="card tile weak a" style="--d:.6"><div class="pl"><svg viewBox="0 0 24 24"><path d="M17.8 3h3.3l-7.2 8.2L22.4 21h-6.6l-5.2-6.8L4.6 21H1.3l7.7-8.8L1 3h6.8l4.7 6.2L17.8 3zm-1.2 16h1.8L7.1 4.9H5.2L16.6 19z"/></svg>X</div><div class="num bad">None</div><div class="lbl">No account found</div></div>
+  <div class="who a" style="--d:.7">RemoteStar<small>Company</small></div>
+  <div class="card tile a" style="--d:.8"><div class="pl"><svg viewBox="0 0 24 24"><path d="M4 3h16a1 1 0 011 1v16a1 1 0 01-1 1H4a1 1 0 01-1-1V4a1 1 0 011-1zm2.5 7v8h2.6v-8H6.5zm1.3-4a1.5 1.5 0 100 3 1.5 1.5 0 000-3zM11 10v8h2.6v-4.2c0-1.1.4-1.9 1.5-1.9s1.3.8 1.3 2V18H19v-4.8c0-2.5-1.3-3.4-3-3.4-1.4 0-2.1.7-2.4 1.3V10H11z"/></svg>LinkedIn followers</div><div class="num" data-to="146" data-suf="K">0</div><div class="st"><img src="img/sb_r_li.jpg" alt="RemoteStar LinkedIn, 146K followers" width="760" height="92"></div></div>
+  <div class="card tile a" style="--d:.9"><div class="pl"><svg viewBox="0 0 24 24"><path d="M12 7.3A4.7 4.7 0 1012 16.7 4.7 4.7 0 0012 7.3zm0 7.7a3 3 0 110-6 3 3 0 010 6zm5-8.9a1.1 1.1 0 100 2.2 1.1 1.1 0 000-2.2zM12 2c-2.7 0-3 0-4.1.1C4.3 2.3 2.3 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.2 3.6 2.2 5.6 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.2 5.6-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.2-3.6-2.2-5.6-5.8-5.8C15 2 14.7 2 12 2z"/></svg>Instagram followers</div><div class="num" data-to="12.6" data-suf="K" data-dec="1">0</div><div class="st"><img src="img/sb_r_ig.jpg" alt="RemoteStar Instagram, 12.6k followers" width="690" height="100"></div></div>
+  <div class="card tile weak a" style="--d:1"><div class="pl"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 00-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 001 7.2 31 31 0 00.6 12 31 31 0 001 16.8a3 3 0 002.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 002.1-2.1 31 31 0 00.4-4.8 31 31 0 00-.4-4.8zM9.7 15.1V8.9L15.5 12l-5.8 3.1z"/></svg>YouTube subscribers</div><div class="num bad" data-to="56">0</div><div class="st"><img src="img/sb_r_yt.jpg" alt="RemoteStar YouTube, 56 subscribers" width="640" height="80"></div></div>
+  <div class="card tile weak a" style="--d:1.1"><div class="pl"><svg viewBox="0 0 24 24"><path d="M17.8 3h3.3l-7.2 8.2L22.4 21h-6.6l-5.2-6.8L4.6 21H1.3l7.7-8.8L1 3h6.8l4.7 6.2L17.8 3zm-1.2 16h1.8L7.1 4.9H5.2L16.6 19z"/></svg>X followers, 285 posts</div><div class="num bad" data-to="33">0</div><div class="st"><img src="img/sb_r_x.jpg" alt="RemoteStar on X, 33 followers" width="590" height="170"></div></div>
+ </div>
+ <p class="foot a" style="--d:1.3">Real screenshots of each public profile, 17 Dec 2026. Red marks a channel that is effectively empty.</p>
+</div></section>
+
+<!-- 2 CLAIMS -->
+<style>
+.cl{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:4vw;align-items:center;margin-top:3vh}
+.eq{display:flex;flex-direction:column;gap:16px}
+.eq .row{display:flex;align-items:center;gap:14px}
+.eq .op{font:300 40px var(--disp);color:var(--dks);width:30px;text-align:center}
+.vs2{display:flex;flex-direction:column;gap:12px;margin-top:10px}
+.vb{display:flex;align-items:center;gap:14px}
+.vb .tr{flex:1;height:44px;border-radius:12px;background:rgba(6,40,52,.07);overflow:hidden}
+.vb .fi{height:100%;border-radius:12px;background:linear-gradient(90deg,#1C6F88,#2A8BA7);width:0;transition:width 1.6s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d,0)*1s)}
+.vb .fi.r{background:linear-gradient(90deg,#FF8A6E,#E8452E)}
+.vb b{width:130px;font:700 24px var(--disp);text-align:right}
+.vb span{width:110px;font-size:13px;color:var(--dks)}
+@media (max-width:900px){.cl{grid-template-columns:1fr}}
+</style>
+<section class="sl lt" data-t="What buyers are told" id="s2"><div class="in">
+ <span class="ey a">What buyers are told</span>
+ <h2 class="sp1">Your site says <em>100K+</em> on Instagram. Instagram says <em class="b">20,413.</em></h2>
+ <div class="sp"></div>
+ <div class="cl">
+  <div class="a" style="--d:.3"><p class="cap"><b></b>Your podcast page</p><div class="fr tilt"><div class="bar"><i></i><i></i><i></i><span>remotestar.io/podcast</span></div><div class="im"><img src="img/web_metrics.jpg" alt="RemoteStar podcast page metrics: 750K+ views, 75+ guests, 100K+ Instagram followers, 195K+ LinkedIn followers" width="1060" height="270"><div class="ring" style="left:50%;top:31%;width:24.5%;height:64%"></div></div></div></div>
+  <div class="eq">
+   <div class="fr a" style="--d:.7"><div class="im"><img src="img/sb_r_ig.jpg" alt="remotestar_io, 12.6k followers" width="690" height="100"><div class="ring" style="left:37%;top:60%;width:17%;height:36%;--rd:1.4"></div></div></div>
+   <div class="row a" style="--d:.85"><span class="op">+</span></div>
+   <div class="fr a" style="--d:1"><div class="im"><img src="img/sb_n_ig.jpg" alt="coolceonaresh, 7,813 followers" width="690" height="100"><div class="ring" style="left:37%;top:60%;width:17%;height:36%;--rd:1.7"></div></div></div>
+   <div class="vs2 a" style="--d:1.2">
+    <div class="vb"><span>Claimed</span><div class="tr"><div class="fi" style="--d:1.4" data-w="100"></div></div><b>100,000+</b></div>
+    <div class="vb"><span>Real</span><div class="tr"><div class="fi r" style="--d:1.6" data-w="20.4"></div></div><b class="bad" data-to="20413">0</b></div>
+   </div>
+  </div>
+ </div>
+ <p class="foot a" style="--d:1.4">Both Instagram accounts combined. Your LinkedIn claim roughly holds if you add Naresh and the company page.</p>
+</div></section>
+
+<!-- 3 THEN VS NOW -->
+<style>
+.tn{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,.9fr) minmax(0,1.35fr);gap:3vw;align-items:end;margin-top:2vh}
+.duel{display:grid;grid-template-columns:1fr 1fr;gap:14px;height:min(46vh,420px)}
+.duel>div{position:relative;border-radius:18px;background:rgba(13,52,66,.6);border:1px solid var(--line);overflow:hidden}
+.duel canvas{position:absolute;inset:0;width:100%;height:100%}
+.duel .k{position:absolute;left:14px;top:12px;z-index:2}
+.duel .k b{display:block;font:700 34px var(--disp);font-variant-numeric:tabular-nums}
+.duel .k small{font-size:12px;color:var(--soft)}
+@media (max-width:900px){.tn{grid-template-columns:1fr}}
+</style>
+<section class="sl dk" data-t="Then vs now" id="s3"><div class="in">
+ <span class="ey a">Naresh on LinkedIn</span>
+ <h2 class="sp1">Same founder. <em class="b">99% less</em> response.</h2>
+ <div class="sp"></div>
+ <div class="tn">
+  <div class="a" style="--d:.3"><p class="cap"><b class="g"></b>9 months ago</p><div class="fr tilt"><div class="im"><img src="img/li_viral.jpg" alt="Featured post with 4,608 reactions and 287 comments" width="234" height="324"><div class="ring g" style="left:19%;top:83%;width:68%;height:16%"></div></div></div></div>
+  <div class="duel a" style="--d:.5">
+   <div><canvas id="dA"></canvas><div class="k"><b class="gold" data-to="4608">0</b><small>reactions then</small></div></div>
+   <div><canvas id="dB"></canvas><div class="k"><b class="bad" data-to="13">0</b><small>reactions now</small></div></div>
+  </div>
+  <div class="a" style="--d:.7"><p class="cap"><b></b>This month, his two latest posts</p><div class="fr tilt"><div class="im"><img src="img/li_recent.jpg" alt="Two latest posts with 13 and 22 reactions" width="774" height="498"><div class="ring" style="left:1.5%;top:88%;width:13%;height:11%;--rd:1.5"></div><div class="ring" style="left:52%;top:88%;width:13%;height:11%;--rd:1.8"></div></div></div></div>
+ </div>
+ <p class="foot a" style="--d:1">Each dot is one reaction. Same founder, same effort, the content stopped being about anything a buyer cares about.</p>
+</div></section>
+
+<!-- 4 THE SLIDE -->
+<style>
+.ch{position:relative;flex:1;min-height:300px;max-height:56vh;margin-top:3vh;display:flex;align-items:flex-end;gap:2.2%;padding-left:0}
+.ch .c{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:10px}
+.ch .bb{width:100%;border-radius:14px 14px 4px 4px;background:linear-gradient(180deg,#FF8A6E,#C9361F);transform:scaleY(0);transform-origin:bottom;transition:transform 1.1s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d)*1s)}
+.ch .c:first-child .bb{background:linear-gradient(180deg,#FFE08A,#E9A81E)}
+.sl.on .ch .bb{transform:none}
+.ch .v{font:700 clamp(18px,1.8vw,28px) var(--disp);font-variant-numeric:tabular-nums}
+.ch .m{font-size:13px;color:var(--soft)}
+.spike{position:absolute;left:0;top:-10px;width:300px}
+.ch svg.ln{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.ch svg.ln path{fill:none;stroke:var(--txt);stroke-width:2;stroke-dasharray:6 8;opacity:.5}
+</style>
+<section class="sl dk" data-t="The slide" id="s4"><div class="in">
+ <span class="ey a">Naresh on LinkedIn, 140 posts</span>
+ <h2 class="sp1">One viral moment. Then a <em class="b">96% slide.</em></h2>
+ <div class="ch" id="chart">
+  <div class="card spike a" style="--d:.2;left:auto;right:0;top:0"><p class="cap" style="margin:0"><b class="g"></b>The face mask post</p><div class="num gold" data-to="4608">0</div><div class="lbl">reactions, 9 months ago. Off the chart.</div></div>
+ </div>
+ <p class="foot a" style="--d:1.3">Median reactions per post, by month. Comments fell from about 25 a post to about 1. He posted 62 times in the last 3 months: volume isn’t the problem.</p>
+</div></section>
+
+<!-- 5 COMPANY PAGE -->
+<style>
+.cp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4vw;align-items:center;margin-top:3vh}
+.cp .stack{display:flex;flex-direction:column;gap:16px}
+.dotbox{position:relative;height:min(52vh,470px);border-radius:24px;background:rgba(255,255,255,.55);border:1px solid rgba(6,40,52,.08);overflow:hidden}
+.dotbox canvas{position:absolute;inset:0;width:100%;height:100%}
+.dotbox .lg{position:absolute;left:18px;bottom:16px;right:18px;display:flex;justify-content:space-between;font-size:13px;color:var(--dks)}
+@media (max-width:900px){.cp{grid-template-columns:1fr}}
+</style>
+<section class="sl lt" data-t="Company page" id="s5"><div class="in">
+ <span class="ey a">RemoteStar company page</span>
+ <h2 class="sp1"><em>146,000</em> followers. <em class="b">8</em> reactions.</h2>
+ <div class="sp"></div>
+ <div class="cp">
+  <div class="stack">
+   <div class="fr tilt a" style="--d:.3"><div class="bar"><i></i><i></i><i></i><span>linkedin.com/company/remotestar</span></div><div class="im"><img src="img/li_company.jpg" alt="RemoteStar LinkedIn page with 146K followers" width="800" height="438"><div class="ring" style="left:35%;top:74%;width:17.5%;height:10%"></div></div></div>
+   <div class="fr tilt a" style="--d:.5"><div class="im"><img src="img/li_cpost.jpg" alt="Latest company post with 8 reactions" width="800" height="190"><div class="ring" style="left:1.5%;top:72%;width:8%;height:26%;--rd:1.5"></div></div></div>
+  </div>
+  <div class="a" style="--d:.6"><div class="dotbox"><canvas id="dots146"></canvas><div class="lg"><span>Each dot is 100 followers. 1,460 dots.</span><span class="bad" style="font-weight:600">The 8 reactions fit inside one.</span></div></div></div>
+ </div>
+ <p class="foot a" style="--d:1">8 is also the median across 61 company posts in the last 3 months.</p>
+</div></section>
+
+<!-- 6 INSTAGRAM -->
+<style>
+.ig{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5vw;align-items:center;flex:1;min-height:0}
+.phone{position:relative;width:min(30vh,300px);aspect-ratio:480/702;border-radius:42px;padding:10px;background:linear-gradient(145deg,#1a2a30,#05090b);box-shadow:0 50px 90px -20px rgba(0,0,0,.8),0 0 0 2px #2b3c43 inset}
+.phone .scr{position:relative;width:100%;height:100%;border-radius:32px;overflow:hidden}
+.phone img{width:100%;height:100%;object-fit:cover;display:block}
+.race{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:3vh}
+.bars2{display:flex;flex-direction:column;gap:14px;margin-top:3vh}
+.br{display:grid;grid-template-columns:150px minmax(0,1fr) 80px;gap:14px;align-items:center;font-size:14px;color:var(--soft)}
+.br .tr{height:16px;border-radius:8px;background:rgba(255,255,255,.07);overflow:hidden}
+.br .fi{height:100%;width:0;border-radius:8px;background:var(--star);transition:width 1.3s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d)*1s)}
+.br .fi.r{background:var(--bad)}
+.br b{font:700 20px var(--disp);color:var(--txt);text-align:right}
+@media (max-width:900px){.ig{grid-template-columns:1fr}.phone{margin:0 auto}}
+</style>
+<section class="sl dk" data-t="Instagram" id="s6"><div class="in">
+ <div class="ig">
+  <div class="a" style="--d:.2;position:relative"><div class="phone float"><div class="scr"><img src="img/ig_reel.jpg" alt="RemoteStar reel with 38 likes, 9 comments, 2 reposts" width="480" height="702"><div class="ring" style="left:83%;top:42%;width:15%;height:10.5%"></div></div></div><span class="tag" style="left:-6%;top:20%">219,000 views</span><span class="tag g" style="right:-30%;top:46%;--td:1.8">38 likes</span></div>
+  <div>
+   <span class="ey a">Instagram</span>
+   <h2 class="sp1"><em>219,000</em> views. <em class="b">38</em> likes.</h2>
+   <div class="race">
+    <div class="card a" style="--d:.5"><div class="num gold" data-to="219000" data-ms="2600">0</div><div class="lbl">views on one reel</div></div>
+    <div class="card a" style="--d:.6"><div class="num bad" data-to="38" data-ms="700">0</div><div class="lbl">people liked it</div></div>
+   </div>
+   <div class="bars2 a" style="--d:.8">
+    <div class="br"><span>Likes per 100 views</span><span></span><span></span></div>
+    <div class="br"><span>A healthy reel</span><div class="tr"><div class="fi" data-w="100" style="--d:1"></div></div><b>2 to 5</b></div>
+    <div class="br"><span>Your 164K reel</span><div class="tr"><div class="fi r" data-w="5.6" style="--d:1.2"></div></div><b class="bad">0.17</b></div>
+    <div class="br"><span>This 219K reel</span><div class="tr"><div class="fi r" data-w="1.2" style="--d:1.4"></div></div><b class="bad">0.02</b></div>
+   </div>
+   <div class="race a" style="--d:1.1">
+    <div class="card"><div class="num" data-to="91" data-suf="%">0</div><div class="lbl">of 3 months of views came from just 12 reels</div></div>
+    <div class="card"><div class="num bad" data-to="12.3" data-suf="K" data-dec="1">0</div><div class="lbl">best reel since 23 Nov</div></div>
+   </div>
+   <p class="foot a" style="--d:1.3">57 reels, 14 Sep to 16 Dec 2026. The healthy range is a common rule of thumb.</p>
+  </div>
+ </div>
+</div></section>
+
+<!-- 7 PODCAST -->
+<style>
+.pc{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.7fr);gap:3vw;align-items:center;margin-top:3vh}
+.pc .side{display:flex;flex-direction:column;gap:14px}
+.wave{display:flex;align-items:center;gap:3px;height:46px;margin-top:10px}
+.wave i{flex:1;border-radius:2px;background:#1C6F88;animation:wv 1.1s ease-in-out infinite;animation-delay:calc(var(--i)*-.09s)}
+@keyframes wv{0%,100%{height:18%}50%{height:100%}}
+@media (max-width:900px){.pc{grid-template-columns:1fr}}
+</style>
+<section class="sl lt" data-t="The podcast" id="s7"><div class="in">
+ <span class="ey a">Cool &amp; Candid on YouTube</span>
+ <h2 class="sp1">Hermann Hauser on your show. <em class="b">203</em> views.</h2>
+ <div class="sp"></div>
+ <div class="pc">
+  <div class="a" style="--d:.3;position:relative"><div class="fr tilt"><div class="bar"><i></i><i></i><i></i><span>youtube.com/@nareshharwani/videos</span></div><div class="im"><img src="img/yt_eps.jpg" alt="Cool and Candid episodes with 141, 203 and 164 views" width="1304" height="622"><div class="ring" style="left:1%;top:36%;width:7%;height:7%;--rd:1.5"></div><div class="ring" style="left:33%;top:36%;width:10%;height:7%"></div><div class="ring" style="left:67.6%;top:33%;width:6.6%;height:7%;--rd:1.8"></div></div></div><span class="tag" style="left:30%;top:52%">Acorn Computers’ co founder. 203 views.</span></div>
+  <div class="side">
+   <div class="card a" style="--d:.5"><div class="num bad" data-to="109">0</div><div class="lbl">Cool &amp; Candid subscribers</div></div>
+   <div class="card a" style="--d:.6"><div class="num bad" data-to="56">0</div><div class="lbl">Talent Talk subscribers</div></div>
+   <div class="card a" style="--d:.7"><div class="lbl" style="margin:0;color:var(--dk);font-weight:600">Your guests are the leaders your buyers follow.</div><div class="wave" id="wave"></div></div>
+  </div>
+ </div>
+ <p class="foot a" style="--d:1">You already record every week with people your buyers respect. Today each episode reaches a few hundred people.</p>
+</div></section>
+
+<!-- 8 AUDIENCE -->
+<style>
+.au{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:4vw;align-items:center;margin-top:3vh}
+.per{display:flex;flex-direction:column;gap:12px}
+.pp{display:flex;align-items:center;gap:14px;padding:16px 18px}
+.pp .av{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:700 16px var(--disp);color:var(--dk);background:var(--star);flex:none}
+.pp b{font:600 18px var(--disp);display:block}
+.pp small{color:var(--bad);font-size:13px}
+@media (max-width:900px){.au{grid-template-columns:1fr}}
+</style>
+<section class="sl dk" data-t="Who you reach" id="s8"><div class="in">
+ <span class="ey a">What’s broken</span>
+ <h2 class="sp1">You talk to job seekers. <em>Hiring leaders</em> pay you.</h2>
+ <div class="sp"></div>
+ <div class="au">
+  <div class="a" style="--d:.3;position:relative"><p class="cap"><b></b>What you post: hiring clips, layoff rankings, career tips</p><div class="fr tilt"><div class="bar"><i></i><i></i><i></i><span>instagram.com/remotestar_io/reels</span></div><div class="im"><img src="img/ig_grid.jpg" alt="RemoteStar reels: Razorpay is hiring, Smart Bricks is hiring, ranking layoffs" width="1066" height="413"></div></div><span class="tag" style="left:4%;bottom:-18px">Pulls in candidates, not clients</span></div>
+  <div class="per">
+   <p class="cap a" style="--d:.4"><b class="g"></b>Who actually pays you</p>
+   <div class="card pp a" style="--d:.5"><span class="av">AI</span><div><b>Founders of AI scaleups</b><small>Sees nothing written for them</small></div></div>
+   <div class="card pp a" style="--d:.6"><span class="av">HR</span><div><b>Heads of talent and CHROs</b><small>Sees nothing written for them</small></div></div>
+   <div class="card pp a" style="--d:.7"><span class="av">CTO</span><div><b>CTOs and engineering leaders</b><small>Sees nothing written for them</small></div></div>
+   <div class="card pp a" style="--d:.8"><span class="av">GCC</span><div><b>GCC leaders</b><small>Sees nothing written for them</small></div></div>
+  </div>
+ </div>
+ <p class="foot a" style="--d:1">This is why 170K followers don’t turn into clients. The audience is real. It’s just the wrong one for revenue.</p>
+</div></section>
+
+<!-- 9 STORIES -->
+<style>
+.st2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.72fr);gap:4vw;align-items:center;margin-top:2vh}
+.st2 .l{display:flex;flex-direction:column;gap:18px}
+.fours{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.fours div{text-align:center;padding:14px 6px}
+.fours b{display:block;font:700 clamp(22px,2.2vw,34px) var(--disp)}
+.fours small{font-size:12px;color:var(--dks)}
+@media (max-width:900px){.st2{grid-template-columns:1fr}}
+</style>
+<section class="sl lt" data-t="Mixed stories" id="s9"><div class="in">
+ <span class="ey a">What’s broken</span>
+ <h2 class="sp1">A buyer who checks you finds <em>different stories.</em></h2>
+ <div class="sp"></div>
+ <div class="st2">
+  <div class="l">
+   <div class="a" style="--d:.3"><p class="cap"><b></b>Homepage</p><div class="fr tilt"><div class="bar"><i></i><i></i><i></i><span>remotestar.io</span></div><div class="im"><img src="img/web_home.jpg" alt="Homepage: CTO-led tech hiring" width="840" height="280"></div></div></div>
+   <div class="a" style="--d:.5"><p class="cap"><b></b>About page</p><div class="fr tilt"><div class="bar"><i></i><i></i><i></i><span>remotestar.io/about</span></div><div class="im"><img src="img/web_about.jpg" alt="About page: frontier talent for enterprise AI adoption" width="840" height="150"></div></div></div>
+   <div class="fours a" style="--d:.8"><div class="card"><b>7M</b><small>featured post</small></div><div class="card"><b>12.7M</b><small>another post</small></div><div class="card"><b>16M</b><small>About section</small></div><div class="card"><b class="bad">150M+</b><small>banner</small></div></div>
+  </div>
+  <div class="a" style="--d:.6;position:relative;max-width:min(100%,52vh)"><p class="cap"><b></b>Naresh’s LinkedIn: Cool CEO, Gen Z culture</p><div class="fr tilt"><div class="bar"><i></i><i></i><i></i><span>linkedin.com/in/nareshharwani</span></div><div class="im"><img src="img/li_profile.jpg" alt="Naresh’s LinkedIn: banner says 150 million views, About says 16 million" width="800" height="738"><div class="ring" style="left:78%;top:5.5%;width:20%;height:18%;--rd:1.4"></div><div class="ring" style="left:18%;top:86.5%;width:21%;height:6.5%;--rd:1.8"></div></div></div><span class="tag" style="right:2%;top:30%;--td:1.7">Banner: 150M+</span><span class="tag" style="left:8%;bottom:-14px;--td:2.1">About: 16M</span></div>
+ </div>
+ <p class="foot a" style="--d:1">Three positionings and four sizes for one viral video. Trust is what a hiring partner sells.</p>
+</div></section>
+
+<!-- 10 COST -->
+<style>
+.mo{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:10px;margin-top:3vh}
+.mo div{aspect-ratio:3/4;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;padding:10px;transition:background .4s,color .4s,transform .4s}
+.mo div.lit{background:var(--star);color:var(--dk);border-color:transparent;transform:translateY(-6px)}
+.mo b{font:700 clamp(14px,1.4vw,22px) var(--disp)}
+.mo span{font-size:12px;opacity:.8}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr);gap:3vw;align-items:end;margin-top:4vh}
+.calc label{display:block;font:500 14px var(--disp);color:var(--soft);margin-bottom:10px}
+.calc label b{color:var(--txt);font-size:22px;margin-left:6px}
+input[type=range]{width:100%;height:44px;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:rgba(255,255,255,.15)}
+input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:rgba(255,255,255,.15)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-11px;border-radius:50%;background:var(--star);box-shadow:0 0 0 6px rgba(255,201,74,.2)}
+input[type=range]::-moz-range-thumb{width:28px;height:28px;border:0;border-radius:50%;background:var(--star)}
+input[type=range]:focus-visible{outline:2px solid var(--star);outline-offset:4px}
+.big{font:800 clamp(48px,6vw,104px)/1 var(--disp);letter-spacing:-.04em;color:var(--star);font-variant-numeric:tabular-nums}
+@media (max-width:900px){.calc{grid-template-columns:1fr}.mo{grid-template-columns:repeat(6,1fr)}}
+</style>
+<section class="sl dk" data-t="The cost" id="s10"><div class="in">
+ <span class="ey a">What it’s costing</span>
+ <h2 class="sp1">What one extra client a month <em>is worth.</em></h2>
+ <div class="mo a" style="--d:.3" id="months"></div>
+ <div class="calc a" style="--d:.5">
+  <div><label for="cN">Extra clients a month <b id="cNv">1</b></label><input id="cN" type="range" min="1" max="4" step="1" value="1"></div>
+  <div><label for="cV">Value of a client <b id="cVv">$10K</b></label><input id="cV" type="range" min="5" max="20" step="1" value="10"></div>
+  <div><div class="lbl" style="margin:0 0 6px">A year of the gap</div><div class="big" id="cOut">$0</div></div>
+ </div>
+ <div class="sp"></div>
+ <p class="foot a" style="--d:.8">An example, not a forecast. You told us a client is worth $5K to $20K. Plus the partnerships that never start and the senior hires who never apply.</p>
+</div></section>
+
+<!-- 11 TURN -->
+<style>
+.turn .in{justify-content:center}
+.turn h2{font-size:clamp(40px,6vw,100px);max-width:1300px}
+</style>
+<section class="sl dk turn" data-t="The turn" id="s11"><div class="in">
+ <span class="ey a">The real problem</span>
+ <h2 class="sp1">You don’t have a reach problem. You have a <em>direction</em> problem.</h2>
+ <p class="lede a" style="--d:1.1;max-width:780px">Point the same founder, the same podcast and the same effort at the people who pay you, and followers and revenue grow together.</p>
+</div></section>
+
+<!-- 12 A VS B -->
+<style>
+.tog{display:inline-flex;padding:6px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);margin-top:3vh;align-self:flex-start}
+.tog button{min-height:46px;padding:0 24px;border-radius:999px;border:0;background:transparent;color:var(--soft);font:600 15px var(--disp);cursor:pointer;transition:.4s}
+.tog button.on{background:var(--bad);color:#2A0B05}
+.ab.fut .tog button.on{background:var(--star);color:var(--dk)}
+.rows{display:grid;gap:12px;margin-top:3vh}
+.rw{display:grid;grid-template-columns:240px minmax(0,1fr);gap:24px;align-items:center;padding:18px 24px}
+.rw span{color:var(--soft);font-size:15px}
+.rw b{font:600 clamp(18px,1.7vw,26px) var(--disp);color:var(--bad);transition:color .5s}
+.ab.fut .rw b{color:var(--star)}
+.rw b.sw{animation:sw .6s}
+@keyframes sw{0%{opacity:0;transform:translateY(12px);filter:blur(6px)}100%{opacity:1;transform:none;filter:none}}
+@media (max-width:900px){.rw{grid-template-columns:1fr;gap:4px}}
+</style>
+<section class="sl dk ab" data-t="Today vs 90 days" id="s12"><div class="in">
+ <span class="ey a">Where you could be</span>
+ <h2 class="sp1">Today vs <em>90 days</em> from now.</h2>
+ <div class="tog a" style="--d:.3" role="tablist"><button class="on" data-v="0" role="tab" aria-selected="true">Today</button><button data-v="1" role="tab" aria-selected="false">In 90 days</button></div>
+ <div class="rows" id="rows"></div>
+ <div class="sp"></div>
+ <p class="foot a" style="--d:1">The 90 day side is what we build and report on every Friday. The 10 conversations are guaranteed.</p>
+</div></section>
+
+<!-- 13 HOW -->
+<style>
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:3vh}
+.how .card{display:flex;flex-direction:column;gap:12px}
+.how h3{margin:0;font:700 20px var(--disp)}
+.rec{display:flex;align-items:center;gap:10px;font:600 14px var(--disp);color:#D9422C}
+.rec i{width:10px;height:10px;border-radius:50%;background:#D9422C;animation:bl 1.2s infinite}
+@keyframes bl{50%{opacity:.2}}
+.q{font-size:14px;color:var(--dks);padding:10px 12px;border-radius:12px;background:rgba(6,40,52,.05)}
+.out{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-radius:12px;background:rgba(6,40,52,.05);font-size:15px}
+.out .ok{width:24px;height:24px;border-radius:50%;border:2px solid rgba(6,40,52,.2);display:grid;place-items:center;transition:.3s;flex:none}
+.out .ok.on{background:#1C6F88;border-color:#1C6F88}
+.out .ok svg{width:12px;height:12px;stroke:#fff;fill:none;stroke-width:2.5;opacity:0}
+.out .ok.on svg{opacity:1}
+.rp{display:flex;justify-content:space-between;align-items:baseline;padding:10px 0;border-bottom:1px solid rgba(6,40,52,.08)}
+.rp b{font:700 26px var(--disp);color:#1C6F88;font-variant-numeric:tabular-nums}
+.smp{display:inline-block;font:600 11px var(--disp);letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:6px;background:rgba(6,40,52,.08);color:var(--dks)}
+@media (max-width:900px){.how{grid-template-columns:1fr}}
+</style>
+<section class="sl lt" data-t="How it works" id="s13"><div class="in">
+ <span class="ey a">How we get there</span>
+ <h2 class="sp1">One hour of your week. <em>A whole growth team.</em></h2>
+ <div class="how">
+  <div class="card a" style="--d:.3"><div class="rec"><i></i>Cool &amp; Candid, this week <span id="rt" style="margin-left:auto;color:var(--dks)">00:00</span></div><h3>You record. That’s it.</h3><div class="wave" id="wave2"></div><div class="q">“What do AI scaleups get wrong when they hire their first forward deployed engineer?”</div><div class="q">“Why does every CV look perfect now?”</div><span class="smp">Sample questions</span></div>
+  <div class="card a" style="--d:.45"><h3>Every episode becomes</h3>
+   <div class="out">Full episode on YouTube<span class="ok"><svg viewBox="0 0 12 12"><path d="M2.5 6.5l2.2 2.2L9.5 3.8"/></svg></span></div>
+   <div class="out">8 to 12 clips for LinkedIn, X and Shorts<span class="ok"><svg viewBox="0 0 12 12"><path d="M2.5 6.5l2.2 2.2L9.5 3.8"/></svg></span></div>
+   <div class="out">4 founder posts for Naresh<span class="ok"><svg viewBox="0 0 12 12"><path d="M2.5 6.5l2.2 2.2L9.5 3.8"/></svg></span></div>
+   <div class="out">3 company page posts<span class="ok"><svg viewBox="0 0 12 12"><path d="M2.5 6.5l2.2 2.2L9.5 3.8"/></svg></span></div>
+   <div class="out">Daily engagement with 300 to 500 target accounts<span class="ok"><svg viewBox="0 0 12 12"><path d="M2.5 6.5l2.2 2.2L9.5 3.8"/></svg></span></div>
+  </div>
+  <div class="card a" style="--d:.6"><h3>Friday pipeline report</h3>
+   <div class="rp"><span>Target accounts reached</span><b data-to="214">0</b></div>
+   <div class="rp"><span>Engaged with Naresh</span><b data-to="37">0</b></div>
+   <div class="rp"><span>Warm conversations</span><b data-to="9">0</b></div>
+   <div class="rp"><span>Calls booked</span><b data-to="3">0</b></div>
+   <span class="smp">Sample report</span></div>
+ </div>
+ <div class="sp"></div>
+ <p class="foot a" style="--d:.9">Live in 10 days. 45 minutes recording plus 15 minutes of approvals. We handle the rest.</p>
+</div></section>
+
+<!-- 14 PROOF -->
+<style>
+.pf{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;margin-top:4vh}
+.pf .card{padding:32px}
+.pf h3{margin:0 0 6px;font:700 26px var(--disp)}
+.pf p{color:var(--soft);margin:0 0 22px;max-width:520px}
+.nums{display:flex;gap:36px;flex-wrap:wrap}
+@media (max-width:900px){.pf{grid-template-columns:1fr}}
+</style>
+<section class="sl dk" data-t="Proof" id="s14"><div class="in">
+ <span class="ey a">We’ve done this before</span>
+ <h2 class="sp1">Founder content that <em>turns into business.</em></h2>
+ <div class="sp"></div>
+ <div class="pf">
+  <div class="card a" style="--d:.3"><h3>Lyzr AI</h3><p>We took over their LinkedIn and built a system where we posted for the founder, the leaders and 70 plus employees. A flood of weekly demos followed.</p><div class="nums"><div><div class="num gold" data-to="57" data-suf="K+">0</div><div class="lbl">company followers</div></div><div><div class="num gold" data-to="33" data-suf="K+">0</div><div class="lbl">co founder followers</div></div><div><div class="num gold" data-to="250" data-pre="$" data-suf="M">0</div><div class="lbl">valuation they’ve since raised at</div></div></div></div>
+  <div class="card a" style="--d:.5"><h3>Multimodal</h3><p>LinkedIn run through their Series A push.</p><div class="num gold" data-to="13" data-suf="x" style="font-size:clamp(64px,8vw,140px)">0</div><div class="lbl">LinkedIn engagement</div></div>
+ </div>
+ <div class="sp"></div>
+</div></section>
+
+<!-- 15 GUARANTEES -->
+<style>
+.gt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:4vh;perspective:1200px}
+.flip{position:relative;height:min(42vh,340px);cursor:pointer;border:0;padding:0;background:transparent;text-align:left;color:inherit;font:inherit}
+.flip .fa,.flip .ba{position:absolute;inset:0;border-radius:24px;padding:26px;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .8s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;justify-content:space-between}
+.flip .fa{background:#fff;box-shadow:0 30px 60px -30px rgba(6,40,52,.5)}
+.flip .ba{background:var(--dk);color:var(--txt);transform:rotateY(180deg)}
+.flip:hover .fa,.flip.f .fa{transform:rotateY(-180deg)}
+.flip:hover .ba,.flip.f .ba{transform:none}
+.flip b{font:700 clamp(22px,2vw,30px)/1.1 var(--disp)}
+.flip .ic{width:52px;height:52px;border-radius:50%;background:var(--star);display:grid;place-items:center;font:700 22px var(--disp);color:var(--dk)}
+.flip small{font-size:15px;color:var(--soft)}
+@media (max-width:900px){.gt{grid-template-columns:1fr 1fr}}
+</style>
+<section class="sl lt" data-t="Guarantees" id="s15"><div class="in">
+ <span class="ey a">Our risk, not yours</span>
+ <h2 class="sp1">Four guarantees. <em>Tap to flip.</em></h2>
+ <div class="sp"></div>
+ <div class="gt">
+  <button class="flip a" style="--d:.3"><div class="fa"><span class="ic">1</span><b>Live in 10 days</b></div><div class="ba"><b>Live in 10 days</b><small>Or the 4 week setup sprint is free.</small></div></button>
+  <button class="flip a" style="--d:.4"><div class="fa"><span class="ic">2</span><b>Sounds like Naresh</b></div><div class="ba"><b>Sounds like Naresh</b><small>After one round of edits, or you pay nothing.</small></div></button>
+  <button class="flip a" style="--d:.5"><div class="fa"><span class="ic">3</span><b>10 buyer conversations in 90 days</b></div><div class="ba"><b>10 qualified conversations</b><small>With your target buyers in 90 days, or we keep working for free.</small></div></button>
+  <button class="flip a" style="--d:.6"><div class="fa"><span class="ic">4</span><b>You keep everything</b></div><div class="ba"><b>You keep everything</b><small>Every post, clip, list and playbook we build.</small></div></button>
+ </div>
+ <div class="sp"></div>
+</div></section>
+
+<!-- 16 END -->
+<style>
+.end .in{justify-content:center;align-items:flex-start}
+.end h2{font-size:clamp(44px,6.4vw,108px)}
+.ringb{position:absolute;right:6vw;bottom:16vh;width:170px;height:170px;border-radius:50%;display:grid;place-items:center;background:var(--star);text-decoration:none;z-index:3}
+.ringb svg.t{position:absolute;inset:0;width:100%;height:100%;animation:spin 14s linear infinite;fill:var(--dk);font:700 11.5px var(--disp);letter-spacing:.2em}
+.ringb svg.ar{width:44px;height:44px;stroke:var(--dk);fill:none;stroke-width:2;transition:transform .4s}
+.ringb:hover svg.ar{transform:rotate(45deg)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.disc{position:absolute;left:0;right:0;bottom:-34px;font-size:12px;color:var(--soft);opacity:.7}
+@media (max-width:900px){.ringb{position:relative;right:auto;bottom:auto;margin-top:30px}}
+</style>
+<section class="sl dk end" data-t="Next step" id="s16"><div class="in">
+ <span class="ey a">Next step</span>
+ <h2 class="sp1">Let’s walk Naresh through <em>this, together.</em></h2>
+ <p class="lede a" style="--d:1">30 minutes with Naresh. We show him the audit and his 90 day plan, and you can be live within 10 days.</p>
+ <div class="a" style="--d:1.2;margin-top:30px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="https://cal.com/founderbrand/strategy-call" target="_blank" rel="noopener">Book the call with Naresh</a><a class="btn gh" href="#s0" data-go="0">Back to the start</a></div>
+ <a class="ringb a" style="--d:1.4" href="https://cal.com/founderbrand/strategy-call" target="_blank" rel="noopener" aria-label="Book a free 30 minute call"><svg class="t" viewBox="0 0 170 170" aria-hidden="true"><defs><path id="cp" d="M85,85 m-64,0 a64,64 0 1,1 128,0 a64,64 0 1,1 -128,0"/></defs><text><textPath href="#cp">BOOK A FREE 30 MIN CALL ✶ BOOK A FREE 30 MIN CALL ✶ </textPath></text></svg><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+ <p class="disc">A proposal from Founder Pen. Not affiliated with or endorsed by RemoteStar. Screenshots taken from public profiles on 17 Dec 2026.</p>
+</div></section>
+
+</main>
+
+<div class="ctl"><div class="dots" id="dots"></div><div class="nx"><button class="pv" id="prev" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button><button class="btn nb" id="next"><span><small>Next</small><b id="nt" style="font-weight:600">Every channel</b></span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,FINE=matchMedia('(pointer:fine)').matches;
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),lerp=(a,b,t)=>a+(b-a)*t,ease=t=>1-Math.pow(1-t,3);
+const track=$('#track'),SL=$$('.sl'),N=SL.length;let idx=0,busy=false;
+window.__slide=0;
+/* split headings into words */
+$$('.sp1').forEach(h=>{const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){f.appendChild(document.createTextNode(w));return}const s=document.createElement('span');s.className='w';const b=document.createElement('b');b.textContent=w;s.appendChild(b);f.appendChild(s)});c.replaceWith(f)}else if(c.nodeType===1&&c.tagName!=='svg')walk(c)})};walk(h);h.querySelectorAll('.w>b').forEach((b,i)=>b.style.transitionDelay=(.15+i*.06)+'s')});
+/* dots */
+$('#dots').innerHTML=SL.map((s,i)=>`<button aria-label="Go to slide ${i+1}: ${s.dataset.t}"></button>`).join('');
+const DB=$$('#dots button');DB.forEach((b,i)=>b.addEventListener('click',()=>go(i)));
+/* counters */
+function runCount(el){const to=parseFloat(el.dataset.to),dec=+el.dataset.dec||0,pre=el.dataset.pre||'',suf=el.dataset.suf||'',ms=+el.dataset.ms||1500,s=performance.now(),dl=parseFloat(getComputedStyle(el.closest('.a')||el).transitionDelay)||0;
+ const f=n=>{const p=RM?1:clamp((n-s-dl*1000)/ms,0,1);const v=to*ease(p);el.textContent=pre+(dec?v.toFixed(dec):Math.round(v).toLocaleString('en-US'))+suf;if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+const hooks={};
+function enter(i){const s=SL[i];s.classList.add('on');s.querySelectorAll('[data-to]').forEach(runCount);s.querySelectorAll('[data-w]').forEach(e=>{e.style.width='0';requestAnimationFrame(()=>requestAnimationFrame(()=>e.style.width=e.dataset.w+'%'))});if(hooks[i])hooks[i]()}
+function go(i,instant){i=clamp(i,0,N-1);if(i===idx&&!instant)return;const prev=idx;idx=i;window.__slide=i;
+ track.style.transition=instant?'none':'';track.style.transform=`translate3d(${-i*100}vw,0,0)`;
+ SL.forEach((s,k)=>{if(k!==i)setTimeout(()=>{if(k!==idx)s.classList.remove('on')},instant?0:700)});
+ setTimeout(()=>enter(i),instant?0:380);
+ document.body.classList.toggle('lt',SL[i].classList.contains('lt'));
+ DB.forEach((b,k)=>b.classList.toggle('on',k===i));
+ $('#cnt').textContent=String(i+1).padStart(2,'0')+' / '+N;
+ $('#prev').disabled=i===0;$('#next').disabled=i===N-1;$('#nt').textContent=i<N-1?SL[i+1].dataset.t:'The end';
+ if(location.hash!=='#s'+i)history.replaceState(null,'','#s'+i);SL[i].scrollTop=0}
+$('#next').addEventListener('click',()=>go(idx+1));$('#prev').addEventListener('click',()=>go(idx-1));
+$$('[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(+a.dataset.go)}));
+$('.logo').addEventListener('click',e=>{e.preventDefault();go(0)});
+addEventListener('keydown',e=>{if(e.target.matches('input'))return;if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(idx+1)}if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(idx-1)}});
+let tx0=null,ty0=null;addEventListener('touchstart',e=>{tx0=e.touches[0].clientX;ty0=e.touches[0].clientY},{passive:true});addEventListener('touchend',e=>{if(tx0===null)return;const dx=e.changedTouches[0].clientX-tx0,dy=e.changedTouches[0].clientY-ty0;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.4)go(idx+(dx<0?1:-1));tx0=null},{passive:true});
+let wl=0;addEventListener('wheel',e=>{const s=SL[idx];if(s.scrollHeight>s.clientHeight+4)return;const d=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY;if(Math.abs(d)<30)return;const n=performance.now();if(n-wl<1100)return;wl=n;go(idx+(d>0?1:-1))},{passive:true});
+addEventListener('resize',()=>{track.style.transition='none';track.style.transform=`translate3d(${-idx*100}vw,0,0)`});
+addEventListener('hashchange',()=>{const m=location.hash.match(/^#s(\d+)$/);if(m)go(+m[1])});
+/* chart */
+{const D=[[565,'8 mo'],[217,'7 mo'],[76,'6 mo'],[89,'5 mo'],[58,'4 mo'],[39,'3 mo'],[24,'2 mo'],[29,'1 mo'],[21,'Now']];const ch=$('#chart');
+ ch.insertAdjacentHTML('beforeend',D.map((d,i)=>`<div class="c"><span class="v${i===D.length-1?' bad':''}">${d[0]}</span><div class="bb" style="height:${Math.max(3,d[0]/565*82)}%;--d:${.3+i*.09}"></div><span class="m">${d[1]}</span></div>`).join(''))}
+/* dot duel */
+function dotField(cv,n,color,cols){const r=cv.getBoundingClientRect(),dpr=Math.min(devicePixelRatio,2);cv.width=r.width*dpr;cv.height=r.height*dpr;const g=cv.getContext('2d');g.scale(dpr,dpr);const W=r.width,H=r.height,pad=12,top=70;
+ const area=(W-pad*2)*(H-top-pad),cell=Math.max(2.2,Math.sqrt(area/Math.max(n,1))*.98),c=Math.floor((W-pad*2)/cell);const pts=[];for(let i=0;i<n;i++){const x=pad+(i%c)*cell+cell/2,y=H-pad-Math.floor(i/c)*cell-cell/2;pts.push([x,y])}
+ const s=performance.now(),rad=Math.min(cell*.38,n<50?9:cell*.38);(function f(t){const p=RM?1:clamp((t-s)/1600,0,1);g.clearRect(0,0,W,H);g.fillStyle=color;const k=Math.floor(n*ease(p));for(let i=0;i<k;i++){g.beginPath();g.arc(pts[i][0],pts[i][1],rad,0,7);g.fill()}if(p<1)requestAnimationFrame(f)})(s)}
+hooks[3]=()=>setTimeout(()=>{dotField($('#dA'),4608,'#FFC94A');dotField($('#dB'),13,'#FF6A55')},500);
+/* 146K dots */
+hooks[5]=()=>setTimeout(()=>{const cv=$('#dots146'),r=cv.getBoundingClientRect(),dpr=Math.min(devicePixelRatio,2);cv.width=r.width*dpr;cv.height=r.height*dpr;const g=cv.getContext('2d');g.scale(dpr,dpr);const W=r.width-20,H=r.height-64,n=1460,cell=Math.sqrt(W*H/n)*.94,c=Math.floor(W/cell),hot=Math.floor(n*.62);const s=performance.now();
+ (function f(t){const p=RM?1:clamp((t-s)/1800,0,1),k=Math.floor(n*ease(Math.min(1,p*1.2)));g.clearRect(0,0,W,H+40);for(let i=0;i<k;i++){const x=10+(i%c)*cell+cell/2,y=Math.floor(i/c)*cell+cell/2+14;g.fillStyle=i===hot?'#E8452E':'rgba(28,111,136,.55)';g.beginPath();g.arc(x,y,i===hot?cell*.5+Math.sin(t/200)*1.5:cell*.3,0,7);g.fill()}
+  if(k>hot){const x=10+(hot%c)*cell+cell/2,y=Math.floor(hot/c)*cell+cell/2+14;g.strokeStyle='rgba(232,69,46,'+(.6+Math.sin(t/300)*.3)+')';g.lineWidth=2;g.beginPath();g.arc(x,y,cell*1.6+((t/30)%14),0,7);g.stroke()}
+  if(idx===5)requestAnimationFrame(f)})(s)},500);
+/* cost */
+{const m=$('#months');m.innerHTML=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'].map(x=>`<div><b>+1</b><span>${x}</span></div>`).join('');const tiles=$$('#months div');let shown=0;
+ function calc(){const n=+$('#cN').value,v=+$('#cV').value;$('#cNv').textContent=n;$('#cVv').textContent='$'+v+'K';tiles.forEach(t=>t.querySelector('b').textContent='+'+n);const to=n*v*12,from=shown,s=performance.now();(function f(t){const p=clamp((t-s)/700,0,1);shown=Math.round(from+(to-from)*ease(p));$('#cOut').textContent='$'+shown+'K';if(p<1)requestAnimationFrame(f)})(s)}
+ $('#cN').addEventListener('input',calc);$('#cV').addEventListener('input',calc);
+ hooks[10]=()=>{shown=0;tiles.forEach(t=>t.classList.remove('lit'));tiles.forEach((t,i)=>setTimeout(()=>t.classList.add('lit'),600+i*110));setTimeout(calc,600)}}
+/* A vs B */
+{const R=[['Who follows you','Job seekers and the curious','AI founders, talent leaders and CTOs'],['Naresh is known as','The face mask CEO','The person to call for AI engineers'],['Each podcast episode','A few hundred views','A week of content aimed at buyers'],['Target accounts','None tracked','300 to 500, engaged every day'],['Buyer conversations','Not tracked','10 in 90 days, guaranteed']];
+ $('#rows').innerHTML=R.map((r,i)=>`<div class="card rw a" style="--d:${.4+i*.1}"><span>${r[0]}</span><b>${r[1]}</b></div>`).join('');const ab=$('.ab'),bs=$$('.tog button');let mode=0,auto=null;
+ function setM(v){mode=v;ab.classList.toggle('fut',v===1);bs.forEach(b=>{const on=+b.dataset.v===v;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});$$('#rows b').forEach((b,i)=>{b.classList.remove('sw');void b.offsetWidth;b.textContent=R[i][v+1];b.classList.add('sw');b.style.animationDelay=(i*.08)+'s'})}
+ bs.forEach(b=>b.addEventListener('click',()=>{clearTimeout(auto);setM(+b.dataset.v)}));
+ hooks[12]=()=>{setM(0);clearTimeout(auto);auto=setTimeout(()=>setM(1),2600)}}
+/* how */
+{[$('#wave'),$('#wave2')].forEach(w=>{w.innerHTML=Array.from({length:40},(_,i)=>`<i style="--i:${i};animation-duration:${.8+((i*37)%10)/12}s"></i>`).join('')});let sec=0;setInterval(()=>{sec=(sec+1)%2700;$('#rt').textContent=String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0')},1000);
+ const oks=$$('.out .ok');hooks[13]=()=>{oks.forEach(o=>o.classList.remove('on'));oks.forEach((o,i)=>setTimeout(()=>o.classList.add('on'),900+i*450))}}
+/* flips */
+$$('.flip').forEach(f=>f.addEventListener('click',()=>f.classList.toggle('f')));
+/* cursor, tilt, magnet */
+if(FINE&&!RM){const c1=$('#cur'),c2=$('#cur2');let mx=-99,my=-99,rx=-99,ry=-99;addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;c2.classList.toggle('hot',!!e.target.closest('a,button,input,.tilt'))},{passive:true});(function l(){requestAnimationFrame(l);rx=lerp(rx,mx,.18);ry=lerp(ry,my,.18);c1.style.transform=`translate(${mx}px,${my}px)`;c2.style.transform=`translate(${rx}px,${ry}px)`})();
+ $$('.tilt').forEach(el=>{el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;el.style.transform=`perspective(1000px) rotateY(${px*9}deg) rotateX(${-py*9}deg) scale(1.02)`});el.addEventListener('pointerleave',()=>el.style.transform='')});
+ $$('.btn,.pv,.ringb').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.22}px,${(e.clientY-r.top-r.height/2)*.3}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')})}
+else $$('#cur,#cur2').forEach(e=>e.remove());
+/* start */
+const m0=location.hash.match(/^#s(\d+)$/);go(m0?+m0[1]:0,true);
+/* 3D particle field */
+try{if(window.THREE){const T=THREE,cv=$('#gl');const R=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,1.75));R.setSize(innerWidth,innerHeight);
+ const S=new T.Scene(),D=12,CAM=new T.PerspectiveCamera(35,innerWidth/innerHeight,.1,100);CAM.position.z=D;const FH=()=>2*Math.tan(T.MathUtils.degToRad(17.5))*D;let ppu=innerHeight/FH();
+ addEventListener('resize',()=>{R.setSize(innerWidth,innerHeight);CAM.aspect=innerWidth/innerHeight;CAM.updateProjectionMatrix();ppu=innerHeight/FH()});
+ const small=innerWidth<760,NP=small?2200:5600;let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;const SZ=320;
+ function sample(draw){const c=document.createElement('canvas');c.width=c.height=SZ;const g=c.getContext('2d');g.fillStyle='#000';g.strokeStyle='#000';g.lineCap='round';g.lineJoin='round';draw(g);const d=g.getImageData(0,0,SZ,SZ).data,pts=[];for(let y=0;y<SZ;y+=2)for(let x=0;x<SZ;x+=2)if(d[(y*SZ+x)*4+3]>120)pts.push([x/SZ-.5,.5-y/SZ]);const out=new Float32Array(NP*3);for(let i=0;i<NP;i++){const q=pts[Math.floor(rnd()*pts.length)]||[0,0];out[i*3]=q[0]+(rnd()-.5)*.006;out[i*3+1]=q[1]+(rnd()-.5)*.006;out[i*3+2]=(rnd()-.5)*.08}return out}
+ const star=g=>{g.lineWidth=12;g.beginPath();for(let i=0;i<16;i++){const a=i/16*Math.PI*2-Math.PI/2,r=i%2?52:150;g.lineTo(160+Math.cos(a)*r,160+Math.sin(a)*r)}g.closePath();g.stroke();g.beginPath();g.arc(160,160,22,0,7);g.fill()};
+ const grid=g=>{g.lineWidth=9;for(let r=0;r<2;r++)for(let c=0;c<4;c++){g.beginPath();g.roundRect?g.roundRect(20+c*72,90+r*80,60,64,12):g.rect(20+c*72,90+r*80,60,64);g.stroke()}};
+ const txt=(s,sz)=>g=>{g.textAlign='center';g.textBaseline='middle';g.font=`800 ${sz}px Sora, sans-serif`;g.lineWidth=7;g.strokeText(s,160,160)};
+ const down=g=>{g.lineWidth=14;g.beginPath();g.moveTo(30,60);g.lineTo(110,100);g.lineTo(150,170);g.lineTo(210,200);g.lineTo(280,260);g.stroke();g.beginPath();g.moveTo(240,262);g.lineTo(284,264);g.lineTo(280,220);g.stroke()};
+ const play=g=>{g.lineWidth=12;g.beginPath();g.roundRect?g.roundRect(60,40,200,240,40):g.rect(60,40,200,240);g.stroke();g.beginPath();g.moveTo(135,120);g.lineTo(200,160);g.lineTo(135,200);g.closePath();g.fill()};
+ const mic=g=>{g.lineWidth=14;g.beginPath();g.roundRect?g.roundRect(120,40,80,150,40):g.rect(120,40,80,150);g.stroke();g.beginPath();g.arc(160,160,80,0,Math.PI);g.stroke();g.beginPath();g.moveTo(160,240);g.lineTo(160,285);g.moveTo(110,285);g.lineTo(210,285);g.stroke()};
+ const split=g=>{g.lineWidth=14;g.beginPath();g.moveTo(40,160);g.lineTo(150,160);g.lineTo(270,70);g.moveTo(150,160);g.lineTo(270,250);g.stroke();g.beginPath();g.moveTo(236,62);g.lineTo(274,66);g.lineTo(262,102);g.stroke();g.beginPath();g.arc(270,250,14,0,7);g.fill()};
+ const dollar=txt('$',260);const compass=g=>{g.lineWidth=10;g.beginPath();g.arc(160,160,130,0,7);g.stroke();g.beginPath();g.moveTo(160,50);g.lineTo(196,160);g.lineTo(160,270);g.lineTo(124,160);g.closePath();g.stroke();g.beginPath();g.moveTo(160,50);g.lineTo(196,160);g.lineTo(124,160);g.closePath();g.fill()};
+ const toggle=g=>{g.lineWidth=12;g.beginPath();g.roundRect?g.roundRect(30,100,260,120,60):g.rect(30,100,260,120);g.stroke();g.beginPath();g.arc(230,160,44,0,7);g.fill()};
+ const wave=g=>{g.lineWidth=12;for(let i=0;i<13;i++){const h=20+Math.abs(Math.sin(i*1.3))*110;g.beginPath();g.moveTo(40+i*20,160-h/2);g.lineTo(40+i*20,160+h/2);g.stroke()}};
+ const shield=g=>{g.lineWidth=13;g.beginPath();g.moveTo(160,30);g.lineTo(270,70);g.quadraticCurveTo(270,230,160,290);g.quadraticCurveTo(50,230,50,70);g.closePath();g.stroke();g.beginPath();g.moveTo(110,160);g.lineTo(148,198);g.lineTo(216,122);g.stroke()};
+ const nib=g=>{const p=new Path2D(document.querySelector('.logo path').getAttribute('d'));g.translate(160-62.7*1.45,10);g.scale(2.9,2.9);g.fill(p)};
+ const SH=[sample(star),sample(grid),sample(txt('100K',112)),sample(txt('4,608',92)),sample(down),sample(txt('146K',112)),sample(play),sample(mic),sample(split),sample(txt('150M',104)),sample(dollar),sample(compass),sample(toggle),sample(wave),sample(txt('57K',130)),sample(shield),sample(nib)];
+ const GOLD=[1,.79,.29],TEAL=[.11,.44,.53],CORAL=[1,.42,.33],SKYW=[.85,.95,1];
+ const TINT=[[GOLD,.55,.95],[GOLD,.5,.35],[TEAL,.9,.5],[GOLD,.5,.3],[CORAL,.6,.35],[TEAL,.9,.45],[GOLD,.5,.35],[TEAL,.9,.45],[CORAL,.6,.35],[TEAL,.9,.4],[GOLD,.6,.45],[GOLD,.5,1],[GOLD,.5,.45],[TEAL,.9,.5],[GOLD,.5,.6],[TEAL,.9,.5],[GOLD,.55,.9]];
+ const PLACE=small?SH.map(()=>[.5,.7,.26]):[[.55,.05,.75],[.86,.7,.22],[.86,.66,.3],[.82,.7,.24],[.8,.55,.4],[.86,.66,.28],[-.85,.5,.4],[.86,.66,.28],[.86,.66,.3],[.86,.68,.26],[.82,-.5,.34],[.66,.0,.7],[.78,.5,.36],[.86,.68,.28],[.78,.42,.44],[.82,.6,.36],[.84,.56,.3]];
+ const pos=new Float32Array(NP*3),vel=new Float32Array(NP*3),col=new Float32Array(NP*3),sz=new Float32Array(NP);const PAL=[[1,.79,.29],[1,.85,.5],[.6,.85,.95],[.85,.95,1],[1,.42,.33]];
+ for(let i=0;i<NP;i++){col.set(PAL[Math.floor(rnd()*PAL.length)],i*3);sz[i]=lerp(.6,1.6,rnd()*rnd());pos[i*3]=(rnd()-.5)*22;pos[i*3+1]=(rnd()-.5)*12;pos[i*3+2]=(rnd()-.5)*4}
+ const gm=new T.BufferGeometry();gm.setAttribute('position',new T.BufferAttribute(pos,3));gm.setAttribute('color',new T.BufferAttribute(col,3));gm.setAttribute('sz',new T.BufferAttribute(sz,1));
+ const mat=new T.ShaderMaterial({transparent:true,depthWrite:false,uniforms:{uTint:{value:new T.Vector3(...GOLD)},uMix:{value:.5},uPx:{value:Math.min(devicePixelRatio,1.75)},uA:{value:.9},uS:{value:small?3.4:4.4}},
+  vertexShader:`attribute float sz;attribute vec3 color;varying vec3 vC;uniform float uPx;uniform float uS;void main(){vC=color;vec4 mv=modelViewMatrix*vec4(position,1.0);gl_PointSize=sz*uS*uPx*(12.0/-mv.z);gl_Position=projectionMatrix*mv;}`,
+  fragmentShader:`varying vec3 vC;uniform float uA;uniform vec3 uTint;uniform float uMix;void main(){vec2 c=gl_PointCoord-.5;float d=length(c);if(d>.5)discard;float a=smoothstep(.5,.15,d)*uA;gl_FragColor=vec4(mix(vC,uTint,uMix),a);}`});
+ S.add(new T.Points(gm,mat));let cur=-1,kick=0,mx=-9999,my=-9999,mnx=0,clickAt=null;
+ addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;mnx=e.clientX/innerWidth*2-1},{passive:true});
+ addEventListener('click',e=>{if(e.target.closest('a,button,input,.fr,.card'))return;clickAt=[(e.clientX-innerWidth/2)/ppu,-(e.clientY-innerHeight/2)/ppu]});
+ (function f(ms){requestAnimationFrame(f);const t=ms/1000,vw=innerWidth,vh=innerHeight,fh=FH(),fw=vw/ppu;if(window.__slide!==cur){if(cur>=0)kick=1;cur=window.__slide}
+  const PL=PLACE[cur],sc=fh*PL[2],cx=PL[0]*fw/2,cy=PL[1]*fh/2,T0=SH[cur],wmx=(mx-vw/2)/ppu,wmy=-(my-vh/2)/ppu,rr=1.2,rot=Math.sin(t*.25)*.35+(FINE?mnx*.25:0),cs=Math.cos(rot),sn=Math.sin(rot),br=1+Math.sin(t*.9)*.015;
+  for(let i=0;i<NP;i++){const j=i*3,lx=T0[j]*sc*br,ly=T0[j+1]*sc*br,lz=T0[j+2]*sc;let tx=cx+lx*cs+lz*sn,tz=-lx*sn+lz*cs-.6,ty=cy+ly+Math.cos(t*1.1+i*1.7)*.02;
+   if(kick){vel[j]+=(rnd()-.5)*.7;vel[j+1]+=(rnd()-.5)*.7;vel[j+2]+=(rnd()-.5)*.4}
+   const dx=pos[j]-wmx,dy=pos[j+1]-wmy,d2=dx*dx+dy*dy;if(FINE&&!RM&&d2<rr*rr&&d2>1e-4){const d=Math.sqrt(d2),k=(1-d/rr)*.06;vel[j]+=dx/d*k;vel[j+1]+=dy/d*k}
+   if(clickAt){const ex=pos[j]-clickAt[0],ey=pos[j+1]-clickAt[1],e2=ex*ex+ey*ey;if(e2<9){const d=Math.sqrt(e2)+.05,k=(1-d/3)*.4;vel[j]+=ex/d*k;vel[j+1]+=ey/d*k}}
+   const sp=RM?.2:.022;vel[j]+=(tx-pos[j])*sp;vel[j+1]+=(ty-pos[j+1])*sp;vel[j+2]+=(tz-pos[j+2])*sp;vel[j]*=.86;vel[j+1]*=.86;vel[j+2]*=.86;pos[j]+=vel[j];pos[j+1]+=vel[j+1];pos[j+2]+=vel[j+2]}
+  kick=0;clickAt=null;gm.attributes.position.needsUpdate=true;const tt=TINT[cur],u=mat.uniforms;u.uTint.value.lerp(new T.Vector3(...tt[0]),.05);u.uMix.value=lerp(u.uMix.value,tt[1],.05);u.uA.value=lerp(u.uA.value,tt[2],.05);R.render(S,CAM)})(0)}}catch(e){console.warn(e)}
+}
+</script>
+</body>
+</html>
