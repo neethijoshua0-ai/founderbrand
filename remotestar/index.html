@@ -362,13 +362,13 @@ body.lt .pv{color:var(--dk)}
 
 <!-- 9 STORIES -->
 <style>
-.st2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.72fr);gap:4vw;align-items:center;margin-top:2vh}
-.st2 .l{display:flex;flex-direction:column;gap:18px}
-.fours{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
-.fours div{text-align:center;padding:14px 6px}
-.fours b{display:block;font:700 clamp(22px,2.2vw,34px) var(--disp)}
+.st2{display:grid;grid-template-columns:minmax(0,72vh) minmax(0,44vh);gap:3vw;justify-content:space-between;align-items:center;margin-top:1vh}
+.st2 .l{display:flex;flex-direction:column;gap:14px}
+.fours{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:2.2vh}
+.fours div{text-align:center;padding:10px 6px}
+.fours b{display:block;font:700 clamp(20px,1.9vw,30px) var(--disp)}
 .fours small{font-size:12px;color:var(--dks)}
-@media (max-width:900px){.st2{grid-template-columns:1fr}}
+@media (max-width:900px){.st2{grid-template-columns:1fr}.fours{grid-template-columns:repeat(2,1fr)}}
 </style>
 <section class="sl lt" data-t="Mixed stories" id="s9"><div class="in">
  <span class="ey a">What buyers find</span>
@@ -378,10 +378,10 @@ body.lt .pv{color:var(--dk)}
   <div class="l">
    <div class="a" style="--d:.3"><p class="cap"><b></b>Homepage</p><div class="fr tilt"><div class="bar"><i></i><i></i><i></i><span>remotestar.io</span></div><div class="im"><img src="img/web_home.jpg" alt="Homepage: CTO-led tech hiring" width="840" height="280"></div></div></div>
    <div class="a" style="--d:.5"><p class="cap"><b></b>About page</p><div class="fr tilt"><div class="bar"><i></i><i></i><i></i><span>remotestar.io/about</span></div><div class="im"><img src="img/web_about.jpg" alt="About page: frontier talent for enterprise AI adoption" width="840" height="150"></div></div></div>
-   <div class="fours a" style="--d:.8"><div class="card"><b>7M</b><small>featured post</small></div><div class="card"><b>12.7M</b><small>another post</small></div><div class="card"><b>16M</b><small>About section</small></div><div class="card"><b class="bad">150M+</b><small>banner</small></div><div class="card"><b class="bad">20.4K</b><small>Instagram, site says 100K+</small></div></div>
   </div>
-  <div class="a" style="--d:.6;position:relative;max-width:min(100%,52vh)"><p class="cap"><b></b>Naresh’s LinkedIn: Cool CEO, Gen Z culture</p><div class="fr tilt"><div class="bar"><i></i><i></i><i></i><span>linkedin.com/in/nareshharwani</span></div><div class="im"><img src="img/li_profile.jpg" alt="Naresh’s LinkedIn: banner says 150 million views, About says 16 million" width="800" height="738"><div class="ring" style="left:78%;top:5.5%;width:20%;height:18%;--rd:1.4"></div><div class="ring" style="left:18%;top:86.5%;width:21%;height:6.5%;--rd:1.8"></div></div></div><span class="tag" style="right:2%;top:30%;--td:1.7">Banner: 150M+</span><span class="tag" style="left:8%;bottom:-14px;--td:2.1">About: 16M</span></div>
+  <div class="a" style="--d:.6;position:relative;max-width:min(100%,52vh)"><p class="cap"><b></b>Naresh’s LinkedIn: Cool CEO, Gen Z culture</p><div class="fr tilt"><div class="bar"><i></i><i></i><i></i><span>linkedin.com/in/nareshharwani</span></div><div class="im"><img src="img/li_profile.jpg" alt="Naresh’s LinkedIn: banner says 150 million views, About says 16 million" width="800" height="738"><div class="ring" style="left:78%;top:5.5%;width:20%;height:18%;--rd:1.4"></div><div class="ring" style="left:38.5%;top:86%;width:22%;height:6.5%;--rd:1.8"></div></div></div><span class="tag" style="right:2%;top:30%;--td:1.7">Banner: 150M+</span><span class="tag" style="left:34%;bottom:-16px;--td:2.1">About: 16M</span></div>
  </div>
+ <div class="fours a" style="--d:.8"><div class="card"><b>7M</b><small>featured post</small></div><div class="card"><b>12.7M</b><small>another post</small></div><div class="card"><b>16M</b><small>About section</small></div><div class="card"><b class="bad">150M+</b><small>banner</small></div><div class="card"><b class="bad">20.4K</b><small>Instagram, site says 100K+</small></div></div>
  <p class="foot a" style="--d:1">Three positionings, four sizes for one video, and follower claims that don’t match. Trust is what a hiring partner sells.</p>
 </div></section>
 
@@ -664,6 +664,9 @@ input[type=range]:focus-visible{outline:2px solid var(--star);outline-offset:4px
 
 </main>
 
+<style>
+@media (max-height:820px) and (min-width:901px){.sl{padding-top:78px;padding-bottom:96px}h2{font-size:clamp(28px,3.3vw,50px)}.lede{margin-top:12px}.st2{grid-template-columns:minmax(0,60vh) minmax(0,40vh)}.fours{margin-top:1.4vh}.fours div{padding:7px 4px}.fours b{font-size:22px}.foot{margin-top:8px}.cap{margin-bottom:6px}}
+</style>
 <div class="ctl"><div class="dots" id="dots"></div><div class="nx"><button class="pv" id="prev" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button><button class="btn nb" id="next"><span><small>Next</small><b id="nt" style="font-weight:600">Every channel</b></span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button></div></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
