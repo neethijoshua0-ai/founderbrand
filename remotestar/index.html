@@ -99,8 +99,8 @@ h2 em.b,h1 em.b{color:var(--bad)}
 .lt .lbl{color:var(--dks)}
 /* bottom controls */
 .ctl{position:fixed;z-index:50;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px clamp(18px,4vw,56px)}
-.dots{display:flex;gap:6px;flex-wrap:wrap;max-width:46vw}
-.dots button{width:26px;height:26px;border:0;padding:0;background:transparent;cursor:pointer;position:relative}
+.dots{display:flex;gap:4px;flex-wrap:wrap;max-width:56vw}
+.dots button{width:24px;height:26px;border:0;padding:0;background:transparent;cursor:pointer;position:relative}
 .dots button::after{content:"";position:absolute;left:3px;right:3px;top:11px;height:4px;border-radius:2px;background:currentColor;opacity:.22;transition:.4s}
 .dots button.on::after{opacity:1;background:var(--star)}
 body.lt .dots button{color:var(--dk)}
@@ -492,6 +492,41 @@ input[type=range]:focus-visible{outline:2px solid var(--star);outline-offset:4px
  <div class="sp"></div>
 </div></section>
 
+<!-- PROCESS 5 -->
+<style>
+.p5{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:4vh}
+.p5::before{content:"";position:absolute;left:28px;right:28px;top:27px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--star) 0 30%,rgba(255,201,74,.25) 30% 100%);transform:scaleX(0);transform-origin:left;transition:transform 1.8s .4s cubic-bezier(.6,0,.2,1)}
+.p5::after{content:"";position:absolute;left:28px;top:22px;width:14px;height:14px;border-radius:50%;background:var(--star);box-shadow:0 0 18px 4px rgba(255,201,74,.7);opacity:0}
+.sl.on .p5::before{transform:none}
+.sl.on .p5::after{animation:runner 4.5s 2.2s ease-in-out infinite}
+@keyframes runner{0%{left:28px;opacity:0}8%{opacity:1}92%{opacity:1}100%{left:calc(100% - 42px);opacity:0}}
+.st5{position:relative;display:flex;flex-direction:column;gap:10px}
+.st5 i{position:relative;z-index:2;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font:800 20px var(--disp);font-style:normal;background:var(--deep);color:var(--star);border:2px solid var(--star)}
+.st5.fd i{background:var(--star);color:var(--dk);box-shadow:0 0 0 8px rgba(255,201,74,.16)}
+.st5 .card{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.st5.fd .card{border-color:rgba(255,201,74,.5)}
+.st5 b{font:700 clamp(17px,1.5vw,22px)/1.2 var(--disp)}
+.st5 p{margin:0;color:var(--soft);font-size:14px;line-height:1.45}
+.st5 small{font:600 11px var(--disp);letter-spacing:.08em;text-transform:uppercase;color:var(--star)}
+.found{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:16px;margin-top:16px}
+.found .br2{border:2px solid var(--star);border-top:0;border-radius:0 0 18px 18px;height:18px}
+.found p{grid-column:1/-1;margin:6px 0 0;font:600 clamp(17px,1.5vw,22px)/1.3 var(--disp)}
+@media (max-width:900px){.p5{grid-template-columns:1fr}.p5::before,.p5::after,.found .br2{display:none}.found{grid-template-columns:1fr}}
+</style>
+<section class="sl dk" data-t="Our 5 step process" id="sp5"><div class="in">
+ <span class="ey a">How it works</span>
+ <h2 class="sp1">Everything is built on <em>research.</em></h2>
+ <div class="p5">
+  <div class="st5 fd a" style="--d:.3"><i>1</i><div class="card"><small>Week 1, then every week</small><b>Research your buyers</b><p>What AI founders, heads of talent and CTOs are posting, reading and reacting to. Their pains, objections and the topics moving that week.</p></div></div>
+  <div class="st5 fd a" style="--d:.45"><i>2</i><div class="card"><small>Week 1</small><b>Build your 300 to 500 account list</b><p>Your target accounts in tiers: AI scaleups, GCC leaders, talent heads. The people we write for and engage every day.</p></div></div>
+  <div class="st5 a" style="--d:.6"><i>3</i><div class="card"><small>Every week, 1 hour</small><b>The interview with Naresh</b><p>Every question comes from the research, so every answer speaks straight to a buyer.</p></div></div>
+  <div class="st5 a" style="--d:.75"><i>4</i><div class="card"><small>Every week</small><b>Content and distribution</b><p>Founder posts, company posts, short clips and a dedicated post for every podcast episode, all aimed at the list.</p></div></div>
+  <div class="st5 a" style="--d:.9"><i>5</i><div class="card"><small>Every day, every Friday</small><b>Conversations and pipeline</b><p>Daily engagement, warm DMs to accounts who engage, booked calls, and your Friday pipeline report.</p></div></div>
+ </div>
+ <div class="found a" style="--d:1.2"><div class="br2"></div><div></div><p><span class="gold">Steps 1 and 2 are the foundation.</span> The interview, every post, every clip and every conversation is built on them.</p></div>
+ <div class="sp"></div>
+</div></section>
+
 <!-- 13 HOW -->
 <style>
 .how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:3vh}
@@ -511,11 +546,11 @@ input[type=range]:focus-visible{outline:2px solid var(--star);outline-offset:4px
 .smp{display:inline-block;font:600 11px var(--disp);letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:6px;background:rgba(6,40,52,.08);color:var(--dks)}
 @media (max-width:900px){.how{grid-template-columns:1fr}}
 </style>
-<section class="sl lt" data-t="How it works" id="s13"><div class="in">
- <span class="ey a">How we get there</span>
+<section class="sl lt" data-t="Every week" id="s13"><div class="in">
+ <span class="ey a">Every week</span>
  <h2 class="sp1">One hour of Naresh’s week. <em>A whole growth team.</em></h2>
  <div class="how">
-  <div class="card a" style="--d:.3"><div class="rec"><i></i>Founder Pen interview, this week <span id="rt" style="margin-left:auto;color:var(--dks)">00:00</span></div><h3>A 1 hour interview with Naresh</h3><p class="q" style="background:none;padding:0">Questions researched from what your buyers are talking about, engaging with and caring about that week.</p><div class="wave" id="wave2"></div><div class="q">“What do AI scaleups get wrong when they hire their first forward deployed engineer?”</div><div class="q">“Why does every CV look perfect now?”</div><span class="smp">Sample questions</span></div>
+  <div class="card a" style="--d:.3"><div class="rec"><i></i>Founder Pen interview, this week <span id="rt" style="margin-left:auto;color:var(--dks)">00:00</span></div><h3>A 1 hour interview with Naresh</h3><p class="q" style="background:none;padding:0">Questions built from that week’s research on what your buyers are talking about, engaging with and caring about.</p><div class="wave" id="wave2"></div><div class="q">“What do AI scaleups get wrong when they hire their first forward deployed engineer?”</div><div class="q">“Why does every CV look perfect now?”</div><span class="smp">Sample questions</span></div>
   <div class="card a" style="--d:.45"><h3>Every interview becomes</h3>
    <div class="out">A dedicated LinkedIn post for every podcast episode you publish<span class="ok"><svg viewBox="0 0 12 12"><path d="M2.5 6.5l2.2 2.2L9.5 3.8"/></svg></span></div>
    <div class="out">8 to 12 short clips<span class="ok"><svg viewBox="0 0 12 12"><path d="M2.5 6.5l2.2 2.2L9.5 3.8"/></svg></span></div>
@@ -787,7 +822,7 @@ try{if(window.THREE){const T=THREE,cv=$('#gl');const R=new T.WebGLRenderer({canv
  const bubble=g=>{g.lineWidth=12;g.beginPath();if(g.roundRect)g.roundRect(40,60,240,160,40);else g.rect(40,60,240,160);g.stroke();g.beginPath();g.moveTo(90,218);g.lineTo(70,280);g.lineTo(140,220);g.stroke();[110,160,210].forEach(x=>{g.beginPath();g.arc(x,140,13,0,7);g.fill()})};
  const receipt=g=>{g.lineWidth=11;g.beginPath();g.moveTo(80,30);g.lineTo(240,30);g.lineTo(240,280);for(let k=0;k<6;k++){g.lineTo(240-k*26.6-13,265);g.lineTo(240-(k+1)*26.6,280)}g.closePath();g.stroke();[80,115,150,185].forEach(y=>{g.beginPath();g.moveTo(108,y);g.lineTo(212,y);g.stroke()})};
  const GOLD=[1,.79,.29],TEAL=[.11,.44,.53],CORAL=[1,.42,.33];
- const C={s0:[star,GOLD,.55,.95,[.55,.05,.75]],sg:[target,TEAL,.9,.45,[.86,.62,.3]],s1:[grid,GOLD,.5,.35,[.86,.7,.22]],s3:[txt('4,608',92),GOLD,.5,.3,[.82,.7,.24]],s5:[txt('146K',112),TEAL,.9,.45,[.86,.66,.28]],s6:[play,GOLD,.5,.35,[-.85,.5,.4]],s7:[mic,TEAL,.9,.45,[.86,.66,.28]],s8:[split,CORAL,.6,.35,[.86,.66,.3]],s9:[txt('150M',104),TEAL,.9,.4,[.86,.68,.26]],st:[cross,CORAL,.6,.4,[.86,.66,.26]],s10:[dollar,GOLD,.6,.45,[.82,-.5,.34]],s11:[compass,GOLD,.5,.8,[.84,-.42,.42]],sv:[bubble,GOLD,.5,.4,[.86,.64,.26]],s13:[wave,TEAL,.9,.5,[.86,.68,.28]],s14:[txt('57K',130),GOLD,.5,.6,[.78,.42,.44]],so:[receipt,TEAL,.9,.4,[.88,.62,.26]],spx:[txt('$3K',120),GOLD,.5,.4,[.86,.68,.24]],s15:[shield,GOLD,.5,.5,[.82,.6,.36]],s16:[nib,GOLD,.55,.9,[.84,.56,.3]]};
+ const C={s0:[star,GOLD,.55,.95,[.55,.05,.75]],sg:[target,TEAL,.9,.45,[.86,.62,.3]],s1:[grid,GOLD,.5,.35,[.86,.7,.22]],s3:[txt('4,608',92),GOLD,.5,.3,[.82,.7,.24]],s5:[txt('146K',112),TEAL,.9,.45,[.86,.66,.28]],s6:[play,GOLD,.5,.35,[-.85,.5,.4]],s7:[mic,TEAL,.9,.45,[.86,.66,.28]],s8:[split,CORAL,.6,.35,[.86,.66,.3]],s9:[txt('150M',104),TEAL,.9,.4,[.86,.68,.26]],st:[cross,CORAL,.6,.4,[.86,.66,.26]],s10:[dollar,GOLD,.6,.45,[.82,-.5,.34]],s11:[compass,GOLD,.5,.8,[.84,-.42,.42]],sv:[bubble,GOLD,.5,.4,[.86,.64,.26]],sp5:[target,GOLD,.5,.35,[.86,.7,.22]],s13:[wave,TEAL,.9,.5,[.86,.68,.28]],s14:[txt('57K',130),GOLD,.5,.6,[.78,.42,.44]],so:[receipt,TEAL,.9,.4,[.88,.62,.26]],spx:[txt('$3K',120),GOLD,.5,.4,[.86,.68,.24]],s15:[shield,GOLD,.5,.5,[.82,.6,.36]],s16:[nib,GOLD,.55,.9,[.84,.56,.3]]};
  const ORD=SL.map(s=>C[s.id]||C.s0);const SH=ORD.map(c=>sample(c[0]));const TINT=ORD.map(c=>[c[1],c[2],c[3]]);const PLACE=small?SH.map(()=>[.5,.7,.26]):ORD.map(c=>c[4]);
  const pos=new Float32Array(NP*3),vel=new Float32Array(NP*3),col=new Float32Array(NP*3),sz=new Float32Array(NP);const PAL=[[1,.79,.29],[1,.85,.5],[.6,.85,.95],[.85,.95,1],[1,.42,.33]];
  for(let i=0;i<NP;i++){col.set(PAL[Math.floor(rnd()*PAL.length)],i*3);sz[i]=lerp(.6,1.6,rnd()*rnd());pos[i*3]=(rnd()-.5)*22;pos[i*3+1]=(rnd()-.5)*12;pos[i*3+2]=(rnd()-.5)*4}
